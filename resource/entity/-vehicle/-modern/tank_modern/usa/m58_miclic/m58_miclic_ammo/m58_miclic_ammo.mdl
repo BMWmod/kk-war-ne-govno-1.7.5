@@ -1,0 +1,21 @@
+;M58 MICLIC line charge container with MK22 rocket (inventory / dropped item)
+{Skeleton
+	{bone "m58_view"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "m58_view.ply"}
+	}
+}
+{Volume "body"
+	{Box 50 24 12}
+	{Bone "m58_view"}
+	{Position 0	0	6}
+}
+{Volume "select"
+	{Box 54 28 16}
+	{Bone "m58_view"}
+	{Position 0	0	7}
+}

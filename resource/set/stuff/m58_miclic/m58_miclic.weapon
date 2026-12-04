@@ -1,0 +1,27 @@
+;M58 MICLIC launcher (M1150 ABV). The shot launches the MK22 rocket, the line charge
+;itself is laid by the interaction script (spawn "m58_miclic_charge" in tanks_modern_usa.inc)
+{weapon_bullet
+	{tag "weapon skill_tankgun bullet"}
+	{tag "mrl gun"}
+	{filling "ammo m58_miclic_ammo" 2}	;2 launchers: left, then right
+
+	{fireSound "reactive/grad_burst"}
+	{foresight "foresight1"}
+
+	("CW_acc_artillery" mils(4))
+
+	{aimRange 100}
+	{maxRange 100}
+	{recoveryTime 5}	;between the left and the right shot (one charge per shot)
+	{rechargeTime 60}	;reload of both launchers after the magazine of 2 is spent
+
+	{gravity 4}
+
+	{projectileDamage 1}
+	{speed 55}
+	{AimingTolerance 10}
+
+	{aimtype direct}
+	{cursor "target_fg"}
+	{cursorReloading "cannon_reload_fg"}
+}

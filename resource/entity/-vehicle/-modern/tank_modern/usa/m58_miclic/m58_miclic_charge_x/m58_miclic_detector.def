@@ -1,0 +1,24 @@
+;one C4 section of the M58 line charge: falls to the ground and detonates
+{actor
+	(include "/properties/stuff_grenade.ext")
+	{collider "projectile"}
+	{Skeleton
+		{bone "basis"
+			{Orientation
+				1	0	0
+				0	-1	0
+				0	0	1
+			}
+		}
+	}
+	{Volume "detect"
+		{Box 5 5 5}
+		{Bone "basis"}
+		{Position 0	0	-1}
+		{thickness 1}
+		{able clear {contact_ground}}
+	}
+	{extender "stuff"
+		{item "m58_miclic_detector"}
+	}
+}

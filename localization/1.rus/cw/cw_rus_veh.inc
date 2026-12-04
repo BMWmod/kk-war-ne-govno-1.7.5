@@ -670,6 +670,8 @@
 				{"lav25"								"<c(FFFFFF)e(shadow)>LAV-25</c>"}
 				{"m-1129"								"<c(FFFFFF)e(shadow)>M1129 Stryker MC</c>"}
 				{"m1128"								"<c(FFFFFF)e(shadow)>M1128 Stryker MGS</c>"}
+				{"m1150"								"<c(FFFFFF)e(shadow)>M1150 ABV</c>"}
+				{"m1150_noera"								"<c(FFFFFF)e(shadow)>M1150 ABV (без ДЗ)</c>"}
 				{"m1296"								"<c(FFFFFF)e(shadow)>M1296 Stryker Dragoon</c>"}
 				{"m1134"								"<c(FFFFFF)e(shadow)>M1134 Stryker ATGM</c>"}
 				{"M163"									"<c(FFFFFF)e(shadow)>M163 VADS</c>"}
@@ -1061,6 +1063,8 @@
 				{"switchblade300_carrier"				"<c(FFFFFF)e(shadow)>Switchblade 300</c>"}
 				{"shahed136_base_carrier"				"<c(FFFFFF)e(shadow)>Shahed-136</c>"}
 				{"geran5_base_carrier"				"<c(FFFFFF)e(shadow)>Герань-5</c>"}
+				{"fpv_drone_carrier"					"<c(FFFFFF)e(shadow)>FPV-дрон (кумулятивный, ПГ-7)</c>"}
+				{"fpv_drone120_carrier"				"<c(FFFFFF)e(shadow)>FPV-дрон (фугасный, 120-мм мина)</c>"}
 				{"an196_base_carrier"				"<c(FFFFFF)e(shadow)>АН-196 «Лютый»</c>"}
 			;sam_carrier
 				{"x59m_carrier"							"<c(FFFFFF)e(shadow)>Х-59М Овод-М  изд. Д-9М</c>"}
@@ -1342,3 +1346,11 @@
 {"harpy_prr_seeker" "Harpy: захват излучателя"}
 
 {"2k11_krug" "<c(FFFFFF)e(shadow)>2К11 Круг</c>"}
+
+;USA: юниты без названий (добавлено)
+{"f-15e_strike"						"<c(FFFFFF)e(shadow)>F-15E Strike Eagle (SLAM-ER)</c>"}
+{"f-15e_kab"						"<c(FFFFFF)e(shadow)>F-15E Strike Eagle (КАБ)</c>"}
+{"f-15c_aa"						"<c(FFFFFF)e(shadow)>F-15C Eagle</c>"}
+{"switchblade600_catapult"						"<c(FFFFFF)e(shadow)>Switchblade-600</c>"}
+{"eitan_apc_ags"						"<c(FFFFFF)e(shadow)>Eitan (Mk19)</c>"}
+{"eitan_apc_mg"						"<c(FFFFFF)e(shadow)>Eitan (M2HB)</c>"}

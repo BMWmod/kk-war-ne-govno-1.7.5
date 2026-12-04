@@ -1,0 +1,28 @@
+;M1150 ABV - burnt wreck (turret jammed, launcher frames and ERA blown off)
+{game_entity
+	{Extension "m1150_xx.mdl"}
+	(include "/properties/shadow/tank.inc"  scale(1.5))
+	{Volume "body1"
+		{tags "body"}
+		{component "body"}
+		{thickness 300}
+	}
+	{Volume "body2"
+		{tags "body"}
+		{component "body"}
+		{thickness 400}
+	}
+	{Volume "turret"
+		{tags "turret"}
+		{component "turret"}
+		{thickness 200}
+	}
+	{Volume "gun"
+		{thickness 20}
+	}
+	{Volume "trackleft"
+	}
+	{Volume "trackright"
+	}
+	{mass 62000}
+}

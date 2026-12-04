@@ -1,0 +1,17 @@
+;one of 16 sections of the M58 line charge (~50 kg C4 each)
+{bullet
+	{tag "m58_miclic_detector"}
+	{tag "big" "shell" "fg" "no_ricochet" "fragmentary" "fx_upto250kg"}
+	{inventory
+		{size 1 1}
+		{weight 100}
+	}
+	{mass 1}
+	{entity "m58_miclic_detector"}
+	{detonationThickness 1}
+	{applyProjectile}
+	{damage blastwave {energy 1.4} {area 10 12}}
+	{damage add blastwave {energy 3} {area 6 7}}
+	{damage add blastwave {energy 7} {area 4.8 5.6}}
+	{damage add blastwave {energy 12} {area 3 3.6}}
+}

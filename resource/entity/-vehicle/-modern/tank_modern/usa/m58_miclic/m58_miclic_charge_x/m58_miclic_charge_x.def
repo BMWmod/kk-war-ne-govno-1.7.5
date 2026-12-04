@@ -1,0 +1,15 @@
+;M58 MICLIC line charge laid on the ground (16 detonation points expl1..expl16)
+{game_entity
+	{Extension "m58_miclic_charge_x.mdl"}
+	{simulation {able 0}}
+	{constrain ground}
+	{collider "construction"}
+	{obstacleID "nothing"}
+	{mass 1000}
+	{extender "land_patch"
+		{AlignEnabled 1}
+		{AlignStacked 0}
+		{AlignVolumes 1}
+		{TerrainType "road" "bridge"}
+	}
+}

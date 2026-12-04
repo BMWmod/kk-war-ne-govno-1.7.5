@@ -323,3 +323,11 @@
 {"mirage2000d_aasm" "<c(FFFFFF)e(shadow)>Mirage 2000D AASM</c>"}
 
 {"2k11_krug" "<c(FFFFFF)e(shadow)>2К11 Круг</c>"}
+
+;USA: юниты без названий (добавлено)
+{"f-15e_strike"						"<c(FFFFFF)e(shadow)>F-15E Strike Eagle (SLAM-ER)</c>"}
+{"f-15e_kab"						"<c(FFFFFF)e(shadow)>F-15E Strike Eagle (КАБ)</c>"}
+{"f-15c_aa"						"<c(FFFFFF)e(shadow)>F-15C Eagle</c>"}
+{"switchblade600_catapult"						"<c(FFFFFF)e(shadow)>Switchblade-600</c>"}
+{"eitan_apc_ags"						"<c(FFFFFF)e(shadow)>Eitan (Mk19)</c>"}
+{"eitan_apc_mgi"						"<c(FFFFFF)e(shadow)>Пехотное отделение на Eitan</c>"}

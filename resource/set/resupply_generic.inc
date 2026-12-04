@@ -92,6 +92,7 @@
 	{item "smoke grenade" 1 		{max 2}	{value 1}}
 	{item "bandage" 1 				{max 5}	{value 1}}
 	{item "ur_83p_ammo ammo" 1 		{max 2}	{value 25}}
+	{item "m58_miclic_ammo ammo" 1 		{max 6}	{value 30}}
 )
 (define "UAV_rus"
 	{item "eleron3sv ammo" 1 {max 5}{value 15}}

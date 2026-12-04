@@ -1,0 +1,374 @@
+;M1150 Assault Breacher Vehicle (WARNO model, BREM-1 based chassis)
+;turret: rotating superstructure, gun: M58 MICLIC, 2 launchers fired left then right (one charge per shot),
+;mgun: removable M2HB on the cupola pintle, smoke: M250 dischargers fired by the 6_barrels_smoke script (foresight20/21), not a weapon, d_a1..d_a49: ERA tiles
+;damage model: classic M1 Abrams (AAS volumes); launchers/charges (gun, charge_l/r) detonate when pierced while loaded
+;mine clearing: plough volumes roller..roller3 like BMR-3 (mine_exploder)
+{Game_Entity
+
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.5))
+	(include "/properties/selection/vehicle.inc"  scale(1.3))
+	{props "heavy_M" "turret_rotator" "vision_lev06" "mine_exploder" "has_apu" "remote_mgun" "6_barrels_smoke"}
+	{targetSelector "tank"}
+
+	{props "heavy" "explosion_throw_crew" "vision_vehicle_low" "windowed"}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	;armour fillers (see the 12.7 mm fix): the gap between the hull roof and the superstructure skirt (open slot in front of the driver's periscope)
+	;and the sponsons over the tracks, which had no armour shell; armour comes from the "body1*"/"body2*" settings of armor_heavy_multivolume
+	{volume "body2_gap"		{tags "body"} {component "body"}}
+	{volume "body2_gap1"	{tags "body"} {component "body"}}
+	{volume "body2_gap2"	{tags "body"} {component "body"}}
+	{volume "body1_spl"		{tags "body"} {component "body"}}
+	{volume "body1_spr"		{tags "body"} {component "body"}}
+	;frontal armour zones: the nose of the superstructure (chamfered cheeks) and the upper glacis are faceted so that the game
+	;counts many frontal hits as "side"/"top" there; separate volumes keep them at least 150 mm whatever class a hit gets
+	{volume "tnose"		{tags "turret"} {component "turret"}}
+	{volume "glacis"	{tags "body"} {component "body"}}
+	{volume "glacis_l"	{tags "body"} {component "body"}}
+	{volume "glacis_r"	{tags "body"} {component "body"}}
+	{armor
+		{setting "tnose"
+			{thickness 406 150 25 150}
+			{durability {pierce {koef 999}} {blast {value 130}}}
+			{threshold {blast {koef 2} {value 30}}}
+			{volumes "tnose"}
+		}
+		{setting "glacis"
+			{thickness 400 40 40 150}
+			{durability {blast {koef 2} {value 180}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 45}}}
+			{volumes "glacis*"}
+		}
+	}
+	;superstructure: front 610 mm Chobham-type panels without DU (~406 KE), sides vs HMG/small autocannon, rear (MICLIC bay) anti-fragment only
+	;the sloped front plates are covered by turret1..3 (boxes tilted with the plates, so hits count as front); "top" is the real roof
+	("armor_heavy_multivolume" turret(406 75 25 75) body1(125 40 40 80) body2(400 40 40 80))	;hull sides 40 as on the Abrams, superstructure sides/roof 75: holds 25 mm APFSDS (93 mm) across the front arc
+	("comp_armor_increment" turret(450 30 0 0) body(119))	;Chobham-type package: HEAT-only bonus (comp_armor volumes switch on for HEAT rounds)
+	;Abrams modules: APU under armour, side screens of the hull
+	{armor
+		("aas_armor_component" volumes(apu) thickness(20))
+	}
+	{volume "armor_rightside"	{Thickness 15}}
+	{volume "armor_leftside"	{Thickness 15}}
+	{armor
+		{setting "armor_rightside"
+			{thickness 15}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "armor_rightside"}
+		}
+	}
+	{armor
+		{setting "armor_leftside"
+			{thickness 15}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "armor_leftside"}
+		}
+	}
+	("shield_M1")
+	;side skirts: 4 detachable sections per side like the Abrams (cut by tank.inc "cut_shield_part")
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldr1" {tags "shield"}}
+	{component "shieldr2" {tags "shield"}}
+	{component "shieldr3" {tags "shield"}}
+	{component "shieldr4" {tags "shield"}}
+	("d_a_ARAT1")
+	;ERA tiles ignore bullets (d_a ignore bullets): the tile boxes sit inside the superstructure/hull armour shells,
+	;so a 12.7 mm round that pierced a 10 mm tile was counted as a penetration of the front; bullets now hit the shell behind.
+	;contact (HEAT/HE) and blast still act on the tiles, the HEAT bonus of comp_eraN is unchanged
+	{volume "d_a1" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a2" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a3" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a4" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a5" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a6" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a7" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a8" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a9" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a10" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a11" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a12" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a13" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a14" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a15" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a16" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a17" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a18" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a19" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a20" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a21" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a22" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a23" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a24" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a25" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a26" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a27" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a28" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a29" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a30" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a31" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a32" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a33" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a34" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a35" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a36" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a37" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a38" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a39" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a40" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a41" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a42" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a43" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a44" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a45" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a46" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a47" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a48" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{volume "d_a49" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	{component "roller" {RepairTime 40} {tags "repair_lev2"}}	;the plough takes the hits itself, the hull is not damaged
+	;mine plough (BMR-3 scheme): mines go off on the blade, not under the hull
+	{volume "roller"
+		{component "roller"}
+		{thickness 150}
+	}
+	{volume "roller1"
+		{tags "roller"}
+		{component "roller"}
+		{thickness 150}
+	}
+	{volume "roller2"
+		{tags "roller"}
+		{component "roller"}
+		{thickness 150}
+	}
+	{volume "roller3"
+		{tags "roller"}
+		{component "roller"}
+		{thickness 150}
+	}
+	;line charges in the launcher boxes
+	{volume "charge_l"
+		{thickness 20}
+	}
+	{volume "charge_r"
+		{thickness 20}
+	}
+	;M250 smoke launchers: bullets/fragments may set the grenades off (script m1150 in tanks_modern_usa.inc)
+	{volume "smoke_l"
+		{tags "smoke_launcher"}
+		{thickness 60}	;as thick as the roof: a 12.7 mm round must not get through the launcher box into the superstructure (it still triggers the smoke)
+	}
+	{volume "smoke_r"
+		{tags "smoke_launcher"}
+		{thickness 60}	;as thick as the roof: a 12.7 mm round must not get through the launcher box into the superstructure (it still triggers the smoke)
+	}
+
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_HighArmor"} 	{end "open_driver"}}
+			{reverse 	{end	"emit1"}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_HighArmor"} 	{end "open_gunner"}}
+			{reverse 	{end	"emit2"}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_HighArmor"} 	{end "open_t"}}
+			{reverse 	{end	"emit3"}}
+		}
+	}
+
+	(define "crew_human"
+		{placer
+			{place "%place" {group "%group"} {visor "%visor"}}
+		}
+		{boarder
+			{door "%door"}
+			{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+		}
+	)
+
+	("crew_human" place(driver)		door(emit1) group(crew)	animation(driver)	visor(driver))
+	("crew_human" place(gunner)		door(emit2) group(crew)	animation(gunner)	visor(mgun))
+	("crew_human" place(commander)	door(emit3) group(crew)	animation(commander) visor(main))
+
+	{sensor
+		{visor "main"
+			{vision "tank_main-l"}
+			{bone "visor"}
+		}
+		{Visor "driver"
+			{vision "moto_around"}
+			{bone "visor_1"}
+		}
+		{visor "mgun"
+			{vision "vehicle_top_mgun"}
+			{bone "mgun"}
+		}
+	}
+
+	{extender "shield"
+		{on}
+	}
+
+	{Weaponry
+		("restore_ik_time")
+		;removable M2HB: the gun itself lives in the inventory slot "mgun"
+		{place "mgun"
+			{type "mgun_aa"}
+			{LinkBone "mgun"}
+			{LinkAnimation "off"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			("abm_mgun2")
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		;M58 MICLIC: magazine of 2, one charge per shot; the script lays it from the left, then the right launcher
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "weapon m58_miclic" filling "m58_miclic_ammo" 2}
+			{foresight "foresight1"}
+			{gunner "commander"}
+			{charger "commander"}
+		}
+	}
+
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon mgun"}
+		}
+		{Box
+			{size 8 28}
+			{clear}
+			{item "browning_m2hb" filled {user "mgun"}}
+			{item "ammo 50Nato" 800}
+			;{item "ammo m58_miclic_ammo" 4}	;spare charges: 2 reloads of both launchers
+			{item "barbwire_kit" 8}
+			{item "sandbag_kit" 8}
+			{item "repair_kit" 3}
+			{item "spade_inv" 4}
+			{item "buksir_tros" 2}
+			{item "mine_detector" 4}
+		}
+	}
+
+	{mass 72000}
+	{Chassis
+		("tank_trace" fx("tracks_big") step(0.47) len(0.4))
+		("CW_tracks"
+			Mass(72)
+			Width(3.76)
+			Power(1500)
+			Realspeed(68)
+			Gamespeed(38)
+			Range(400)
+			Fuelvolume(1900)
+		)
+	}
+	{props "cwfs_fuel_700" "cwfs_extfuel_1500"}
+
+	{Extension "m1150.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+
+	;front plates of the superstructure (tilted boxes, same armour/component as the turret volume)
+	{Volume "turret1"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{Volume "turret2"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{Volume "turret3"
+		{tags "turret"}
+		{component "turret"}
+	}
+	;ARAT on the front: each block adds ~450 mm vs single-charge HEAT while it is intact (1gen_ERA volumes switch on for HEAT only)
+	{volume "comp_era1" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a1"}}
+	{volume "comp_era2" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a2"}}
+	{volume "comp_era3" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a3"}}
+	{volume "comp_era4" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a4"}}
+	{volume "comp_era5" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a5"}}
+	{volume "comp_era6" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a6"}}
+	{volume "comp_era7" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a7"}}
+	{volume "comp_era8" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a8"}}
+	{volume "comp_era9" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a9"}}
+	{volume "comp_era10" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a10"}}
+	{volume "comp_era11" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a11"}}
+	{volume "comp_era12" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a12"}}
+	{volume "comp_era13" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a13"}}
+	{volume "comp_era14" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a14"}}
+	{volume "comp_era15" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a15"}}
+	{volume "comp_era16" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a16"}}
+	{volume "comp_era17" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a17"}}
+	{volume "comp_era18" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a18"}}
+	{volume "comp_era19" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a19"}}
+	{volume "comp_era20" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a20"}}
+	{volume "comp_era21" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a21"}}
+	{volume "comp_era22" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a22"}}
+	{volume "comp_era23" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a23"}}
+	{volume "comp_era24" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a24"}}
+	{volume "comp_era25" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a25"}}
+	{volume "comp_era26" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a26"}}
+	{volume "comp_era27" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a27"}}
+	{volume "comp_era28" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a28"}}
+	{volume "comp_era29" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a29"}}
+	{volume "comp_era30" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a30"}}
+	{volume "comp_era31" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a31"}}
+	{volume "comp_era32" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a32"}}
+	{volume "comp_era33" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a33"}}
+	{volume "comp_era34" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a34"}}
+	{volume "comp_era35" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a35"}}
+	{volume "comp_era36" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a36"}}
+	{volume "comp_era37" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a37"}}
+	{volume "comp_era38" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a38"}}
+	{volume "comp_era39" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a39"}}
+	{volume "comp_era40" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a40"}}
+	{volume "comp_era41" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a41"}}
+	{volume "comp_era42" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a42"}}
+	{volume "comp_era43" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a43"}}
+	{volume "comp_era44" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a44"}}
+	{volume "comp_era45" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a45"}}
+	{volume "comp_era46" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a46"}}
+	{volume "comp_era47" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a47"}}
+	{volume "comp_era48" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a48"}}
+	{volume "comp_era49" {tags "1gen_ERA"} {able clear {NoWoundDecal}} {component "d_a49"}}
+	{armor
+		{setting "comp_era"
+			{thickness 450}
+			{durability {blast {koef 12}} {pierce {value 16}}}
+			{threshold {blast {koef 1}} {pierce {koef 2} {calibre 6}}}
+			{volumes "comp_era*"}
+		}
+	}
+	{Volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{Volume "gun"
+		{tags "gun"}
+		{component "gun"}
+	}
+	{bone "mgun_rot"
+		{speed 0.03}
+		{limits -45 45}
+	}
+	{bone "turret"
+		{speed 0.01}	;slow traverse of the heavy superstructure
+		{limits -90 90}	;the superstructure traverses 90 deg each way
+	}
+}

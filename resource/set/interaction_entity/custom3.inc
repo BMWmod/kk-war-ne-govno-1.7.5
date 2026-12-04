@@ -141,7 +141,14 @@
 		{ani_play "engine_work" loop}			
 		{play_sound "engine_work" 1}		
 	}		                                                                           		                        		
-	("loitering_munition" missilename(fpv_drone))	
+	;mark -> self-guided carrier (as Switchblade/Lancet); launched from "basis",
+	;FPV models have no "foresight_spawn" bone used by the "loitering_munition" macro
+	{on fire "mark"
+		{volumes disable all}
+		{spawn "fpv_drone_carrier" "basis" x}
+		{bone hide "basis"}
+		{delete}
+	}
 }
 {"fpv_drone"
 
@@ -176,7 +183,14 @@
 		{ani_play "engine_work" loop}			
 		{play_sound "engine_work" 1}		
 	}		                                                                           		                        		
-	("loitering_munition" missilename(fpv_drone120))	
+	;mark -> self-guided carrier (as Switchblade/Lancet); launched from "basis",
+	;FPV models have no "foresight_spawn" bone used by the "loitering_munition" macro
+	{on fire "mark"
+		{volumes disable all}
+		{spawn "fpv_drone120_carrier" "basis" x}
+		{bone hide "basis"}
+		{delete}
+	}
 }
 
 {"cvadropoter"

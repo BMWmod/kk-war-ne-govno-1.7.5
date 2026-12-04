@@ -1,0 +1,264 @@
+;M1150 ABV without ARAT ERA (bare V-bracket mounts on the superstructure)
+;M1150 Assault Breacher Vehicle (WARNO model, BREM-1 based chassis)
+;turret: rotating superstructure, gun: M58 MICLIC, 2 launchers fired left then right (one charge per shot),
+;mgun: removable M2HB on the cupola pintle, smoke: M250 dischargers fired by the 6_barrels_smoke script (foresight20/21), not a weapon, d_a1..d_a49: ERA tiles
+;damage model: classic M1 Abrams (AAS volumes); launchers/charges (gun, charge_l/r) detonate when pierced while loaded
+;mine clearing: plough volumes roller..roller3 like BMR-3 (mine_exploder)
+{Game_Entity
+
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.5))
+	(include "/properties/selection/vehicle.inc"  scale(1.3))
+	{props "m1150" "heavy_M" "turret_rotator" "vision_lev06" "mine_exploder" "has_apu" "remote_mgun" "6_barrels_smoke"}
+	{targetSelector "tank"}
+
+	{props "heavy" "explosion_throw_crew" "vision_vehicle_low" "windowed"}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	;armour fillers (see the 12.7 mm fix): the gap between the hull roof and the superstructure skirt (open slot in front of the driver's periscope)
+	;and the sponsons over the tracks, which had no armour shell; armour comes from the "body1*"/"body2*" settings of armor_heavy_multivolume
+	{volume "body2_gap"		{tags "body"} {component "body"}}
+	{volume "body2_gap1"	{tags "body"} {component "body"}}
+	{volume "body2_gap2"	{tags "body"} {component "body"}}
+	{volume "body1_spl"		{tags "body"} {component "body"}}
+	{volume "body1_spr"		{tags "body"} {component "body"}}
+	;frontal armour zones: the nose of the superstructure (chamfered cheeks) and the upper glacis are faceted so that the game
+	;counts many frontal hits as "side"/"top" there; separate volumes keep them at least 150 mm whatever class a hit gets
+	{volume "tnose"		{tags "turret"} {component "turret"}}
+	{volume "glacis"	{tags "body"} {component "body"}}
+	{volume "glacis_l"	{tags "body"} {component "body"}}
+	{volume "glacis_r"	{tags "body"} {component "body"}}
+	{armor
+		{setting "tnose"
+			{thickness 406 150 25 150}
+			{durability {pierce {koef 999}} {blast {value 130}}}
+			{threshold {blast {koef 2} {value 30}}}
+			{volumes "tnose"}
+		}
+		{setting "glacis"
+			{thickness 400 40 40 150}
+			{durability {blast {koef 2} {value 180}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 45}}}
+			{volumes "glacis*"}
+		}
+	}
+	;superstructure: front 610 mm Chobham-type panels without DU (~406 KE), sides vs HMG/small autocannon, rear (MICLIC bay) anti-fragment only
+	;the sloped front plates are covered by turret1..3 (boxes tilted with the plates, so hits count as front); "top" is the real roof
+	("armor_heavy_multivolume" turret(406 75 25 75) body1(125 40 40 80) body2(400 40 40 80))	;hull sides 40 as on the Abrams, superstructure sides/roof 75: holds 25 mm APFSDS (93 mm) across the front arc
+	("comp_armor_increment" turret(450 30 0 0) body(119))	;Chobham-type package: HEAT-only bonus (comp_armor volumes switch on for HEAT rounds)
+	;Abrams modules: APU under armour, side screens of the hull
+	{armor
+		("aas_armor_component" volumes(apu) thickness(20))
+	}
+	{volume "armor_rightside"	{Thickness 15}}
+	{volume "armor_leftside"	{Thickness 15}}
+	{armor
+		{setting "armor_rightside"
+			{thickness 15}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "armor_rightside"}
+		}
+	}
+	{armor
+		{setting "armor_leftside"
+			{thickness 15}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "armor_leftside"}
+		}
+	}
+	("shield_M1")
+	;side skirts: 4 detachable sections per side like the Abrams (cut by tank.inc "cut_shield_part")
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldr1" {tags "shield"}}
+	{component "shieldr2" {tags "shield"}}
+	{component "shieldr3" {tags "shield"}}
+	{component "shieldr4" {tags "shield"}}
+	{component "roller" {RepairTime 40} {tags "repair_lev2"}}	;the plough takes the hits itself, the hull is not damaged
+	;mine plough (BMR-3 scheme): mines go off on the blade, not under the hull
+	{volume "roller"
+		{component "roller"}
+		{thickness 150}
+	}
+	{volume "roller1"
+		{tags "roller"}
+		{component "roller"}
+		{thickness 150}
+	}
+	{volume "roller2"
+		{tags "roller"}
+		{component "roller"}
+		{thickness 150}
+	}
+	{volume "roller3"
+		{tags "roller"}
+		{component "roller"}
+		{thickness 150}
+	}
+	;line charges in the launcher boxes
+	{volume "charge_l"
+		{thickness 20}
+	}
+	{volume "charge_r"
+		{thickness 20}
+	}
+	;M250 smoke launchers: bullets/fragments may set the grenades off (script m1150 in tanks_modern_usa.inc)
+	{volume "smoke_l"
+		{tags "smoke_launcher"}
+		{thickness 60}	;as thick as the roof: a 12.7 mm round must not get through the launcher box into the superstructure (it still triggers the smoke)
+	}
+	{volume "smoke_r"
+		{tags "smoke_launcher"}
+		{thickness 60}	;as thick as the roof: a 12.7 mm round must not get through the launcher box into the superstructure (it still triggers the smoke)
+	}
+
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_HighArmor"} 	{end "open_driver"}}
+			{reverse 	{end	"emit1"}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_HighArmor"} 	{end "open_gunner"}}
+			{reverse 	{end	"emit2"}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_HighArmor"} 	{end "open_t"}}
+			{reverse 	{end	"emit3"}}
+		}
+	}
+
+	(define "crew_human"
+		{placer
+			{place "%place" {group "%group"} {visor "%visor"}}
+		}
+		{boarder
+			{door "%door"}
+			{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+		}
+	)
+
+	("crew_human" place(driver)		door(emit1) group(crew)	animation(driver)	visor(driver))
+	("crew_human" place(gunner)		door(emit2) group(crew)	animation(gunner)	visor(mgun))
+	("crew_human" place(commander)	door(emit3) group(crew)	animation(commander) visor(main))
+
+	{sensor
+		{visor "main"
+			{vision "tank_main-l"}
+			{bone "visor"}
+		}
+		{Visor "driver"
+			{vision "moto_around"}
+			{bone "visor_1"}
+		}
+		{visor "mgun"
+			{vision "vehicle_top_mgun"}
+			{bone "mgun"}
+		}
+	}
+
+	{extender "shield"
+		{on}
+	}
+
+	{Weaponry
+		("restore_ik_time")
+		;removable M2HB: the gun itself lives in the inventory slot "mgun"
+		{place "mgun"
+			{type "mgun_aa"}
+			{LinkBone "mgun"}
+			{LinkAnimation "off"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			("abm_mgun2")
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		;M58 MICLIC: magazine of 2, one charge per shot; the script lays it from the left, then the right launcher
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "weapon m58_miclic" filling "m58_miclic_ammo" 2}
+			{foresight "foresight1"}
+			{gunner "commander"}
+			{charger "commander"}
+		}
+	}
+
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon mgun"}
+		}
+		{Box
+			{size 8 28}
+			{clear}
+			{item "browning_m2hb" filled {user "mgun"}}
+			{item "ammo 50Nato" 800}
+			;{item "ammo m58_miclic_ammo" 4}	;spare charges: 2 reloads of both launchers
+			{item "barbwire_kit" 8}
+			{item "sandbag_kit" 8}
+			{item "repair_kit" 3}
+			{item "spade_inv" 4}
+			{item "buksir_tros" 2}
+			{item "mine_detector" 4}
+		}
+	}
+
+	{mass 69500}
+	{Chassis
+		("tank_trace" fx("tracks_big") step(0.47) len(0.4))
+		("CW_tracks"
+			Mass(72)
+			Width(3.76)
+			Power(1500)
+			Realspeed(68)
+			Gamespeed(38)
+			Range(400)
+			Fuelvolume(1900)
+		)
+	}
+	{props "cwfs_fuel_700" "cwfs_extfuel_1500"}
+
+	{Extension "m1150_noera.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+
+	;front plates of the superstructure (tilted boxes, same armour/component as the turret volume)
+	{Volume "turret1"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{Volume "turret2"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{Volume "turret3"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{Volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{Volume "gun"
+		{tags "gun"}
+		{component "gun"}
+	}
+	{bone "mgun_rot"
+		{speed 0.03}
+		{limits -45 45}
+	}
+	{bone "turret"
+		{speed 0.01}	;slow traverse of the heavy superstructure
+		{limits -90 90}	;the superstructure traverses 90 deg each way
+	}
+}
