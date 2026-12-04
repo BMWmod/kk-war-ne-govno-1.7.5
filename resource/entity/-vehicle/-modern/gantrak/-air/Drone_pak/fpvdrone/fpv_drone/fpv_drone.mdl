@@ -135,20 +135,32 @@
                     }
                     {Bone "visor_OLS"
                         {Position 6.79	0	-0.28}
-                        {Bone "visor_OLS1"
+                        {Bone revolute "foresight1_rot"
+                            {Limits -85 85}
+                            {Speed 1}
                             {Matrix34
                                 1	0	-0
                                 0	0	1
                                 0	-1	0
                                 -0.07	0	-0.28
                             }
-                            {Bone "foresight1"
+                            {Bone revolute "foresight1"
+                                {Limits -85 85}
+                                {Speed 1}
                                 {Matrix34
                                     1	-0	-0
                                     -0	-0	-1
                                     -0	1	-0
                                     0.75	0.0300003	0
                                 }
+                            }
+                        }
+                        {Bone "visor_OLS1"
+                            {Matrix34
+                                1	0	-0
+                                0	0	1
+                                0	-1	0
+                                -0.07	0	-0.28
                             }
                         }
                     }
