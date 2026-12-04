@@ -40,6 +40,7 @@
 		{"gbu28x1" "GBU-28"}
 		{"f15_jdam_erx2" "JDAM-ER x2"}
 		{"fpv_drone_mark"												"<c(FFAF00)>FPV-дрон<c(FFFFFF)> выбор цели"}
+		{"fpv_drone_attack"												"<c(FFAF00)>FPV-дрон<c(FFFFFF)> атака цели"}
 		{"geran5_airlaunch_x2" "Герань-5"}
 		{"example_item"													"Example name"}
 		{"storm_shadowx1" "Storm Shadow / SCALP-EG"}

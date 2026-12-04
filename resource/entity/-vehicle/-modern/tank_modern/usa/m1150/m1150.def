@@ -21,36 +21,20 @@
 		{tags "body"}
 		{component "body"}
 	}
-	;armour fillers (see the 12.7 mm fix): the gap between the hull roof and the superstructure skirt (open slot in front of the driver's periscope)
-	;and the sponsons over the tracks, which had no armour shell; armour comes from the "body1*"/"body2*" settings of armor_heavy_multivolume
-	{volume "body2_gap"		{tags "body"} {component "body"}}
-	{volume "body2_gap1"	{tags "body"} {component "body"}}
-	{volume "body2_gap2"	{tags "body"} {component "body"}}
-	{volume "body1_spl"		{tags "body"} {component "body"}}
-	{volume "body1_spr"		{tags "body"} {component "body"}}
-	;frontal armour zones: the nose of the superstructure (chamfered cheeks) and the upper glacis are faceted so that the game
-	;counts many frontal hits as "side"/"top" there; separate volumes keep them at least 150 mm whatever class a hit gets
+	;nose of the superstructure (chamfered cheeks, x > 4) as its own volume: its faces count as "side"/"top" for frontal hits,
+	;so "top" gets the Abrams turret side value instead of the 40 mm roof
 	{volume "tnose"		{tags "turret"} {component "turret"}}
-	{volume "glacis"	{tags "body"} {component "body"}}
-	{volume "glacis_l"	{tags "body"} {component "body"}}
-	{volume "glacis_r"	{tags "body"} {component "body"}}
 	{armor
 		{setting "tnose"
-			{thickness 406 150 25 150}
+			{thickness 581 149 199 149}
 			{durability {pierce {koef 999}} {blast {value 130}}}
 			{threshold {blast {koef 2} {value 30}}}
 			{volumes "tnose"}
 		}
-		{setting "glacis"
-			{thickness 400 40 40 150}
-			{durability {blast {koef 2} {value 180}} {pierce {koef 999}}}
-			{threshold {blast {koef 2} {value 45}}}
-			{volumes "glacis*"}
-		}
 	}
 	;superstructure: front 610 mm Chobham-type panels without DU (~406 KE), sides vs HMG/small autocannon, rear (MICLIC bay) anti-fragment only
 	;the sloped front plates are covered by turret1..3 (boxes tilted with the plates, so hits count as front); "top" is the real roof
-	("armor_heavy_multivolume" turret(406 75 25 75) body1(125 40 40 80) body2(400 40 40 80))	;hull sides 40 as on the Abrams, superstructure sides/roof 75: holds 25 mm APFSDS (93 mm) across the front arc
+	("armor_heavy_multivolume" turret(581 149 199 100) body1(125 100 45 100) body2(433 100 40 100))	;Abrams hull shells and front values; "top" and sides raised to 100: on the M1150 the hull roof/upper glacis is exposed to the front (marker 91 vs 38.1 = 30 mm top at 38 deg) and the front corners take hits as "side"
 	("comp_armor_increment" turret(450 30 0 0) body(119))	;Chobham-type package: HEAT-only bonus (comp_armor volumes switch on for HEAT rounds)
 	;Abrams modules: APU under armour, side screens of the hull
 	{armor
@@ -84,60 +68,85 @@
 	{component "shieldr2" {tags "shield"}}
 	{component "shieldr3" {tags "shield"}}
 	{component "shieldr4" {tags "shield"}}
-	("d_a_ARAT1")
-	;ERA tiles ignore bullets (d_a ignore bullets): the tile boxes sit inside the superstructure/hull armour shells,
-	;so a 12.7 mm round that pierced a 10 mm tile was counted as a penetration of the front; bullets now hit the shell behind.
-	;contact (HEAT/HE) and blast still act on the tiles, the HEAT bonus of comp_eraN is unchanged
-	{volume "d_a1" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a2" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a3" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a4" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a5" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a6" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a7" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a8" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a9" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a10" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a11" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a12" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a13" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a14" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a15" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a16" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a17" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a18" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a19" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a20" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a21" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a22" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a23" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a24" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a25" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a26" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a27" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a28" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a29" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a30" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a31" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a32" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a33" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a34" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a35" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a36" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a37" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a38" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a39" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a40" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a41" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a42" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a43" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a44" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a45" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a46" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a47" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a48" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
-	{volume "d_a49" {able clear {contact 1} {contact_ground 1} {BLAST 1}}}
+	;ERA tiles declared here (same flags/tags/components as the stock ERA_element macro) but with the armour of the superstructure nose:
+	;the tile boxes sit inside the superstructure armour shell, so a pierced 10 mm tile let 25 mm rounds straight inside
+	;(in-game marker 92 vs 27.6, "Динамическая защита пробита" + "Башня пробита"). HEAT protection of the ERA = comp_eraN below (450)
+	{armor
+		{setting "d_a"
+			{thickness 581 149 199 149}
+			{durability {blast {koef 12}} {pierce {value 16}}}
+			{threshold {blast {koef 1}} {pierce {koef 2} {calibre 6}}}
+			{volumes "d_a*"}
+		}
+	}
+	{Volume "d_a1" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a1"}} {component "d_a1" {tags "d_a"}}
+	{Volume "d_a2" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a2"}} {component "d_a2" {tags "d_a"}}
+	{Volume "d_a3" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a3"}} {component "d_a3" {tags "d_a"}}
+	{Volume "d_a4" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a4"}} {component "d_a4" {tags "d_a"}}
+	{Volume "d_a5" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a5"}} {component "d_a5" {tags "d_a"}}
+	{Volume "d_a6" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a6"}} {component "d_a6" {tags "d_a"}}
+	{Volume "d_a7" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a7"}} {component "d_a7" {tags "d_a"}}
+	{Volume "d_a8" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a8"}} {component "d_a8" {tags "d_a"}}
+	{Volume "d_a9" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a9"}} {component "d_a9" {tags "d_a"}}
+	{Volume "d_a10" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a10"}} {component "d_a10" {tags "d_a"}}
+	{Volume "d_a11" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a11"}} {component "d_a11" {tags "d_a"}}
+	{Volume "d_a12" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a12"}} {component "d_a12" {tags "d_a"}}
+	{Volume "d_a13" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a13"}} {component "d_a13" {tags "d_a"}}
+	{Volume "d_a14" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a14"}} {component "d_a14" {tags "d_a"}}
+	{Volume "d_a15" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a15"}} {component "d_a15" {tags "d_a"}}
+	{Volume "d_a16" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a16"}} {component "d_a16" {tags "d_a"}}
+	{Volume "d_a17" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a17"}} {component "d_a17" {tags "d_a"}}
+	{Volume "d_a18" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a18"}} {component "d_a18" {tags "d_a"}}
+	{Volume "d_a19" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a19"}} {component "d_a19" {tags "d_a"}}
+	{Volume "d_a20" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a20"}} {component "d_a20" {tags "d_a"}}
+	{Volume "d_a21" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a21"}} {component "d_a21" {tags "d_a"}}
+	{Volume "d_a22" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a22"}} {component "d_a22" {tags "d_a"}}
+	{Volume "d_a23" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a23"}} {component "d_a23" {tags "d_a"}}
+	{Volume "d_a24" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a24"}} {component "d_a24" {tags "d_a"}}
+	{Volume "d_a25" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a25"}} {component "d_a25" {tags "d_a"}}
+	{Volume "d_a26" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a26"}} {component "d_a26" {tags "d_a"}}
+	{Volume "d_a27" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a27"}} {component "d_a27" {tags "d_a"}}
+	{Volume "d_a28" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a28"}} {component "d_a28" {tags "d_a"}}
+	{Volume "d_a29" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a29"}} {component "d_a29" {tags "d_a"}}
+	{Volume "d_a30" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a30"}} {component "d_a30" {tags "d_a"}}
+	{Volume "d_a31" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a31"}} {component "d_a31" {tags "d_a"}}
+	{Volume "d_a32" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a32"}} {component "d_a32" {tags "d_a"}}
+	{Volume "d_a33" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a33"}} {component "d_a33" {tags "d_a"}}
+	{Volume "d_a34" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a34"}} {component "d_a34" {tags "d_a"}}
+	{Volume "d_a35" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a35"}} {component "d_a35" {tags "d_a"}}
+	{Volume "d_a36" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a36"}} {component "d_a36" {tags "d_a"}}
+	{Volume "d_a37" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a37"}} {component "d_a37" {tags "d_a"}}
+	{Volume "d_a38" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a38"}} {component "d_a38" {tags "d_a"}}
+	{Volume "d_a39" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a39"}} {component "d_a39" {tags "d_a"}}
+	{Volume "d_a40" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a40"}} {component "d_a40" {tags "d_a"}}
+	{Volume "d_a41" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a41"}} {component "d_a41" {tags "d_a"}}
+	{Volume "d_a42" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a42"}} {component "d_a42" {tags "d_a"}}
+	{Volume "d_a43" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a43"}} {component "d_a43" {tags "d_a"}}
+	{Volume "d_a44" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a44"}} {component "d_a44" {tags "d_a"}}
+	{Volume "d_a45" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a45"}} {component "d_a45" {tags "d_a"}}
+	{Volume "d_a46" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a46"}} {component "d_a46" {tags "d_a"}}
+	{Volume "d_a47" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a47"}} {component "d_a47" {tags "d_a"}}
+	{Volume "d_a48" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a48"}} {component "d_a48" {tags "d_a"}}
+	{Volume "d_a49" {tags "d_a" "d_a_1gen"} {able clear {contact 1} {contact_ground 1} {bullet 1} {BLAST 1}} {component "d_a49"}} {component "d_a49" {tags "d_a"}}
 	{component "roller" {RepairTime 40} {tags "repair_lev2"}}	;the plough takes the hits itself, the hull is not damaged
+	;plough, line charges and smoke launchers: their thickness was only given inside the volume blocks; every working armour in the
+	;game is set through {armor {setting}}, so the same values are set here as settings (the plough no longer lets shells "through")
+	{armor
+		{setting "roller"
+			{thickness 150}
+			{durability {blast {koef 0.5}} {pierce {value 1000}}}
+			{threshold {blast {value 35}}}
+			{volumes "roller*"}
+		}
+		{setting "charge"
+			{thickness 20}
+			{volumes "charge_*"}
+		}
+		{setting "smoke_launcher"
+			{thickness 60}
+			{volumes "smoke_*"}
+		}
+	}
 	;mine plough (BMR-3 scheme): mines go off on the blade, not under the hull
 	{volume "roller"
 		{component "roller"}

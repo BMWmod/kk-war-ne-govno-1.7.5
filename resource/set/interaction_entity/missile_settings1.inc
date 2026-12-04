@@ -302,6 +302,8 @@
 
 	else stuff "fpv_drone_ammo ammo"				
 	("spawn_proj_5" country(usa) type(other) weapon_tag(fpv_drone_ammo_target) decoytype(optic) decoyprob(0) min_alt(-100))
+	else stuff "fpv_attack_ammo ammo"
+	("spawn_proj_5" country(usa) type(other) weapon_tag(fpv_attack_ammo_target) decoytype(optic) decoyprob(0) min_alt(-100))
 	
 	else stuff "mim23k ammo"			
 	("spawn_proj_1" country(usa) type(active) weapon_tag(mim23_target) decoytype(chaff) decoyprob(0.21) min_alt(-100))

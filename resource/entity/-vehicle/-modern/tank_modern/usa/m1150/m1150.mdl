@@ -934,6 +934,16 @@
 		29.8091	17.02256	6.222441
 	}
 }
+{Volume "armor_leftside"
+	{Polyhedron "armor_leftside.vol"}
+	{Bone "body"}
+	{Matrix34
+		1	0	0
+		0	0	1
+		0	-1	0
+		24.59821	16.2751	1.715095
+	}
+}
 {Volume "comp_era1"
 	{Box 5.811585 4.095389 2.404369}
 	{Bone "d_a1"}
@@ -942,6 +952,16 @@
 		0.6982332	0.7132139	-0.06161433
 		0.5408493	-0.46918	0.6981062
 		-0.2223776	0.2324009	0.08457483
+	}
+}
+{Volume "armor_rightside"
+	{Polyhedron "armor_rightside.vol"}
+	{Bone "body"}
+	{Matrix34
+		1	0	0
+		0	0	1
+		0	-1	0
+		24.59791	-28.5432	1.715198
 	}
 }
 {Volume "comp_era10"
@@ -954,6 +974,11 @@
 		-0.2019018	0.2451229	0.07116941
 	}
 }
+{Volume "body1"
+	{Polyhedron "body1.vol"}
+	{Bone "body"}
+	{Position -24.60609 -5.887626 6.396693}
+}
 {Volume "comp_era11"
 	{Box 6.030882 4.460034 2.435709}
 	{Bone "d_a11"}
@@ -963,6 +988,11 @@
 		0.543116	-0.4597208	0.702625
 		-0.2014269	0.2432766	0.07224873
 	}
+}
+{Volume "body2"
+	{Polyhedron "body2.vol"}
+	{Bone "body"}
+	{Position 8.138252 -6.212081 2.402574}
 }
 {Volume "comp_era12"
 	{Box 6.029476 4.459337 2.436358}
@@ -1003,6 +1033,11 @@
 		-0.7304109	0.00157908	-0.6830062
 		-0.5560377	-0.0004761219	-0.1055568
 	}
+}
+{Volume "comp_armor_body"
+	{Polyhedron "comp_armor_body.vol"}
+	{Bone "body"}
+	{Position 82.75332 -6.348466 -1.125638}
 }
 {Volume "comp_era16"
 	{Box 5.54157 3.676208 2.656579}
@@ -1744,65 +1779,10 @@
 		-0.8181704	0	-0.1967519
 	}
 }
-{Volume "apploque_side1"
-	{Box 91.10001 0.5 10.4}
-	{Bone "body"}
-	{Position 27.34605 -27.21664 0.3856844}
-}
-{Volume "apploque_side2"
-	{Box 74 0.5 10.4}
-	{Bone "body"}
-	{Position 35.89605 13.88336 0.3856833}
-}
 {Volume "apu"
 	{Box 31.99 15.22 6.110001}
 	{Bone "body"}
 	{Position -52.36895 21.90336 9.930677}
-}
-{Volume "armor_leftside"
-	{Box 73.9 0.5 11.5}
-	{Bone "body"}
-	{Position 36.54605 14.48336 -0.1643159}
-}
-{Volume "armor_rightside"
-	{Box 93.5 0.5 11.5}
-	{Bone "body"}
-	{Position 26.74605 -27.81664 -0.1643149}
-}
-{Volume "body1_spl"
-	{Box 38 14.9 8.4}
-	{Bone "body"}
-	{Position 36.49605 22.58336 9.385683}
-}
-{Volume "glacis_l"
-	{Box 26 14.9 4.4}
-	{Bone "body"}
-	{Position 68.49605 22.58336 7.385688}
-}
-{Volume "body1_spr"
-	{Box 38 14.9 8.4}
-	{Bone "body"}
-	{Position 36.49605 -35.31664 9.385683}
-}
-{Volume "glacis_r"
-	{Box 26 14.9 4.4}
-	{Bone "body"}
-	{Position 68.49605 -35.31664 7.385688}
-}
-{Volume "body2_gap"
-	{Box 37 44 6.200001}
-	{Bone "body"}
-	{Position 25.99605 -6.366642 10.68568}
-}
-{Volume "body2_gap1"
-	{Box 11 15.5 6.200001}
-	{Bone "body"}
-	{Position 49.99605 -20.61664 10.68569}
-}
-{Volume "body2_gap2"
-	{Box 11 15.5 6.200001}
-	{Bone "body"}
-	{Position 49.99605 7.883358 10.68569}
 }
 {Volume "engine"
 	{Box 33.50961 20.14821 34.4184}
@@ -1812,16 +1792,6 @@
 		-0.003296997	0	0.9999945
 		0	1	0
 		-38.7374	-5.571211	0.5801367
-	}
-}
-{Volume "glacis"
-	{Box 41.97293 43.14 2}
-	{Bone "body"}
-	{Matrix34
-		0.9934974	0	-0.1138549
-		0	1	0
-		0.1138549	0	0.9934974
-		65.27774	-6.646642	6.22018
 	}
 }
 {Volume "fuel_tank_internal_a"
@@ -2133,19 +2103,6 @@
 		0.0204673	-0.9035822	0.4279258
 		-0.006663864	0.2941761	0.1399671
 	}
-}
-{Volume "body1"
-	{Polyhedron "body1.vol"}
-	{Bone "body"}
-}
-{Volume "body2"
-	{Polyhedron "body2.vol"}
-	{Bone "body"}
-}
-{Volume "comp_armor_body"
-	{Polyhedron "comp_armor_body.vol"}
-	{Bone "body"}
-	{Position -3.336693 0 0}
 }
 {Volume "driver_place"
 	{Box 27.53401 10.83719 14.08978}

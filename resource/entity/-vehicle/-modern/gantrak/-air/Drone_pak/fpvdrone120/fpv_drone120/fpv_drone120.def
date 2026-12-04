@@ -38,6 +38,13 @@
 			{gunner "driver"}
 			{basic}
 		}	
+		{place "attack"
+			{weapon "fpv_drone_attack" filling "fpv_attack_ammo ammo" 1}
+			{foresight "foresight1"}
+			{charger "driver"}
+			{gunner "driver"}
+			{basic}
+		}
 		{place "straight"
 			{weapon "spot" filled}
 			{foresight "aiming_mark"}
@@ -104,6 +111,7 @@
 	{brain
 		{properties
 			{control user}
+			{fire_mode hold}
 		}
 	}
 	{Chassis "airborne"

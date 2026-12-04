@@ -149,6 +149,12 @@
 		{bone hide "basis"}
 		{delete}
 	}
+	{on fire "attack"
+		{volumes disable all}
+		{spawn "fpv_drone_carrier" "basis" x}
+		{bone hide "basis"}
+		{delete}
+	}
 }
 {"fpv_drone"
 
@@ -186,6 +192,12 @@
 	;mark -> self-guided carrier (as Switchblade/Lancet); launched from "basis",
 	;FPV models have no "foresight_spawn" bone used by the "loitering_munition" macro
 	{on fire "mark"
+		{volumes disable all}
+		{spawn "fpv_drone120_carrier" "basis" x}
+		{bone hide "basis"}
+		{delete}
+	}
+	{on fire "attack"
 		{volumes disable all}
 		{spawn "fpv_drone120_carrier" "basis" x}
 		{bone hide "basis"}

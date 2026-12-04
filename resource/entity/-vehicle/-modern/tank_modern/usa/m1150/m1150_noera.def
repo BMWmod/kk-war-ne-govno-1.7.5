@@ -22,36 +22,20 @@
 		{tags "body"}
 		{component "body"}
 	}
-	;armour fillers (see the 12.7 mm fix): the gap between the hull roof and the superstructure skirt (open slot in front of the driver's periscope)
-	;and the sponsons over the tracks, which had no armour shell; armour comes from the "body1*"/"body2*" settings of armor_heavy_multivolume
-	{volume "body2_gap"		{tags "body"} {component "body"}}
-	{volume "body2_gap1"	{tags "body"} {component "body"}}
-	{volume "body2_gap2"	{tags "body"} {component "body"}}
-	{volume "body1_spl"		{tags "body"} {component "body"}}
-	{volume "body1_spr"		{tags "body"} {component "body"}}
-	;frontal armour zones: the nose of the superstructure (chamfered cheeks) and the upper glacis are faceted so that the game
-	;counts many frontal hits as "side"/"top" there; separate volumes keep them at least 150 mm whatever class a hit gets
+	;nose of the superstructure (chamfered cheeks, x > 4) as its own volume: its faces count as "side"/"top" for frontal hits,
+	;so "top" gets the Abrams turret side value instead of the 40 mm roof
 	{volume "tnose"		{tags "turret"} {component "turret"}}
-	{volume "glacis"	{tags "body"} {component "body"}}
-	{volume "glacis_l"	{tags "body"} {component "body"}}
-	{volume "glacis_r"	{tags "body"} {component "body"}}
 	{armor
 		{setting "tnose"
-			{thickness 406 150 25 150}
+			{thickness 581 149 199 149}
 			{durability {pierce {koef 999}} {blast {value 130}}}
 			{threshold {blast {koef 2} {value 30}}}
 			{volumes "tnose"}
 		}
-		{setting "glacis"
-			{thickness 400 40 40 150}
-			{durability {blast {koef 2} {value 180}} {pierce {koef 999}}}
-			{threshold {blast {koef 2} {value 45}}}
-			{volumes "glacis*"}
-		}
 	}
 	;superstructure: front 610 mm Chobham-type panels without DU (~406 KE), sides vs HMG/small autocannon, rear (MICLIC bay) anti-fragment only
 	;the sloped front plates are covered by turret1..3 (boxes tilted with the plates, so hits count as front); "top" is the real roof
-	("armor_heavy_multivolume" turret(406 75 25 75) body1(125 40 40 80) body2(400 40 40 80))	;hull sides 40 as on the Abrams, superstructure sides/roof 75: holds 25 mm APFSDS (93 mm) across the front arc
+	("armor_heavy_multivolume" turret(581 149 199 100) body1(125 100 45 100) body2(433 100 40 100))	;Abrams hull shells and front values; "top" and sides raised to 100: on the M1150 the hull roof/upper glacis is exposed to the front (marker 91 vs 38.1 = 30 mm top at 38 deg) and the front corners take hits as "side"
 	("comp_armor_increment" turret(450 30 0 0) body(119))	;Chobham-type package: HEAT-only bonus (comp_armor volumes switch on for HEAT rounds)
 	;Abrams modules: APU under armour, side screens of the hull
 	{armor
@@ -86,6 +70,24 @@
 	{component "shieldr3" {tags "shield"}}
 	{component "shieldr4" {tags "shield"}}
 	{component "roller" {RepairTime 40} {tags "repair_lev2"}}	;the plough takes the hits itself, the hull is not damaged
+	;plough, line charges and smoke launchers: their thickness was only given inside the volume blocks; every working armour in the
+	;game is set through {armor {setting}}, so the same values are set here as settings (the plough no longer lets shells "through")
+	{armor
+		{setting "roller"
+			{thickness 150}
+			{durability {blast {koef 0.5}} {pierce {value 1000}}}
+			{threshold {blast {value 35}}}
+			{volumes "roller*"}
+		}
+		{setting "charge"
+			{thickness 20}
+			{volumes "charge_*"}
+		}
+		{setting "smoke_launcher"
+			{thickness 60}
+			{volumes "smoke_*"}
+		}
+	}
 	;mine plough (BMR-3 scheme): mines go off on the blade, not under the hull
 	{volume "roller"
 		{component "roller"}
