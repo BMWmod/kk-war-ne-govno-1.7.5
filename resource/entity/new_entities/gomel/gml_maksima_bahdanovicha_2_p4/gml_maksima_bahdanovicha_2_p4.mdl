@@ -1,0 +1,31 @@
+;Gomel OSM building way/38538303 (retail, 6.0 m) part 4
+{Skeleton
+	{bone "gml_maksima_bahdanovicha_2_p4"
+		{VolumeView "gml_maksima_bahdanovicha_2_p4.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 273.22 -25.4}
+		{Vertex 56.54 268.46}
+		{Vertex -273.26 25.5}
+		{Vertex -56.46 -268.5}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 410.0311 7 120}
+	{Bone "gml_maksima_bahdanovicha_2_p4"}
+	{Matrix34
+		0.8051	0.5931	0
+		-0.5931	0.8051	0
+		0	0	1
+		-106.2841	144.1621	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_maksima_bahdanovicha_2_p4"}
+}

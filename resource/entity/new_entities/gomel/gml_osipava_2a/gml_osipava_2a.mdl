@@ -1,0 +1,61 @@
+;Gomel OSM building way/166624869 (retail, 6.0 m)
+{Skeleton
+	{bone "gml_osipava_2a"
+		{VolumeView "gml_osipava_2a.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 5.5 166.16}
+		{Vertex -163.54 29.44}
+		{Vertex -5.48 -166}
+		{Vertex 163.56 -29.28}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 217.8095 7 120}
+	{Bone "gml_osipava_2a"}
+	{Matrix34
+		0.7775	0.6289	0
+		-0.6289	0.7775	0
+		0	0	1
+		-76.819	95.0787	60
+	}
+}
+{Volume "body1"
+	{Box 251.7558 7 120}
+	{Bone "gml_osipava_2a"}
+	{Matrix34
+		0.6288	-0.7775	0
+		0.7775	0.6288	0
+		0	0	1
+		81.8086	66.2391	60
+	}
+}
+{Volume "body2"
+	{Box 217.8095 7 120}
+	{Bone "gml_osipava_2a"}
+	{Matrix34
+		-0.7775	-0.6289	0
+		0.6289	-0.7775	0
+		0	0	1
+		76.839	-94.9187	60
+	}
+}
+{Volume "body3"
+	{Box 251.7558 7 120}
+	{Bone "gml_osipava_2a"}
+	{Matrix34
+		-0.6288	0.7775	0
+		-0.7775	-0.6288	0
+		0	0	1
+		-81.7886	-66.0791	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_osipava_2a"}
+}

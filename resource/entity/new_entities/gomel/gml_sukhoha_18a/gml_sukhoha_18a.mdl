@@ -1,0 +1,61 @@
+;Gomel OSM building way/828397111 (service, 3.5 m)
+{Skeleton
+	{bone "gml_sukhoha_18a"
+		{VolumeView "gml_sukhoha_18a.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 223.36 38.1}
+		{Vertex -123.5 189.46}
+		{Vertex -223.4 -37.98}
+		{Vertex 123.44 -189.56}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 378.8464 7 70}
+	{Bone "gml_sukhoha_18a"}
+	{Matrix34
+		0.9165	-0.4	0
+		0.4	0.9165	0
+		0	0	1
+		48.5302	110.5721	35
+	}
+}
+{Volume "body1"
+	{Box 249.0224 7 70}
+	{Bone "gml_sukhoha_18a"}
+	{Matrix34
+		-0.4019	-0.9157	0
+		0.9157	-0.4019	0
+		0	0	1
+		170.1951	-74.3234	35
+	}
+}
+{Volume "body2"
+	{Box 378.9162 7 70}
+	{Bone "gml_sukhoha_18a"}
+	{Matrix34
+		-0.9163	0.4005	0
+		-0.4005	-0.9163	0
+		0	0	1
+		-48.5784	-110.5629	35
+	}
+}
+{Volume "body3"
+	{Box 248.8129 7 70}
+	{Bone "gml_sukhoha_18a"}
+	{Matrix34
+		0.4022	0.9156	0
+		-0.9156	0.4022	0
+		0	0	1
+		-170.2455	74.3325	35
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_sukhoha_18a"}
+}

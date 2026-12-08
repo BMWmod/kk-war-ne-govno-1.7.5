@@ -1,0 +1,61 @@
+;Gomel OSM building way/704925094 (other, 6.0 m)
+{Skeleton
+	{bone "gml_w704925094"
+		{VolumeView "gml_w704925094.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -165.04 -170.5}
+		{Vertex 31.62 -235.16}
+		{Vertex 165.04 170.62}
+		{Vertex -31.62 235.28}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 207.4171 7 120}
+	{Bone "gml_w704925094"}
+	{Matrix34
+		-0.95	0.3123	0
+		-0.3123	-0.95	0
+		0	0	1
+		-65.6168	-199.5051	60
+	}
+}
+{Volume "body1"
+	{Box 427.5514 7 120}
+	{Bone "gml_w704925094"}
+	{Matrix34
+		0.3123	0.95	0
+		-0.95	0.3123	0
+		0	0	1
+		-95.0051	31.2968	60
+	}
+}
+{Volume "body2"
+	{Box 207.4171 7 120}
+	{Bone "gml_w704925094"}
+	{Matrix34
+		0.95	-0.3123	0
+		0.3123	0.95	0
+		0	0	1
+		65.6168	199.6251	60
+	}
+}
+{Volume "body3"
+	{Box 427.5514 7 120}
+	{Bone "gml_w704925094"}
+	{Matrix34
+		-0.3123	-0.95	0
+		0.95	-0.3123	0
+		0	0	1
+		95.0051	-31.1768	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_w704925094"}
+}

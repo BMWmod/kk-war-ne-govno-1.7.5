@@ -1,0 +1,61 @@
+;Gomel OSM building way/346514019 (industrial, 3.0 m)
+{Skeleton
+	{bone "gml_manevicha_7"
+		{VolumeView "gml_manevicha_7.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 131.16 47.96}
+		{Vertex -58.18 126.76}
+		{Vertex -131.16 -47.94}
+		{Vertex 58.16 -126.74}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 205.4831 7 60}
+	{Bone "gml_manevicha_7"}
+	{Matrix34
+		0.9232	-0.3842	0
+		0.3842	0.9232	0
+		0	0	1
+		35.1452	84.1287	30
+	}
+}
+{Volume "body1"
+	{Box 189.7386 7 60}
+	{Bone "gml_manevicha_7"}
+	{Matrix34
+		-0.3856	-0.9227	0
+		0.9227	-0.3856	0
+		0	0	1
+		91.4306	-38.0406	30
+	}
+}
+{Volume "body2"
+	{Box 205.4646 7 60}
+	{Bone "gml_manevicha_7"}
+	{Matrix34
+		-0.9232	0.3843	0
+		-0.3843	-0.9232	0
+		0	0	1
+		-35.1551	-84.1087	30
+	}
+}
+{Volume "body3"
+	{Box 189.7308 7 60}
+	{Bone "gml_manevicha_7"}
+	{Matrix34
+		0.3855	0.9227	0
+		-0.9227	0.3855	0
+		0	0	1
+		-91.4405	38.0609	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_manevicha_7"}
+}

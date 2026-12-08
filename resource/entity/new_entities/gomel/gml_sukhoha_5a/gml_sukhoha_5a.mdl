@@ -1,0 +1,61 @@
+;Gomel OSM building way/1128413673 (retail, 6.0 m)
+{Skeleton
+	{bone "gml_sukhoha_5a"
+		{VolumeView "gml_sukhoha_5a.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -42.08 141.9}
+		{Vertex -111.28 -98}
+		{Vertex 42.18 -141.86}
+		{Vertex 111.24 98.06}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 250.0811 7 120}
+	{Bone "gml_sukhoha_5a"}
+	{Matrix34
+		0.2772	0.9608	0
+		-0.9608	0.2772	0
+		0	0	1
+		-73.3171	20.98	60
+	}
+}
+{Volume "body1"
+	{Box 159.8646 7 120}
+	{Bone "gml_sukhoha_5a"}
+	{Matrix34
+		0.9615	-0.2749	0
+		0.2749	0.9615	0
+		0	0	1
+		33.6178	116.6149	60
+	}
+}
+{Volume "body2"
+	{Box 250.0616 7 120}
+	{Bone "gml_sukhoha_5a"}
+	{Matrix34
+		-0.2766	-0.961	0
+		0.961	-0.2766	0
+		0	0	1
+		73.3466	-20.9318	60
+	}
+}
+{Volume "body3"
+	{Box 160.0047 7 120}
+	{Bone "gml_sukhoha_5a"}
+	{Matrix34
+		-0.9615	0.2748	0
+		-0.2748	-0.9615	0
+		0	0	1
+		-33.5882	-116.5647	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_sukhoha_5a"}
+}

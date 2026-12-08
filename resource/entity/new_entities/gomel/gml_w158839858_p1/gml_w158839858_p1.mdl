@@ -1,0 +1,41 @@
+;Gomel OSM building way/158839858 (apartments, 6.0 m) part 1
+{Skeleton
+	{bone "gml_w158839858_p1"
+		{VolumeView "gml_w158839858_p1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -222.74 8.54}
+		{Vertex 58.76 -215.04}
+		{Vertex 222.74 -8.54}
+		{Vertex -58.76 215.04}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 359.8861 7 120}
+	{Bone "gml_w158839858_p1"}
+	{Matrix34
+		-0.7831	0.6219	0
+		-0.6219	-0.7831	0
+		0	0	1
+		-79.8132	-100.5093	60
+	}
+}
+{Volume "body1"
+	{Box 359.8861 7 120}
+	{Bone "gml_w158839858_p1"}
+	{Matrix34
+		0.7831	-0.6219	0
+		0.6219	0.7831	0
+		0	0	1
+		79.8132	100.5093	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_w158839858_p1"}
+}

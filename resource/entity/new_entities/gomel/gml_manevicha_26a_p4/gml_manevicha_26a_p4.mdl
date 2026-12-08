@@ -1,0 +1,41 @@
+;Gomel OSM building way/49482454 (school, 6.0 m) part 4
+{Skeleton
+	{bone "gml_manevicha_26a_p4"
+		{VolumeView "gml_manevicha_26a_p4.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -5.5 187.4}
+		{Vertex -148.5 -114.7}
+		{Vertex 5.64 -187.26}
+		{Vertex 148.44 114.58}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 334.6356 7 120}
+	{Bone "gml_manevicha_26a_p4"}
+	{Matrix34
+		0.4278	0.9039	0
+		-0.9039	0.4278	0
+		0	0	1
+		-73.8365	34.8526	60
+	}
+}
+{Volume "body1"
+	{Box 170.7646 7 120}
+	{Bone "gml_manevicha_26a_p4"}
+	{Matrix34
+		-0.9048	0.4259	0
+		-0.4259	-0.9048	0
+		0	0	1
+		-69.9393	-147.8133	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_manevicha_26a_p4"}
+}

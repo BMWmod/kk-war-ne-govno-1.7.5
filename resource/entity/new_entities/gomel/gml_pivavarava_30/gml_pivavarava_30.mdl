@@ -1,0 +1,61 @@
+;Gomel OSM building way/242214896 (house, 3.0 m)
+{Skeleton
+	{bone "gml_pivavarava_30"
+		{VolumeView "gml_pivavarava_30.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -32.32 119.86}
+		{Vertex -123.94 6.98}
+		{Vertex 32.32 -119.86}
+		{Vertex 123.94 -6.98}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 145.7827 7 60}
+	{Bone "gml_pivavarava_30"}
+	{Matrix34
+		0.6302	0.7764	0
+		-0.7764	0.6302	0
+		0	0	1
+		-75.4125	61.2143	30
+	}
+}
+{Volume "body1"
+	{Box 201.66 7 60}
+	{Bone "gml_pivavarava_30"}
+	{Matrix34
+		0.7764	-0.6302	0
+		0.6302	0.7764	0
+		0	0	1
+		43.6042	53.7226	30
+	}
+}
+{Volume "body2"
+	{Box 145.7827 7 60}
+	{Bone "gml_pivavarava_30"}
+	{Matrix34
+		-0.6302	-0.7764	0
+		0.7764	-0.6302	0
+		0	0	1
+		75.4125	-61.2143	30
+	}
+}
+{Volume "body3"
+	{Box 201.66 7 60}
+	{Bone "gml_pivavarava_30"}
+	{Matrix34
+		-0.7764	0.6302	0
+		-0.6302	-0.7764	0
+		0	0	1
+		-43.6042	-53.7226	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_pivavarava_30"}
+}

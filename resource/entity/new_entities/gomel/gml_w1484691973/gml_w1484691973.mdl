@@ -1,0 +1,61 @@
+;Gomel OSM building way/1484691973 (retail, 3.0 m)
+{Skeleton
+	{bone "gml_w1484691973"
+		{VolumeView "gml_w1484691973.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 100.48 59.3}
+		{Vertex -84.58 80.22}
+		{Vertex -100.48 -59.32}
+		{Vertex 84.58 -80.24}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 186.6387 7 60}
+	{Bone "gml_w1484691973"}
+	{Matrix34
+		0.9937	-0.1123	0
+		0.1123	0.9937	0
+		0	0	1
+		7.5568	66.2822	30
+	}
+}
+{Volume "body1"
+	{Box 140.8429 7 60}
+	{Bone "gml_w1484691973"}
+	{Matrix34
+		-0.1132	-0.9936	0
+		0.9936	-0.1132	0
+		0	0	1
+		89.0525	-10.0738	30
+	}
+}
+{Volume "body2"
+	{Box 186.6387 7 60}
+	{Bone "gml_w1484691973"}
+	{Matrix34
+		-0.9937	0.1123	0
+		-0.1123	-0.9937	0
+		0	0	1
+		-7.5568	-66.3022	30
+	}
+}
+{Volume "body3"
+	{Box 140.8429 7 60}
+	{Bone "gml_w1484691973"}
+	{Matrix34
+		0.1132	0.9936	0
+		-0.9936	0.1132	0
+		0	0	1
+		-89.0525	10.0538	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_w1484691973"}
+}

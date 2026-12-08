@@ -1,0 +1,61 @@
+;Gomel OSM building way/828397112 (service, 3.5 m)
+{Skeleton
+	{bone "gml_w828397112"
+		{VolumeView "gml_w828397112.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -156.74 131.98}
+		{Vertex 42.14 -200.3}
+		{Vertex 156.76 -132}
+		{Vertex -42.12 200.3}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 387.6509 7 70}
+	{Bone "gml_w828397112"}
+	{Matrix34
+		-0.5136	0.858	0
+		-0.858	-0.5136	0
+		0	0	1
+		-54.2968	-32.3625	35
+	}
+}
+{Volume "body1"
+	{Box 133.8368 7 70}
+	{Bone "gml_w828397112"}
+	{Matrix34
+		0.859	0.512	0
+		-0.512	0.859	0
+		0	0	1
+		-97.638	163.1336	35
+	}
+}
+{Volume "body2"
+	{Box 387.6681 7 70}
+	{Bone "gml_w828397112"}
+	{Matrix34
+		0.5135	-0.8581	0
+		0.8581	0.5135	0
+		0	0	1
+		54.3168	32.3526	35
+	}
+}
+{Volume "body3"
+	{Box 133.8265 7 70}
+	{Bone "gml_w828397112"}
+	{Matrix34
+		-0.859	-0.5119	0
+		0.5119	-0.859	0
+		0	0	1
+		97.6584	-163.1433	35
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_w828397112"}
+}

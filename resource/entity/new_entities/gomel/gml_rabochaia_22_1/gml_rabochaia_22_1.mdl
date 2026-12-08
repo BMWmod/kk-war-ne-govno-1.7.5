@@ -1,0 +1,61 @@
+;Gomel OSM building way/422269260 (industrial, 3.0 m)
+{Skeleton
+	{bone "gml_rabochaia_22_1"
+		{VolumeView "gml_rabochaia_22_1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -97.92 196.12}
+		{Vertex -179.52 126.26}
+		{Vertex 97.8 -196.06}
+		{Vertex 179.54 -126.18}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 107.8196 7 60}
+	{Bone "gml_rabochaia_22_1"}
+	{Matrix34
+		0.7596	0.6503	0
+		-0.6503	0.7596	0
+		0	0	1
+		-136.4438	158.5313	30
+	}
+}
+{Volume "body1"
+	{Box 425.678 7 60}
+	{Bone "gml_rabochaia_22_1"}
+	{Matrix34
+		0.6524	-0.7579	0
+		0.7579	0.6524	0
+		0	0	1
+		38.1575	32.6865	30
+	}
+}
+{Volume "body2"
+	{Box 107.939 7 60}
+	{Bone "gml_rabochaia_22_1"}
+	{Matrix34
+		-0.7601	-0.6498	0
+		0.6498	-0.7601	0
+		0	0	1
+		136.3957	-158.4597	30
+	}
+}
+{Volume "body3"
+	{Box 425.6018 7 60}
+	{Bone "gml_rabochaia_22_1"}
+	{Matrix34
+		-0.6522	0.758	0
+		-0.758	-0.6522	0
+		0	0	1
+		-38.2069	-32.6173	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_rabochaia_22_1"}
+}

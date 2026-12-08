@@ -1,0 +1,13 @@
+{game_entity
+	(include "/properties/building.inc")
+	{Extension "gml_sukhoha_13_p16.mdl"}
+	{props "gomel_part" "cornered" "concrete" "parts" "construction" "wall" "burning"}
+	("armor_light")
+	{armor {setting "body" {durability {pierce {value 1200}}}}}
+	{mass 15000}
+	{Volume "floor"
+		{Tags "body" "fire"}
+		{Thickness 40}
+		{able {visible 0}{obstacle 0}}
+	}
+}

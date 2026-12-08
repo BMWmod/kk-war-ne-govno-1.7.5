@@ -1,0 +1,31 @@
+;Gomel OSM building way/459119561 (industrial, 8.0 m) part 8
+{Skeleton
+	{bone "gml_w459119561_p8"
+		{VolumeView "gml_w459119561_p8.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -154.4 193.7}
+		{Vertex -238.56 -66.68}
+		{Vertex 154.4 -193.7}
+		{Vertex 238.56 66.68}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 413.379 7 160}
+	{Bone "gml_w459119561_p8"}
+	{Matrix34
+		-0.9515	0.3076	0
+		-0.3076	-0.9515	0
+		0	0	1
+		-41.0035	-126.8597	80
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_w459119561_p8"}
+}

@@ -1,0 +1,72 @@
+;Gomel OSM building way/42792859 (apartments, 6.0 m) part 0
+{Skeleton
+	{bone "gml_roshchynskaia_7a_p0"
+		{VolumeView "gml_roshchynskaia_7a_p0.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -138.56 141.6}
+		{Vertex -174.62 -170.64}
+		{Vertex 6.1 -191.56}
+		{Vertex 33.28 42.78}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -138.56 141.6}
+		{Vertex 33.28 42.78}
+		{Vertex 307.54 11.18}
+		{Vertex 316.58 89.04}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 78.783 7 120}
+	{Bone "gml_roshchynskaia_7a_p0"}
+	{Matrix34
+		-0.1153	-0.9933	0
+		0.9933	-0.1153	0
+		0	0	1
+		308.5834	50.5137	60
+	}
+}
+{Volume "body1"
+	{Box 276.4745 7 120}
+	{Bone "gml_roshchynskaia_7a_p0"}
+	{Matrix34
+		-0.9934	0.1145	0
+		-0.1145	-0.9934	0
+		0	0	1
+		170.8106	30.457	60
+	}
+}
+{Volume "body2"
+	{Box 236.311 7 120}
+	{Bone "gml_roshchynskaia_7a_p0"}
+	{Matrix34
+		-0.1152	-0.9933	0
+		0.9933	-0.1152	0
+		0	0	1
+		16.2133	-73.9868	60
+	}
+}
+{Volume "body3"
+	{Box 182.3268 7 120}
+	{Bone "gml_roshchynskaia_7a_p0"}
+	{Matrix34
+		-0.9934	0.115	0
+		-0.115	-0.9934	0
+		0	0	1
+		-83.8575	-177.6232	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_roshchynskaia_7a_p0"}
+}

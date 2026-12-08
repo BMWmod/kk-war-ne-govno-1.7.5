@@ -1,0 +1,218 @@
+;Gomel OSM building relation/4623574 (school, 9.0 m) part 38
+{Skeleton
+	{bone "gml_osipava_17_p38"
+		{VolumeView "gml_osipava_17_p38.ply"}
+		{bone "attach1"
+			{Matrix34
+				-0.5974	0.8019	0
+				-0.8019	-0.5974	0
+				0	0	1
+				0.0116	114.5188	4.4
+			}
+		}
+		{bone "attach2"
+			{Matrix34
+				-0.5974	0.8019	0
+				-0.8019	-0.5974	0
+				0	0	1
+				0.0116	114.5188	61
+			}
+		}
+		{bone "attach3"
+			{Matrix34
+				-0.5974	0.8019	0
+				-0.8019	-0.5974	0
+				0	0	1
+				0.0116	114.5188	121
+			}
+		}
+		{bone "door1"
+			{Matrix34
+				0.5974	-0.8019	0
+				0.8019	0.5974	0
+				0	0	1
+				-17.3136	137.7747	0
+			}
+		}
+		{bone "in1"
+			{Matrix34
+				0.5974	-0.8019	0
+				0.8019	0.5974	0
+				0	0	1
+				7.7781	104.0937	3.4
+			}
+		}
+		{bone "lb1"
+			{Matrix34
+				0.5974	-0.8019	0
+				0.8019	0.5974	0
+				0	0	1
+				16.142	92.8667	16.984
+			}
+		}
+		{bone "lt1"
+			{Matrix34
+				0.5974	-0.8019	0
+				0.8019	0.5974	0
+				0	0	1
+				22.1162	84.8474	48.68
+			}
+		}
+		{bone "h1"
+			{Matrix34
+				0.5974	-0.8019	0
+				0.8019	0.5974	0
+				0	0	1
+				29.2852	75.2242	60
+			}
+		}
+		{bone "lb2"
+			{Matrix34
+				0.5974	-0.8019	0
+				0.8019	0.5974	0
+				0	0	1
+				16.142	92.8667	74.4
+			}
+		}
+		{bone "lt2"
+			{Matrix34
+				0.5974	-0.8019	0
+				0.8019	0.5974	0
+				0	0	1
+				22.1162	84.8474	108
+			}
+		}
+		{bone "h2"
+			{Matrix34
+				0.5974	-0.8019	0
+				0.8019	0.5974	0
+				0	0	1
+				29.2852	75.2242	120
+			}
+		}
+		{bone "window1"
+			{Matrix34
+				-0.5974	0.8019	0
+				0	0	1
+				0.8019	0.5974	0
+				-4.469	120.5332	152.5
+			}
+		}
+		{bone "window2"
+			{Matrix34
+				-0.5974	0.8019	0
+				0	0	1
+				0.8019	0.5974	0
+				-4.469	120.5332	92.5
+			}
+		}
+		{bone "window3"
+			{Matrix34
+				-0.5974	0.8019	0
+				0	0	1
+				0.8019	0.5974	0
+				-4.469	120.5332	32.5
+			}
+		}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -29.94 105.94}
+		{Vertex -123.56 52.28}
+		{Vertex 13.02 -131.22}
+		{Vertex 123.04 -49.32}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -29.94 105.94}
+		{Vertex 123.04 -49.32}
+		{Vertex -5.88 123.86}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body2"
+	{Polygon2
+		{Radius 0}
+		{Vertex -29.94 105.94}
+		{Vertex -37.68 116.22}
+		{Vertex -123.56 52.28}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 13.268 7 192}
+	{Bone "gml_osipava_17_p38"}
+	{Matrix34
+		0.6015	-0.7989	0
+		0.7989	0.6015	0
+		0	0	1
+		-36.6061	108.9748	96
+	}
+}
+{Volume "body1"
+	{Box 30.4002 7 192}
+	{Bone "gml_osipava_17_p38"}
+	{Matrix34
+		0.802	0.5973	0
+		-0.5973	0.802	0
+		0	0	1
+		-15.8193	112.093	96
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_osipava_17_p38"}
+}
+{Volume "hole1"
+	{Box 27.82 17 33}
+	{Bone "gml_osipava_17_p38"}
+	{Matrix34
+		0.8019	0.5974	0
+		-0.5974	0.8019	0
+		0	0	1
+		-4.469	120.5332	32.5
+	}
+}
+{Volume "hole2"
+	{Box 27.82 17 33}
+	{Bone "gml_osipava_17_p38"}
+	{Matrix34
+		0.8019	0.5974	0
+		-0.5974	0.8019	0
+		0	0	1
+		-4.469	120.5332	92.5
+	}
+}
+{Volume "hole3"
+	{Box 27.82 17 33}
+	{Bone "gml_osipava_17_p38"}
+	{Matrix34
+		0.8019	0.5974	0
+		-0.5974	0.8019	0
+		0	0	1
+		-4.469	120.5332	152.5
+	}
+}
+{Volume "window1"
+	{Box 2 33 26.82}
+	{Bone "window1"}
+	{Position 0 0 0}
+}
+{Volume "window2"
+	{Box 2 33 26.82}
+	{Bone "window2"}
+	{Position 0 0 0}
+}
+{Volume "window3"
+	{Box 2 33 26.82}
+	{Bone "window3"}
+	{Position 0 0 0}
+}

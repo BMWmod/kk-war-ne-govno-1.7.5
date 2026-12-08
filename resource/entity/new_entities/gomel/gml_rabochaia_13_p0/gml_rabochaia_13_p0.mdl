@@ -1,0 +1,51 @@
+;Gomel OSM building way/312909069 (other, 6.0 m) part 0
+{Skeleton
+	{bone "gml_rabochaia_13_p0"
+		{VolumeView "gml_rabochaia_13_p0.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 241.8 8.96}
+		{Vertex -6.58 241.88}
+		{Vertex -241.8 -8.96}
+		{Vertex 6.58 -241.88}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 340.906 7 120}
+	{Bone "gml_rabochaia_13_p0"}
+	{Matrix34
+		0.7294	-0.684	0
+		0.684	0.7294	0
+		0	0	1
+		115.2159	122.8669	60
+	}
+}
+{Volume "body1"
+	{Box 340.906 7 120}
+	{Bone "gml_rabochaia_13_p0"}
+	{Matrix34
+		-0.7294	0.684	0
+		-0.684	-0.7294	0
+		0	0	1
+		-115.2159	-122.8669	60
+	}
+}
+{Volume "body2"
+	{Box 344.2737 7 120}
+	{Bone "gml_rabochaia_13_p0"}
+	{Matrix34
+		0.684	0.7295	0
+		-0.7295	0.684	0
+		0	0	1
+		-121.6369	114.0659	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_rabochaia_13_p0"}
+}

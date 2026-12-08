@@ -1,0 +1,72 @@
+;Gomel OSM building way/42792847 (school, 6.0 m) part 4
+{Skeleton
+	{bone "gml_roshchynskaia_33_p4"
+		{VolumeView "gml_roshchynskaia_33_p4.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -89.94 186.74}
+		{Vertex -122.02 -58.52}
+		{Vertex 149.04 -164.18}
+		{Vertex 190.02 150.48}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -297.08 -35.76}
+		{Vertex -306.08 -105.18}
+		{Vertex 149.04 -164.18}
+		{Vertex -122.02 -58.52}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 317.7173 7 120}
+	{Bone "gml_roshchynskaia_33_p4"}
+	{Matrix34
+		-0.1291	-0.9916	0
+		0.9916	-0.1291	0
+		0	0	1
+		166.0593	-6.398	60
+	}
+}
+{Volume "body1"
+	{Box 176.9333 7 120}
+	{Bone "gml_roshchynskaia_33_p4"}
+	{Matrix34
+		0.9917	-0.1289	0
+		0.1289	0.9917	0
+		0	0	1
+		-210.0012	-50.6108	60
+	}
+}
+{Volume "body2"
+	{Box 247.7491 7 120}
+	{Bone "gml_roshchynskaia_33_p4"}
+	{Matrix34
+		0.1297	0.9916	0
+		-0.9916	0.1297	0
+		0	0	1
+		-102.5096	63.6561	60
+	}
+}
+{Volume "body3"
+	{Box 282.6984 7 120}
+	{Bone "gml_roshchynskaia_33_p4"}
+	{Matrix34
+		0.9917	-0.1284	0
+		0.1284	0.9917	0
+		0	0	1
+		49.5904	165.139	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_roshchynskaia_33_p4"}
+}

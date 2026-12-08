@@ -1,0 +1,81 @@
+;Gomel OSM building way/346178383 (garage, 2.5 m) part 1
+{Skeleton
+	{bone "gml_w346178383_p1"
+		{VolumeView "gml_w346178383_p1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -135.56 179.9}
+		{Vertex -223.3 -4.56}
+		{Vertex 149.32 -97.96}
+		{Vertex 231.76 5.16}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -223.3 -4.56}
+		{Vertex 105.84 -179.42}
+		{Vertex 149.32 -97.96}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body2"
+	{Polygon2
+		{Radius 0}
+		{Vertex 149.32 -97.96}
+		{Vertex 175.82 -112.42}
+		{Vertex 231.76 5.16}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 373.1052 7 50}
+	{Bone "gml_w346178383_p1"}
+	{Matrix34
+		-0.8831	0.4692	0
+		-0.4692	-0.8831	0
+		0	0	1
+		-57.0879	-88.8991	25
+	}
+}
+{Volume "body1"
+	{Box 407.1654 7 50}
+	{Bone "gml_w346178383_p1"}
+	{Matrix34
+		0.903	-0.4296	0
+		0.4296	0.903	0
+		0	0	1
+		46.5965	89.3694	25
+	}
+}
+{Volume "body2"
+	{Box 30.5884 7 50}
+	{Bone "gml_w346178383_p1"}
+	{Matrix34
+		-0.8778	0.479	0
+		-0.479	-0.8778	0
+		0	0	1
+		164.2465	-102.1176	25
+	}
+}
+{Volume "body3"
+	{Box 92.7377 7 50}
+	{Bone "gml_w346178383_p1"}
+	{Matrix34
+		-0.4709	-0.8822	0
+		0.8822	-0.4709	0
+		0	0	1
+		124.4923	-137.0419	25
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_w346178383_p1"}
+}

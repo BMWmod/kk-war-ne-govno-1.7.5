@@ -1,0 +1,72 @@
+;Gomel OSM building way/49482454 (school, 6.0 m) part 5
+{Skeleton
+	{bone "gml_manevicha_26a_p5"
+		{VolumeView "gml_manevicha_26a_p5.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -0.12 281.06}
+		{Vertex -171.18 -80.58}
+		{Vertex -26.46 -33.48}
+		{Vertex 100.08 233.82}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -26.46 -33.48}
+		{Vertex -171.18 -80.58}
+		{Vertex 149.5 -232.28}
+		{Vertex 194.42 -137.4}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 105.3763 7 120}
+	{Bone "gml_manevicha_26a_p5"}
+	{Matrix34
+		-0.4279	-0.9038	0
+		0.9038	-0.4279	0
+		0	0	1
+		168.7966	-183.3423	60
+	}
+}
+{Volume "body1"
+	{Box 111.1775 7 120}
+	{Bone "gml_manevicha_26a_p5"}
+	{Matrix34
+		0.9045	-0.4264	0
+		0.4264	0.9045	0
+		0	0	1
+		48.4875	254.2742	60
+	}
+}
+{Volume "body2"
+	{Box 296.1392 7 120}
+	{Bone "gml_manevicha_26a_p5"}
+	{Matrix34
+		-0.4279	-0.9038	0
+		0.9038	-0.4279	0
+		0	0	1
+		33.6466	101.6676	60
+	}
+}
+{Volume "body3"
+	{Box 244.5052 7 120}
+	{Bone "gml_manevicha_26a_p5"}
+	{Matrix34
+		0.9049	-0.4257	0
+		0.4257	0.9049	0
+		0	0	1
+		82.49	-88.607	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_manevicha_26a_p5"}
+}

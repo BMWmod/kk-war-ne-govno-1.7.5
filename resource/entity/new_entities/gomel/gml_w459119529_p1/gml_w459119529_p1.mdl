@@ -1,0 +1,72 @@
+;Gomel OSM building way/459119529 (industrial, 8.0 m) part 1
+{Skeleton
+	{bone "gml_w459119529_p1"
+		{VolumeView "gml_w459119529_p1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -111.06 209.82}
+		{Vertex -57.86 -49.08}
+		{Vertex 201.5 -132.98}
+		{Vertex 272.26 85.88}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -111.06 209.82}
+		{Vertex -246.82 -210.04}
+		{Vertex -123.16 -250.04}
+		{Vertex -57.86 -49.08}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 403.259 7 160}
+	{Bone "gml_w459119529_p1"}
+	{Matrix34
+		0.9515	-0.3077	0
+		0.3077	0.9515	0
+		0	0	1
+		79.5232	144.5198	80
+	}
+}
+{Volume "body1"
+	{Box 272.9928 7 160}
+	{Bone "gml_w459119529_p1"}
+	{Matrix34
+		-0.9515	0.3078	0
+		-0.3078	-0.9515	0
+		0	0	1
+		72.8972	-87.6999	80
+	}
+}
+{Volume "body2"
+	{Box 211.7031 7 160}
+	{Bone "gml_w459119529_p1"}
+	{Matrix34
+		-0.309	-0.9511	0
+		0.9511	-0.309	0
+		0	0	1
+		-93.8387	-148.4784	80
+	}
+}
+{Volume "body3"
+	{Box 130.3684 7 160}
+	{Bone "gml_w459119529_p1"}
+	{Matrix34
+		-0.9515	0.3078	0
+		-0.3078	-0.9515	0
+		0	0	1
+		-183.9128	-226.7099	80
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_w459119529_p1"}
+}

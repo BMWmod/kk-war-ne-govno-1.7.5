@@ -1,0 +1,52 @@
+;Gomel OSM building relation/4623574 (school, 9.0 m) part 20
+{Skeleton
+	{bone "gml_osipava_17_p20"
+		{VolumeView "gml_osipava_17_p20.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -36.48 100.44}
+		{Vertex -61.52 67.52}
+		{Vertex 76.08 -113}
+		{Vertex 105.88 -90.8}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -36.48 100.44}
+		{Vertex -166.74 3.48}
+		{Vertex -159.22 -6.62}
+		{Vertex -61.52 67.52}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 227.3829 7 192}
+	{Bone "gml_osipava_17_p20"}
+	{Matrix34
+		-0.6062	0.7953	0
+		-0.7953	-0.6062	0
+		0	0	1
+		10.0636	-20.6183	96
+	}
+}
+{Volume "body1"
+	{Box 123.046 7 192}
+	{Bone "gml_osipava_17_p20"}
+	{Matrix34
+		-0.7966	-0.6045	0
+		0.6045	-0.7966	0
+		0	0	1
+		-112.4858	33.2381	96
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_osipava_17_p20"}
+}

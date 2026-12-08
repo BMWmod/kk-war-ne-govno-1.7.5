@@ -1,0 +1,71 @@
+;Gomel OSM building way/38623177 (school, 6.0 m) part 2
+{Skeleton
+	{bone "gml_narodnaha_apalchennia_10a_p2"
+		{VolumeView "gml_narodnaha_apalchennia_10a_p2.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -227.14 217.52}
+		{Vertex -231.04 -217.3}
+		{Vertex 212.8 -106.68}
+		{Vertex 236.26 213.38}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex 212.8 -106.68}
+		{Vertex -231.04 -217.3}
+		{Vertex 211.86 -221.06}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body2"
+	{Polygon2
+		{Radius 0}
+		{Vertex 212.8 -106.68}
+		{Vertex 233.4 -106.9}
+		{Vertex 236.26 213.38}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 21.0012 7 120}
+	{Bone "gml_narodnaha_apalchennia_10a_p2"}
+	{Matrix34
+		-0.9999	0.0107	0
+		-0.0107	-0.9999	0
+		0	0	1
+		223.1374	-103.2902	60
+	}
+}
+{Volume "body1"
+	{Box 114.7839 7 120}
+	{Bone "gml_narodnaha_apalchennia_10a_p2"}
+	{Matrix34
+		-0.0082	-1	0
+		1	-0.0082	0
+		0	0	1
+		208.8301	-163.8412	60
+	}
+}
+{Volume "body2"
+	{Box 443.316 7 120}
+	{Bone "gml_narodnaha_apalchennia_10a_p2"}
+	{Matrix34
+		-1	0.0085	0
+		-0.0085	-1	0
+		0	0	1
+		-9.5603	-215.6801	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_narodnaha_apalchennia_10a_p2"}
+}

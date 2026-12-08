@@ -1,0 +1,62 @@
+;Gomel OSM building way/38538303 (retail, 6.0 m) part 2
+{Skeleton
+	{bone "gml_maksima_bahdanovicha_2_p2"
+		{VolumeView "gml_maksima_bahdanovicha_2_p2.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 35.74 241.38}
+		{Vertex -268.32 17.22}
+		{Vertex -61.36 -262.22}
+		{Vertex 267.74 -19.54}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex 50.94 274.48}
+		{Vertex 25.26 255.54}
+		{Vertex 35.74 241.38}
+		{Vertex 267.74 -19.54}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 348.1343 7 120}
+	{Bone "gml_maksima_bahdanovicha_2_p2"}
+	{Matrix34
+		-0.5952	0.8036	0
+		-0.8036	-0.5952	0
+		0	0	1
+		-162.0274	-120.4169	60
+	}
+}
+{Volume "body1"
+	{Box 378.1568 7 120}
+	{Bone "gml_maksima_bahdanovicha_2_p2"}
+	{Matrix34
+		0.8049	0.5934	0
+		-0.5934	0.8049	0
+		0	0	1
+		-114.2131	126.4828	60
+	}
+}
+{Volume "body2"
+	{Box 18.0164 7 120}
+	{Bone "gml_maksima_bahdanovicha_2_p2"}
+	{Matrix34
+		-0.5949	0.8038	0
+		-0.8038	-0.5949	0
+		0	0	1
+		33.3133	250.5422	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_maksima_bahdanovicha_2_p2"}
+}

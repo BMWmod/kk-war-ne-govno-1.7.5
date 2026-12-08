@@ -1,0 +1,31 @@
+;Gomel OSM building way/338299166 (apartments, 27.0 m) part 12
+{Skeleton
+	{bone "gml_w338299166_p12"
+		{VolumeView "gml_w338299166_p12.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 95.76 -100.54}
+		{Vertex 138.8 -3.46}
+		{Vertex -95.74 100.52}
+		{Vertex -138.82 3.46}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 106.591 7 552}
+	{Bone "gml_w338299166_p12"}
+	{Matrix34
+		0.4057	0.914	0
+		-0.914	0.4057	0
+		0	0	1
+		-114.081	50.5701	276
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_w338299166_p12"}
+}

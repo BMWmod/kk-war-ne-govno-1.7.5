@@ -1,0 +1,31 @@
+;Gomel OSM building way/749345397 (retail, 3.0 m) part 3
+{Skeleton
+	{bone "gml_savetskaia_200_p3"
+		{VolumeView "gml_savetskaia_200_p3.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 267.78 87.74}
+		{Vertex -93.44 265.76}
+		{Vertex -267.84 -88.14}
+		{Vertex 93.72 -265.46}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 403.1009 7 60}
+	{Bone "gml_savetskaia_200_p3"}
+	{Matrix34
+		-0.8978	0.4403	0
+		-0.4403	-0.8978	0
+		0	0	1
+		-85.5189	-173.6576	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_savetskaia_200_p3"}
+}

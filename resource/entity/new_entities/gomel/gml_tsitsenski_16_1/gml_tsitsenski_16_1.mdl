@@ -1,0 +1,61 @@
+;Gomel OSM building way/280242227 (retail, 6.0 m)
+{Skeleton
+	{bone "gml_tsitsenski_16_1"
+		{VolumeView "gml_tsitsenski_16_1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -22.24 166.8}
+		{Vertex -161.6 -48.64}
+		{Vertex 22.24 -166.8}
+		{Vertex 161.6 48.64}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 256.9845 7 120}
+	{Bone "gml_tsitsenski_16_1"}
+	{Matrix34
+		0.5431	0.8396	0
+		-0.8396	0.5431	0
+		0	0	1
+		-88.9812	57.179	60
+	}
+}
+{Volume "body1"
+	{Box 218.9382 7 120}
+	{Bone "gml_tsitsenski_16_1"}
+	{Matrix34
+		0.8412	-0.5407	0
+		0.5407	0.8412	0
+		0	0	1
+		67.7876	104.7757	60
+	}
+}
+{Volume "body2"
+	{Box 256.9845 7 120}
+	{Bone "gml_tsitsenski_16_1"}
+	{Matrix34
+		-0.5431	-0.8396	0
+		0.8396	-0.5431	0
+		0	0	1
+		88.9812	-57.179	60
+	}
+}
+{Volume "body3"
+	{Box 218.9382 7 120}
+	{Bone "gml_tsitsenski_16_1"}
+	{Matrix34
+		-0.8412	0.5407	0
+		-0.5407	-0.8412	0
+		0	0	1
+		-67.7876	-104.7757	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_tsitsenski_16_1"}
+}

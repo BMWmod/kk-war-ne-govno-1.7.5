@@ -1,0 +1,41 @@
+;Gomel OSM building way/1513220646 (garage, 2.5 m) part 4
+{Skeleton
+	{bone "gml_w1513220646_p4"
+		{VolumeView "gml_w1513220646_p4.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 201.84 -11.18}
+		{Vertex -144.48 141.36}
+		{Vertex -201.84 11.14}
+		{Vertex 144.52 -141.34}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 378.8257 7 50}
+	{Bone "gml_w1513220646_p4"}
+	{Matrix34
+		0.9152	-0.4031	0
+		0.4031	0.9152	0
+		0	0	1
+		27.2692	61.8869	25
+	}
+}
+{Volume "body1"
+	{Box 378.8381 7 50}
+	{Bone "gml_w1513220646_p4"}
+	{Matrix34
+		-0.9152	0.4029	0
+		-0.4029	-0.9152	0
+		0	0	1
+		-27.2498	-61.8967	25
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_w1513220646_p4"}
+}
