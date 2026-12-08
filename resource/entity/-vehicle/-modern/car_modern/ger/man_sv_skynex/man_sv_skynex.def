@@ -1,5 +1,5 @@
 ; MAN SV 6x6 + Rheinmetall Skynex (Oerlikon Revolver Gun Mk3)
-; truck stats = German MAN 6x6 (car_modern/ger/man) + armoured cab; ammunition = 252 x 35 mm AHEAD (bullet35_ahead fg): 126 in the magazine + 126 in the inventory
+; truck stats = German MAN 6x6 (car_modern/ger/man) + armoured cab; ammunition = 378 x 35 mm AHEAD (bullet35_ahead fg): 126 in the magazine + 252 in the inventory
 ; crew 3: driver (left seat, door "doorleft") + commander (right seat, door "doorright") in the cab, gunner inside the turret
 ; the commander also runs the tracking radar head: it is an aimed mount of its own (place "radar") that follows the air target of the gun
 {game_entity
@@ -112,10 +112,13 @@
 	}
 
 	{extender "inventory"
-		; whole load = 252 AHEAD rounds: 126 in the gun magazine + 126 here. The rounds must be listed in the inventory: a supply truck
+		; whole load = 378 AHEAD rounds: 126 in the gun magazine + 252 here. The rounds must be listed in the inventory: a supply truck
 		; refills only what the def keeps in the inventory (set/resupply_generic.inc, "autocannons_nato": man_ammo, man_art, man_avia)
+		; car.ext gives a car a 6x8 box: with repair kit, can and netting only 84 rounds fitted, so the box is bigger here
 		{box
-			{item "bullet35_ahead fg ammo" 126}
+			{Size 10 14}
+			{weight 20000}
+			{item "bullet35_ahead fg ammo" 252}
 		}
 	}
 	{Weaponry

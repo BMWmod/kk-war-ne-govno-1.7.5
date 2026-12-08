@@ -56,6 +56,7 @@
 		{"3m9_x3_pu"													"ПУ <c(00FF00)>2П25<c(FFFFFF)> с 3 ЗУР<c(FFAF00)> 3М9<c(FFFFFF)>\n дальность - <c(FFAF00)>300<c(FFFFFF)> м.\n стрельба только по целям, подсвеченным СУРН <c(FFAF00)>1С91<c(FFFFFF)>"}
 		{"targeting_radar_kub"											"Радар наведения"}
 		{"skynex_track_radar"											"Радар сопровождения цели"}
+		{"35mm_oerlikon_rg3 gun"		"<c(FFFFFF)>35мм револьверная пушка <c(FFAF00)>Oerlikon Revolver Gun Mk3<c(FFFFFF)> (Skynex)\n скорострельность - <c(FFAF00)>1000<c(FFFFFF)> выстр./мин, огонь очередями\n дальность - <c(FFAF00)>150<c(FFFFFF)> м, по воздушным целям до <c(FFAF00)>240<c(FFFFFF)> м\n боекомплект - <c(FFAF00)>126<c(FFFFFF)> в магазине + <c(FFAF00)>252<c(FFFFFF)> в запасе "}
 		{"barier_x2_l"		" ПТРК<c(00FF00)> «Барьер»<c(FFFFFF)> (2 ПУ)\n дальность - <c(FFAF00)>240<c(FFFFFF)> м.\n тип наведения -<c(00FF00)> по лазерному лучу<c(FFFFFF)> "}
 		{"m58_miclic"		"Установка разминирования <c(00FF00)>M58 MICLIC<c(FFFFFF)> (2 пусковые)\n залп - <c(FFAF00)>левая, затем правая<c(FFFFFF)> пусковая\n дальность - <c(FFAF00)>52,7<c(FFFFFF)> м.\n между пусками - <c(FFAF00)>5<c(FFFFFF)> с., перезарядка - <c(FFAF00)>60<c(FFFFFF)> с."}
 	}

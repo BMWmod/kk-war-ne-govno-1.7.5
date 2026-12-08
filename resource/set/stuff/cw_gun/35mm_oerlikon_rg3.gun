@@ -11,10 +11,11 @@
 		{SpreadPower	1.7}
 		{BurstAccuracy 100 80 75}
 	}
+	; fires in bursts like the real Skynex: 4..12 rounds, then a pause of RelaxationTime seconds (with 0 it fired without a stop)
 	{burst
-		{min 1}
-		{short 3 1}
-		{long 5 2}
+		{min 4}
+		{short 6 2}
+		{long 10 2}
 	}
 	{SpreadTolerance 0.5}
 	{Automatic}
@@ -24,7 +25,7 @@
 	{aimRange 190}
 	("speed" s(1100))
 	("37-57caliber")
-	{RelaxationTime 0}
+	{RelaxationTime 1.2}	; pause between bursts, s
 	{AimingTolerance 10}
 	{SpreadTolerance 0.3}
 	{calibre 35}
