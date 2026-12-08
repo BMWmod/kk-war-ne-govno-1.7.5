@@ -314,6 +314,28 @@
     ("radius" r(54))
     ("vision_radar_short")
 }
+{"radar_around_skynex"	; Skynex: radar_around + FPV drones (class drone_UAV) 3x farther (~160 m instead of 54, gun range 150)
+    ("uncover" u(1))
+    ("h_fov" h(360))
+    ("v_fov" v(180))
+    ("radius" r(54))
+    {rules
+        ("human_invisible")
+        ("cannon_in_rad_spectre" radar(1) stand_radar(1))
+        ("ground_veh_in_rad_spectre" radar(1) stand_radar(1))
+        ("stealth_plane_in_rad_spectre_short" radar(1) stand_radar(1))
+        ("small_UAV_in_rad_spectre" radar(1) stand_radar(1))
+        ("aviation_in_rad_spectre" radar(1) stand_radar(1))
+        ("marine_in_rad_spectre" radar(1) stand_radar(1))
+        {missile 0.001} {targetable_missile 5}
+		{impactor 0.001} {targetable_impactor 5.5} {glide_bomb 5.5}
+        {proj_point 0.001}
+		{antirad_point 0.001}
+		{large_antirad_point 0.001}
+        {drone_UAV 3 {still 3}}
+    }
+    {mods {stand 1}}
+}
 {"radar_around_roland"	;25km
     ("uncover" u(1))
     ("h_fov" h(360))

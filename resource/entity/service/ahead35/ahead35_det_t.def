@@ -1,5 +1,5 @@
 ; AHEAD proximity sensor dropped by the flying 35 mm shell itself every 0.09 s ("ahead35_scan" in the "bullet"
-; script, set/interaction_entity/dummy.inc): overlap-only box 30 m long (along the flight path), 9 m across, lives 0.16 s
+; script, set/interaction_entity/dummy.inc): overlap-only box 30 m long (along the flight path), 15 m across, lives 0.16 s
 {game_entity
 	{extension "/properties/piece.ext"}
 	{simulation {able 1} {state 1}}
@@ -8,7 +8,7 @@
 	{collider "particle.small"}
 	{props "ahead35_det_t"}
 	{volume "body"
-		{box 600 180 180}
+		{box 600 300 300}
 		{Position 0 0 0}
 		{able clear {overlap}}
 		{bone "basis"}

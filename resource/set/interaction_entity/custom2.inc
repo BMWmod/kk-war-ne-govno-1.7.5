@@ -624,7 +624,8 @@
 ;                 gives CW's 5% wing tear chance, a Bayraktar took hundreds of bursts
 ;   Tu-141      - 30% chance per burst of "tu141_down"  its own guarded kill . It is a loitering_uav too, but its "detonate"
 ;                 does nothing: the recon drone carries no warhead
-;   small UAV   - falls;  loitering munition / missile - detonates
+;   small UAV   - falls;  loitering munition - detonates
+;   missile     - detonates: 85 % per sensor for slow carriers (drones diving on the target), 20 % for cruise missiles
 ; Whatever the number of sensors, a target takes one burst per 0.18 s at most  ahead35_cd .
 {"ahead35_line"
 	{on spawn
@@ -694,9 +695,18 @@
 		{tags add "ahead35_used"}
 		{with_effector {if altitude 2 ("ahead35_kill" energy(4.5) rin(5) rout(9) chance(0.15) event(fall))}}
 	else effector "proj_dummy"
-		{if rand 0.5
-			{tags add "ahead35_used"}
-			{with_effector ("ahead35_call" event(detonate))}
+		; speed class of the carrier ("missile_placer" speed(...)): "slow" = loitering munitions in their dive (Molniya, Geran,
+		; Lancet-type carriers) and ATGMs - 85 %; "normal"/"fast" = cruise missiles (Storm Shadow, Taurus) and SAMs - 20 %
+		{if effector "slow"
+			{if rand 0.85
+				{tags add "ahead35_used"}
+				{with_effector ("ahead35_call" event(detonate))}
+			}
+		else
+			{if rand 0.2
+				{tags add "ahead35_used"}
+				{with_effector ("ahead35_call" event(detonate))}
+			}
 		}
 	}
 )
