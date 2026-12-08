@@ -8492,14 +8492,16 @@
 	; AASM: hangs upright (no flip). Tail fins slide out right after release,
 	; rocket motor lights at 0.9 s (smoke trail, jet, sound) and kicks the bomb into a steep climb at 1 s;
 	; guidance steers the whole flight onto the GPS ground point (AASM selector has no target_gorka).
-	; Twice the JDAM speed (const_vel 120); main_impulse doubled too, so the turn radius stays JDAM-like (no overshoot).
+	; Speed 20 (was 120): ~20% faster than Storm Shadow (CWPS "normal" class: center_fast.anm 68.9 units per frame,
+	; 25 fps x seq speed 0.33 x ani speed 0.5625 = ~16 m/s). Launch impulse, steering (main_impulse) and the climb kick
+	; are scaled down by the same factor 1/6, so the flight path keeps its shape; fall delay 25 -> 45 s for the 465 m range.
 	{
 		on "on_spawn_custom"
 		{
-			impulse up -1 forward 48 2 com
+			impulse up -1 forward 8 2 com
 		}
 		{
-			constrain_velocity 120
+			constrain_velocity 20
 		}
 		{
 			delay 0.05
@@ -8557,11 +8559,11 @@
 		{
 			delay 1.0
 			{
-				impulse up 10 forward 20 com
+				impulse up 1.7 forward 3.3 com
 			}
 		}
 		{
-			delay 25
+			delay 45
 			{
 				call "fall"
 			}
@@ -8585,7 +8587,7 @@
 			}
 		}
 	}
-	("proj_impulse_movement" cont_impulse(10) main_impulse(24) const_vel(120))
+	("proj_impulse_movement" cont_impulse(10) main_impulse(4) const_vel(20))
 }
 {
 	"jdam_er_guided"

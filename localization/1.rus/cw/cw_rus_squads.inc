@@ -321,6 +321,7 @@
 {"mirage2000d" "<c(FFFFFF)e(shadow)>Mirage 2000D</c>"}
 {"mirage2000_5" "<c(FFFFFF)e(shadow)>Mirage 2000-5</c>"}
 {"mirage2000d_aasm" "<c(FFFFFF)e(shadow)>Mirage 2000D AASM</c>"}
+{"man_sv_skynex" "<c(FFFFFF)e(shadow)>MAN SV Skynex</c>"}
 
 {"2k11_krug" "<c(FFFFFF)e(shadow)>2К11 Круг</c>"}
 
