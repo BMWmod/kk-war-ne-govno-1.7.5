@@ -1,7 +1,7 @@
 ; MAN SV 6x6 + Rheinmetall Skynex (Oerlikon Revolver Gun Mk3)
 ; truck stats = German MAN 6x6 (car_modern/ger/man) + armoured cab; ammunition = 252 x 35 mm AHEAD (bullet35_ahead fg): 126 in the magazine + 126 in the inventory
 ; crew 3: driver (left seat, door "doorleft") + commander (right seat, door "doorright") in the cab, gunner inside the turret
-; the commander also runs the tracking radar head: it is an aimed mount of its own (place "radar") that follows the gun's air target
+; the commander also runs the tracking radar head: it is an aimed mount of its own (place "radar") that follows the air target of the gun
 {game_entity
 	(include "/properties/car.ext")
 	(include "/properties/shadow/tank.inc"  scale(1.0))
@@ -46,7 +46,7 @@
 		{place "gunner"		{group "crew"} {visor "main"}}
 	}
 	{sensor
-		; gunner's optic sits on the turret and looks along the gun; "visor3" on the tracking radar head carries the 360 deg radar vision
+		; the gunner optic sits on the turret and looks along the gun; "visor3" on the tracking radar head carries the 360 deg radar vision
 		; (the head never spins on its own: the engine aims it at the target, see place "radar" in Weaponry)
 		{visor "main"
 			{vision "tank_gunner_optic_1g"}
@@ -172,7 +172,7 @@
 	("CW_bone_speed" bone(radar) deg_per_s(120))		; tracking radar head: yaw
 	("CW_bone_speed" bone(radar_rot) deg_per_s(90))		; tracking radar head: pitch
 	; The head stands on the turret, so without this its aim chain (foresight_radar -> radar_rot -> radar) runs on up to "turret" and the
-	; commander's "radar" place shares that bone with the gunner's "gun" place. The engine gives a shared bone to the place that got its
+	; "radar" place of the commander shares that bone with the "gun" place of the gunner. The engine gives a shared bone to the place that got its
 	; target first (eAimer chain lock, lowest lock id wins). Whenever that was the radar, the gun could only elevate: the turret stood still
 	; and the gun kept firing inside its 10 deg AimingTolerance - shells went past the target until the commander was put out.
 	; {terminator} ends the chain here, as CW does for the Buk-M2 radar ({bone "radar_m2" {terminator}}) and the T-14 roof guns.

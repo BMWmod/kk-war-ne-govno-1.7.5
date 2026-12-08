@@ -570,10 +570,12 @@
 
 
 {"man_sv_skynex"
-	("radar_params" triplex(additional_triplex) visor(visor3) anim_rotate(none) marker(antirad_generator_usa))	; tracking radar: the head never spins on its own (as 9s18_kupol: anim_rotate(none)), the engine aims it - place "radar" in the def
-	; tracking radar head (place "radar", weapon skynex_track_radar): it follows targets only while the radar works. Switched off, without
-	; crew, or with the head ("additional_triplex") knocked out, the place is disabled. These handlers add to the ones "radar_params" and
-	; vehicle.inc define for the same events (no "overload", so nothing is replaced)
+	; no radar_params macro here: calling it from this file broke guided weapons mod-wide - kamikaze UAVs and cruise
+	; missiles flew straight past - even with no Skynex on the map, found by bisecting 2026-12-08. It gave Skynex nothing
+	; anyway: no visor3 or rotate animation in its mdl, no vehicle9 link. The radar on and off switch is handled below.
+	; tracking radar head  place radar, weapon skynex_track_radar : it follows targets only while the radar works. Switched off, without
+	; crew, or with the head  additional_triplex  knocked out, the place is disabled. These handlers add to the ones that
+	; vehicle.inc define for the same events  no overload, so nothing is replaced 
 	{on "cwsh_radar_off"
 		{weapon_work "radar" 0}
 	}
@@ -597,9 +599,9 @@
 		{delay 5
 			{view pause "zenite_smoke"}
 		}
-		; AHEAD: while firing, every 0.2 s lay a line of proximity sensors along the barrel (instant effect on whatever the
-		; barrel points at - direct control). Rounds fired by the AI (auto fire, attack order) go to the lead point, where the
-		; barrel line does not help: there the flying rounds drop their own sensors, see "ahead35_det_t" below
+		; AHEAD: while firing, every 0.2 s lay a line of proximity sensors along the barrel  instant effect on whatever the
+		; barrel points at - direct control . Rounds fired by the AI  auto fire, attack order  go to the lead point, where the
+		; barrel line does not help: there the flying rounds drop their own sensors, see ahead35_det_t below
 		{if not tagged "ahead35_line"
 			{tags add "ahead35_line"}
 			{spawn "ahead35_line" "Foresight1" x}
@@ -608,19 +610,19 @@
 	}
 }
 
-; ---- 35 mm AHEAD proximity fuse (Skynex) ----
+; ---- 35 mm AHEAD proximity fuse  Skynex  ----
 ; Two sources of sensors, one effect:
-;  1) "ahead35_line" is spawned at the muzzle and drops 13 sensors 30..420 m ahead along the barrel (entity/service/ahead35);
-;     they live 0.7 s, so they only catch what is on the barrel line right now (direct control, hovering targets);
-;  2) every second flying round ("35mm_ahead_fly", flag bone "cw_ahead35_fuse") drops a sensor "ahead35_det_t" each 0.09 s
-;     of its flight - "ahead35_scan" in the "bullet" class, dummy.inc. These follow the real trajectory (lead, drop, spread),
-;     so the fuse also works when the AI aims ahead of a moving target (auto fire, attack order).
+;  1. ahead35_line is spawned at the muzzle and drops 13 sensors 30..420 m ahead along the barrel  entity/service/ahead35 ;
+;     they live 0.7 s, so they only catch what is on the barrel line right now  direct control, hovering targets ;
+;  2. every second flying round  35mm_ahead_fly, flag bone cw_ahead35_fuse  drops a sensor ahead35_det_t each 0.09 s
+;     of its flight - ahead35_scan in the bullet class, dummy.inc. These follow the real trajectory  lead, drop, spread ,
+;     so the fuse also works when the AI aims ahead of a moving target  auto fire, attack order .
 ; A sensor is an overlap-only box; an aircraft, drone or missile that gets into it takes a burst
 ; right at its own position, so the damage goes through the stock Cold War blast handlers:
-;   helicopter  - blast 2 (>=1.2): first burst silences weapons, a burst a second later brings it down
-;   plane/UAV   - blast 4.5 (>=4): chance to tear a wing or a control surface on every burst
+;   helicopter  - blast 2  >=1.2 : first burst silences weapons, a burst a second later brings it down
+;   plane/UAV   - blast 4.5  >=4 : chance to tear a wing or a control surface on every burst
 ;   small UAV   - falls;  loitering munition / missile - detonates
-; Whatever the number of sensors, a target takes one burst per 0.18 s at most ("ahead35_cd").
+; Whatever the number of sensors, a target takes one burst per 0.18 s at most  ahead35_cd .
 {"ahead35_line"
 	{on spawn
 		{spawn "ahead35_det_s" "sp_point1" x}
@@ -639,7 +641,7 @@
 		{delay 0.1 {delete}}
 	}
 }
-(define "ahead35_puff"		; flak puff next to the target (runs on the target)
+(define "ahead35_puff"		; flak puff next to the target  runs on the target 
 	{if rand 0.5
 		{spawn "ex_air_norm" offset 45 30 25}
 	else
@@ -654,7 +656,7 @@
 		{blastwave c4 %energy r0 %rin r1 %rout}
 	}
 )
-(define "ahead35_call"		; same, but calls the target's own event instead of a blast
+(define "ahead35_call"		; same, but calls an own event of the target instead of a blast
 	{if not tagged "ahead35_cd"
 		{tags add "ahead35_cd"}
 		{delay 0.18 {tags remove "ahead35_cd"}}
@@ -662,7 +664,7 @@
 		{call "%event"}
 	}
 )
-(define "ahead35_sense"		; body of "on overlap begin" of a sensor: one target per sensor
+(define "ahead35_sense"		; body of on overlap begin of a sensor: one target per sensor
 	{if tagged "ahead35_used"
 	else effector "loitering_uav"
 		{tags add "ahead35_used"}
