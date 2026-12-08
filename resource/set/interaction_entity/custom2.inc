@@ -620,7 +620,10 @@
 ; A sensor is an overlap-only box; an aircraft, drone or missile that gets into it takes a burst
 ; right at its own position, so the damage goes through the stock Cold War blast handlers:
 ;   helicopter  - blast 2  >=1.2 : first burst silences weapons, a burst a second later brings it down
-;   plane/UAV   - blast 4.5  >=4 : chance to tear a wing or a control surface on every burst
+;   plane/UAV   - blast 4.5  >=4  plus a 15% chance per burst to bring it down  stock "fall" : the blast alone only
+;                 gives CW's 5% wing tear chance, a Bayraktar took hundreds of bursts
+;   Tu-141      - 30% chance per burst of "tu141_down"  its own guarded kill . It is a loitering_uav too, but its "detonate"
+;                 does nothing: the recon drone carries no warhead
 ;   small UAV   - falls;  loitering munition / missile - detonates
 ; Whatever the number of sensors, a target takes one burst per 0.18 s at most  ahead35_cd .
 {"ahead35_line"
@@ -656,6 +659,15 @@
 		{blastwave c4 %energy r0 %rin r1 %rout}
 	}
 )
+(define "ahead35_kill"		; burst + blast, and with %chance the kill event of the target
+	{if not tagged "ahead35_cd"
+		{tags add "ahead35_cd"}
+		{delay 0.18 {tags remove "ahead35_cd"}}
+		("ahead35_puff")
+		{blastwave c4 %energy r0 %rin r1 %rout}
+		{if rand %chance {call "%event"}}
+	}
+)
 (define "ahead35_call"		; same, but calls an own event of the target instead of a blast
 	{if not tagged "ahead35_cd"
 		{tags add "ahead35_cd"}
@@ -666,6 +678,9 @@
 )
 (define "ahead35_sense"		; body of on overlap begin of a sensor: one target per sensor
 	{if tagged "ahead35_used"
+	else effector "tu141"
+		{tags add "ahead35_used"}
+		{with_effector {if altitude 2 ("ahead35_kill" energy(2) rin(4) rout(8) chance(0.3) event(tu141_down))}}
 	else effector "loitering_uav"
 		{tags add "ahead35_used"}
 		{with_effector {if altitude 2 ("ahead35_call" event(detonate))}}
@@ -677,7 +692,7 @@
 		{with_effector {if altitude 2 ("ahead35_blast" energy(2) rin(4) rout(8))}}
 	else effector "airborne_M"
 		{tags add "ahead35_used"}
-		{with_effector {if altitude 2 ("ahead35_blast" energy(4.5) rin(5) rout(9))}}
+		{with_effector {if altitude 2 ("ahead35_kill" energy(4.5) rin(5) rout(9) chance(0.15) event(fall))}}
 	else effector "proj_dummy"
 		{if rand 0.5
 			{tags add "ahead35_used"}
