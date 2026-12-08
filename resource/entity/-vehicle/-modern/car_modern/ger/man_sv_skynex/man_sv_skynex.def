@@ -1,5 +1,5 @@
 ; MAN SV 6x6 + Rheinmetall Skynex (Oerlikon Revolver Gun Mk3)
-; truck stats = German MAN 6x6 (car_modern/ger/man) + armoured cab; ammunition = 378 x 35 mm AHEAD (bullet35_ahead fg): 126 in the magazine + 252 in the inventory
+; truck stats = German MAN 6x6 (car_modern/ger/man) + armoured cab; ammunition = 504 x 35 mm AHEAD (bullet35_ahead fg): 252 in the magazine + 252 in the inventory
 ; crew 3: driver (left seat, door "doorleft") + commander (right seat, door "doorright") in the cab, gunner inside the turret
 ; the commander also runs the tracking radar head: it is an aimed mount of its own (place "radar") that follows the air target of the gun
 {game_entity
@@ -7,7 +7,8 @@
 	(include "/properties/shadow/tank.inc"  scale(1.0))
 	(include "/properties/selection/vehicle.inc"  scale(1.1))
 	{collider "truck"}
-	{props "vehicle" "car" "truck" "wheeled" "6_wheels" "windowed" "vision_lev05" "man_kat" "turret_rotator" "turret" "sam" "sam_radar" "autotrack_suo" "man_sv_skynex"}
+	; "tank" as on the CW PHL-03 truck: the MP unit card (exe sub_A77350) lists crew and armour only for entities with that prop
+	{props "vehicle" "car" "truck" "tank" "wheeled" "6_wheels" "windowed" "vision_lev05" "man_kat" "turret_rotator" "turret" "sam" "sam_radar" "autotrack_suo" "man_sv_skynex"}
 	{able "emit_on_attack"}
 	("armor_car_truck")
 
@@ -112,7 +113,7 @@
 	}
 
 	{extender "inventory"
-		; whole load = 378 AHEAD rounds: 126 in the gun magazine + 252 here. The rounds must be listed in the inventory: a supply truck
+		; whole load = 504 AHEAD rounds: 252 in the gun magazine + 252 here. The rounds must be listed in the inventory: a supply truck
 		; refills only what the def keeps in the inventory (set/resupply_generic.inc, "autocannons_nato": man_ammo, man_art, man_avia)
 		; car.ext gives a car a 6x8 box: with repair kit, can and netting only 84 rounds fitted, so the box is bigger here
 		{box
@@ -128,7 +129,7 @@
 		{place "gun"
 			("abm_zenite")
 			{RestoreIKAfterAim}
-			{weapon "35mm_oerlikon_rg3" filling "bullet35_ahead fg ammo" 126}
+			{weapon "35mm_oerlikon_rg3" filling "bullet35_ahead fg ammo" 252}
 			{foresight "foresight1"}
 			{gunner "gunner"}
 			{charger "gunner"}
