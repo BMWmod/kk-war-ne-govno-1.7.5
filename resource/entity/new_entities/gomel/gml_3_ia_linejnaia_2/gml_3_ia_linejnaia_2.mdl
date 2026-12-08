@@ -1,0 +1,61 @@
+;Gomel OSM building way/242054281 (house, 3.0 m)
+{Skeleton
+	{bone "gml_3_ia_linejnaia_2"
+		{VolumeView "gml_3_ia_linejnaia_2.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -106.54 90.12}
+		{Vertex -122.04 -67.68}
+		{Vertex 106.56 -90.12}
+		{Vertex 122.06 67.68}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 158.9594 7 60}
+	{Bone "gml_3_ia_linejnaia_2"}
+	{Matrix34
+		0.0978	0.9952	0
+		-0.9952	0.0978	0
+		0	0	1
+		-110.8068	10.8779	30
+	}
+}
+{Volume "body1"
+	{Box 230.0987 7 60}
+	{Bone "gml_3_ia_linejnaia_2"}
+	{Matrix34
+		0.9952	-0.0977	0
+		0.0977	0.9952	0
+		0	0	1
+		7.4181	75.4167	30
+	}
+}
+{Volume "body2"
+	{Box 158.9594 7 60}
+	{Bone "gml_3_ia_linejnaia_2"}
+	{Matrix34
+		-0.0978	-0.9952	0
+		0.9952	-0.0978	0
+		0	0	1
+		110.8268	-10.8779	30
+	}
+}
+{Volume "body3"
+	{Box 230.0987 7 60}
+	{Bone "gml_3_ia_linejnaia_2"}
+	{Matrix34
+		-0.9952	0.0977	0
+		-0.0977	-0.9952	0
+		0	0	1
+		-7.3981	-75.4167	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_3_ia_linejnaia_2"}
+}

@@ -1,0 +1,82 @@
+;Gomel OSM building way/414805273 (retail, 6.0 m) part 1
+{Skeleton
+	{bone "gml_iafremava_63a_p1"
+		{VolumeView "gml_iafremava_63a_p1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -16.74 247.38}
+		{Vertex -234.12 79.36}
+		{Vertex -12.68 -205.52}
+		{Vertex 234.04 -75.38}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex 234.04 -75.38}
+		{Vertex -12.68 -205.52}
+		{Vertex -27.36 -216.88}
+		{Vertex 2.5 -255.3}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 409.1354 7 120}
+	{Bone "gml_iafremava_63a_p1"}
+	{Matrix34
+		0.6136	-0.7897	0
+		0.7897	0.6136	0
+		0	0	1
+		105.8862	83.8526	60
+	}
+}
+{Volume "body1"
+	{Box 49.0592 7 120}
+	{Bone "gml_iafremava_63a_p1"}
+	{Matrix34
+		-0.6137	0.7896	0
+		-0.7896	-0.6137	0
+		0	0	1
+		-9.6665	-233.9422	60
+	}
+}
+{Volume "body2"
+	{Box 18.9621 7 120}
+	{Bone "gml_iafremava_63a_p1"}
+	{Matrix34
+		0.7909	0.612	0
+		-0.612	0.7909	0
+		0	0	1
+		-17.878	-213.968	60
+	}
+}
+{Volume "body3"
+	{Box 361.2217 7 120}
+	{Bone "gml_iafremava_63a_p1"}
+	{Matrix34
+		-0.6137	0.7895	0
+		-0.7895	-0.6137	0
+		0	0	1
+		-120.6366	-60.932	60
+	}
+}
+{Volume "body4"
+	{Box 275.1449 7 120}
+	{Bone "gml_iafremava_63a_p1"}
+	{Matrix34
+		0.7912	0.6115	0
+		-0.6115	0.7912	0
+		0	0	1
+		-123.2896	160.6008	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_iafremava_63a_p1"}
+}

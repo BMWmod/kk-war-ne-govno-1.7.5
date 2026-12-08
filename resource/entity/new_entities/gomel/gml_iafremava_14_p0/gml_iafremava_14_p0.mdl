@@ -1,0 +1,41 @@
+;Gomel OSM building way/39949077 (industrial, 12.0 m) part 0
+{Skeleton
+	{bone "gml_iafremava_14_p0"
+		{VolumeView "gml_iafremava_14_p0.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 284.84 -46}
+		{Vertex 24.92 287.32}
+		{Vertex -285.12 45.56}
+		{Vertex -24.4 -287.16}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 423.1026 7 252}
+	{Bone "gml_iafremava_14_p0"}
+	{Matrix34
+		-0.6168	0.7871	0
+		-0.7871	-0.6168	0
+		0	0	1
+		-152.0051	-118.6412	126
+	}
+}
+{Volume "body1"
+	{Box 393.5573 7 252}
+	{Bone "gml_iafremava_14_p0"}
+	{Matrix34
+		0.7886	0.6149	0
+		-0.6149	0.7886	0
+		0	0	1
+		-127.9478	163.6799	126
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_iafremava_14_p0"}
+}

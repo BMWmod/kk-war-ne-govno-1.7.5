@@ -1,0 +1,62 @@
+;Gomel OSM building way/43915009 (retail, 3.0 m) part 2
+{Skeleton
+	{bone "gml_kasmanawtaw_88_p2"
+		{VolumeView "gml_kasmanawtaw_88_p2.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 47.52 264.2}
+		{Vertex -259.82 31.04}
+		{Vertex -44.16 -264.22}
+		{Vertex 267.32 -36.68}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex 47.52 264.2}
+		{Vertex -356.14 -30.66}
+		{Vertex -352.12 -36.18}
+		{Vertex -259.82 31.04}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 366.0333 7 60}
+	{Bone "gml_kasmanawtaw_88_p2"}
+	{Matrix34
+		-0.5898	0.8075	0
+		-0.8075	-0.5898	0
+		0	0	1
+		-149.1636	-114.5256	30
+	}
+}
+{Volume "body1"
+	{Box 114.5833 7 60}
+	{Bone "gml_kasmanawtaw_88_p2"}
+	{Matrix34
+		-0.8083	-0.5887	0
+		0.5887	-0.8083	0
+		0	0	1
+		-308.0305	0.2592	30
+	}
+}
+{Volume "body2"
+	{Box 7.2287 7 60}
+	{Bone "gml_kasmanawtaw_88_p2"}
+	{Matrix34
+		-0.5887	0.8084	0
+		-0.8084	-0.5887	0
+		0	0	1
+		-351.3008	-31.3596	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_kasmanawtaw_88_p2"}
+}

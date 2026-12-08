@@ -1,0 +1,61 @@
+;Gomel OSM building way/281027681 (retail, 3.0 m)
+{Skeleton
+	{bone "gml_fadzeeva_2"
+		{VolumeView "gml_fadzeeva_2.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 62.16 101.26}
+		{Vertex -118.66 -8.88}
+		{Vertex -62.26 -101.26}
+		{Vertex 118.7 8.9}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 212.1231 7 60}
+	{Bone "gml_fadzeeva_2"}
+	{Matrix34
+		0.854	0.5202	0
+		-0.5202	0.854	0
+		0	0	1
+		-26.4293	43.2009	30
+	}
+}
+{Volume "body1"
+	{Box 108.6919 7 60}
+	{Bone "gml_fadzeeva_2"}
+	{Matrix34
+		0.5221	-0.8529	0
+		0.8529	0.5221	0
+		0	0	1
+		87.4449	53.2526	30
+	}
+}
+{Volume "body2"
+	{Box 212.2531 7 60}
+	{Bone "gml_fadzeeva_2"}
+	{Matrix34
+		-0.8542	-0.52	0
+		0.52	-0.8542	0
+		0	0	1
+		26.4001	-43.1904	30
+	}
+}
+{Volume "body3"
+	{Box 108.636 7 60}
+	{Bone "gml_fadzeeva_2"}
+	{Matrix34
+		-0.5211	0.8535	0
+		-0.8535	-0.5211	0
+		0	0	1
+		-87.4727	-53.2462	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_fadzeeva_2"}
+}

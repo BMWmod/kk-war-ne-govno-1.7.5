@@ -1,0 +1,51 @@
+;Gomel OSM building way/352301250 (retail, 3.0 m) part 2
+{Skeleton
+	{bone "gml_aziornaia_15_p2"
+		{VolumeView "gml_aziornaia_15_p2.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 136.72 245.14}
+		{Vertex -252.1 30.14}
+		{Vertex -72.54 -294.56}
+		{Vertex 153.98 -13.1}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex 153.98 -13.1}
+		{Vertex 271.22 1.9}
+		{Vertex 136.72 245.14}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 118.5957 7 60}
+	{Bone "gml_aziornaia_15_p2"}
+	{Matrix34
+		-0.9919	-0.1269	0
+		0.1269	-0.9919	0
+		0	0	1
+		212.1558	-2.1283	30
+	}
+}
+{Volume "body1"
+	{Box 361.6908 7 60}
+	{Bone "gml_aziornaia_15_p2"}
+	{Matrix34
+		-0.627	-0.779	0
+		0.779	-0.627	0
+		0	0	1
+		37.9934	-151.6356	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_aziornaia_15_p2"}
+}

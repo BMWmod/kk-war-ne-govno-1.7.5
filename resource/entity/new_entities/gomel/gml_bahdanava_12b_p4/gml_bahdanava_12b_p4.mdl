@@ -1,0 +1,72 @@
+;Gomel OSM building way/39951175 (school, 6.0 m) part 4
+{Skeleton
+	{bone "gml_bahdanava_12b_p4"
+		{VolumeView "gml_bahdanava_12b_p4.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 66.44 258.84}
+		{Vertex -215.92 -43.24}
+		{Vertex -6.2 -99.24}
+		{Vertex 206.6 128.4}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -215.92 -43.24}
+		{Vertex 48.8 -289.62}
+		{Vertex 118.3 -214.94}
+		{Vertex -6.2 -99.24}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 170.361 7 120}
+	{Bone "gml_bahdanava_12b_p4"}
+	{Matrix34
+		0.7325	-0.6807	0
+		0.6807	0.7325	0
+		0	0	1
+		53.6674	-159.6538	60
+	}
+}
+{Volume "body1"
+	{Box 413.8967 7 120}
+	{Bone "gml_bahdanava_12b_p4"}
+	{Matrix34
+		0.6829	0.7306	0
+		-0.7306	0.6829	0
+		0	0	1
+		-72.1831	105.41	60
+	}
+}
+{Volume "body2"
+	{Box 191.8665 7 120}
+	{Bone "gml_bahdanava_12b_p4"}
+	{Matrix34
+		0.732	-0.6813	0
+		0.6813	0.732	0
+		0	0	1
+		134.1356	191.0579	60
+	}
+}
+{Volume "body3"
+	{Box 312.0148 7 120}
+	{Bone "gml_bahdanava_12b_p4"}
+	{Matrix34
+		-0.6829	-0.7305	0
+		0.7305	-0.6829	0
+		0	0	1
+		97.6432	16.9701	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_bahdanava_12b_p4"}
+}

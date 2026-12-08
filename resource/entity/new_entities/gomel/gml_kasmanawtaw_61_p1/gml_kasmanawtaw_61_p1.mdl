@@ -1,0 +1,41 @@
+;Gomel OSM building way/38536257 (retail, 15.0 m) part 1
+{Skeleton
+	{bone "gml_kasmanawtaw_61_p1"
+		{VolumeView "gml_kasmanawtaw_61_p1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -49.34 -277.04}
+		{Vertex 281.42 -17.2}
+		{Vertex 48.86 277.34}
+		{Vertex -281.26 16.66}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 421.0174 7 312}
+	{Bone "gml_kasmanawtaw_61_p1"}
+	{Matrix34
+		-0.7864	-0.6178	0
+		0.6178	-0.7864	0
+		0	0	1
+		113.8778	-144.3677	156
+	}
+}
+{Volume "body1"
+	{Box 375.6838 7 312}
+	{Bone "gml_kasmanawtaw_61_p1"}
+	{Matrix34
+		0.6197	-0.7848	0
+		0.7848	0.6197	0
+		0	0	1
+		162.393	127.9011	156
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_kasmanawtaw_61_p1"}
+}

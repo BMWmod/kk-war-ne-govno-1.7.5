@@ -1,0 +1,51 @@
+;Gomel OSM building way/107282933 (industrial, 9.0 m) part 1
+{Skeleton
+	{bone "gml_50_hod_zavodu_homselmash_35_p1"
+		{VolumeView "gml_50_hod_zavodu_homselmash_35_p1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -9.98 -334.46}
+		{Vertex 334.74 14.18}
+		{Vertex 9.46 334.16}
+		{Vertex -334.46 -13.64}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 490.6874 7 192}
+	{Bone "gml_50_hod_zavodu_homselmash_35_p1"}
+	{Matrix34
+		-0.7031	-0.7111	0
+		0.7111	-0.7031	0
+		0	0	1
+		159.8912	-157.6792	96
+	}
+}
+{Volume "body1"
+	{Box 489.5276 7 192}
+	{Bone "gml_50_hod_zavodu_homselmash_35_p1"}
+	{Matrix34
+		0.7031	0.7111	0
+		-0.7111	0.7031	0
+		0	0	1
+		-160.0113	157.799	96
+	}
+}
+{Volume "body2"
+	{Box 456.6831 7 192}
+	{Bone "gml_50_hod_zavodu_homselmash_35_p1"}
+	{Matrix34
+		0.7129	-0.7013	0
+		0.7013	0.7129	0
+		0	0	1
+		169.6455	171.6749	96
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_50_hod_zavodu_homselmash_35_p1"}
+}

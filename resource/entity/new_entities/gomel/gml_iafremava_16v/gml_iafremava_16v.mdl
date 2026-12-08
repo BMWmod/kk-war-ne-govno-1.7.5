@@ -1,0 +1,61 @@
+;Gomel OSM building way/1128413667 (service, 3.5 m)
+{Skeleton
+	{bone "gml_iafremava_16v"
+		{VolumeView "gml_iafremava_16v.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -120.3 -13.02}
+		{Vertex -47.72 -110.94}
+		{Vertex 120.3 13.02}
+		{Vertex 47.72 110.94}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 122.2859 7 70}
+	{Bone "gml_iafremava_16v"}
+	{Matrix34
+		-0.5955	0.8034	0
+		-0.8034	-0.5955	0
+		0	0	1
+		-81.1982	-59.8958	35
+	}
+}
+{Volume "body1"
+	{Box 209.1985 7 70}
+	{Bone "gml_iafremava_16v"}
+	{Matrix34
+		0.8047	0.5937	0
+		-0.5937	0.8047	0
+		0	0	1
+		-34.2121	46.1436	35
+	}
+}
+{Volume "body2"
+	{Box 122.2859 7 70}
+	{Bone "gml_iafremava_16v"}
+	{Matrix34
+		0.5955	-0.8034	0
+		0.8034	0.5955	0
+		0	0	1
+		81.1982	59.8958	35
+	}
+}
+{Volume "body3"
+	{Box 209.1985 7 70}
+	{Bone "gml_iafremava_16v"}
+	{Matrix34
+		-0.8047	-0.5937	0
+		0.5937	-0.8047	0
+		0	0	1
+		34.2121	-46.1436	35
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_iafremava_16v"}
+}

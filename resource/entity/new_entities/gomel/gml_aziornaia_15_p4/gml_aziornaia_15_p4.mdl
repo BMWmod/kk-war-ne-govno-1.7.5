@@ -1,0 +1,92 @@
+;Gomel OSM building way/352301250 (retail, 3.0 m) part 4
+{Skeleton
+	{bone "gml_aziornaia_15_p4"
+		{VolumeView "gml_aziornaia_15_p4.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 30.6 204.06}
+		{Vertex -259.24 43.78}
+		{Vertex -132.86 -184.76}
+		{Vertex 205.78 -141.42}
+		{Vertex 101.9 151.46}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex 205.78 -141.42}
+		{Vertex 183.88 160.58}
+		{Vertex 101.9 151.46}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body2"
+	{Polygon2
+		{Radius 0}
+		{Vertex 101.9 151.46}
+		{Vertex 94.56 211.32}
+		{Vertex 30.6 204.06}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 64.7707 7 60}
+	{Bone "gml_aziornaia_15_p4"}
+	{Matrix34
+		0.9936	0.1128	0
+		-0.1128	0.9936	0
+		0	0	1
+		62.9747	204.2123	30
+	}
+}
+{Volume "body1"
+	{Box 60.7083 7 60}
+	{Bone "gml_aziornaia_15_p4"}
+	{Matrix34
+		0.1217	-0.9926	0
+		0.9926	0.1217	0
+		0	0	1
+		94.756	180.964	30
+	}
+}
+{Volume "body2"
+	{Box 82.8857 7 60}
+	{Bone "gml_aziornaia_15_p4"}
+	{Matrix34
+		0.9939	0.1106	0
+		-0.1106	0.9939	0
+		0	0	1
+		143.277	152.5415	30
+	}
+}
+{Volume "body3"
+	{Box 303.193 7 60}
+	{Bone "gml_aziornaia_15_p4"}
+	{Matrix34
+		0.0723	-0.9974	0
+		0.9974	0.0723	0
+		0	0	1
+		191.3392	9.3269	30
+	}
+}
+{Volume "body4"
+	{Box 341.8021 7 60}
+	{Bone "gml_aziornaia_15_p4"}
+	{Matrix34
+		-0.9919	-0.1269	0
+		0.1269	-0.9919	0
+		0	0	1
+		36.0157	-159.6183	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_aziornaia_15_p4"}
+}

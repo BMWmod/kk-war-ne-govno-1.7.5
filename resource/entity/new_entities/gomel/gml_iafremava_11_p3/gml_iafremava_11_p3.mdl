@@ -1,0 +1,31 @@
+;Gomel OSM building way/39371348 (other, 3.0 m) part 3
+{Skeleton
+	{bone "gml_iafremava_11_p3"
+		{VolumeView "gml_iafremava_11_p3.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -74.46 -289.68}
+		{Vertex 299.02 6.82}
+		{Vertex 74.46 289.68}
+		{Vertex -299.02 -6.82}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 361.5606 7 60}
+	{Bone "gml_iafremava_11_p3"}
+	{Matrix34
+		0.6218	-0.7832	0
+		0.7832	0.6218	0
+		0	0	1
+		183.9988	146.0738	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_iafremava_11_p3"}
+}

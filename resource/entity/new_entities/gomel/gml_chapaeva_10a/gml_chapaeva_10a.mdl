@@ -1,0 +1,61 @@
+;Gomel OSM building way/828861461 (retail, 6.0 m)
+{Skeleton
+	{bone "gml_chapaeva_10a"
+		{VolumeView "gml_chapaeva_10a.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -311.2 -140.1}
+		{Vertex -220.12 -260.26}
+		{Vertex 311.2 140.1}
+		{Vertex 220.1 260.28}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 151.178 7 120}
+	{Bone "gml_chapaeva_10a"}
+	{Matrix34
+		-0.6041	0.7969	0
+		-0.7969	-0.6041	0
+		0	0	1
+		-262.8707	-198.0658	60
+	}
+}
+{Volume "body1"
+	{Box 665.6697 7 120}
+	{Bone "gml_chapaeva_10a"}
+	{Matrix34
+		0.7986	0.6018	0
+		-0.6018	0.7986	0
+		0	0	1
+		-43.4436	57.2948	60
+	}
+}
+{Volume "body2"
+	{Box 151.206 7 120}
+	{Bone "gml_chapaeva_10a"}
+	{Matrix34
+		0.6041	-0.7969	0
+		0.7969	0.6041	0
+		0	0	1
+		262.8608	198.0757	60
+	}
+}
+{Volume "body3"
+	{Box 665.6737 7 120}
+	{Bone "gml_chapaeva_10a"}
+	{Matrix34
+		-0.7986	-0.6018	0
+		0.6018	-0.7986	0
+		0	0	1
+		43.4337	-57.2847	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_chapaeva_10a"}
+}

@@ -1,0 +1,41 @@
+;Gomel OSM building extra/ref_chunk_-3_1_0 (garage, 2.6 m) part 2
+{Skeleton
+	{bone "gml_eref_chunk__3_1_0_p2"
+		{VolumeView "gml_eref_chunk__3_1_0_p2.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 182.1 -106.76}
+		{Vertex -46.88 205.08}
+		{Vertex -182.46 105.52}
+		{Vertex 48.16 -205.1}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 387.2799 7 52}
+	{Bone "gml_eref_chunk__3_1_0_p2"}
+	{Matrix34
+		0.5919	-0.806	0
+		0.806	0.5919	0
+		0	0	1
+		64.7889	47.0885	26
+	}
+}
+{Volume "body1"
+	{Box 387.2725 7 52}
+	{Bone "gml_eref_chunk__3_1_0_p2"}
+	{Matrix34
+		-0.5961	0.8029	0
+		-0.8029	-0.5961	0
+		0	0	1
+		-64.3398	-47.7036	26
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_eref_chunk__3_1_0_p2"}
+}

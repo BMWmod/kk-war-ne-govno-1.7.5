@@ -1,0 +1,72 @@
+;Gomel OSM building relation/11197065 (school, 6.0 m) part 6
+{Skeleton
+	{bone "gml_kasmanawtaw_70_p6"
+		{VolumeView "gml_kasmanawtaw_70_p6.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -19.8 261.4}
+		{Vertex -171.6 149.6}
+		{Vertex -123.04 -202.58}
+		{Vertex 170.58 -115.58}
+		{Vertex 227.94 -73.52}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -123.04 -202.58}
+		{Vertex 201.78 -157.8}
+		{Vertex 170.58 -115.58}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 52.8973 7 120}
+	{Bone "gml_kasmanawtaw_70_p6"}
+	{Matrix34
+		0.5943	-0.8042	0
+		0.8042	0.5943	0
+		0	0	1
+		183.3652	-138.7701	60
+	}
+}
+{Volume "body1"
+	{Box 188.9271 7 120}
+	{Bone "gml_kasmanawtaw_70_p6"}
+	{Matrix34
+		0.8052	0.593	0
+		-0.593	0.8052	0
+		0	0	1
+		-93.6244	202.6818	60
+	}
+}
+{Volume "body2"
+	{Box 416.9891 7 120}
+	{Bone "gml_kasmanawtaw_70_p6"}
+	{Matrix34
+		0.5947	-0.804	0
+		0.804	0.5947	0
+		0	0	1
+		101.2561	91.8586	60
+	}
+}
+{Volume "body3"
+	{Box 71.5281 7 120}
+	{Bone "gml_kasmanawtaw_70_p6"}
+	{Matrix34
+		-0.8064	-0.5913	0
+		0.5913	-0.8064	0
+		0	0	1
+		197.1904	-91.7275	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_kasmanawtaw_70_p6"}
+}

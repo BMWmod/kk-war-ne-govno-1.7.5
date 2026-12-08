@@ -1,0 +1,62 @@
+;Gomel OSM building relation/11197065 (school, 6.0 m) part 1
+{Skeleton
+	{bone "gml_kasmanawtaw_70_p1"
+		{VolumeView "gml_kasmanawtaw_70_p1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 27.9 155.5}
+		{Vertex -228.96 131.54}
+		{Vertex -0.64 -177.08}
+		{Vertex 181.66 -151.94}
+		{Vertex 164.94 -30.6}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex 27.9 155.5}
+		{Vertex 47.16 169.6}
+		{Vertex -228.96 131.54}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 384.2962 7 120}
+	{Bone "gml_kasmanawtaw_70_p1"}
+	{Matrix34
+		-0.5947	0.8039	0
+		-0.8039	-0.5947	0
+		0	0	1
+		-111.9863	-20.6884	60
+	}
+}
+{Volume "body1"
+	{Box 24.2696 7 120}
+	{Bone "gml_kasmanawtaw_70_p1"}
+	{Matrix34
+		-0.8069	-0.5907	0
+		0.5907	-0.8069	0
+		0	0	1
+		35.4625	165.3741	60
+	}
+}
+{Volume "body2"
+	{Box 231.5129 7 120}
+	{Bone "gml_kasmanawtaw_70_p1"}
+	{Matrix34
+		0.593	-0.8052	0
+		0.8052	0.593	0
+		0	0	1
+		93.6017	60.3747	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_kasmanawtaw_70_p1"}
+}

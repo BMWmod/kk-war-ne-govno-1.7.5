@@ -1,0 +1,61 @@
+;Gomel OSM building way/279974579 (retail, 6.0 m)
+{Skeleton
+	{bone "gml_aziornaia_52"
+		{VolumeView "gml_aziornaia_52.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -68.46 122.62}
+		{Vertex -128.82 -56.54}
+		{Vertex 68.46 -122.62}
+		{Vertex 128.82 56.52}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 189.4546 7 120}
+	{Bone "gml_aziornaia_52"}
+	{Matrix34
+		0.3193	0.9477	0
+		-0.9477	0.3193	0
+		0	0	1
+		-95.3232	31.9225	60
+	}
+}
+{Volume "body1"
+	{Box 208.4591 7 120}
+	{Bone "gml_aziornaia_52"}
+	{Matrix34
+		0.9482	-0.3177	0
+		0.3177	0.9482	0
+		0	0	1
+		29.0681	86.2513	60
+	}
+}
+{Volume "body2"
+	{Box 189.4356 7 120}
+	{Bone "gml_aziornaia_52"}
+	{Matrix34
+		-0.3193	-0.9477	0
+		0.9477	-0.3193	0
+		0	0	1
+		95.3232	-31.9324	60
+	}
+}
+{Volume "body3"
+	{Box 208.4528 7 120}
+	{Bone "gml_aziornaia_52"}
+	{Matrix34
+		-0.9482	0.3176	0
+		-0.3176	-0.9482	0
+		0	0	1
+		-29.0684	-86.2612	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_aziornaia_52"}
+}

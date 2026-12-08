@@ -1,0 +1,81 @@
+;Gomel OSM building way/42763789 (retail, 6.0 m) part 5
+{Skeleton
+	{bone "gml_fadzeeva_1a_p5"
+		{VolumeView "gml_fadzeeva_1a_p5.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -34.82 325.72}
+		{Vertex -330.74 -0.84}
+		{Vertex -17.76 -252.92}
+		{Vertex 331.14 -4.38}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -17.76 -252.92}
+		{Vertex 50.22 -314.36}
+		{Vertex 331.14 -4.38}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body2"
+	{Polygon2
+		{Radius 0}
+		{Vertex -330.74 -0.84}
+		{Vertex -33.46 -270.24}
+		{Vertex -17.76 -252.92}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 493.2415 7 120}
+	{Bone "gml_fadzeeva_1a_p5"}
+	{Matrix34
+		0.7426	-0.6698	0
+		0.6698	0.7426	0
+		0	0	1
+		145.8157	158.0711	60
+	}
+}
+{Volume "body1"
+	{Box 418.7344 7 120}
+	{Bone "gml_fadzeeva_1a_p5"}
+	{Matrix34
+		-0.6715	-0.741	0
+		0.741	-0.6715	0
+		0	0	1
+		188.0865	-157.0197	60
+	}
+}
+{Volume "body2"
+	{Box 92.0305 7 120}
+	{Bone "gml_fadzeeva_1a_p5"}
+	{Matrix34
+		-0.7419	0.6705	0
+		-0.6705	-0.7419	0
+		0	0	1
+		18.5768	-281.0434	60
+	}
+}
+{Volume "body3"
+	{Box 23.7767 7 120}
+	{Bone "gml_fadzeeva_1a_p5"}
+	{Matrix34
+		-0.6716	-0.7409	0
+		0.7409	-0.6716	0
+		0	0	1
+		-28.2032	-259.2294	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_fadzeeva_1a_p5"}
+}

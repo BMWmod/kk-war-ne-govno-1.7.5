@@ -1,0 +1,51 @@
+;Gomel OSM building way/560285716 (other, 6.0 m) part 1
+{Skeleton
+	{bone "gml_kasmanawtaw_23a_p1"
+		{VolumeView "gml_kasmanawtaw_23a_p1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 251.66 -36.86}
+		{Vertex -85.42 245.28}
+		{Vertex -248.04 36.98}
+		{Vertex 77.86 -244.5}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 439.9747 7 120}
+	{Bone "gml_kasmanawtaw_23a_p1"}
+	{Matrix34
+		0.7668	-0.6418	0
+		0.6418	0.7668	0
+		0	0	1
+		80.8735	101.5261	60
+	}
+}
+{Volume "body1"
+	{Box 431.0295 7 120}
+	{Bone "gml_kasmanawtaw_23a_p1"}
+	{Matrix34
+		-0.7568	0.6536	0
+		-0.6536	-0.7568	0
+		0	0	1
+		-82.8022	-101.1112	60
+	}
+}
+{Volume "body2"
+	{Box 264.6615 7 120}
+	{Bone "gml_kasmanawtaw_23a_p1"}
+	{Matrix34
+		0.6154	0.7882	0
+		-0.7882	0.6154	0
+		0	0	1
+		-163.9712	138.9762	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_kasmanawtaw_23a_p1"}
+}

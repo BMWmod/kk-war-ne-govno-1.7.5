@@ -1,0 +1,51 @@
+;Gomel OSM building way/1111973445 (retail, 6.0 m) part 1
+{Skeleton
+	{bone "gml_iafremava_19_p1"
+		{VolumeView "gml_iafremava_19_p1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -303.64 49.94}
+		{Vertex -43.24 -304.32}
+		{Vertex 303.82 -50.38}
+		{Vertex 42.82 304.6}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 440.0684 7 120}
+	{Bone "gml_iafremava_19_p1"}
+	{Matrix34
+		-0.5923	0.8057	0
+		-0.8057	-0.5923	0
+		0	0	1
+		-170.6199	-125.1171	60
+	}
+}
+{Volume "body1"
+	{Box 441.0039 7 120}
+	{Bone "gml_iafremava_19_p1"}
+	{Matrix34
+		0.5924	-0.8057	0
+		0.8057	0.5924	0
+		0	0	1
+		170.5002	125.0367	60
+	}
+}
+{Volume "body2"
+	{Box 430.4421 7 120}
+	{Bone "gml_iafremava_19_p1"}
+	{Matrix34
+		-0.807	-0.5905	0
+		0.5905	-0.807	0
+		0	0	1
+		128.2232	-174.5254	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_iafremava_19_p1"}
+}

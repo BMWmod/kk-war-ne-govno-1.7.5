@@ -1,0 +1,31 @@
+;Gomel OSM building way/42792873 (retail, 6.0 m) part 5
+{Skeleton
+	{bone "gml_dvornikava_7_p5"
+		{VolumeView "gml_dvornikava_7_p5.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -279.34 -36.04}
+		{Vertex -10.76 -281.46}
+		{Vertex 279.34 36.04}
+		{Vertex 10.76 281.46}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 430.4747 7 120}
+	{Bone "gml_dvornikava_7_p5"}
+	{Matrix34
+		-0.6745	-0.7382	0
+		0.7382	-0.6745	0
+		0	0	1
+		131.7061	-120.3491	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_dvornikava_7_p5"}
+}

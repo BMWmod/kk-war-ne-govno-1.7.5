@@ -1,0 +1,51 @@
+;Gomel OSM building way/42770792 (public, 6.0 m) part 0
+{Skeleton
+	{bone "gml_bahdanava_13_p0"
+		{VolumeView "gml_bahdanava_13_p0.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -35.1 -220.2}
+		{Vertex 218.2 47.3}
+		{Vertex 34.8 220.02}
+		{Vertex -218.02 -47}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 368.7981 7 120}
+	{Bone "gml_bahdanava_13_p0"}
+	{Matrix34
+		-0.6876	-0.7261	0
+		0.7261	-0.6876	0
+		0	0	1
+		89.0086	-84.0435	60
+	}
+}
+{Volume "body1"
+	{Box 368.1195 7 120}
+	{Bone "gml_bahdanava_13_p0"}
+	{Matrix34
+		0.6875	0.7262	0
+		-0.7262	0.6875	0
+		0	0	1
+		-89.0685	84.1036	60
+	}
+}
+{Volume "body2"
+	{Box 252.3281 7 120}
+	{Bone "gml_bahdanava_13_p0"}
+	{Matrix34
+		0.728	-0.6856	0
+		0.6856	0.728	0
+		0	0	1
+		124.1004	131.1121	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_bahdanava_13_p0"}
+}

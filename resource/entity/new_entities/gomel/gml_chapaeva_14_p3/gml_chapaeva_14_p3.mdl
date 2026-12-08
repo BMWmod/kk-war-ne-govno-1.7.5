@@ -1,0 +1,62 @@
+;Gomel OSM building way/49482448 (school, 6.0 m) part 3
+{Skeleton
+	{bone "gml_chapaeva_14_p3"
+		{VolumeView "gml_chapaeva_14_p3.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 37.68 92.46}
+		{Vertex -220.38 -103.96}
+		{Vertex -117.54 -238.56}
+		{Vertex 212.16 12.3}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -3.02 293.94}
+		{Vertex -74.6 239.26}
+		{Vertex 37.68 92.46}
+		{Vertex 212.16 12.3}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 185.2162 7 120}
+	{Bone "gml_chapaeva_14_p3"}
+	{Matrix34
+		-0.6075	0.7943	0
+		-0.7943	-0.6075	0
+		0	0	1
+		-15.6799	167.9863	60
+	}
+}
+{Volume "body1"
+	{Box 414.6859 7 120}
+	{Bone "gml_chapaeva_14_p3"}
+	{Matrix34
+		-0.7958	-0.6055	0
+		0.6055	-0.7958	0
+		0	0	1
+		45.1907	-110.3446	60
+	}
+}
+{Volume "body2"
+	{Box 324.7082 7 120}
+	{Bone "gml_chapaeva_14_p3"}
+	{Matrix34
+		0.7957	0.6057	0
+		-0.6057	0.7957	0
+		0	0	1
+		-89.2302	-8.535	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_chapaeva_14_p3"}
+}

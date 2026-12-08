@@ -1,0 +1,61 @@
+;Gomel OSM building way/767784325 (retail, 3.0 m)
+{Skeleton
+	{bone "gml_dvornikava_14b"
+		{VolumeView "gml_dvornikava_14b.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -20.68 82}
+		{Vertex -87.44 15.48}
+		{Vertex 16.56 -82.24}
+		{Vertex 89.18 -13.92}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 94.6433 7 60}
+	{Bone "gml_dvornikava_14b"}
+	{Matrix34
+		0.7084	0.7058	0
+		-0.7058	0.7084	0
+		0	0	1
+		-51.5896	46.2607	30
+	}
+}
+{Volume "body1"
+	{Box 146.2419 7 60}
+	{Bone "gml_dvornikava_14b"}
+	{Matrix34
+		0.7533	-0.6577	0
+		0.6577	0.7533	0
+		0	0	1
+		31.9481	31.4035	30
+	}
+}
+{Volume "body2"
+	{Box 100.106 7 60}
+	{Bone "gml_dvornikava_14b"}
+	{Matrix34
+		-0.7283	-0.6852	0
+		0.6852	-0.7283	0
+		0	0	1
+		50.4717	-45.5308	30
+	}
+}
+{Volume "body3"
+	{Box 143.1067 7 60}
+	{Bone "gml_dvornikava_14b"}
+	{Matrix34
+		-0.7288	0.6848	0
+		-0.6848	-0.7288	0
+		0	0	1
+		-33.0433	-30.8293	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_dvornikava_14b"}
+}

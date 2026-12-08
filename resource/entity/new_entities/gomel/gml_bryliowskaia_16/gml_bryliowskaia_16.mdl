@@ -1,0 +1,61 @@
+;Gomel OSM building way/253309200 (retail, 6.0 m)
+{Skeleton
+	{bone "gml_bryliowskaia_16"
+		{VolumeView "gml_bryliowskaia_16.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 31.3 -160.74}
+		{Vertex 162.78 17.8}
+		{Vertex -31.3 160.72}
+		{Vertex -162.78 -17.82}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 222.1285 7 120}
+	{Bone "gml_bryliowskaia_16"}
+	{Matrix34
+		-0.593	-0.8052	0
+		0.8052	-0.593	0
+		0	0	1
+		94.2217	-69.3946	60
+	}
+}
+{Volume "body1"
+	{Box 241.4253 7 120}
+	{Bone "gml_bryliowskaia_16"}
+	{Matrix34
+		-0.8052	0.593	0
+		-0.593	-0.8052	0
+		0	0	1
+		-63.6646	-86.4617	60
+	}
+}
+{Volume "body2"
+	{Box 222.1285 7 120}
+	{Bone "gml_bryliowskaia_16"}
+	{Matrix34
+		0.593	0.8052	0
+		-0.8052	0.593	0
+		0	0	1
+		-94.2217	69.3746	60
+	}
+}
+{Volume "body3"
+	{Box 241.4253 7 120}
+	{Bone "gml_bryliowskaia_16"}
+	{Matrix34
+		0.8052	-0.593	0
+		0.593	0.8052	0
+		0	0	1
+		63.6646	86.4417	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_bryliowskaia_16"}
+}

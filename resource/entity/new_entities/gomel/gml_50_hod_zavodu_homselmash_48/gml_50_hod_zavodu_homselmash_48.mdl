@@ -1,0 +1,61 @@
+;Gomel OSM building way/279765744 (house, 3.0 m)
+{Skeleton
+	{bone "gml_50_hod_zavodu_homselmash_48"
+		{VolumeView "gml_50_hod_zavodu_homselmash_48.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -163.78 -11.3}
+		{Vertex -6.54 -163.98}
+		{Vertex 163.78 11.44}
+		{Vertex 6.54 164.12}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 219.5703 7 60}
+	{Bone "gml_50_hod_zavodu_homselmash_48"}
+	{Matrix34
+		-0.7174	0.6966	0
+		-0.6966	-0.7174	0
+		0	0	1
+		-82.7218	-85.129	30
+	}
+}
+{Volume "body1"
+	{Box 244.9017 7 60}
+	{Bone "gml_50_hod_zavodu_homselmash_48"}
+	{Matrix34
+		0.6966	0.7175	0
+		-0.7175	0.6966	0
+		0	0	1
+		-76.1089	73.9719	30
+	}
+}
+{Volume "body2"
+	{Box 219.5703 7 60}
+	{Bone "gml_50_hod_zavodu_homselmash_48"}
+	{Matrix34
+		0.7174	-0.6966	0
+		0.6966	0.7174	0
+		0	0	1
+		82.7218	85.269	30
+	}
+}
+{Volume "body3"
+	{Box 244.9017 7 60}
+	{Bone "gml_50_hod_zavodu_homselmash_48"}
+	{Matrix34
+		-0.6966	-0.7175	0
+		0.7175	-0.6966	0
+		0	0	1
+		76.1089	-73.8319	30
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_50_hod_zavodu_homselmash_48"}
+}

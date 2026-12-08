@@ -1,0 +1,72 @@
+;Gomel OSM building way/49482448 (school, 6.0 m) part 1
+{Skeleton
+	{bone "gml_chapaeva_14_p1"
+		{VolumeView "gml_chapaeva_14_p1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex -11.42 171.64}
+		{Vertex -166.08 60.06}
+		{Vertex 14.56 -176.2}
+		{Vertex 166.14 -60.7}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -2.74 184.86}
+		{Vertex -166.08 60.06}
+		{Vertex -11.42 171.64}
+		{Vertex 0.46 180.68}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 297.8048 7 120}
+	{Bone "gml_chapaeva_14_p1"}
+	{Matrix34
+		-0.6074	0.7944	0
+		-0.7944	-0.6074	0
+		0	0	1
+		-72.9796	-55.9441	60
+	}
+}
+{Volume "body1"
+	{Box 15.3284 7 120}
+	{Bone "gml_chapaeva_14_p1"}
+	{Matrix34
+		-0.7958	-0.6056	0
+		0.6056	-0.7958	0
+		0	0	1
+		-7.5995	178.9453	60
+	}
+}
+{Volume "body2"
+	{Box 292.82 7 120}
+	{Bone "gml_chapaeva_14_p1"}
+	{Matrix34
+		0.6072	-0.7945	0
+		0.7945	0.6072	0
+		0	0	1
+		74.5791	53.3448	60
+	}
+}
+{Volume "body3"
+	{Box 190.9695 7 120}
+	{Bone "gml_chapaeva_14_p1"}
+	{Matrix34
+		-0.7954	-0.6061	0
+		0.6061	-0.7954	0
+		0	0	1
+		88.2287	-115.6661	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_chapaeva_14_p1"}
+}

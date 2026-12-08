@@ -1,0 +1,81 @@
+;Gomel OSM building way/42792873 (retail, 6.0 m) part 0
+{Skeleton
+	{bone "gml_dvornikava_7_p0"
+		{VolumeView "gml_dvornikava_7_p0.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 0.3 241.66}
+		{Vertex -289.94 -75.72}
+		{Vertex -81.48 -65.72}
+		{Vertex 268.78 -3.66}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body1"
+	{Polygon2
+		{Radius 0}
+		{Vertex -81.48 -65.72}
+		{Vertex 78.84 -211.54}
+		{Vertex 268.78 -3.66}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Obstacle "body2"
+	{Polygon2
+		{Radius 0}
+		{Vertex -289.94 -75.72}
+		{Vertex -181.16 -174.76}
+		{Vertex -81.48 -65.72}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 217.1163 7 120}
+	{Bone "gml_dvornikava_7_p0"}
+	{Matrix34
+		-0.7398	0.6729	0
+		-0.6729	-0.7398	0
+		0	0	1
+		1.035	-136.0408	60
+	}
+}
+{Volume "body1"
+	{Box 148.1357 7 120}
+	{Bone "gml_dvornikava_7_p0"}
+	{Matrix34
+		-0.6747	-0.7381	0
+		0.7381	-0.6747	0
+		0	0	1
+		-133.9033	-117.8785	60
+	}
+}
+{Volume "body2"
+	{Box 147.5122 7 120}
+	{Bone "gml_dvornikava_7_p0"}
+	{Matrix34
+		-0.7394	0.6732	0
+		-0.6732	-0.7394	0
+		0	0	1
+		-233.1937	-122.652	60
+	}
+}
+{Volume "body3"
+	{Box 430.4806 7 120}
+	{Bone "gml_dvornikava_7_p0"}
+	{Matrix34
+		0.6749	0.738	0
+		-0.738	0.6749	0
+		0	0	1
+		-142.2372	80.608	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_dvornikava_7_p0"}
+}

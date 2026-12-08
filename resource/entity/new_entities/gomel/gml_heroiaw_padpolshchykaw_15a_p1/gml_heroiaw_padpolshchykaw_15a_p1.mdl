@@ -1,0 +1,51 @@
+;Gomel OSM building way/428935391 (retail, 6.0 m) part 1
+{Skeleton
+	{bone "gml_heroiaw_padpolshchykaw_15a_p1"
+		{VolumeView "gml_heroiaw_padpolshchykaw_15a_p1.ply"}
+	}
+}
+{Obstacle "body"
+	{Polygon2
+		{Radius 0}
+		{Vertex 221.84 116.94}
+		{Vertex -61.28 243.82}
+		{Vertex -221.3 -118.02}
+		{Vertex 60.66 -243.46}
+	}
+	{Rotate}
+	{Tags "body"}
+}
+{Volume "body"
+	{Box 310.6507 7 120}
+	{Bone "gml_heroiaw_padpolshchykaw_15a_p1"}
+	{Matrix34
+		0.9126	-0.409	0
+		0.409	0.9126	0
+		0	0	1
+		78.8486	177.1861	60
+	}
+}
+{Volume "body1"
+	{Box 309.0043 7 120}
+	{Bone "gml_heroiaw_padpolshchykaw_15a_p1"}
+	{Matrix34
+		-0.9137	0.4065	0
+		-0.4065	-0.9137	0
+		0	0	1
+		-78.8973	-177.5422	60
+	}
+}
+{Volume "body2"
+	{Box 396.0445 7 120}
+	{Bone "gml_heroiaw_padpolshchykaw_15a_p1"}
+	{Matrix34
+		0.4045	0.9146	0
+		-0.9146	0.4045	0
+		0	0	1
+		-138.089	61.4844	60
+	}
+}
+{Volume "floor"
+	{Polyhedron "floor.vol"}
+	{Bone "gml_heroiaw_padpolshchykaw_15a_p1"}
+}
