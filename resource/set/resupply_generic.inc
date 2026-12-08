@@ -299,7 +299,7 @@
 	{item "bullet35 ap ammo" 10 {max 200}{value 2}}				
 	{item "bullet35 apcr ammo" 10 {max 40}{value 2}}				
 	{item "bullet35 fg ammo" 10 {max 400}{value 2}}				
-	{item "bullet35_ahead fg ammo" 21 {max 252}{value 5}}	;Skynex AHEAD: refills the 252 rounds of the vehicle's inventory (the def must list them there), the 252-round magazine is reloaded from it
+	{item "bullet35_ahead fg ammo" 21 {max 504}{value 5}}	;Skynex AHEAD: max counts the rounds in the inventory AND loaded in the gun (see CW note at the top): 252 in the gun + 252 spare
 	{item "bullet40_NATO abm ammo" 10 {max 200}{value 12}}				
 	{item "bullet40_NATO apcr ammo" 10 {max 100}{value 12}}				
 ;	{item "bullet40_NATO fg ammo" 10 {max 200}{value 3}}				
