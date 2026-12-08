@@ -1,0 +1,52 @@
+;RG-1 "Porshen": 30x29mm shoulder-fired semi-automatic grenade launcher, 5-round box magazine, bipod.
+;Same round and ballistics as AGS-17 (VOG-17M), range = AGS-17 (115) / 1.5, rounded to 80.
+{from "pattern bullet"
+
+	{tag "weapon rifle gra_launch to_hand"}
+	{tag "skill_mgun"}		;bipod weapon: uses the machine gun skill, where prone (crawl) is ~2x more accurate than standing
+	{tag "assaultrifle"}	;for unique icon
+	{mass 10.8}				;empty weapon, kg
+	{curve "9x18_15"}
+	{burst
+		{short 1 1}
+		{long 1 1}
+	}
+
+	{filling "rg1ammo" 5}	;own magazine, AGS belts do not fit
+	{preloaded}
+	{foresight "foresight3"}
+	{fireSound "reactive\ags_shot"}
+	{reloadSound "GP30_reload"}
+	{inventory
+		{size 7 3}	;human inventory is 7 cells wide
+		{fsm "belt"}
+		{weight 100}
+		{link_bone "gun_back"}
+	}
+	{entity "rg1_porshen"}
+	{special
+		{PrepareTime 5}
+		{PrepareCursor "grenade"}
+		{mode detonate}
+	}
+
+	{aimRange 80}			;AGS-17: 115
+	{maxRange 80}
+	{recoveryTime 1}		;1 shot per second
+	{rechargeTime 8}		;magazine change
+	{speed 45}				;as AGS-17
+	{gravity 1.3}
+	{AimingTolerance 0.1}
+
+	;AGS-17 is mils(3.3) with no skill modifier. Here the mgun skill divides accuracy:
+	;crawl = 0.6 x 0.66 (lvl_3) = 0.396, so 3.3 x 0.396 = 1.3 gives AGS-17 accuracy when prone;
+	;stand = 0.6 x 0.32 = 0.192 -> about 2x worse.
+	("CW_acc_grlaunch" mils(1.3))
+	{Spreading
+		{SpreadXYRatio	2.5}	;as AGS-17
+	}
+	{ZeroingAccuracy 0.8 0.6 0.5}
+
+	{cursor "cannon_on_fg_3"}
+	{cursorReloading "cannon_reload_fg"}
+}

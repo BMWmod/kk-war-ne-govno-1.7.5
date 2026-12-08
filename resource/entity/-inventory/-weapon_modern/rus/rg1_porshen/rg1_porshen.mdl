@@ -1,0 +1,54 @@
+;RG-1 Porshen, low-poly 8k
+{Skeleton
+	{bone "body"
+		{Parameters "CommonMesh;ID=mgun;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "body.ply"}
+		{bone "fxshell"
+			{Position 1.74375 2.838125 0.8000002}
+		}
+		{bone "handle"
+			{Matrix34
+				1	0	0
+				0	0	-1
+				0	1	0
+				0.541237	1.27563	0.138437
+			}
+		}
+		{bone "foresight3"
+			{Position 13.39854 2.538125 -0.01937383}
+		}
+	}
+}
+{Volume "body"
+	{Polyhedron "body.vol"}
+	{Bone "body"}
+	{Position 1.96139 -0.337335 -0.244041}
+}
+{Volume "select"
+	{Polyhedron "select.vol"}
+	{Bone "body"}
+	{Position 1.96139 -0.337335 -0.244041}
+}
+{Extender "preview"
+	{Stuff
+		{camera {origin 4.5 -1.45 36} {lookat 4.8 -1.4 0.242537} {fov 45} {horizon -76.7316}}
+		{lights
+			{"0" {type point} {position 12.9256 10.4409 -11.9365}}
+			{"1" {type directional} {direction -0.130376 0.000741037 -0.482702}}
+			{"2" {type point} {position -0.834915 -16.3291 -16.0853}}
+		}
+	}
+	{Stuff_primary
+		{camera {origin 4.4 -1.55 37.4} {lookat 4.7 -1.5 0.231178} {fov 45} {horizon -76.7316}}
+		{lights
+			{"0" {type point} {position 12.8437 10.3461 -11.9477}}
+			{"1" {type directional} {direction -0.130376 0.000740994 -0.482702}}
+			{"2" {type point} {position -0.91674 -16.4239 -16.0965}}
+		}
+	}
+}

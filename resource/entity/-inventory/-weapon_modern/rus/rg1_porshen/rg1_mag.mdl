@@ -1,0 +1,37 @@
+;RG-1 Porshen magazine (inventory/drop model of "rg1ammo")
+{Skeleton
+	{bone "body"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "rg1_mag.ply"}
+	}
+}
+{Volume "body"
+	{Box 4.741 5.443 1.030}
+	{Bone "body"}
+}
+{Volume "select"
+	{Box 5.741 6.443 2.030}
+	{Bone "body"}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera {origin -0.0948 -0.0172 8.2132} {lookat 0 0 0} {fov 45} {horizon -76.7316}}
+		{lights
+			{"0" {type point} {position 3.893 4.601 -5.265}}
+			{"1" {type directional} {direction -0.130376 0.000741037 -0.482702}}
+			{"2" {type point} {position -0.367 -7.212 -7.123}}
+		}
+	}
+	{"Stuff_primary"
+		{camera {origin -0.0948 -0.0172 8.2132} {lookat 0 0 0} {fov 45} {horizon -76.7316}}
+		{lights
+			{"0" {type point} {position 3.893 4.601 -5.265}}
+			{"1" {type directional} {direction -0.130376 0.000741037 -0.482702}}
+			{"2" {type point} {position -0.367 -7.212 -7.123}}
+		}
+	}
+}

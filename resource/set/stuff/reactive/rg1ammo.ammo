@@ -1,0 +1,20 @@
+;RG-1 "Porshen" magazine round: VOG-17M (same as "mortar pdb" / AGS-17), own tag so only RG-1 uses it.
+;5 rounds = 1 magazine = 1.75 kg.
+{bullet
+	{tag "dropboxed fg size1 shell rg1ammo no_ricochet fragmentary antiinf fx_25_40"}
+	{tag "fg_pod"} ; for ammo.set
+	{inventory
+		{size 2 2}
+		{weight 50}
+		{block 5}	;one 2x2 slot = one 5-round magazine
+	}
+	{mass 0.35}
+	{entity "rg1_mag"}	;magazine model (inventory icon, dropped item)
+	{view "pdb_ammo"
+		{tail "grenade_tail"}
+	}
+	{detonationThickness 1}
+
+	{damage blastwave {energy 0.7} {area 3.1 3.6}}
+	{damage add blastwave {energy 1.2} {area 1.5 1.7}}
+}
