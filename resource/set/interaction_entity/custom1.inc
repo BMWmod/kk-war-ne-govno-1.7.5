@@ -271,3 +271,35 @@
     ("custom_sh_multi_launcher" weapon(gun2) foresight(foresight1) tail(tail) shooter(shooter))
     ; No radar_params/sam_radar: this launcher consumes external illumination.
 }
+
+;Gomel map building parts (new_entities/gomel): when a part collapses (parts.inc change_model -> set_skeleton "_x")
+;its window garrison would stay hanging on the gone attach bones; throw them off like the stock watch_tower
+{"gomel_part construction"
+	{on "change_model"
+		{crew_throw_off up 4 1 dir 5 1 turn 0 180 forward 2 die}
+	}
+	;thrown wall chunks: the light stock particle piece (no building collision) instead of the cornered
+	;building_part_concrete (mass 1000) that caught on the standing neighbour section and hung in the air
+	{on "cut_pieces" overload
+		{tear "piece_small_concrete" bone "piece0"
+			{volumes enable contact}
+			{impulse up 1 0.7 dir -3 1 no_position}
+			{spawn "spheredust_norm" "piece0"}
+		}
+		{tear "piece_small_concrete" bone "piece1"
+			{volumes enable contact}
+			{impulse up 1 0.7 dir -3 1 no_position}
+			{spawn "spheredust_norm" "piece1"}
+		}
+		{tear "piece_small_concrete" bone "piece2"
+			{volumes enable contact}
+			{impulse up 1 0.7 dir -3 1 no_position}
+			{spawn "spheredust_norm" "piece2"}
+		}
+		{tear "piece_small_concrete" bone "piece3"
+			{volumes enable contact}
+			{impulse up 1 0.7 dir -3 1 no_position}
+			{spawn "spheredust_norm" "piece3"}
+		}
+	}
+}
