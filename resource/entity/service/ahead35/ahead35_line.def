@@ -1,0 +1,32 @@
+; AHEAD proximity fuse for the Skynex 35 mm gun (man_sv_skynex).
+; Spawned at the muzzle every 0.2 s of fire; lays a line of short-lived sensors along the barrel
+; (same trick as the Cold War shell "assistors"). Scripts: set/interaction_entity/custom2.inc
+{game_entity
+	{extension "/properties/piece.ext"}
+	{simulation {able 1} {state 1}}
+	{constrain none}
+	{obstacleID "nothing"}
+	{collider "none"}
+	{props "ahead35_line"}
+	{bone "basis"
+		{matrix34
+			1  0  0
+			0 -1  0
+			0  0  1
+			0  0  0
+		}
+		{bone "sp_point1" {Position 900 0 0}}
+		{bone "sp_point2" {Position 1500 0 0}}
+		{bone "sp_point3" {Position 2100 0 0}}
+		{bone "sp_point4" {Position 2700 0 0}}
+		{bone "sp_point5" {Position 3300 0 0}}
+		{bone "sp_point6" {Position 3900 0 0}}
+		{bone "sp_point7" {Position 4500 0 0}}
+		{bone "sp_point8" {Position 5100 0 0}}
+		{bone "sp_point9" {Position 5700 0 0}}
+		{bone "sp_point10" {Position 6300 0 0}}
+		{bone "sp_point11" {Position 6900 0 0}}
+		{bone "sp_point12" {Position 7500 0 0}}
+		{bone "sp_point13" {Position 8100 0 0}}
+	}
+}

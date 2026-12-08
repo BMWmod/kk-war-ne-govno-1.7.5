@@ -1,0 +1,13 @@
+; 35x228 mm AHEAD (KETF) for the Skynex revolver gun. Proximity effect against aircraft, drones and
+; missiles is scripted: see "ahead35_det" in set/interaction_entity/custom2.inc. The flying round is its own entity
+; ("35mm_ahead_fly", next to 30mm_fly): it lays the proximity sensors along its real path and self-destructs after ~1 s
+{from "pattern fg"
+	{tag "size1" "autocannon_small" "shell_antimissile" "ic" "fx_25_40" "fg_air" "ahead"}
+	{mass 1.78}
+	{inventory {size 3 1} {weight 25} {block 4}}
+	{entity "35mm_hei"}
+	{trace {view "/texture/fx/trace2" {ScaleY 0.24}} {length 3.5}}
+	{view "35mm_ahead_fly"}
+{damage blastwave {energy 0.7} {area 2.6 2.9}}
+{damage add blastwave {energy 1.2} {area 1.8 2.1}}
+}

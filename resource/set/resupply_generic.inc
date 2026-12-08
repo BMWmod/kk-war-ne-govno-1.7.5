@@ -85,6 +85,7 @@
 ;	{item "mortar pd p ammo" 1 		{max 4}	{value 1}}
 ;	{item "mortar pd pm ammo" 1 	{max 4}	{value 1}}
 	{item "mortar pd m ammo" 1 		{max 3}	{value 1}}
+	{item "rg1ammo ammo" 5 			{max 20}	{value 1}}	;RG-1 Porshen magazine (5 rounds)
 	{item "f1 grenade" 1 			{max 4}	{value 1}}
 	{item "rgd grenade" 1 			{max 4}	{value 1}}
 	{item "rgn grenade" 1 			{max 4}	{value 1}}
@@ -121,6 +122,7 @@
 	{item "nato_ptr sn ammo" 10 {max 40}{value 1}}				
 	{item "8_6x70_x10 ammo" 10 {max 120}{value 1}}				
 	{item "103x77_x5 ammo" 10 {max 120}{value 1}}	
+	{item "rg1ammo ammo" 5 			{max 20}	{value 1}}	;RG-1 Porshen magazine (5 rounds)
 	{item "bandage" 1 {max 5}{value 1}}
 	
 	{item "pkm_ammo ammo" 100 		{max 600}	{value 4}}
@@ -297,6 +299,7 @@
 	{item "bullet35 ap ammo" 10 {max 200}{value 2}}				
 	{item "bullet35 apcr ammo" 10 {max 40}{value 2}}				
 	{item "bullet35 fg ammo" 10 {max 400}{value 2}}				
+	{item "bullet35_ahead fg ammo" 21 {max 126}{value 5}}	;Skynex AHEAD: refills the 126 rounds of the vehicle's inventory (the def must list them there), the 126-round magazine is reloaded from it
 	{item "bullet40_NATO abm ammo" 10 {max 200}{value 12}}				
 	{item "bullet40_NATO apcr ammo" 10 {max 100}{value 12}}				
 ;	{item "bullet40_NATO fg ammo" 10 {max 200}{value 3}}				

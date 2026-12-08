@@ -1,0 +1,16 @@
+; flying 35 mm AHEAD round of the Skynex ("bullet35_ahead fg ammo"): self-destruct after about 1 s of flight
+; plus the flag bone "cw_ahead35_fuse" - with it the "bullet" script (set/interaction_entity/dummy.inc)
+; makes the shell drop proximity sensors along its own path (entity/service/ahead35/ahead35_det_t)
+{game_entity
+	(include "/properties/stuff_shell.ext")
+
+	{extender "stuff"
+		{item "wind"}
+	}
+	{props "steel"}
+	{Extension "30mm_fly.mdl"}
+	("cw_self_destroy_1sec")
+	{skeleton
+		{bone "cw_ahead35_fuse"}
+	}
+}

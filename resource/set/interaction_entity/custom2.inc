@@ -568,3 +568,132 @@
 	}	
 	}	
 
+
+{"man_sv_skynex"
+	("radar_params" triplex(additional_triplex) visor(visor3) anim_rotate(none) marker(antirad_generator_usa))	; tracking radar: the head never spins on its own (as 9s18_kupol: anim_rotate(none)), the engine aims it - place "radar" in the def
+	; tracking radar head (place "radar", weapon skynex_track_radar): it follows targets only while the radar works. Switched off, without
+	; crew, or with the head ("additional_triplex") knocked out, the place is disabled. These handlers add to the ones "radar_params" and
+	; vehicle.inc define for the same events (no "overload", so nothing is replaced)
+	{on "cwsh_radar_off"
+		{weapon_work "radar" 0}
+	}
+	{on "cwsh_radar_on"
+		{if work "additional_triplex"
+			{weapon_work "radar" 1}
+		}
+	}
+	{on spawn
+		{add_view "smoke_zenit" 	"zenite_smoke" "foresight1"}
+	}
+	{on fire "gun"
+		{spawn "BMP2_canon_fire" "Foresight1" x}
+		{view start "flashbarrel_gun"}
+		{view start "smoke_add"}
+		{delay 0.16 "shell_off"
+			{view start "zenite_smoke"}
+		}
+		{view pause "smoke_add"}
+		{view pause "flashbarrel_gun"}
+		{delay 5
+			{view pause "zenite_smoke"}
+		}
+		; AHEAD: while firing, every 0.2 s lay a line of proximity sensors along the barrel (instant effect on whatever the
+		; barrel points at - direct control). Rounds fired by the AI (auto fire, attack order) go to the lead point, where the
+		; barrel line does not help: there the flying rounds drop their own sensors, see "ahead35_det_t" below
+		{if not tagged "ahead35_line"
+			{tags add "ahead35_line"}
+			{spawn "ahead35_line" "Foresight1" x}
+			{delay 0.2 {tags remove "ahead35_line"}}
+		}
+	}
+}
+
+; ---- 35 mm AHEAD proximity fuse (Skynex) ----
+; Two sources of sensors, one effect:
+;  1) "ahead35_line" is spawned at the muzzle and drops 13 sensors 30..420 m ahead along the barrel (entity/service/ahead35);
+;     they live 0.7 s, so they only catch what is on the barrel line right now (direct control, hovering targets);
+;  2) every second flying round ("35mm_ahead_fly", flag bone "cw_ahead35_fuse") drops a sensor "ahead35_det_t" each 0.09 s
+;     of its flight - "ahead35_scan" in the "bullet" class, dummy.inc. These follow the real trajectory (lead, drop, spread),
+;     so the fuse also works when the AI aims ahead of a moving target (auto fire, attack order).
+; A sensor is an overlap-only box; an aircraft, drone or missile that gets into it takes a burst
+; right at its own position, so the damage goes through the stock Cold War blast handlers:
+;   helicopter  - blast 2 (>=1.2): first burst silences weapons, a burst a second later brings it down
+;   plane/UAV   - blast 4.5 (>=4): chance to tear a wing or a control surface on every burst
+;   small UAV   - falls;  loitering munition / missile - detonates
+; Whatever the number of sensors, a target takes one burst per 0.18 s at most ("ahead35_cd").
+{"ahead35_line"
+	{on spawn
+		{spawn "ahead35_det_s" "sp_point1" x}
+		{spawn "ahead35_det_s" "sp_point2" x}
+		{spawn "ahead35_det_s" "sp_point3" x}
+		{spawn "ahead35_det_s" "sp_point4" x}
+		{spawn "ahead35_det_m" "sp_point5" x}
+		{spawn "ahead35_det_m" "sp_point6" x}
+		{spawn "ahead35_det_m" "sp_point7" x}
+		{spawn "ahead35_det_m" "sp_point8" x}
+		{spawn "ahead35_det_m" "sp_point9" x}
+		{spawn "ahead35_det_l" "sp_point10" x}
+		{spawn "ahead35_det_l" "sp_point11" x}
+		{spawn "ahead35_det_l" "sp_point12" x}
+		{spawn "ahead35_det_l" "sp_point13" x}
+		{delay 0.1 {delete}}
+	}
+}
+(define "ahead35_puff"		; flak puff next to the target (runs on the target)
+	{if rand 0.5
+		{spawn "ex_air_norm" offset 45 30 25}
+	else
+		{spawn "ex_air_norm" offset -40 -45 35}
+	}
+)
+(define "ahead35_blast"		; runs on the target; one burst per 0.18 s at most
+	{if not tagged "ahead35_cd"
+		{tags add "ahead35_cd"}
+		{delay 0.18 {tags remove "ahead35_cd"}}
+		("ahead35_puff")
+		{blastwave c4 %energy r0 %rin r1 %rout}
+	}
+)
+(define "ahead35_call"		; same, but calls the target's own event instead of a blast
+	{if not tagged "ahead35_cd"
+		{tags add "ahead35_cd"}
+		{delay 0.18 {tags remove "ahead35_cd"}}
+		("ahead35_puff")
+		{call "%event"}
+	}
+)
+(define "ahead35_sense"		; body of "on overlap begin" of a sensor: one target per sensor
+	{if tagged "ahead35_used"
+	else effector "loitering_uav"
+		{tags add "ahead35_used"}
+		{with_effector {if altitude 2 ("ahead35_call" event(detonate))}}
+	else effector "small_UAV"
+		{tags add "ahead35_used"}
+		{with_effector {if altitude 2 ("ahead35_call" event(fall))}}
+	else effector "Helicopter_M"
+		{tags add "ahead35_used"}
+		{with_effector {if altitude 2 ("ahead35_blast" energy(2) rin(4) rout(8))}}
+	else effector "airborne_M"
+		{tags add "ahead35_used"}
+		{with_effector {if altitude 2 ("ahead35_blast" energy(4.5) rin(5) rout(9))}}
+	else effector "proj_dummy"
+		{if rand 0.5
+			{tags add "ahead35_used"}
+			{with_effector ("ahead35_call" event(detonate))}
+		}
+	}
+)
+{"ahead35_det"			; sensors of the barrel line
+	{on spawn
+		{gravity 0}
+		{delay 0.7 {delete}}
+	}
+	{on overlap begin ("ahead35_sense")}
+}
+{"ahead35_det_t"		; sensor dropped by a flying round
+	{on spawn
+		{gravity 0}
+		{delay 0.16 {delete}}
+	}
+	{on overlap begin ("ahead35_sense")}
+}

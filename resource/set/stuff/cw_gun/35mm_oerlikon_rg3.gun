@@ -1,0 +1,37 @@
+{from "pattern gun"	; Oerlikon Revolver Gun Mk3 (Skynex): 35 mm, 1000 rpm, 252 AHEAD rounds = magazine of 126 + 126 in the inventory of the vehicle (so that supply trucks can refill it), 25% tighter than 35mm_oerlikon_kda
+
+	{filling "bullet35_ahead ammo" 126}
+	{fireSound "gun/35mm_shot"}
+	{reloadSound "flak38"}
+	{RecoveryTime 0.06}		; 1000 rounds per minute
+	{RechargeTime 2}
+
+	{spreading 1
+		{SpreadXYRatio	1.2}
+		{SpreadPower	1.7}
+		{BurstAccuracy 100 80 75}
+	}
+	{burst
+		{min 1}
+		{short 3 1}
+		{long 5 2}
+	}
+	{SpreadTolerance 0.5}
+	{Automatic}
+	{traceFreq 1}
+	{range 150 150}
+	{maxRange 150}
+	{aimRange 190}
+	("speed" s(1100))
+	("37-57caliber")
+	{RelaxationTime 0}
+	{AimingTolerance 10}
+	{SpreadTolerance 0.3}
+	{calibre 35}
+	("damage4" a(0) b(0) c(4) d(4) e(4))
+	{projectileDamage 30}
+	("CW_acc_common" mils(0.50))
+	("CW_acc_common_140" mils(0.50))
+	{cursor "cannon_on_fg_13"}
+	{cursorReloading "cannon_reload_fg"}
+}

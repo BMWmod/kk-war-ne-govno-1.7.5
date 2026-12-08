@@ -6,6 +6,9 @@
 	
 ;foldername
 	{"ammo"
+		{"bullet35_ahead fg"		"35x228мм выстрел<c(FFAF00)> AHEAD<c(FFFFFF)> (KETF) с программируемым подрывом\n 152 вольфрамовых поражающих элемента\n срабатывает рядом с воздушной целью: самолёты, вертолёты, БПЛА, ракеты\n дальность - <c(FFAF00)>240<c(FFFFFF)> м (самоликвидация) "}
+		{"skynex_track"		"Луч радара сопровождения (Skynex)"}
+		{"rg1ammo"		"Магазин гранатомета<c(FFAF00)> РГ-1<c(FFFFFF)>: 30x29мм выстрел<c(FFAF00)> BОГ-17М<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>0,04<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>64<c(FFFFFF)> м.\n 5 выстрелов = 1 магазин (<c(FFAF00)>1,75<c(FFFFFF)> кг) "}
 		{"3m8_krug_rocket" "ЗУР 3М8 для ЗРК «Круг»\nДальность: 380 м. Наведение по работающей РЛС."}
 		{"3m8_krug_impactor" "3М8: боевая часть"}
 		{"magic2_ammo" "Matra R.550 Magic 2"}
@@ -35,6 +38,7 @@
 		{"example_item"													"Example name"}
 	}
 	{"weapon"
+		{"rg1_porshen"		"Гранатомет<c(FFAF00)> РГ-1<c(FFFFFF)><c(00FF00)> «Поршень»<c(FFFFFF)>\n калибр 30х29 мм \n дальность - <c(FFAF00)>64<c(FFFFFF)> м.\n магазин - <c(FFAF00)>5<c(FFFFFF)> выстр., точная стрельба - лёжа с сошек "}
 		{"3m8_krug_x2" "2П24: две ЗУР 3М8"}
 		{"magic2x2" "Matra Magic 2 x2"}
 		{"gbu28x1" "GBU-28"}
@@ -51,6 +55,7 @@
 		{"155mm_bohdana_bg gun"											"<c(FFFFFF)>155мм гаубица <c(FFAF00)>2С22<c(FFFFFF)> (Богдана-БГ)\n дальность - <c(FFAF00)>290..385<c(FFFFFF)> м.\n скорострельность - <c(FFAF00)>7,5<c(FFFFFF)> выстр./мин "}
 		{"3m9_x3_pu"													"ПУ <c(00FF00)>2П25<c(FFFFFF)> с 3 ЗУР<c(FFAF00)> 3М9<c(FFFFFF)>\n дальность - <c(FFAF00)>300<c(FFFFFF)> м.\n стрельба только по целям, подсвеченным СУРН <c(FFAF00)>1С91<c(FFFFFF)>"}
 		{"targeting_radar_kub"											"Радар наведения"}
+		{"skynex_track_radar"											"Радар сопровождения цели"}
 		{"barier_x2_l"		" ПТРК<c(00FF00)> «Барьер»<c(FFFFFF)> (2 ПУ)\n дальность - <c(FFAF00)>240<c(FFFFFF)> м.\n тип наведения -<c(00FF00)> по лазерному лучу<c(FFFFFF)> "}
 		{"m58_miclic"		"Установка разминирования <c(00FF00)>M58 MICLIC<c(FFFFFF)> (2 пусковые)\n залп - <c(FFAF00)>левая, затем правая<c(FFFFFF)> пусковая\n дальность - <c(FFAF00)>52,7<c(FFFFFF)> м.\n между пусками - <c(FFAF00)>5<c(FFFFFF)> с., перезарядка - <c(FFAF00)>60<c(FFFFFF)> с."}
 	}

@@ -1,0 +1,20 @@
+; Tracking radar head of the Skynex (man_sv_skynex, place "radar", operated by the commander).
+; Not a weapon in any real sense: it only gives the engine something to aim, so that the radar head (bones "radar" = yaw,
+; "radar_rot" = pitch, "foresight_radar") turns to the air target the 35 mm gun is engaging and follows it in elevation.
+; Pattern: the CW fire-control radars (stuff/naval_stuff/targeting_radar_rus_art, used by the AK-630 radar).
+; Its "beam" is the inert skynex_track ammo: silent, invisible, no damage, no guidance or warning scripts.
+; Range = the gun's own aimRange, so the head starts to follow at the distance the gun starts to aim.
+{from "pattern proj_weapon"
+	{tag "visor" "gun"}
+	{filling "skynex_track ammo" 30000}
+	{foresight "foresight_radar"}
+	{recoveryTime 1}
+	{rechargeTime 5}
+	{inventory {noView}}
+	{aimRange 190}
+	{MaxRange 190}
+	{Automatic}
+	{preloaded}
+	{ammoLocked}
+	{cursor "radar"}
+}

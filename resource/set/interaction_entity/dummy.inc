@@ -3333,6 +3333,15 @@
 					}
 				}
 				{
+					if bone "cw_ahead35_fuse"
+					{
+						if rand 0.5
+						{
+							call "ahead35_scan"
+						}
+					}
+				}
+				{
 					if bone "cw_altitude_fuse"
 					{
 						delay 0.5
@@ -3662,6 +3671,18 @@
 		on "detonate"
 		{
 			volumes "body" enable bullet
+		}
+	}
+	{
+		on "ahead35_scan"
+		{
+			spawn "ahead35_det_t" "body" x
+		}
+		{
+			delay 0.09
+			{
+				call "ahead35_scan"
+			}
 		}
 	}
 }

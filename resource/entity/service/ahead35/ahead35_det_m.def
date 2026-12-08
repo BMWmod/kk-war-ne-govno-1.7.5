@@ -1,0 +1,20 @@
+; AHEAD proximity sensor, 150-300 m: overlap-only box 30 m long, 7.5 m across, lives 0.7 s
+{game_entity
+	{extension "/properties/piece.ext"}
+	{simulation {able 1} {state 1}}
+	{constrain none}
+	{obstacleID "nothing"}
+	{collider "particle.small"}
+	{props "ahead35_det"}
+	{volume "body"
+		{box 600 150 150}
+		{Position 0 0 0}
+		{able clear {overlap}}
+		{bone "basis"}
+		{material "dummy"}
+	}
+	{body
+		{proper body}
+		{permit body}
+	}
+}

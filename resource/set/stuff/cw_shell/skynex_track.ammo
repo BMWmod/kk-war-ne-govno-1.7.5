@@ -1,0 +1,19 @@
+; "Beam" of the Skynex tracking radar head (weapon skynex_track_radar, place "radar" of man_sv_skynex).
+; It exists only so that the commander has something to aim with: the engine then turns the radar head at the target.
+; Inert on purpose:
+;  - no blast and no damage block at all (the CW radar ammo carries a 1.2 blastwave, which small UAVs react to);
+;  - "proj_pointer": every hit handler of the mod skips it (no sparks, no scripted damage, no fall of a drone);
+;  - NOT "radiowave" / "rad_aa_passive" / "antimissile": those drive SAM guidance, missile lock and warning scripts;
+;  - the name is unknown to "check_proj_type" (flares_and_chaff.inc), so an aircraft that is "hit" does nothing.
+; "gun_track_radar" is the tag set/target/ammo.set lists - for the same air target classes as the 35 mm AHEAD round
+; ("autocannon_small"). It is deliberately absent from the missile classes: a pointer hit on a missile switches off its
+; "targ_for_missile" volume for 4 s (Missile_M.inc), which would keep real SAMs from engaging it.
+{bullet
+	{tag "ammo" "dropboxed" "no_ricochet" "proj_pointer" "fx_proj_pointer" "gun_track_radar"}
+	{entity "usa_radar_ammo"}
+	{inventory
+		{weight 100}
+		{size 5 1}
+	}
+	{mass 0.001}
+}
