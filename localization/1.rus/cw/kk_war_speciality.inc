@@ -1113,6 +1113,13 @@
 			{"usmc_mp_flag"								"<c(FFFF00)>Флаг</c>"}
 			{"vdv_mp_flag"								"<c(FFFF00)>Флаг</c>"}
 			{"vvs_mp_flag"								"<c(FFFF00)>Флаг</c>"}
+			{"avia_ua_mp_flag"							"<c(FFFF00)>Флаг</c>"}
+			{"ppo_ua_mp_flag"							"<c(FFFF00)>Флаг</c>"}
+			{"art_ua_mp_flag"							"<c(FFFF00)>Флаг</c>"}
+			{"vsu_ua_mp_flag"							"<c(FFFF00)>Флаг</c>"}
+			{"ngu_ua_mp_flag"							"<c(FFFF00)>Флаг</c>"}
+			{"sso_ua_mp_flag"							"<c(FFFF00)>Флаг</c>"}
+			{"brt_ua_mp_flag"							"<c(FFFF00)>Флаг</c>"}
 		;persistent_marker
 			{"persistent_marker_cn"						"<c(FFFF00)>Указатель</c>"}
 			{"persistent_marker_nato"					"<c(FFFF00)>Указатель</c>"}

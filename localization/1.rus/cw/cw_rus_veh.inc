@@ -1248,6 +1248,13 @@
 			{"usmc_mp_flag"								"<c(FFFFFF)e(shadow)>Корпус морской пехоты США (USMC)</c>"}
 			{"vdv_mp_flag"								"<c(FFFFFF)e(shadow)>Бригада ВДВ</c>"}
 			{"vvs_mp_flag"								"<c(FFFFFF)e(shadow)>Бригада ВКС</c>"}
+			{"avia_ua_mp_flag"							"<c(FFFFFF)e(shadow)>Воздушные силы ВСУ</c>"}
+			{"ppo_ua_mp_flag"							"<c(FFFFFF)e(shadow)>ПВО ВСУ</c>"}
+			{"art_ua_mp_flag"							"<c(FFFFFF)e(shadow)>Артиллерия ВСУ</c>"}
+			{"vsu_ua_mp_flag"							"<c(FFFFFF)e(shadow)>Территориальная оборона</c>"}
+			{"ngu_ua_mp_flag"							"<c(FFFFFF)e(shadow)>Национальная гвардия Украины — бригада «Азов»</c>"}
+			{"sso_ua_mp_flag"							"<c(FFFFFF)e(shadow)>ССО / ДШВ</c>"}
+			{"brt_ua_mp_flag"							"<c(FFFFFF)e(shadow)>Отдельная штурмовая бригада</c>"}
 		;persistent_marker
 			{"persistent_marker_cn"						"<c(FFFFFF)e(shadow)>Положение цели</c>"}
 			{"persistent_marker_nato"					"<c(FFFFFF)e(shadow)>Положение цели</c>"}
