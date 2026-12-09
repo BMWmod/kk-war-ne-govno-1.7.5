@@ -1699,6 +1699,24 @@
 	("autocannon")		("25-50mm_gilza" fxshell(fxshell))
 }
 {
+	"fv107_kpvt_ukr"
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel5"		"Foresight5"
+		}
+	}
+	("fv107_sound")
+	{
+		on fire "mgun" overload
+		{
+			view start "flashbarrel5"
+		}
+		("cw_check_shooting" weap_id(mgun))
+	}
+	("14_7mm_kpvt")
+}
+{
 	"fennek"		("fennek_sound")		("zpu_params" gunner(gunner2) zpu_mgun(mgun) anim(into_hatch_btr90) pose(seat_gunner_stand))
 	{
 		on "uprise_anten"

@@ -353,6 +353,7 @@
 					{"lancet3m_fg"						"<c(FFFFFF)e(shadow)>Ланцет-3М - ОФ</c>"}
 					{"molniya1_catapult"				"<c(FFFFFF)e(shadow)>Молния-1</c>"}
 					{"fv101_kastet"					"<c(FFFFFF)e(shadow)>FV101 «Кастет»</c>"}
+					{"fv107_kpvt_ukr"					"<c(FFFFFF)e(shadow)>FV107 Scimitar с КПВТ</c>"}
 					{"man_sv_skynex"					"<c(FFFFFF)e(shadow)>MAN SV Skynex</c>"}
 					{"molniya1"						"<c(FFFFFF)e(shadow)>Молния-1 - ТМ-62</c>"}
 					{"molniya1_catapult_ukr"			"<c(FFFFFF)e(shadow)>Блискавка</c>"}
