@@ -278,6 +278,37 @@
    {"uaz469_spg9_ukr"								    "<c(FFFFFF)e(shadow)>УАЗ-469 с СПГ-9</c>"}
    {"pzh2000_ukr"								    "<c(FFFFFF)e(shadow)>PzH 2000</c>"}
    {"m142_atacams_ukr"								    "<c(FFFFFF)e(shadow)>M142 HIMARS с ATACMS</c>"}
+
+   ;Израиль
+   {"pzrk2_isr"								"<c(FFFFFF)e(shadow)>Мобильный отряд ПЗРК «Стингер»</c>"}
+   {"browning_m2hb_stan_isr"								"<c(FFFFFF)e(shadow)>Browning M2HB</c>"}
+   {"mk19_isr"								"<c(FFFFFF)e(shadow)>Mk19</c>"}
+   {"m252_isr"								"<c(FFFFFF)e(shadow)>M252 (81 мм)</c>"}
+   {"m120_isr"								"<c(FFFFFF)e(shadow)>M120 (120 мм)</c>"}
+   {"hmmwv_turret_isr"								"<c(FFFFFF)e(shadow)>HMMWV M2HB</c>"}
+   {"hmmwv_tow_isr"								"<c(FFFFFF)e(shadow)>HMMWV TOW</c>"}
+   {"m939_art_isr"								"<c(FFFFFF)e(shadow)>Боеприпасы общ. M939</c>"}
+   {"m939_eng_isr"								"<c(FFFFFF)e(shadow)>Инженерный M939</c>"}
+   {"hemtt_refueller_isr"								"<c(FFFFFF)e(shadow)>Топливозаправщик HEMTT M978A4</c>"}
+   {"m939_isr"								"<c(FFFFFF)e(shadow)>M939</c>"}
+   {"uh60_isr"								"<c(FFFFFF)e(shadow)>UH-60 «Яншуф» с пехотой ЦАХАЛ</c>"}
+   {"Apache_isr"								"<c(FFFFFF)e(shadow)>AH-64 «Петен»</c>"}
+   {"Apache_spike_isr"								"<c(FFFFFF)e(shadow)>AH-64D «Сараф» со Spike</c>"}
+   {"f-16c_support_isr"								"<c(FFFFFF)e(shadow)>F-16I «Суфа» поддержки</c>"}
+   {"f-16c_antirad_isr"								"<c(FFFFFF)e(shadow)>F-16I «Суфа» противорадиолокационный</c>"}
+   {"f-15e_kab_isr"								"<c(FFFFFF)e(shadow)>F-15I «Раам» (КАБ)</c>"}
+   {"mq9_recon_isr"								"<c(FFFFFF)e(shadow)>«Херон» (разв.)</c>"}
+   {"m939_avia_isr"								"<c(FFFFFF)e(shadow)>Авиабоеприпасы M939</c>"}
+   {"f-15c_aa_isr"								"<c(FFFFFF)e(shadow)>F-15C «Баз»</c>"}
+   {"f-16c_aa_isr"								"<c(FFFFFF)e(shadow)>F-16I «Суфа» УРВВ</c>"}
+   {"patriot_launcher_isr"								"<c(FFFFFF)e(shadow)>Patriot «Яхалом» M901</c>"}
+   {"patriot_radar_isr"								"<c(FFFFFF)e(shadow)>Patriot «Яхалом» AN/MPQ-53</c>"}
+   {"hawk_rls_isr"								"<c(FFFFFF)e(shadow)>MIM-23 Hawk AN/MPQ-50</c>"}
+   {"m939_art_pvo_isr"								"<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы M939</c>"}
+   {"paladin_isr"								"<c(FFFFFF)e(shadow)>M109 «Дохер»</c>"}
+   {"mrls_isr"								"<c(FFFFFF)e(shadow)>M270 «Менатец»</c>"}
+   {"f-35c_support_isr"								"<c(FFFFFF)e(shadow)>F-35I «Адир» ударный</c>"}
+   {"f-35c_stealthaa_isr"								"<c(FFFFFF)e(shadow)>F-35I «Адир» (стелс, УРВВ)</c>"}
    {"tu141_base"								    "<c(FFFFFF)e(shadow)>Ту-141 Стриж</c>"}
 
 
@@ -427,19 +458,24 @@
 					{"a-10c_support_light"				"<c(FFFFFF)e(shadow)>A-10C поддержки легкий</c>"}
 				;apache
 					{"apache"							"<c(FFFFFF)e(shadow)>AH-64D Longbow</c>"}
+					{"apache_idf"							"<c(FFFFFF)e(shadow)>AH-64 «Петен»</c>"}
 					{"apache_brit"						"<c(FFFFFF)e(shadow)>WAH-64D Longbow</c>"}
 					{"apache_spike"						"<c(FFFFFF)e(shadow)>AH-64D Longbow с Spike</c>"}
+					{"apache_spike_idf"						"<c(FFFFFF)e(shadow)>AH-64D «Сараф» со Spike</c>"}
 				;e-2c_hawkeye
 					{"e-2c_hawkeye"						"<c(FFFFFF)e(shadow)>E-2C Hawkeye</c>"}
 					{"e-2c_hawkeye_france"				"<c(FFFFFF)e(shadow)>E-2C Hawkeye</c>"}
 				;f-16c
 					{"f-16c_aa"							"<c(FFFFFF)e(shadow)><c(FFFFFF)e(shadow)>F-16C УРВВ</c>"}
+					{"f-16c_aa_idf"							"<c(FFFFFF)e(shadow)>F-16I «Суфа» УРВВ</c>"}
 					{"f-16c_antirad"					"<c(FFFFFF)e(shadow)><c(FFFFFF)e(shadow)>F-16C противорадиолокационный</c>"}
+					{"f-16c_antirad_idf"					"<c(FFFFFF)e(shadow)>F-16I «Суфа» противорадиолокационный</c>"}
 					{"f-16c_antirad_2"					"<c(FFFFFF)e(shadow)><c(FFFFFF)e(shadow)>F-16C противорадиолокационный</c>"}
 					{"f-16c_antiship"					"<c(FFFFFF)e(shadow)>F-16C противокорабельный</c>"}
 					{"f-16c_strike"						"<c(FFFFFF)e(shadow)>F-16C ударный</c>"}
 					{"su24m_storm_ukr"						"<c(FFFFFF)e(shadow)>Су-24М (Storm Shadow)</c>"}
 					{"f-16c_support"					"<c(FFFFFF)e(shadow)>F-16C поддержки</c>"}
+					{"f-16c_support_idf"					"<c(FFFFFF)e(shadow)>F-16I «Суфа» поддержки</c>"}
 					{"f-16c_support_pol"				"<c(FFFFFF)e(shadow)>F-16C поддержки</c>"}
 				;f-22
 					{"f-22_antiair"						"<c(FFFFFF)e(shadow)>F-22 УРВВ</c>"}
@@ -453,9 +489,11 @@
 				;f-35c
 					{"f-35c_aa"							"<c(FFFFFF)e(shadow)>F-35C УРВВ</c>"}
 					{"f-35c_stealthaa"					"<c(FFFFFF)e(shadow)>F-35C УРВВ cтелс</c>"}
+					{"f-35c_stealthaa_idf"					"<c(FFFFFF)e(shadow)>F-35I «Адир» (стелс, УРВВ)</c>"}
 					{"f-35c_stealthab"					"<c(FFFFFF)e(shadow)>F-35C УРВВ+КАБ стелс</c>"}
 					{"f-35c_strike"						"<c(FFFFFF)e(shadow)>F-35C противокорабельный</c>"}
 					{"f-35c_support"					"<c(FFFFFF)e(shadow)>F-35C поддержки</c>"}
+					{"f-35c_support_idf"					"<c(FFFFFF)e(shadow)>F-35I «Адир» ударный</c>"}
 				;switchblade300
 					{"switchblade300"					"<c(FFFFFF)e(shadow)>Switchblade-300</c>"}
 					{"switchblade300_catapult"			"<c(FFFFFF)e(shadow)>Switchblade-300</c>"}
@@ -466,11 +504,13 @@
 				;uh60
 					{"sikorsky s-70c2"					"<c(FFFFFF)e(shadow)>S-70c2</c>"}
 					{"uh60"								"<c(FFFFFF)e(shadow)>UH-60 Black Hawk</c>"}
+					{"uh60_idf"								"<c(FFFFFF)e(shadow)>UH-60 «Яншуф»</c>"}
 				{"a-10c_bomber"							"<c(FFFFFF)e(shadow)>A-10C бомбардировочный</c>"}
 				{"ah1z"									"<c(FFFFFF)e(shadow)>AH-1Z Viper</c>"}
 				{"mh-6"									"<c(FFFFFF)e(shadow)>MH-6 Little Bird</c>"}
 				{"mq9"									"<c(FFFFFF)e(shadow)>MQ-9A Block 1</c>"}
 				{"mq9_recon"							"<c(FFFFFF)e(shadow)>MQ-9A Block 1 (разв.)</c>"}
+				{"mq9_recon_idf"							"<c(FFFFFF)e(shadow)>«Херон» (разв.)</c>"}
 				{"rq11raven"							"<c(00FF00)e(shadow)>RQ-11 Raven</c>"}
 				{"uh1y"									"<c(FFFFFF)e(shadow)>UH-1Y Venom</c>"}
 		;art_modern
@@ -506,12 +546,14 @@
 					{"m142_himarser"					"<c(FFFFFF)e(shadow)>M142 Himars ER</c>"}
 				;mlrs_new
 					{"mrls"								"<c(FFFFFF)e(shadow)>M270A1</c>"}
+					{"mrls_idf"								"<c(FFFFFF)e(shadow)>M270 «Менатец»</c>"}
 					{"mrls_2"							"<c(FFFFFF)e(shadow)>M270A1</c>"}
 					{"mrls_atacms"						"<c(FFFFFF)e(shadow)>MGM-140 ATACMS</c>"}
 					{"mrls_atacms_2"					"<c(FFFFFF)e(shadow)>MGM-140 ATACMS кассетный</c>"}
 					{"mrls_atacms_nato"					"<c(FFFFFF)e(shadow)>MGM-140 ATACMS</c>"}
 				{"dana_152mm"							"<c(FFFFFF)e(shadow)>vz.77 ДANA</c>"}
 				{"paladin"								"<c(FFFFFF)e(shadow)>M109A6 Paladin</c>"}
+				{"paladin_idf"								"<c(FFFFFF)e(shadow)>M109 «Дохер»</c>"}
 		;btr_modern
 			;cn
 				;zbl_08
@@ -665,6 +707,7 @@
 					{"m1126_mk19"						"<c(FFFFFF)e(shadow)>M1126 Stryker ICV (Mk19)</c>"}
 				;m113
 					{"m113a"							"<c(FFFFFF)e(shadow)>M113</c>"}
+					{"m113a_idf"							"<c(FFFFFF)e(shadow)>M113</c>"}
 					{"m113a_israel"						"<c(FFFFFF)e(shadow)>M113</c>"}
 				{"aavp7"								"<c(FFFFFF)e(shadow)>AAVP-7A1 EAKK</c>"}
 				{"lav-ad"								"<c(FFFFFF)e(shadow)>LAV-AD</c>"}
@@ -749,8 +792,11 @@
 			;usa
 				;patriot
 					{"patriot_launcher"					"<c(FFFFFF)e(shadow)>MIM-104 Patriot M901</c>"}
+					{"patriot_launcher_idf"					"<c(FFFFFF)e(shadow)>Patriot «Яхалом» M901</c>"}
 					{"patriot_radar"					"<c(FFFFFF)e(shadow)>MIM-104 Patriot AN/MPQ-53</c>"}
+					{"patriot_radar_idf"					"<c(FFFFFF)e(shadow)>Patriot «Яхалом» AN/MPQ-53</c>"}
 				{"hawk_rls"								"<c(FFFFFF)e(shadow)>MIM-23 Hawk AN/MPQ-50 IPAR</c>"}
+				{"hawk_rls_idf"								"<c(FFFFFF)e(shadow)>MIM-23 Hawk AN/MPQ-50</c>"}
 				{"hawk_cwar"							"<c(FFFFFF)e(shadow)>MIM-23 Hawk AN/MPQ-55 ICWAR</c>"}
 				{"m119"									"<c(FFFFFF)e(shadow)>M119A1</c>"}
 				{"m120"									"<c(FFFFFF)e(shadow)>M120</c>"}
@@ -858,21 +904,28 @@
 			;usa
 				;hemtt
 					{"hemtt_refueller"					"<c(FFFFFF)e(shadow)>Топливозаправщик HEMTT M978A4</c>"}
+					{"hemtt_refueller_idf"					"<c(FFFFFF)e(shadow)>Топливозаправщик HEMTT M978A4</c>"}
 					{"hemtt_tent"						"<c(FFFFFF)e(shadow)>HEMTT M977A4</c>"}
 				;hmmwv_m998_tent
 					{"hmmwv_m998"						"<c(FFFFFF)e(shadow)>HMMWV M998</c>"}
+					{"hmmwv_m998_idf"						"<c(FFFFFF)e(shadow)>HMMWV M998</c>"}
 					{"hmmwv_m998_tent"					"<c(FFFFFF)e(shadow)>HMMWV M998</c>"}
 				;hmmwv_turret
 					{"hmmwv_for_single"					"<c(FFFFFF)e(shadow)>HMMWV M240B Пулем.</c>"}
 					{"hmmwv_for_single_turret"			"<c(FFFFFF)e(shadow)>HMMWV M240B Пулем.</c>"}
 					{"hmmwv_turret"						"<c(FFFFFF)e(shadow)>HMMWV M2HB ККП</c>"}
+					{"hmmwv_turret_idf"						"<c(FFFFFF)e(shadow)>HMMWV M2HB</c>"}
 				;m939
 					{"m939"								"<c(FFFFFF)e(shadow)>M939</c>"}
+					{"m939_idf"								"<c(FFFFFF)e(shadow)>M939</c>"}
 					{"m939_inf"							"<c(FFFFFF)e(shadow)>M939</c>"}
 				;m939_art
 					{"m939_art"							"<c(FFFFFF)e(shadow)>Боеприпасы общ. M939 </c>"}
+					{"m939_art_idf"							"<c(FFFFFF)e(shadow)>Боеприпасы общ. M939</c>"}
 					{"m939_art_pvo"						"<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы M939</c>"}
+					{"m939_art_pvo_idf"						"<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы M939</c>"}
 					{"m939_avia"						"<c(FFFFFF)e(shadow)>Авиабоеприпасы M939</c>"}
+					{"m939_avia_idf"						"<c(FFFFFF)e(shadow)>Авиабоеприпасы M939</c>"}
 				;oshkosh_m-atv
 					{"oshkosh_m-atv_m2"					"<c(FFFFFF)e(shadow)>Oshkosh M-ATV SF M2HB ККП</c>"}
 					{"oshkosh_m-atv_m240"				"<c(FFFFFF)e(shadow)>Oshkosh M-ATV SF M240 Пулем.</c>"}
@@ -880,7 +933,9 @@
 				{"Hmmwv"								"<c(FFFFFF)e(shadow)>HMMWV M2HB ККП</c>"}
 				{"hmmwv_m1035"							"<c(FFFFFF)e(shadow)>HMMWV M1035</c>"}
 				{"Hmmwv_TOW"							"<c(FFFFFF)e(shadow)>Hummer M966 TOW</c>"}
+				{"Hmmwv_TOW_idf"							"<c(FFFFFF)e(shadow)>HMMWV TOW</c>"}
 				{"m939_eng"								"<c(FFFFFF)e(shadow)>Инженерный M939</c>"}
+				{"m939_eng_idf"								"<c(FFFFFF)e(shadow)>Инженерный M939</c>"}
 				{"m1097_avenger"						"<c(FFFFFF)e(shadow)>M1097 Avenger</c>"}
 				{"mtvr_m2"								"<c(FFFFFF)e(shadow)>Oshkosh MTVR Mk27</c>"}
 				{"oshkosh_m-atv"						"<c(FFFFFF)e(shadow)>Oshkosh M-ATV</c>"}
@@ -888,6 +943,7 @@
 				{"oshkosh_mtvr_cargo_mk25"				"<c(FFFFFF)e(shadow)>Oshkosh MTVR MK.25</c>"}
 				{"oshkosh_mtvr_tanker_mk25"				"<c(FFFFFF)e(shadow)>Oshkosh MTVR MK.25 CST</c>"}
 				{"patriot_truck"						"<c(FFFFFF)e(shadow)>MAN KAT1</c>"}
+				{"patriot_truck_idf"						"<c(FFFFFF)e(shadow)>MAN KAT1</c>"}
 		;car_other
 			;uaz_car
 				{"UAZ_car"								"<c(FFFFFF)e(shadow)>УАЗ-469</c>"}
@@ -1103,6 +1159,8 @@
 				;merkava_mk4
 					{"merkava_mk4"						"<c(FFFFFF)e(shadow)>Merkava Mk4</c>"}
 					{"merkava_trophy"					"<c(FFFFFF)e(shadow)>Merkava Mk4M Windbreaker</c>"}	
+					{"merkava_mk3d_raam_segol"			"<c(FFFFFF)e(shadow)>Merkava Mk.3D «Ra'am Segol»</c>"}
+					{"merkava_mk3d"						"<c(FFFFFF)e(shadow)>Merkava Mk.3D</c>"}
 				{"magach7"								"<c(FFFFFF)e(shadow)>Magach 7C</c>"}
 				{"namer"								"<c(FFFFFF)e(shadow)>Namer</c>"}
 			;nato
@@ -1256,6 +1314,13 @@
 			{"ngu_ua_mp_flag"							"<c(FFFFFF)e(shadow)>Национальная гвардия Украины — бригада «Азов»</c>"}
 			{"sso_ua_mp_flag"							"<c(FFFFFF)e(shadow)>ССО / ДШВ</c>"}
 			{"brt_ua_mp_flag"							"<c(FFFFFF)e(shadow)>Отдельная штурмовая бригада</c>"}
+			{"avia_il_mp_flag"							"<c(FFFFFF)e(shadow)>ВВС Израиля</c>"}
+			{"pvo_il_mp_flag"							"<c(FFFFFF)e(shadow)>ПВО Израиля</c>"}
+			{"art_il_mp_flag"							"<c(FFFFFF)e(shadow)>Артиллерийский корпус ЦАХАЛ</c>"}
+			{"golani_il_mp_flag"							"<c(FFFFFF)e(shadow)>Пехотная бригада «Голани»</c>"}
+			{"givati_il_mp_flag"							"<c(FFFFFF)e(shadow)>Пехотная бригада «Гивати»</c>"}
+			{"arm_il_mp_flag"							"<c(FFFFFF)e(shadow)>7-я бронетанковая бригада ЦАХАЛ</c>"}
+			{"spec_il_mp_flag"							"<c(FFFFFF)e(shadow)>35-я парашютная бригада и спецназ ЦАХАЛ</c>"}
 		;persistent_marker
 			{"persistent_marker_cn"						"<c(FFFFFF)e(shadow)>Положение цели</c>"}
 			{"persistent_marker_nato"					"<c(FFFFFF)e(shadow)>Положение цели</c>"}
@@ -1359,7 +1424,9 @@
 ;USA: юниты без названий (добавлено)
 {"f-15e_strike"						"<c(FFFFFF)e(shadow)>F-15E Strike Eagle (SLAM-ER)</c>"}
 {"f-15e_kab"						"<c(FFFFFF)e(shadow)>F-15E Strike Eagle (КАБ)</c>"}
+{"f-15e_kab_idf"						"<c(FFFFFF)e(shadow)>F-15I «Раам» (КАБ)</c>"}
 {"f-15c_aa"						"<c(FFFFFF)e(shadow)>F-15C Eagle</c>"}
+{"f-15c_aa_idf"						"<c(FFFFFF)e(shadow)>F-15C «Баз»</c>"}
 {"switchblade600_catapult"						"<c(FFFFFF)e(shadow)>Switchblade-600</c>"}
 {"eitan_apc_ags"						"<c(FFFFFF)e(shadow)>Eitan (Mk19)</c>"}
 {"eitan_apc_mg"						"<c(FFFFFF)e(shadow)>Eitan (M2HB)</c>"}

@@ -1,0 +1,84 @@
+{game_entity
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{collider "truck"}
+	{props "vehicle" "car" "truck" "wheeled" "6_wheels" "vision_lev03"}
+	{able "emit_on_attack"}
+	("armor_car_truck")
+
+	("crew_2_human")
+	("board_animation"
+		place(driver)
+		board_begin(board_big-midcar_driver)
+		board_end(seat_driver_car)
+		base(doorl)
+	)
+	("board_animation"
+		place(commander)
+		board_begin(board_big-midcar)
+		board_end(seat_passenger)
+		base(doorr)
+	)
+
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("wheel" args "wheelright3")
+	("wheel" args "wheelleft3")
+
+	{component "cabin"	{RepairTime 12}}
+	{volume "cabin" {thickness 5}}
+	{volume "engine" {thickness 7}}
+	{volume "glass1" {thickness 0.5}}
+	{volume "glass2" {thickness 0.5}}
+	{volume "glass3" {thickness 0.5}}
+	{volume "glass4" {thickness 0.5}}
+	{Volume "Body"
+		{tags "body"}
+		{component "body"}
+		{thickness 8}   
+	}
+	
+    {extender "inventory"
+    	  {box
+      		{size 6 6}     
+            {clear}
+		  }
+	}
+    
+	{mass 11000}
+
+	{sensor
+		{visor "driver"
+			{bone "visor"}
+			{vision "vehicle_main"}
+		}		
+		
+	}
+	;http://www.specshassi.ru/index.php?option=com_content&view=article&id=3&Itemid=4
+	{Chassis
+		("CW_wheels"
+			Mass(11.0)
+			Turnradius(10)
+			Power(360)
+			Realspeed(90)
+			Gamespeed(51) 
+			Range(1450)
+			Fuelvolume(800)
+		)
+		("car_trace" fx("tracewheel03") step(0.08) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel03") step(0.08) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+		
+	}
+	{props "cwfs_fuel_800"}
+
+	("two_headlights")
+	{Extension "patriot_truck.mdl"}
+	{texmod "isr"}
+	{props "patriot_truck"}
+	("missile_aimpoint_tanksize")
+
+
+}

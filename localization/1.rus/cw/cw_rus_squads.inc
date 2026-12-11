@@ -52,6 +52,18 @@
 			{"azov_zsniper(ukr)"					"<c(FFFFFF)e(shadow)>Снайперы Азова</c>"}
 			{"terminator(ukr)"						"<c(FFFFFF)e(shadow)>Терминатор</c>"}
 			{"hacipuri(ukr)"						"<c(FFFFFF)e(shadow)>Грузинский легион</c>"}
+;Израиль
+			{"pzrk(isr)"						"<c(FFFFFF)e(shadow)>Расчет ПЗРК «Стингер»</c>"}
+			{"tankman(isr)"						"<c(FFFFFF)e(shadow)>Танкисты</c>"}
+			{"vehicle_supporter(isr)"						"<c(FFFFFF)e(shadow)>Операторы воор./техн.</c>"}
+			{"pilot(isr)"						"<c(FFFFFF)e(shadow)>Пилот</c>"}
+			{"idf_spot(isr)"						"<c(FFFFFF)e(shadow)>Отряд корректировщиков</c>"}
+			{"golani(isr)"						"<c(FFFFFF)e(shadow)>Пехотное отделение «Голани»</c>"}
+			{"givati(isr)"						"<c(FFFFFF)e(shadow)>Пехотное отделение «Гивати»</c>"}
+			{"sayeret(isr)"						"<c(FFFFFF)e(shadow)>Отделение Sayeret Matkal</c>"}
+			{"idf_vdv(isr)"						"<c(FFFFFF)e(shadow)>Отделение Sayeret Matkal</c>"}
+			{"idf_sniper(isr)"						"<c(FFFFFF)e(shadow)>Снайперская пара</c>"}
+			{"idf_at_rifle(isr)"						"<c(FFFFFF)e(shadow)>12.7мм Снайперская пара</c>"}
 ;________________________________________________________________________________________________________
 ;Китай
 	;общие войска
@@ -328,7 +340,9 @@
 ;USA: юниты без названий (добавлено)
 {"f-15e_strike"						"<c(FFFFFF)e(shadow)>F-15E Strike Eagle (SLAM-ER)</c>"}
 {"f-15e_kab"						"<c(FFFFFF)e(shadow)>F-15E Strike Eagle (КАБ)</c>"}
+{"f-15e_kab_idf"						"<c(FFFFFF)e(shadow)>F-15E Strike Eagle (КАБ)</c>"}
 {"f-15c_aa"						"<c(FFFFFF)e(shadow)>F-15C Eagle</c>"}
+{"f-15c_aa_idf"						"<c(FFFFFF)e(shadow)>F-15C Eagle</c>"}
 {"switchblade600_catapult"						"<c(FFFFFF)e(shadow)>Switchblade-600</c>"}
 {"eitan_apc_ags"						"<c(FFFFFF)e(shadow)>Eitan (Mk19)</c>"}
 {"eitan_apc_mgi"						"<c(FFFFFF)e(shadow)>Пехотное отделение на Eitan</c>"}

@@ -1,0 +1,281 @@
+;Merkava Mk.3D (IDF): Merkava Mk.3 Baz with the Mk.3D modular turret armour, without the Ra'am Sagol launch warning system.
+;A copy of merkava_mk3d_raam_segol: no Ra'am sensors and mast, and instead of its 28 smoke tubes two 6-tube launchers
+;where the front Ra'am sensors stood (model: make_plain.py in the Blender project).
+;Laid out like the Cold War Merkava Mk.4M (merkava_trophy): same MG253 gun, ammunition, accuracy and module scheme; no Trophy.
+;Real data (War Thunder / Wikipedia): 46 x 120 mm, M2HB 1000, FN MAG 6000 coaxial + 3600 roof, gun -7..+20, turret 34 deg/s, 1200 hp, 65 t, 60/26 km/h, crew 4.
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.4))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "heavy_M" "turret_rotator" "vision_lev05" "merkava_mk3d" "with_open_zpu" "has_apu" "autotrack_suo" "6_barrels_smoke"}
+	{targetSelector "tank"}
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+;armour: the Mk.4M scheme scaled to the Mk.3D (turret x0.85, hull x0.9), thickness = front side rear top
+	("armor_heavy" turret(290 175 51 183) body(159 54 108 32))
+	{volume "apploque_inter1"	{Thickness 27}}
+	{volume "apploque_inter2"	{Thickness 27}}
+	{volume "apploque_inter3"	{Thickness 27}}
+	{volume "apploque_inter4"	{Thickness 27}}
+	{volume "apploque_side1"	{Thickness 63}}
+	{volume "apploque_side2"	{Thickness 63}}
+	{volume "apploque_side3"	{Thickness 63}}
+	{volume "apploque_side4"	{Thickness 63}}
+	{volume "apploque_side5"	{Thickness 63}}
+	{volume "apploque_turret1"	{Thickness 128}}
+	{volume "apploque_turret2"	{Thickness 128}}
+	{volume "apploque_turret3"	{Thickness 128}}
+	{volume "apploque_turret4"	{Thickness 128}}
+	{volume "apploque_turret5"	{Thickness 128}}
+	{volume "apploque_turret6"	{Thickness 128}}
+	{armor
+		{setting "apploque_inter"
+			{thickness 27}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "apploque_inter*"}
+		}
+		{setting "apploque_side"
+			{thickness 41 63 81 9}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "apploque_side*"}
+		}
+		{setting "apploque_turret"
+			{thickness 176 116 60 34}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "apploque_turret*"}
+		}
+	}
+	("comp_armor_increment" turret(23 14 8 4) body(9))
+	{extender "shield"
+		{on}
+	}
+	{extender "vision_mode"
+		{timer_object
+			{tag		"thermal"}
+			{active_time	   36000}
+			{recharge_rate	  0.5}
+			{type	     "recharge"}
+		}
+	}
+;side skirts: 10 plates a side, each falls off when shot away
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldl6" {tags "shield"}}
+	{component "shieldl7" {tags "shield"}}
+	{component "shieldl8" {tags "shield"}}
+	{component "shieldl9" {tags "shield"}}
+	{component "shieldl10" {tags "shield"}}
+	{component "shieldr1" {tags "shield"}}
+	{component "shieldr2" {tags "shield"}}
+	{component "shieldr3" {tags "shield"}}
+	{component "shieldr4" {tags "shield"}}
+	{component "shieldr5" {tags "shield"}}
+	{component "shieldr6" {tags "shield"}}
+	{component "shieldr7" {tags "shield"}}
+	{component "shieldr8" {tags "shield"}}
+	{component "shieldr9" {tags "shield"}}
+	{component "shieldr10" {tags "shield"}}
+	("shield_t-64a_1981")
+;skirts: Merkava thickness, but they come off like the standard skirts (blast 20, threshold 10), so autocannon HE knocks them off too
+	{armor
+		{setting "shield"
+			{thickness 41}
+			{durability {blast {value 20}} {pierce  {koef 999}}}
+			{threshold {blast {value 10}}}
+			{volumes "shield*"}
+		}
+	}
+;====================================
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_pz4_driver"} {end "seat_gunner_stand"} {base "open_driver"}}
+			{reverse 	{end	"board_pz4_driver" -1} {base "open_driver" -1}}
+		}
+		{anm "back"
+			{forward	{begin	"board_sd222_driver"}}
+			{reverse 	{end	"emit_sd222_driver"}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"} {base "open" 1}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open" -1}}
+		}
+		{anm "loader"
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"} {base "open2" 1}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open2" -1}}
+		}
+		{anm "armor2"
+			{forward	{begin	"board_lowArmor"} {end "pose_seat_armor_1"}}
+			{reverse 	{end	"emit_body"}}
+		}
+	}
+	("crew_inside")
+;crew of 4: driver (hull hatch), gunner (through the rear door), commander and loader standing in their turret hatches at the roof MGs
+	{placer
+		{place "driver" {group "crew"} {visor "driver"}}
+		{place "gunner" {group "crew"} {visor "main"}}
+		{place "gunner2" {group "crew"} {linkbone "gunner2"} {turnoff {sensor} {shadow}} {visor "commander"} {visor "up"} {openForCrush}}
+		{place "gunner3" {group "crew"} {linkbone "gunner3"} {turnoff {sensor} {shadow}} {visor "up2"} {openForCrush}}
+	}
+	{boarder
+		{door "emit0"}
+		{door "emit1"}
+		{door "emit2"}
+		{door "emit3"}
+		{link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+		{link "emit2" "gunner" {anm "back"} {forward putoff} {reverse puton}}
+		{link "emit1" "gunner2" {anm "commander"} {forward putoff} {reverse puton}}
+		{link "emit3" "gunner3" {anm "loader"} {forward putoff} {reverse puton}}
+	}
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_IR_3g"}
+		}
+		{visor "commander"
+			{vision "tank_gunner_optic_IR_3g"}
+			{bone "visor4"}
+		}
+		{visor "back"
+			{vision "tank_driver"}
+			{bone "visor3"}
+		}
+		{visor "up"
+			{vision "vehicle_top_mgun"}
+			{bone "foresight7"}
+		}
+		{visor "up2"
+			{vision "vehicle_top_mgun"}
+			{bone "foresight8"}
+		}
+	}
+;=================================================
+;46 rounds as on the real tank: 1 in the gun + 45 stowed, Mk.4 ammunition types; M2HB 100 + 900; FN MAG 3 x 100 + 9300; 60 mm mortar 1 + 20
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon mgun"}
+		}
+		{box
+			{Size 10 14}
+			{weight 10000}
+			{item "ammo bullet120_GER apcr" 16}
+			{item "ammo bullet120_IDF cm" 10}
+			{item "ammo bullet120_IDF fg" 16}
+			{item "ammo lahat" 3}
+			{item "Browning_m2HB" filled {user "mgun"}}
+			{item "ammo 50Nato" 900}
+			{item "ammo 762Nato" 9300}
+			{item "mortar of ammo" 10}
+			{item "mortar sm ammo" 10}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "MG253" filling "ammo bullet120_GER apcr" 1}
+			{gunner "gunner"}
+			{charger "gunner"}
+			("CW_stab_abm" abm(0.37))
+			("CW_stab_autotrack_wind_suo")
+		}
+		{place "gun1"			;60 mm mortar in the turret roof, worked by the loader
+			{weapon "Min_modern" filling "ammo mortar of" 1}
+			{gunner "gunner3"}
+			{charger "gunner3"}
+			{foresight "foresight6"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun"			;12.7 mm M2HB above the gun mantlet
+			{type "mgun_hull"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			{foresight "foresight5"}
+			("CW_stab_abm" abm(0.89))
+			("CW_stab_autotrack_wind_suo")
+		}
+		{place "mgun1"			;7.62 mm FN MAG coaxial, left of the gun
+			{type "mgun_coaxial"}
+			{weapon "FN_MAG" filled}
+			{foresight "foresight4"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_abm" abm(0.85))
+			("CW_stab_autotrack_wind_suo")
+		}
+		{place "mgun2"			;commander's FN MAG
+			{type "mgun_aa"}
+			{weapon "FN_MAG" filled}
+			{foresight "foresight7"}
+			{gunner "gunner2"}
+			{charger "gunner2"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun3"			;loader's FN MAG
+			{type "mgun_aa"}
+			{weapon "FN_MAG" filled}
+			{foresight "foresight8"}
+			{gunner "gunner3"}
+			{charger "gunner3"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+;smoke grenade launchers: two 6-tube launchers at the front turret corners, one grenade per tube, 12 in all
+;(prop 6_barrels_smoke: 6 salvos of 2 from foresight20/21)
+		{place "mgun18"			;left launcher, 6 tubes
+			{type "mgun_left"}
+			{weapon "12xsmokegun_pt91" filling "smoke_shtora ammo" 6}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 6}
+		}
+		{place "mgun19"			;right launcher, 6 tubes
+			{type "mgun_right"}
+			{weapon "12xsmokegun_pt91" filling "smoke_shtora ammo" 6}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight20"}
+			{barrels 6}
+		}
+	}
+	{mass 65000}
+	{Chassis
+		("tank_trace" fx("tracks_big") step(0.47) len(1.0))
+		{Locomotion ("CW_track_moveparam" 
+			Mass(65.0)
+			Width(3.7)
+			Power(1200)
+			Realspeed(60)
+			Gamespeed(39) 
+		)
+		{RearGears		0.20 0.35 0.43}}
+		("CW_fuelbag" Range(500) Fuelvolume(1400))
+		("CW_speed_lev" Gamespeed(39))
+	}
+	{props "cwfs_fuel_800" "cwfs_extfuel_1000"}
+	("two_headlights")
+	{Extension "merkava_mk3d.mdl"}
+	("missile_aimpoint_custom" height(1.5) front(-1.5) side(0))
+	{props "cwps3_fixmarker6"}
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(34))
+}

@@ -1,0 +1,95 @@
+;===============================Израиль (ЦАХАЛ)===========================================
+; Отдельная фракция s(isr) (с 2026-12-09, раньше ЦАХАЛ был бригадой США).
+; Пехота и экипажи — бриды mp2/idf/*. Бридов инженера нет, поэтому у ремонтника и заправщика экипаж mp2/usa/engineer.
+; Ключи записей глобальные: у техники, общей с США, суффикс _isr.
+; Вкладки: common, supl, avia_il (ВВС), pvo_il (ПВО), art_il (Арта), golani_il, givati_il, arm_il, spec_il, extra (спецочки)
+
+;==================== СПЕЦ ОЧКИ Израиля
+("squad_with11types_custom" side(isr) crew_nation(idf) name(idf_vdv) c(500) g(extra13) c1(sayeret_matkal_com:1) c2(sayeret_matkal_smg:2) c3(sayeret_matkal_mgun:1) c4(sayeret_matkal_bazooker:1) c5(sayeret_matkal_bazooker2:1) c6(sayeret_matkal_marksman:1) c7(sayeret_matkal_smg2:2) c8(sayeret_matkal_heavy_mgun:1) b(extra) brig(spec_il) t(all_nz nobot) cost(50) f(0) info(idf_squad_elite))
+{"m163machbet"             ("v_nation" c(300) brig(pvo_il) t(all_nz additional antiair aat) s(isr) n(3) crew_nation(idf) g(extra14) sc(50) a(2) b(extra) i(12) cw(0) cp(15))  {fore 0.0}}
+; Меркава Mk.3D «Раам Сеголь» вместо Меркавы 4 (2026-12-10): на 50 спецочков дешевле, чем была Меркава 4 (100)
+{"merkava_mk3d_raam_segol" ("v_nation" c(1200) brig(arm_il) t(all_nz tanks_only duel_tanks2000 tank_usa) s(isr) n(4) crew_nation(idf) g(extra15)   sc(50) b(extra) i(13) cw(0) cp(25))  {fore 0.0}}
+
+;==============================Общие войска===========================================
+("squad_with11types_custom" side(isr) crew_nation(idf) name(pzrk) c(250) g(suppinf111) c1(pzrk_new:1) c2(pzrkhelp_new:1) b(common) brig(common) t(all_nz antiair) cost(40) f(1) info(pzrk))
+{"pzrk2_isr" {fore 1} ("v_explicit" c(500) sc(90) g(suppinf) b(common) brig(common) s(isr) i(0) cw(0) cp(0) t(all_nz inf_usa aat) c1(hmmwv_m998_idf)) {content "hmmwv_m998_idf ( mp2/idf/vehicle_supporter:1 mp2/idf/pzrk_new:2 mp2/idf/pzrkhelp_new:2 )"}}
+{"browning_m2hb_stan_isr" {fore 1} ("v_explicit" c(300) sc(25) g(stan) b(common) brig(common) s(isr) i(3) cw(10) cp(5) t(all_nz nobot) c1(browning_m2hb_stan)) {content "browning_m2hb_stan ( mp2/idf/vehicle_supporter:2 )"}}
+{"mk19_isr" {fore 1} ("v_explicit" c(400) sc(130) g(stan2) b(common) brig(common) s(isr) i(5) cw(10) cp(15) t(all_nz nobot) c1(mk19)) {content "mk19 ( mp2/idf/vehicle_supporter:2 )"}}
+{"m252_isr" {fore 1} ("v_explicit" c(300) sc(60) g(11234) b(common) brig(common) s(isr) i(6) cw(1) cp(15) t(all_nz nobot) c1(m252)) {content "m252 ( mp2/idf/vehicle_supporter:2 )"}}
+{"m120_isr" {fore 1} ("v_explicit" c(300) sc(80) g(454) b(common) brig(common) s(isr) i(7) cw(1) cp(15) t(all_nz nobot) c1(m120)) {content "m120 ( mp2/idf/vehicle_supporter:3 )"}}
+{"hmmwv_turret_isr" {fore 1} ("v_explicit" c(240) sc(40) g(car2) b(common) brig(common) s(isr) i(10) cw(10) cp(15) t(all_nz recon) c1(hmmwv_turret_idf)) {content "hmmwv_turret_idf ( mp2/idf/vehicle_supporter:5 )"}}
+{"hmmwv_tow_isr" {fore 1} ("v_explicit" c(500) sc(85) g(car_ptur) b(common) brig(common) s(isr) i(11) cw(0) cp(15) t(all_nz att) c1(hmmwv_tow_idf)) {content "hmmwv_tow_idf ( mp2/idf/vehicle_supporter:3 )"}}
+
+;===============================Вспомогательные войска===========================================
+{"m939_art_isr" {fore 1} ("v_explicit" c(600) sc(50) g(supply5) b(supl) brig(common) s(isr) i(1) cw(0) cp(2) t(all_nz supply) c1(m939_art_idf)) {content "m939_art_idf ( mp2/idf/vehicle_supporter:2 )"}}
+{"m939_eng_isr" {fore 1} ("v_explicit" c(120) sc(25) g(supply6) b(supl) brig(common) s(isr) i(2) cw(0) cp(2) t(all_nz supply) c1(m939_eng_idf)) {content "m939_eng_idf ( mp2/usa/engineer:2 )"}}
+{"hemtt_refueller_isr" {fore 1} ("v_explicit" c(120) sc(25) g(fuel) b(supl) brig(common) s(isr) i(3) cw(0) cp(2) t(all_nz supply) c1(hemtt_refueller_idf)) {content "hemtt_refueller_idf ( mp2/usa/engineer:2 )"}}
+{"m939_isr" {fore 1} ("v_explicit" c(120) sc(10) g(truck) b(supl) brig(common) s(isr) i(4) cw(0) cp(2) t(all_nz recon) c1(m939_idf)) {content "m939_idf ( mp2/idf/vehicle_supporter:1 )"}}
+("squad_with11types_custom" side(isr) crew_nation(idf) name(tankman) c(60) g(supp) c1(tankman:4) b(supl) brig(common) t(all_nz) cost(15) f(1) info(tankman))
+("squad_with11types_custom" side(isr) crew_nation(idf) name(vehicle_supporter) c(15) g(support) c1(vehicle_supporter:2) b(supl) brig(common) t(all_nz) cost(15) f(1) info(vehicle_supporter))
+; Magach 7 — пустой танк без экипажа, последний во вспомогательных, как резервные танки НАТО, США, РФ и Китая; перенесён из 7-й бронетанковой (2026-12-11)
+{"magach7"           ("v_nation" c(500) brig(common) t(all_nz nobot) s(isr) n(0) crew_nation(idf) g(reserv)  sc(90) b(supl)   i(12) cw(0) cp(2))  {fore 1}}
+
+;===============================ВВС Израиля===========================================
+("squad_with11types_custom" side(isr) crew_nation(idf) name(pilot) c(25) g(supp) c1(pilot:1) b(avia_il_hqcar) brig(avia_il) t(all_nz) cost(15) f(1) info(pilot))
+{"uh60_isr" {fore 0} ("v_explicit" c(420) sc(150) g(sso) b(avia_il_hqcar) brig(avia_il) s(isr) i(20) cw(0) cp(2) t(all_nz support_frontline) c1(uh60_idf)) {content "uh60_idf ( mp2/idf/vertpilot:4 mp2/idf/idf_com:1 mp2/idf/idf_smg:2 mp2/idf/idf_mgun:1 mp2/idf/idf_bazooker:1 mp2/idf/idf_marksman:1 mp2/idf/idf_smg2:2 )"}}
+{"Apache_isr" {fore 0} ("v_explicit" c(420) sc(155) g(heli) b(avia_il_hqcar) brig(avia_il) s(isr) i(4) cw(0) cp(20) t(all_nz aircraft support_frontline) c1(Apache_idf)) {content "Apache_idf ( mp2/usa/vertpilot_apache:2 )"}}
+{"Apache_spike_isr" {fore 0} ("v_explicit" c(1200) sc(450) g(extra128) b(avia_il_hqcar) brig(avia_il) s(isr) i(16) cw(0) cp(80) t(all_nz duel_heli heli nobot) c1(Apache_spike_idf)) {content "Apache_spike_idf ( mp2/usa/vertpilot_viper:2 )"}}
+{"f-16c_support_isr" {fore 0} ("v_explicit" c(960) sc(360) g(air) b(avia_il_hqcar) brig(avia_il) s(isr) i(10) cw(0) cp(50) t(all_nz aircraft support_frontline) c1(f-16c_support_idf)) {content "f-16c_support_idf ( mp2/idf/pilot:1 )"}}
+{"f-35c_support_isr" {fore 0} ("v_explicit" c(960) sc(400) g(air) b(avia_il_hqcar) brig(avia_il) s(isr) i(11) cw(0) cp(50) t(all_nz aircraft support_frontline) c1(f-35c_support_idf)) {content "f-35c_support_idf ( mp2/idf/pilot:1 )"}}
+{"f-16c_antirad_isr" {fore 0} ("v_explicit" c(600) sc(250) g(air_sead) b(avia_il_hqcar) brig(avia_il) s(isr) i(14) cw(0) cp(30) t(all_nz aircraft support_frontline) c1(f-16c_antirad_idf)) {content "f-16c_antirad_idf ( mp2/idf/pilot:1 )"}}
+{"f-15e_kab_isr" {fore 0} ("v_explicit" c(960) sc(100) g(air_strike) b(avia_il_hqcar) brig(avia_il) s(isr) i(3) cw(0) cp(100) t(all_nz aircraft support_frontline) c1(f-15e_kab_idf)) {content "f-15e_kab_idf ( mp2/idf/pilot:2 )"}}
+{"mq9_recon_isr" {fore 0} ("v_explicit" c(300) sc(50) g(recon_bigextra) b(avia_il_hqcar) brig(avia_il) s(isr) i(757) cw(0) cp(5) t(all_nz aircraft support_frontline) c1(mq9_recon_idf)) {content "mq9_recon_idf ( mp2/idf/vertpilot:0 )"}}
+; Harpy: четыре пуска стоят 240, как ПРР-налёт F-16.
+{"harpy_prr" {fore 0}
+ ("generic_v" c(60) sc(60) t(all_nz isr avia_il aircraft support_frontline nobot) g(harpy_prr) i(8) b(avia_il_hqcar) cw(0) cp(5))
+ {content "harpy_prr"}
+}
+{"m939_avia_isr" {fore 1} ("v_explicit" c(28) sc(100) g(supply3) b(avia_il_hqcar) brig(avia_il) s(isr) i(19) cw(0) cp(2) t(all_nz supply) c1(m939_avia_idf)) {content "m939_avia_idf ( mp2/idf/vehicle_supporter:2 )"}}
+
+;===============================ПВО Израиля===========================================
+{"f-15c_aa_isr" {fore -1.4} ("v_explicit" c(450) sc(150) g(extra6) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(1) cw(0) cp(50) t(all_nz aircraft duel_fighter nobot support_frontline) c1(f-15c_aa_idf)) {content "f-15c_aa_idf ( mp2/idf/pilot:1 )"}}
+{"f-16c_aa_isr" {fore -1.4} ("v_explicit" c(400) sc(260) g(air) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(2) cw(0) cp(40) t(all_nz additional aircraft duel_fighter nobot support_frontline) c1(f-16c_aa_idf)) {content "f-16c_aa_idf ( mp2/idf/pilot:1 )"}}
+{"f-35c_stealthaa_isr" {fore 0} ("v_explicit" c(720) sc(290) g(antiair) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(3) cw(0) cp(50) t(all_nz aircraft support_frontline) c1(f-35c_stealthaa_idf)) {content "f-35c_stealthaa_idf ( mp2/idf/pilot:1 )"}}
+{"patriot_launcher_isr" {fore 0} ("v_explicit" c(1000) sc(300) g(pvo45) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(5) cw(0) cp(55) t(all_nz art support_frontline) c1(patriot_truck_idf) c2(patriot_launcher_idf)) {content "patriot_truck_idf ( mp2/idf/vehicle_supporter:2 ) patriot_launcher_idf ( )"}}
+{"patriot_radar_isr" {fore 0.07} ("v_explicit" c(1000) sc(450) g(pvo46) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(6) cw(0) cp(55) t(all_nz art cannon heavy_art fixed support_frontline) c1(patriot_truck_idf) c2(patriot_radar_idf)) {content "patriot_truck_idf ( mp2/idf/vehicle_supporter:2 ) patriot_radar_idf ( )"}}
+{"hawk_rls_isr" {fore 0.9} ("v_explicit" c(300) sc(90) g(radar1) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(7) cw(0) cp(5) t(all_nz art cannon heavy_art fixed support_frontline) c1(hmmwv_m998_idf) c2(hawk_rls_idf)) {content "hmmwv_m998_idf ( mp2/idf/vehicle_supporter:2 ) hawk_rls_idf ( )"}}
+{"m939_art_pvo_isr" {fore 1} ("v_explicit" c(900) sc(100) g(supply4) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(8) cw(0) cp(2) t(all_nz supply support_frontline) c1(m939_art_pvo_idf)) {content "m939_art_pvo_idf ( mp2/idf/vehicle_supporter:2 )"}}
+
+;===============================Артиллерия ЦАХАЛ===========================================
+("squad_with11types_custom" side(isr) crew_nation(idf) name(idf_spot) c(300) g(spot) c1(idf_spotter:2) c2(idf_com:1) b(art_il_hqcar) brig(art_il) t(all_nz) cost(40) f(1) info(idf_spot))
+{"paladin_isr" {fore 0} ("v_explicit" c(800) sc(327) g(lart) b(art_il_hqcar) brig(art_il) s(isr) i(333) cw(0) cp(70) t(all_nz art support_frontline) c1(paladin_idf)) {content "paladin_idf ( mp2/idf/tankman:4 )"}}
+{"mrls_isr" {fore 0} ("v_explicit" c(920) sc(550) g(rszo) b(art_il_hqcar) brig(art_il) s(isr) i(4) cw(0) cp(96) t(all_nz art support_frontline) c1(mrls_idf)) {content "mrls_idf ( mp2/idf/tankman:2 )"}}
+
+;=============================== 1-я пехотная бригада «Голани» (тяжёлая пехота) ===========================================
+("squad_with11types_custom" side(isr) crew_nation(idf) name(golani) c(120) g(inf) c1(idf_com:1) c2(idf_smg:1) c3(idf_hmgun:1) c4(idf_bazooker:1) c5(idf_marksman:1) c6(idf_bazooker2:1) c7(idf_smg2:1)b(golani_il_hqcar) brig(golani_il) t(all_nz infantry) cost(80) f(1.0) info(idf))
+{"m113a"		("v_explicit" c(120) c1(m113a_idf)brig(golani_il) t(all_nz inf_usa infantry) s(isr) n(3) n1(tankman:2) g(inf22)  sc(10) b(golani_il_hqcar) i(1) cw(10) cp(5)) {content "m113a_idf ( mp2/idf/tankman:2 )"}  {fore 1}}
+{"namer"		("v_explicit" c(120) c1(namer)brig(golani_il) t(all_nz inf_usa infantry) s(isr) n(3) n1(tankman:2) g(inf69)  sc(30) b(golani_il_hqcar) i(2) cw(10) cp(5)) {content "namer ( mp2/idf/tankman:2 )"}  {fore 1}}
+{"m113ai"		("v_explicit" c(240) c1(m113a_idf)brig(golani_il) t(all_nz inf_usa infantry) s(isr) n(3)  n1(tankman:2) n2(idf_com:1) n3(idf_smg:1) n4(idf_hmgun:1) n5(idf_bazooker:1) n6(idf_marksman:1) n7(idf_bazooker2:1) n8(idf_smg2:1) g(inf222)  sc(110) b(golani_il_hqcar) i(3) cw(0) cp(5)) {content "m113a_idf ( mp2/idf/tankman:2 mp2/idf/idf_com:1 mp2/idf/idf_smg:1 mp2/idf/idf_hmgun:1 mp2/idf/idf_bazooker:1 mp2/idf/idf_marksman:1 mp2/idf/idf_bazooker2:1 mp2/idf/idf_smg2:1 )"}  {fore 1}}
+{"nameri"		("v_explicit" c(600) c1(namer)brig(golani_il) t(all_nz inf_usa infantry) s(isr) crew_nation(idf) n(3) n1(tankman:3) n2(idf_com:1) n3(idf_smg:2) n4(idf_hmgun:1) n5(idf_bazooker:1) n6(idf_marksman:1) n7(idf_bazooker2:1) n8(idf_smg2:1) g(inf22)  sc(170) b(golani_il_hqcar) i(4) cw(0) cp(30)) {content "namer ( mp2/idf/tankman:3 mp2/idf/idf_com:1 mp2/idf/idf_smg:2 mp2/idf/idf_hmgun:1 mp2/idf/idf_bazooker:1 mp2/idf/idf_marksman:1 mp2/idf/idf_bazooker2:1 mp2/idf/idf_smg2:1 )"}  {fore 0.0}}
+{"spike_stan_idf" ("vs_nation" c(800) brig(golani_il) t(all_nz nobot) s(isr) crew_nation(idf) n(2) g(1) sc(145) b(golani_il_hqcar) i(5) cw(0) cp(35))  {fore 0.0}} 
+("squad_with11types_custom" side(isr) crew_nation(idf) name(idf_sniper) c(480) g(suppinf3) c1(idf_sniper:1) c2(idf_spotter:1) b(golani_il_hqcar) brig(golani_il) t(all_nz infantry) cost(50) f(0.5) info(idf_sniper))
+
+;=============================== Пехотная бригада «Гивати» (колёсная мотопехота) ===========================================
+("squad_with11types_custom" side(isr) crew_nation(idf) name(givati) c(120) g(inf) c1(idf_com:1) c2(idf_smg:1) c3(idf_hmgun:1) c4(idf_bazooker:1) c5(idf_marksman:1) c6(idf_bazooker2:1) c7(idf_smg2:1)b(givati_il_hqcar) brig(givati_il) t(all_nz infantry) cost(80) f(1.0) info(idf))
+{"eitan_apc_ags"		("v_explicit" c(600) c1(eitan_apc_ags)brig(givati_il) t(all_nz inf_usa infantry) s(isr) n(3) n1(tankman:3) g(bmp3)  sc(125) b(givati_il_hqcar) i(111) cw(20) cp(30)) {content "eitan_apc_ags ( mp2/idf/tankman:3 )"}  {fore 1}}
+{"eitan_apc_mgi"		("v_explicit" c(140) c1(eitan_apc_mg)brig(givati_il) t(all_nz inf_usa infantry) s(isr) n(3) n1(tankman:3) n2(idf_com:1) n3(idf_smg:1) n4(idf_hmgun:1) n5(idf_bazooker:1) n6(idf_marksman:1) n7(idf_bazooker2:1) n8(idf_smg2:1) g(bmp4)  sc(130) b(givati_il_hqcar) i(444) cw(0) cp(15)) {content "eitan_apc_mg ( mp2/idf/tankman:3 mp2/idf/idf_com:1 mp2/idf/idf_smg:1 mp2/idf/idf_hmgun:1 mp2/idf/idf_bazooker:1 mp2/idf/idf_marksman:1 mp2/idf/idf_bazooker2:1 mp2/idf/idf_smg2:1 )"}  {fore 1.0}}
+("squad_with11types_custom" side(isr) crew_nation(idf) name(idf_at_rifle) c(240) g(suppinf3) c1(idf_at_rifle:1) c2(idf_spotter:1) b(givati_il_hqcar) brig(givati_il) t(all_nz infantry) cost(50) f(0.5) info(idf_at_rifle))
+
+;=============================== 7-я бронетанковая бригада ===========================================
+; Порядок в меню (2026-12-11, просьба): Меркава Mk.3D, Меркава 4, Меркава 4М (Trophy); i() 5, 6, 7 и тот же порядок в файле
+; Цены как у абрамсов США с экипажами (2026-12-11, просьба): M1A2 SEP 140 -> Mk.3D 140, M1A2 SEPv3 200 -> 4М Trophy 200, Меркава 4 посередине 170
+; Время (2026-12-11, просьба): Mk.3D как M1A2 SEP у США - c(500) и fore 1: доступна сразу, после покупки пауза 8:20
+;   Меркава 4 c(450) и 4М c(500) с fore 0.0 - открываются по старшинству через 7:30 и 8:20 (и такая же пауза после покупки)
+;   c() - пауза перед повторной покупкой; fore F - доля таймера, заряженная на старте: ждать (1-F)*c(), fore 1 - сразу, fore 0 - весь c()
+; Меркава Mk.3D без «Раам Сеголь» (2026-12-11): cp как у Меркавы 4
+{"merkava_mk3d"            ("v_nation" c(500) brig(arm_il) t(all_nz tanks_only duel_tanks2000 tank_usa) s(isr) n(4) crew_nation(idf) g(obt_idf_mk3d)   sc(140) b(arm_il_hqcar) i(5) cw(0) cp(25))  {fore 1}}
+; Меркава 4 перенесена из спецочков (2026-12-11): в спецочках цена была 100 и время 1200; cp как был там
+{"merkava_mk4"            ("v_nation" c(450) brig(arm_il) t(all_nz tanks_only duel_tanks2000 tank_usa) s(isr) n(4) crew_nation(idf) g(obt_idf_mk4)   sc(170) b(arm_il_hqcar) i(6) cw(0) cp(25))  {fore 0.0}}
+{"merkava_trophy"            ("v_nation_v" c(500) brig(arm_il) t(all_nz tanks_only duel_tanks2000 tank_usa) s(isr) n(4) crew_nation(idf) g(obt_idf)   sc(200) b(arm_il_hqcar) i(7) cw(0) cp(75))  {fore 0.0}}
+
+;=============================== 35-я парашютная бригада и спецназ ===========================================
+("squad_with11types_custom" side(isr) crew_nation(idf) name(sayeret) c(240) g(elite) c1(sayeret_matkal_com:1) c2(sayeret_matkal_smg:2) c3(sayeret_matkal_mgun:1) c4(sayeret_matkal_bazooker:1) c5(sayeret_matkal_marksman:1) c6(sayeret_matkal_smg2:1) b(spec_il_hqcar) brig(spec_il) t(all_nz infantry) cost(110) f(1) info(idf_squad_elite))
+
+;--- Ещё не сделано (план): Harop/Hero, «Железный купол», «Праща Давида», SPYDER,
+;    ATMOS «Роэм», PULS «Лахав», «Ахзарит», «Меркава» Mk3, «Нагмахон»/«Пума», D9R, «Эйтан» 30 мм, парашютисты.

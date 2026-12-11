@@ -327,6 +327,433 @@
 	("auto_gren_launcher" mgun(gun1))
 }
 {
+	"merkava_mk3d_raam_segol"
+	;Merkava Mk.3D "Ra'am Segol": Merkava 4 gun effects, commander's and loader's MGs in their hatches,
+	;Ra'am Sagol launch warning: a guided missile launched at the tank -> warning + the smoke screen (no hard kill)
+	{
+		on spawn
+		{
+			volumes "apploque_inter4" enable bullet blast
+		}
+		{
+			add_view	"flash_gun_big"	"flashbarrel7"	"foresight7"
+		}
+		{
+			add_view	"flash_gun_big"	"flashbarrel8"	"foresight8"
+		}
+		{
+			add_view	"flash_gun_big"	"flashbarrel5"	"foresight5"
+		}
+	}
+	("merkava4_sound")		("doublezpu_params" gunner(gunner2) zpu_mgun(mgun2) anim(into_hatch_abrams) pose(seat_gunner_stand) hatch_anim(open) secgunner(gunner3) seczpu_mgun(mgun3) secanim(into_hatch_abrams) secpose(seat_gunner_stand) sechatch_anim(open2))
+	(define "raam_sagol_damaged"
+	{
+		spawn "tank_die_particle"
+	}
+	{
+		if not tagged "destroyed"
+		{
+			damage_report "%s" "component/armored/kaz_radar_damaged"
+		}
+	}
+	{
+		inherited
+	}
+	)
+	{
+		on break overload
+		{
+			if component "ammo_storage_autocannon"
+			{
+				spawn "ex_air_big2"
+			}
+			{
+				blastwave c4 6 r0 4 r1 8 position
+			}
+			{
+				delay_ex 0.2 0.5
+				{
+					spawn "ex_air_big2" inv_normal
+				}
+				{
+					blastwave c4 6 r0 4 r1 8 position
+				}
+			}
+			{
+				delay_ex 0.6 1
+				{
+					spawn "ex_air_big2" inv_normal
+				}
+				{
+					blastwave c4 6 r0 4 r1 8 position
+				}
+			}
+			{
+				delay_ex 1 1.2
+				{
+					spawn "ex_air_big2" inv_normal
+				}
+				{
+					blastwave c4 6 r0 4 r1 8 position
+				}
+			}
+			{
+				delay_ex 1.3 1.5
+				{
+					spawn "ex_air_big2" inv_normal
+				}
+				{
+					blastwave c4 6 r0 4 r1 8 position
+				}
+			}
+			else component "fuel_tank_internal_a"
+			{
+				if not tagged "destroyed"
+				{
+					damage_report "fuel_tank_external_a" "component/armored/fuel_tank_damaged"
+				}
+				{
+					if rand 0.8
+					{
+						burn fx "smoke_dead_norm" fake
+					}
+					{
+						if rand 0.8
+						{
+							spawn "ex_air_big"
+						}
+					}
+				}
+			}
+			else component "raam_sensor_fl"			("raam_sagol_damaged" s(raam_sensor_fl))
+			else component "raam_sensor_fr"			("raam_sagol_damaged" s(raam_sensor_fr))
+			else component "raam_sensor_rl"			("raam_sagol_damaged" s(raam_sensor_rl))
+			else component "raam_sensor_rr"			("raam_sagol_damaged" s(raam_sensor_rr))
+			else component "raam_mast"				("raam_sagol_damaged" s(raam_mast))
+			else
+			{
+				inherited
+			}
+		}
+	}
+	(define "raam_sagol_repaired"
+	{
+		damage_report "%s" "component/armored/kaz_radar_repaired"
+	}
+	)
+	{
+		on repair
+		{
+			if component "raam_sensor_fl"			("raam_sagol_repaired" s(raam_sensor_fl))
+			else component "raam_sensor_fr"			("raam_sagol_repaired" s(raam_sensor_fr))
+			else component "raam_sensor_rl"			("raam_sagol_repaired" s(raam_sensor_rl))
+			else component "raam_sensor_rr"			("raam_sagol_repaired" s(raam_sensor_rr))
+			else component "raam_mast"				("raam_sagol_repaired" s(raam_mast))
+		}
+	}
+	{
+		on "check_proj_type"
+		;sent to the target when a CWPS guided weapon is launched at it (missiles, ATGMs, laser and radar guidance); drones and loitering munitions are not detected
+		{
+			if stuff "fpv_attack_ammo"			else stuff "fpv_drone_ammo"			else stuff "lancet3m_ammo"			else stuff "shahed136_base_ammo"			else stuff "geran5_base_ammo"			else stuff "switchblade300_ammo"			else stuff "switchblade600_ammo"			else stuff "an196_base_ammo"			else stuff "tu141_base_ammo"			else stuff "persmarker"
+			else
+			{
+				call "raam_sagol_launch"
+			}
+		}
+	}
+	(define "raam_sagol_fire"
+	{
+		tags add "raam_sagol_cd"
+	}
+	{
+		delay 10
+		{
+			tags remove "raam_sagol_cd"
+		}
+	}
+	{
+		burn fx "spo_warn" time 5 fake
+	}
+	{
+		play_sound "spo"
+	}
+	{
+		delay 0.3
+		{
+			if operatable
+			{
+				call "leave_unit"
+			}
+		}
+	}
+	)
+	{
+		on "raam_sagol_launch"
+		;one reaction per 10 s (a salvo or a designator plus its missile give one smoke screen); smoke comes from the usual smoke system (7 salvos, then 120 s reload)
+		{
+			if operatable
+			{
+				if not tagged "no_power"
+				{
+					if not tagged "raam_sagol_cd"
+					{
+						if work "raam_mast"
+						{
+							if work "raam_sensor_fl"			("raam_sagol_fire")
+							else work "raam_sensor_fr"			("raam_sagol_fire")
+							else work "raam_sensor_rl"			("raam_sagol_fire")
+							else work "raam_sensor_rr"			("raam_sagol_fire")
+						}
+					}
+				}
+			}
+		}
+	}
+	{
+		on "init_gun"
+		{
+			add_view 	"smoke_ejector_fast" 	"zenite_smoke" 		"foresight1"
+		}
+	}
+	{
+		on fire "gun"
+		{
+			view start "flashbarrel_gun"
+		}
+		{
+			view start "smoke_add"
+		}
+		{
+			delay 0.2 "shell_off"
+			{
+				view start "zenite_smoke"
+			}
+			{
+				view pause "smoke_add"
+			}
+			{
+				view pause "flashbarrel_gun"
+			}
+			{
+				delay 0.8
+				{
+					view pause "zenite_smoke"
+				}
+			}
+		}
+		{
+			spawn "proj_probe" "foresight1" x
+		}
+		{
+			spawn "dust_shot_big" "basis"
+		}
+		{
+			spawn "tank_canon_fire_3" "foresight1" x
+		}
+		{
+			blastwave c4 1 r0 1.7 r1 5 bone "foresight1"
+		}
+		{
+			volumes "apploque_inter4" disable bullet blast
+		}
+		{
+			delay 3
+			{
+				volumes "apploque_inter4" enable bullet blast
+			}
+		}
+	}
+	{
+		on fire "mgun2" overload
+		{
+			view start "flashbarrel7"
+		}
+		("cw_check_shooting" weap_id(mgun2))
+	}
+	{
+		on fire "mgun3" overload
+		{
+			view start "flashbarrel8"
+		}
+		("cw_check_shooting" weap_id(mgun3))
+	}
+	{
+		on fire "mgun"
+		{
+			view start "flashbarrel5"
+		}
+	}
+	("auto_gren_launcher" mgun(gun1))
+}
+{
+	"merkava_mk3d"
+	;Merkava Mk.3D (no Ra'am Segol, two 6-tube smoke launchers): Merkava 4 gun effects, commander's and loader's MGs in their hatches;
+	;the Ra'am Segol tank's block without the Ra'am Sagol sensors, warning and auto smoke
+	{
+		on spawn
+		{
+			volumes "apploque_inter4" enable bullet blast
+		}
+		{
+			add_view	"flash_gun_big"	"flashbarrel7"	"foresight7"
+		}
+		{
+			add_view	"flash_gun_big"	"flashbarrel8"	"foresight8"
+		}
+		{
+			add_view	"flash_gun_big"	"flashbarrel5"	"foresight5"
+		}
+	}
+	("merkava4_sound")		("doublezpu_params" gunner(gunner2) zpu_mgun(mgun2) anim(into_hatch_abrams) pose(seat_gunner_stand) hatch_anim(open) secgunner(gunner3) seczpu_mgun(mgun3) secanim(into_hatch_abrams) secpose(seat_gunner_stand) sechatch_anim(open2))
+	{
+		on break overload
+		{
+			if component "ammo_storage_autocannon"
+			{
+				spawn "ex_air_big2"
+			}
+			{
+				blastwave c4 6 r0 4 r1 8 position
+			}
+			{
+				delay_ex 0.2 0.5
+				{
+					spawn "ex_air_big2" inv_normal
+				}
+				{
+					blastwave c4 6 r0 4 r1 8 position
+				}
+			}
+			{
+				delay_ex 0.6 1
+				{
+					spawn "ex_air_big2" inv_normal
+				}
+				{
+					blastwave c4 6 r0 4 r1 8 position
+				}
+			}
+			{
+				delay_ex 1 1.2
+				{
+					spawn "ex_air_big2" inv_normal
+				}
+				{
+					blastwave c4 6 r0 4 r1 8 position
+				}
+			}
+			{
+				delay_ex 1.3 1.5
+				{
+					spawn "ex_air_big2" inv_normal
+				}
+				{
+					blastwave c4 6 r0 4 r1 8 position
+				}
+			}
+			else component "fuel_tank_internal_a"
+			{
+				if not tagged "destroyed"
+				{
+					damage_report "fuel_tank_external_a" "component/armored/fuel_tank_damaged"
+				}
+				{
+					if rand 0.8
+					{
+						burn fx "smoke_dead_norm" fake
+					}
+					{
+						if rand 0.8
+						{
+							spawn "ex_air_big"
+						}
+					}
+				}
+			}
+			else
+			{
+				inherited
+			}
+		}
+	}
+	{
+		on "init_gun"
+		{
+			add_view 	"smoke_ejector_fast" 	"zenite_smoke" 		"foresight1"
+		}
+	}
+	{
+		on fire "gun"
+		{
+			view start "flashbarrel_gun"
+		}
+		{
+			view start "smoke_add"
+		}
+		{
+			delay 0.2 "shell_off"
+			{
+				view start "zenite_smoke"
+			}
+			{
+				view pause "smoke_add"
+			}
+			{
+				view pause "flashbarrel_gun"
+			}
+			{
+				delay 0.8
+				{
+					view pause "zenite_smoke"
+				}
+			}
+		}
+		{
+			spawn "proj_probe" "foresight1" x
+		}
+		{
+			spawn "dust_shot_big" "basis"
+		}
+		{
+			spawn "tank_canon_fire_3" "foresight1" x
+		}
+		{
+			blastwave c4 1 r0 1.7 r1 5 bone "foresight1"
+		}
+		{
+			volumes "apploque_inter4" disable bullet blast
+		}
+		{
+			delay 3
+			{
+				volumes "apploque_inter4" enable bullet blast
+			}
+		}
+	}
+	{
+		on fire "mgun2" overload
+		{
+			view start "flashbarrel7"
+		}
+		("cw_check_shooting" weap_id(mgun2))
+	}
+	{
+		on fire "mgun3" overload
+		{
+			view start "flashbarrel8"
+		}
+		("cw_check_shooting" weap_id(mgun3))
+	}
+	{
+		on fire "mgun"
+		{
+			view start "flashbarrel5"
+		}
+	}
+	("auto_gren_launcher" mgun(gun1))
+}
+{
 	"namer"		("merkava4_sound")		("auto_gren_launcher" mgun(gun1))
 }
 {

@@ -1,0 +1,52 @@
+{game_entity
+	{Extension "hmmwv_turret_xx.mdl"}
+	{texmod "israel"}
+	{props "hmmwv_turret_xx"}
+	{Volume "hole"	{able clear {hole}{touch 1}}}
+	{Volume "hole2"	{able clear {hole}{touch 1}}}
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+		{thickness 9}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+		{thickness 9}
+	}
+	{volume "body3"
+		{tags "body"}
+		{component "body"}
+		{thickness 9}
+	}
+	{Volume "turret2"
+		{tags "turret"}
+		{component "turret"}
+		{thickness 9}
+		{able {holed}}
+	}
+	{Volume "turret"
+		{tags "turret"}
+		{component "turret"}
+		{thickness 9}
+		{able {holed}}
+	}
+	{Volume "wheelleft1"
+	}
+	{Volume "wheelleft2"
+	}
+	{Volume "wheelleft3"
+	}
+	{Volume "wheelleft4"
+	}
+	{Volume "wheelright1"
+	}
+	{Volume "wheelright2"
+	}
+	{Volume "wheelright3"
+	}
+	{Volume "wheelright4"
+	}
+		{mass 4700}
+}
+

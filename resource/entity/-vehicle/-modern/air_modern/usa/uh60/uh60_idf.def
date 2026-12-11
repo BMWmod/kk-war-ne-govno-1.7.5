@@ -1,0 +1,163 @@
+;Create by Pheonix
+{actor
+	(include "/properties/Helicopter_M.ext")
+	{PatherID  "airborne"}
+	(include "/properties/shadow/airborn.inc" scale(1.1))
+	(include "/properties/selection/airborne.inc" scale(3.0))
+	(include "/properties/car_crew.ext")
+	{props "Helicopter_M" "steel" "vision_lev_heli" "heli_with_ropes" "IR_spo" "radar_spo"}
+
+;========================
+	{Extension "uh60.mdl"}
+	{texmod "isr"}
+	{props "uh60"}
+	("missile_aimpoint_air")
+	{extender "enumerator"}
+	{extension "crew.ext"}
+	{targetClass 	"Helicopter"}
+
+	{mass 7700}
+;Корпус просто алюминиевый, без брони, в данной модификации не вижу бронеспинок пилотов.
+; 1,2 и 3 волумы устроены так, что пуля, прежде чем попасть в салон, должна войти и выйти. А 4,5 и 6 сделаны традиционно.
+{volume "body1"	{tags "body"}	{component "body"} {thickness 1}}
+{volume "body2"	{tags "body"}	{component "body"} {thickness 1}}
+{volume "body3"	{tags "body"}	{component "body"} {thickness 1}}
+{volume "body4"	{tags "body"}	{component "body"} {thickness 3}}
+{volume "body5"	{tags "body"}	{component "body"} {thickness 3}}
+{volume "body6"	{tags "body"}	{component "body"} {thickness 3}}
+
+
+("air_armor" main_rotor(12) tail_rotor(3) cabin(3) engine(8) mechanics(6) electronics(5) fuel(5))
+
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon mgun"}
+		}
+		{box
+			{Size 8 12}
+			{weight 6000}
+			{item "minigun" filled {user "mgun"}}
+			{item "ammo 762Nato" 3000}	;за пилотами ящички для пулемета, боезапас оценочный. 1 короб - 1500шт, 58 кг. 
+							;Счел, что займет все 3 места
+
+		}
+	}
+	{Weaponry
+		{place "mgun"
+			{foresight "foresight1"}
+			{type "mgun_aa"}
+			{gunner "gunner2"}
+			{charger "gunner2"}
+			{LinkBone "Mgun_L"}
+			{LinkAnimation "off"}
+			{basic}
+		}
+		{place "mgun1"
+			{weapon "minigun_nogilz" filled}
+			{type "mgun_aa"}
+			{foresight "foresight2"}
+			{gunner "gunner"}
+			{charger "gunner"}                 
+			{LinkBone "Mgun_R"}
+			{LinkAnimation "off"}	
+			{basic}
+		}
+		{place "flare_dropper"
+			{weapon "flare_dropper_30" filled}
+			{foresight "foresight_flare_1"}
+			{charger "driver"}
+			{gunner "driver"}
+		}
+	}	
+
+
+;================================
+;     	{Chassis
+;		{Locomotion ("locomotion")
+;			{Maxspeed 40}
+;			{turnRadius 11}
+;		}
+;		{maxSideSlope 18} ;degree
+;		{speed
+;			{Slow 1} ; km/h
+;			{Normal 1}
+;			{Fast 40}
+;		}
+;
+;       }
+;	{Chassis "airborne"
+;			{Altitude 25}
+;		}
+;		{ChassisManager
+;			{Current "airborne"}
+;		}
+
+;("CW_heli_chassis" Maxspeed(40) turnRadius(11) maxSlope(20))
+("CW_heli_chassis" 
+	Maxspeed(55) turnRadius(15) Acc(4.94) Climb(5.66)
+	Fuel(1062) Fuel_rate(1.79) Fuel_remain(796))
+	{props "cwfs_fuel_1000"}
+
+;==========================
+
+       	("part" args "propeller")
+	("part" args "propeller_tail")
+       	("part" args "wheelfront")
+       	("part" args "wheelleft")
+       	("part" args "wheelright")
+;в дверях используется кевлар, потому толщина 3+3 а не 1+1, как у корпуса
+       	("part_thin" args "part1")
+       	("part_thin" args "part2")
+       	("part_thin" args "part3")
+       	("part_thin" args "part4")
+;стекла plex_glass - тонкие
+	("plex_glass" args "glass1")
+	("plex_glass" args "glass2")
+	("plex_glass" args "glass3")
+	("plex_glass" args "glass4")
+	("plex_glass" args "glass5")
+	("plex_glass" args "glass6")
+	("plex_glass" args "glass7")
+	("plex_glass" args "glass8")
+	("plex_glass" args "glass9")
+	("plex_glass" args "glass10")
+	("plex_glass" args "glass11")
+	("plex_glass" args "glass12")
+	("plex_glass" args "glass13")
+
+	{Sensor
+		{Visor "main"
+			{vision "mp_soldier"}
+			{bone "visor1"}
+		}
+		{Visor "gunner"
+			{vision "mp_soldier"}
+			{bone "foresight1"}
+		}
+		{Visor "gunner1"
+			{vision "mp_soldier"}
+			{bone "foresight2"}
+		}
+	}
+	
+	{Volume "propeller"
+		{able {visible 0}}
+	}
+{bone "mgunr_turret"
+		{limits -50 30}
+	}
+
+	{bone "mgunl_turret"
+		{limits -30 50}
+	}
+	{bone "mgunr_rot"
+		{limits -40 40}
+	}
+	{bone "mgunl_rot"
+		{limits -40 40}
+	}
+	{bone "Body"
+		{terminator}
+	}
+}
+
