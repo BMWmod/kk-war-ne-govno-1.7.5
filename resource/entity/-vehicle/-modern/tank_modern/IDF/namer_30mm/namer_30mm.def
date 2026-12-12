@@ -1,0 +1,262 @@
+{Entity
+	;Namer IFV: the Cold War Namer hull with the WarFighter mod's unmanned 30 mm Namer turret and Trophy:
+	;30 mm Mk44 Bushmaster II, 7.62 mm FN MAG coaxial, two Spike LR, turret mortar; Trophy as the Cold War Merkava 4M.
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.4))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "heavy_M" "tank" "turret" "vision_lev05" "has_apu" "turret_rotator" "remote_turret" "remote_autocannon" "remote_mgun" "kaz" "trophy"}
+	{targetSelector "tank"}
+	{targetClass "tank_DUM"}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+
+	("armor_heavy" turret(45 25 25 10) body(177 60 120 35))
+
+	{volume "apploque_inter1"	{Thickness 30}}
+	{volume "apploque_inter2"	{Thickness 30}}
+	{volume "apploque_inter3"	{Thickness 30}}
+	{volume "apploque_side1"	{Thickness 70}}
+	{volume "apploque_side2"	{Thickness 70}}
+	{volume "apploque_side3"	{Thickness 70}}
+	{volume "apploque_side4"	{Thickness 70}}
+	{volume "apploque_side5"	{Thickness 70}}
+	{armor
+		{setting "apploque_inter"
+			{thickness 30}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "apploque_inter*"}
+		}
+		{setting "apploque_side"
+			{thickness 45 70 90 10}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "apploque_side*"}
+		}
+	}
+
+	{extender "shield"
+		{on}
+	}
+	{extender "vision_mode"
+		{timer_object
+			{tag		"thermal"}
+			{active_time	   36000}
+			{recharge_rate	  0.5}
+			{type	     "recharge"}
+	    }
+	}
+
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+
+	{component "shieldr1" {tags "shield"}}
+	{component "shieldr2" {tags "shield"}}
+	{component "shieldr3" {tags "shield"}}
+	{component "shieldr4" {tags "shield"}}
+	{component "shieldr5" {tags "shield"}}
+
+	{armor
+		{setting "shield"
+			{thickness 45}
+			{durability {blast {value 60}} {pierce  {koef 999}}}
+			{threshold {blast {value 20}}}
+			{volumes "shield*"}
+		}
+	}
+	("kaz_trophy_armor")
+
+;====================================
+{boarder
+		{anm "left"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+		{anm "right"
+			{forward	{begin	"board_Is-2"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+		{anm "back"
+			{forward	{begin	"board_SdKfz251-1"} {base "open1"}}
+			{reverse 	{end	"emit_body"} {base "open1" -1}}
+		}
+	}
+	("crew_inside")
+	{placer
+		{place "driver" {group "crew"} {visor "driver"}}
+		{place "gunner" {group "crew"} {visor "gunner"}}
+		{place "commander" {group "crew"} {visor "commander"}}
+	}
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+	{boarder
+		{door "emit1"}
+		{door "emit2"}
+		{door "emit3"}
+		{link "emit1" "driver" {anm "left"} {forward putoff} {reverse puton}}
+		{link "emit2" "gunner" {anm "right"} {forward putoff} {reverse puton}}
+		{link "emit2" "commander" {anm "right"} {forward putoff} {reverse puton}}
+	}
+	("crew_human" place(seat1)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat2)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat3)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat4)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat5)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat6)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat7)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat8)	door(emit3)  animation(back)	group(passengers))
+
+	{sensor
+		{visor "gunner"
+			{vision "tank_gunner_optic_IR_3g"}
+			{bone "visor1"}
+		}
+		{visor "commander"
+			{vision "tank_gunner_optic_IR_3g"}
+			{bone "Visor4"}
+		}
+		{visor "back"
+			{vision "tank_driver"}
+			{bone "Visor3"}
+		}
+		{visor "Visor_trophy_l1"	{vision "trophy_visor"} {bone "Visor_trophy_l1"}}
+		{visor "Visor_trophy_l2"	{vision "trophy_visor"} {bone "Visor_trophy_l2"}}
+		{visor "Visor_trophy_r1"	{vision "trophy_visor"} {bone "Visor_trophy_r1"}}
+		{visor "Visor_trophy_r2"	{vision "trophy_visor"} {bone "Visor_trophy_r2"}}
+	}
+
+;=================================================
+	{extender "inventory"
+		{box
+			{item "ammo mk30abm apcr" 160}
+			{item "ammo mk30abm_fg fg" 160}
+			{item "ammo mk30abm_abm fg" 80}
+			{item "ammo 762Nato" 1000}
+			{item "ammo spike-lr" 2}
+			{item "mortar of ammo" 10}
+			{item "mortar sm ammo" 10}
+			{item "ammo smoke_shtora" 12}
+		}
+	}
+
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "30mm_mk44" filling "ammo mk30abm apcr" 10}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_abm" abm(0.37))
+			("CW_stab_ldwind_suo")
+		}
+		{place "gun2"			;Spike LR, two ready rounds
+			{RestoreIKAfterAim}
+			{weapon "weapon spike-lr_x2" filling "ammo spike-lr" 2}
+			{foresight "foresight"}
+			{shooter "shooter"}
+			{barrels 2}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+		}
+		{place "gun1"			;turret mortar
+			{weapon "Min_modern" filling "ammo mortar of" 1}
+			{foresight "foresight6"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun"
+			{type "mgun_coaxial"}
+			{weapon "FN_MAG" filled}
+			{foresight "foresight5"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_abm" abm(0.85))
+			("CW_stab_ldwind_suo")
+		}
+		{place "mgun18"			;hull smoke dischargers
+			{type "mgun_left"}
+			{weapon "6xsmokegun_adrams" filling "smoke_shtora ammo" 6}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 6}
+			{basic}
+		}
+		{place "mgun19"
+			{type "mgun_right"}
+			{weapon "6xsmokegun_adrams" filling "smoke_shtora ammo" 6}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight20"}
+			{barrels 6}
+			{basic}
+		}
+		{place "kaz_r"			;Trophy
+			{RestoreIKAfterAim}
+			{type "mgun_right"}
+			{weapon "trophy_mortar" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "Foresight_kaz_r"}
+		}
+		{place "kaz_l"
+			{RestoreIKAfterAim}
+			{type "mgun_left"}
+			{weapon "trophy_mortar" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "Foresight_kaz_l"}
+		}
+	}
+
+	{mass 65000}
+	{Chassis
+		("tank_trace" fx("tracks_big") step(0.47) len(1.0))
+		{Locomotion ("CW_track_moveparam"
+			Mass(62.0)
+			Width(3.72)
+			Power(1500)
+			Realspeed(65)
+			Gamespeed(41)
+		)
+		{RearGears		0.20 0.40 0.51}}
+		("CW_fuelbag" Range(500) Fuelvolume(1400))
+		("CW_speed_lev" Gamespeed(41))
+	}
+	{props "cwfs_ext_only" "cwfs_extfuel_1000"}
+
+	("two_headlights")
+	{Extension "namer_30mm.mdl"}
+	("missile_aimpoint_custom" height(1.1) front(1.5) side(0))
+	{props "cwps3_fixmarker3"}
+	("cwts_buksir")
+	{bone "kaz_l_turr"
+		{terminator}
+	}
+	{bone "kaz_r_turr"
+		{terminator}
+	}
+	("CW_turr_speed" deg_per_s(40))
+}

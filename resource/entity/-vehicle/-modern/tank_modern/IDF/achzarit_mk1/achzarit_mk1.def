@@ -45,7 +45,7 @@
 		}
 	}
 ;====================================
-;hatches: driver front left (open_driver), two roof hatches behind the cupola (open: left one, open2: right one),
+;hatches: driver front left (open_driver), two roof hatches behind the cupola (open_gunner: left one, open2: right one; never plain open: the Cold War vehicle scripts wind that name),
 ;troops through the rear door and the raised roof flap above the exit corridor (open_back)
 	{boarder
 		{anm "driver"
@@ -53,8 +53,8 @@
 			{reverse 	{end	"board_pz4_driver" -1} {base "open_driver" -1}}
 		}
 		{anm "gunner"
-			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"} {base "open" 1}}
-			{reverse 	{end	"emit_tank_2_hold"} {base "open" -1}}
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"} {base "open_gunner" 1}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open_gunner" -1}}
 		}
 		{anm "commander"
 			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"} {base "open2" 1}}

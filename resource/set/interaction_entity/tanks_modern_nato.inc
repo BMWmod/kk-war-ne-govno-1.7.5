@@ -757,6 +757,25 @@
 	"namer"		("merkava4_sound")		("auto_gren_launcher" mgun(gun1))
 }
 {
+	"namer_30mm"
+	;Namer with the WarFighter 30 mm turret and Trophy (props kaz trophy): 30 mm, cases and Spike LR as the Puma
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel5"		"Foresight5"
+		}
+	}
+	("merkava4_sound")
+	{
+		on fire "mgun" overload
+		{
+			view start "flashbarrel5"
+		}
+		("cw_check_shooting" weap_id(mgun))
+	}
+	("autocannon")		("25-50mm_gilza" fxshell(fxshell))		("custom_multi_launcher"	weapon(gun2) tail(tail) shooter(shooter) missile(spike-lr))		("auto_gren_launcher" mgun(gun1))
+}
+{
 	"achzarit_mk2"
 	;Achzarit Mk.2 (850 hp Detroit Diesel 8V-92TA): T-55 tracks and a Detroit Diesel two-stroke, so the T-72 track sound and the M113 engine
 	{
@@ -859,6 +878,25 @@
 }
 {
 	"eitan_apc_ags"		("auto_gren_launcher" mgun(mgun))
+}
+{
+	"eitan_30mm"
+	;Eitan with the WarFighter 30 mm turret: the Eitan's engine; 30 mm, cases and Spike LR as the Puma; mortar as the Namer
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel5"		"Foresight5"
+		}
+	}
+	("boxer_sound")
+	{
+		on fire "mgun" overload
+		{
+			view start "flashbarrel5"
+		}
+		("cw_check_shooting" weap_id(mgun))
+	}
+	("autocannon")		("25-50mm_gilza" fxshell(fxshell))		("custom_multi_launcher"	weapon(gun2) tail(tail) shooter(shooter) missile(spike-lr))		("auto_gren_launcher" mgun(gun1))
 }
 {
 	"marder_1a3"

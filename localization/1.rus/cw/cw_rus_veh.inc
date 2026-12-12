@@ -1163,6 +1163,7 @@
 					{"merkava_mk3d"						"<c(FFFFFF)e(shadow)>Merkava Mk.3D</c>"}
 				{"magach7"								"<c(FFFFFF)e(shadow)>Magach 7C</c>"}
 				{"namer"								"<c(FFFFFF)e(shadow)>Namer</c>"}
+				{"namer_30mm"							"<c(FFFFFF)e(shadow)>Namer (30 мм)</c>"}
 				{"achzarit_mk2"							"<c(FFFFFF)e(shadow)>Achzarit Mk.2</c>"}
 				{"achzarit_mk1"							"<c(FFFFFF)e(shadow)>Achzarit Mk.1</c>"}
 			;nato
@@ -1432,3 +1433,4 @@
 {"switchblade600_catapult"						"<c(FFFFFF)e(shadow)>Switchblade-600</c>"}
 {"eitan_apc_ags"						"<c(FFFFFF)e(shadow)>Eitan (Mk19)</c>"}
 {"eitan_apc_mg"						"<c(FFFFFF)e(shadow)>Eitan (M2HB)</c>"}
+{"eitan_30mm"						"<c(FFFFFF)e(shadow)>Eitan (30 мм)</c>"}
