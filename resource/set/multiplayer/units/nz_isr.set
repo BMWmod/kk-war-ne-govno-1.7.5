@@ -43,8 +43,9 @@
 {"f-15e_kab_isr" {fore 0} ("v_explicit" c(1200) sc(480) g(air_strike_il) b(avia_il_hqcar) brig(avia_il) s(isr) i(3) cw(0) cp(100) t(all_nz aircraft support_frontline) c1(f-15e_kab_idf)) {content "f-15e_kab_idf ( mp2/idf/pilot:2 )"}}
 {"mq9_recon_isr" {fore 0} ("v_explicit" c(300) sc(120) g(recon_bigextra) b(avia_il_hqcar) brig(avia_il) s(isr) i(757) cw(0) cp(5) t(all_nz aircraft support_frontline) c1(mq9_recon_idf)) {content "mq9_recon_idf ( mp2/idf/vertpilot:0 )"}}
 ; Harpy: четыре пуска стоят 240, как ПРР-налёт F-16.
-{"harpy_prr" {fore 0}
- ("generic_v" c(60) sc(60) t(all_nz isr avia_il aircraft support_frontline nobot) g(harpy_prr) i(8) b(avia_il_hqcar) cw(0) cp(5))
+; Пауза между пусками 3:00 вместо 1:00 (2026-12-12); fore 0.67 оставляет первый пуск через 1:00.
+{"harpy_prr" {fore 0.67}
+ ("generic_v" c(180) sc(60) t(all_nz isr avia_il aircraft support_frontline nobot) g(harpy_prr) i(8) b(avia_il_hqcar) cw(0) cp(5))
  {content "harpy_prr"}
 }
 {"m939_avia_isr" {fore 1} ("v_explicit" c(28) sc(100) g(supply3) b(avia_il_hqcar) brig(avia_il) s(isr) i(19) cw(0) cp(2) t(all_nz supply) c1(m939_avia_idf)) {content "m939_avia_idf ( mp2/idf/vehicle_supporter:2 )"}}
