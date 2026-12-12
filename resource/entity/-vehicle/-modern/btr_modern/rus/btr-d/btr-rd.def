@@ -1,0 +1,176 @@
+;Created by StarMeh
+{Actor
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+
+	{collider "tank.light"}
+	{props "light_M" "-turret" "amphibia" "vision_lev04" "can_paradrop_il-76td" "can_paradrop_an-12" "2_barrels_smoke"}
+	{PatherID "amphibia"}
+        {targetClass "light_tank"}
+
+
+	{extender "enumerator"}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+
+	("armor_light" turret(25 19 13 6) body(20 15 11 8))
+	("armor_engine"  t(15))
+
+	{extender "inventory"
+		{box
+			{item "9m133 cm" 7}
+			{item "ammo pkm_ammo" 1500}
+			;{item "ammo smoke_shtora" 4}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "gun2"
+			{weapon "weapon 9m133x1_base" filling "ammo 9m133 cm" 1}
+			{foresight "foresight6"}
+			{barrels 1}
+			{gunner "commander"}
+			{charger "commander"}
+			{basic}
+			{Rotate}
+		}
+		{place "mgun1"
+			{RestoreIKAfterAim}
+			{type "mgun_hull"}
+			{weapon "pkt" filled}
+			{foresight "foresight4"}
+			{gunner "driver"}
+			{charger "driver"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun2"
+			{RestoreIKAfterAim}
+			{type "mgun_hull"}
+			{weapon "pkt" filled}
+			{foresight "foresight3"}
+			{gunner "driver"}
+			{charger "driver"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun17"			;эти номера зан€ты под дым гранатометы
+			{type "mgun_left"}
+			{weapon "2xsmokegun" filled}
+			{gunner "commander"}
+			{charger "commander"}
+			{foresight "foresight17"}
+			{barrels 2}
+		;	{basic}
+
+		}
+		{place "mgun18"			;эти номера зан€ты под дым гранатометы
+			{type "mgun_right"}
+			{weapon "2xsmokegun" filled}
+			{gunner "commander"}
+			{charger "commander"}
+			{foresight "foresight18"}
+			{barrels 2}
+		;	{basic}
+
+		}
+	}
+
+{boarder
+	{anm "driver"
+		{forward	{begin	"board_tank_right"} {base "open_driver"}}
+		{reverse 	{end	"emit_tank_1_hold" } {base "open_driver" -1}}
+	}
+	{anm "commander"
+		{forward	{begin	"board_tank_left"}}
+		{reverse 	{end	"emit_tank_1_hold"}}
+	}
+	{anm "gunner"
+		{forward	{begin	"board_tank_right"} {end "pose_61K_gunlayer_right"}}
+		{reverse 	{end	"emit_tank_1_hold"}}
+	}
+	{anm "charger"
+		{forward	{begin	"board_tank_left"} {end "pose_61K_gunlayer_left"}}
+		{reverse 	{end	"emit_tank_1_hold"}}
+	}
+	{anm "passengers1"
+			{forward	{begin	"board_sd222_driver"}}
+			{reverse 	{end	"emit_body" }}
+	}
+}
+
+{boarder
+	{door "emit1"}
+	{link "emit1" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+}
+
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+
+
+
+("crew_human" place(driver)		door(emit1) group(crew)		animation(driver))
+("crew_human" place(commander)		door(emit5) group(crew)	    animation(passengers1))
+    {placer
+		{place "driver"	{visor "driver"}}
+		{place "commander"	{visor "back"}}
+	}
+("crew_human" place(seat1)	door(emit5)  animation(passengers1)	group(passengers1))
+("crew_human" place(seat2)	door(emit5)animation(passengers1)	group(passengers1))
+("crew_human" place(seat3)	door(emit5)animation(passengers1)	group(passengers1))
+("crew_human" place(seat4)	door(emit5)  animation(passengers1)	group(passengers1))
+("crew_human" place(seat5)	door(emit5)  animation(passengers1)	group(passengers1))
+("crew_human" place(seat6)	door(emit5)  animation(passengers1)	group(passengers1))
+("crew_human" place(seat7)	door(emit5)  animation(passengers1)	group(passengers1))
+
+
+
+	{sensor
+		{visor "back"
+			{vision "tank_main-l"}
+			{bone "visor3"}
+		}
+		{visor "ptrk"
+			{vision "tank_gunner_optic_2g"}; модель ѕ” без тепловизора.
+			{bone "visor4"}
+		}
+	}
+
+	{mass 7700}
+	{props "gml_drive" "gml_v39"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(0.9))
+			("CW_tracks"
+				Mass(7.7)
+				Width(2.63)
+				Power(240)
+				Realspeed(61)
+				Gamespeed(39)
+				Range(500)
+				Fuelvolume(400)
+			)
+	}
+	{props "cwfs_fuel_400"}
+
+	("CW_amphibia" Waterline(1.3) )
+	("two_headlights")
+	{Extension "btr-rd.mdl"}
+	("missile_aimpoint_wieselsize")
+
+	("cwts_buksir")
+}

@@ -1,0 +1,114 @@
+{game_entity
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{collider "truck"}
+	{props "vehicle" "car" "truck" "wheeled" "8_wheels" "vision_lev03" "pmp_carrier"}
+	{able "emit_on_attack"}
+	("armor_car_truck")
+
+	("crew_2_human")
+
+	("board_animation"
+		place(driver)
+		board_begin(board_big-midcar_driver)
+		board_end(seat_driver_car)
+		base(doorleft)
+	)
+
+	("board_animation"
+		place(commander)
+		board_begin(board_big-midcar)
+		board_end(seat_passenger)
+		base(doorright)
+	)
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_big-midcar_driver"} {end "seat_driver_car"} {base "doorleft"}}
+			{reverse 	{end	"board_big-midcar_driver" -1} {base "doorleft" -1}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_big-midcar"} {end "seat_passenger"} {base "doorright"}}
+			{reverse 	{end	"board_big-midcar" -1} {base "doorright" -1}}
+		}
+	}
+
+	{placer
+		{place "driver"		{group "crew"}}
+		{place "commander"	{group "crew"}}
+	}
+
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("wheel" args "wheelright3")
+	("wheel" args "wheelleft3")
+	("wheel" args "wheelright4")
+	("wheel" args "wheelleft4")
+
+        {extender "inventory"
+          {box
+			{size 10 6}
+			{clear}
+			{item "netting_kit" 3}
+			{item "repair_kit"}
+		  }
+		}
+	{Weaponry
+		{place "gun"
+			{weapon "ponton_bridge" filled}
+			{foresight "foresight1"}
+			{charger "commander"}
+			{gunner "commander"}
+			{basic}
+		}
+	}
+	{sensor
+		{visor "driver"
+			{bone "visor"}
+			{vision "vehicle_main"}
+		}
+	}
+	{mass 19600}
+
+	{props "gml_drive" "gml_v43"}
+	{Chassis
+		("CW_wheels"
+			Mass(19.6)
+			Turnradius(12.7)
+			Power(260)
+			Realspeed(70)
+			Gamespeed(43)
+			Range(1000)
+			Fuelvolume(510)
+		)
+		("car_trace" fx("tracewheel03") step(0.08) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel03") step(0.08) wheell("wlr") wheelr("wrr") bonel("FXtraceL3") boner("FXtraceR3"))
+	}
+	{props "cwfs_fuel_500"}
+
+		("two_headlights")
+
+	{Extension "ural5323_pmp.mdl"}
+	("missile_aimpoint_trucksize")
+	{Volume "centreleft"
+		{Tags  "bodyback"}
+		{able {obstacle 0}}
+	}
+	{Volume "centreright"
+		{Tags  "bodyback"}
+		{able {obstacle 0}}
+	}
+	{Volume "left_pmp"
+		{Tags  "bodyback"}
+		{able {obstacle 0}}
+	}
+	{Volume "right_pmp"
+		{Tags  "bodyback"}
+		{able {obstacle 0}}
+	}
+	{Volume "pmpbod"
+		{able clear}
+	}
+}

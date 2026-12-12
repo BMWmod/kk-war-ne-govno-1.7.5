@@ -1,0 +1,131 @@
+
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+
+	{props "light_M" "turret_rotator" "turret" "vision_lev05" "sam" "sam_radar" "4_barrels_smoke"}
+
+	{extension "crew.ext"}
+	{extender "enumerator" {digit_folder "pla"}}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "guna"
+		{tags "gun"}
+		{component "body"}
+	}
+	{volume "gunb"
+		{tags "gun"}
+		{component "body"}
+	}
+	{volume "gunc"
+		{tags "gun"}
+		{component "body"}
+	}
+	{volume "gund"
+		{tags "gun"}
+		{component "body"}
+	}
+
+	("armor_light" turret(8 8 8 6) body(12 10 10 6))
+
+	{extender "inventory"
+		{box
+			{Size 8 8}
+			{weight 8000}
+			{item "ammo bullet25_CN ap" 300}
+			{item "ammo bullet25_CN fg" 600}
+			{item "ammo fn6a_ammo" 4}
+			{item "netting_kit" 5 {cell 0 8}}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "25mm_type87_x4" filling "ammo bullet25_CN ap" 100}
+			{charger "gunner"}
+			{Barrels 4}
+			("CW_stab_abm" abm(0.12))
+			("CW_stab_autotrack_suo")
+		}
+		{place "gun2"
+			{weapon "fn6ax4" filling "ammo fn6a_ammo" 4}
+			{foresight "foresight1"}
+			{charger "gunner"}
+			{gunner "gunner"}
+			{shooter "none"}
+			{barrels 4}
+			{basic}
+		}
+		{place "mgun17"
+			{type "mgun_right"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "driver"}
+			{charger "driver"}
+			{foresight "foresight20"}
+			{shooter "none"}
+			{barrels 4}
+			;{basic}
+
+		}
+		{place "mgun18"
+			{type "mgun_left"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "driver"}
+			{charger "driver"}
+			{foresight "foresight21"}
+			{shooter "none"}
+			{barrels 4}
+			;{basic}
+
+		}
+	}
+	{mass 22500}
+	{props "gml_drive" "gml_v35"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.47) len(1.2))
+		{Locomotion ("CW_track_moveparam"
+			Mass(22.5)
+			Width(3.2)
+			Power(383)
+			Realspeed(53)
+			Gamespeed(35)
+		)
+		{RearGears		0.20 0.43}}
+		("CW_fuelbag" Range(450) Fuelvolume(500))
+		("CW_speed_lev" Gamespeed(35))
+	}
+	{props "cwfs_fuel_500"}
+
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_IR_2g"}
+			{vision "radar_around"} ;радар
+		}
+		{visor "add"
+			{vision "tank_main-l"}
+			{bone "visor3"}
+		}
+		{visor "radar"
+			{vision "radar_around"} ;радар
+			{bone "visor4"}
+		}
+	}
+    ("sam_radar" type(rus))
+
+	("two_headlights")
+	{Extension "pgz-04.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+
+	("CW_turr_speed" deg_per_s(60))
+
+}

@@ -1,0 +1,138 @@
+;Created by Pheonix
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{props "light_M" "turret_rotator" "vision_lev04" "amphibia" "can_paradrop_il-76td" "can_paradrop_an-12"
+	"sink_on_emit5"}
+	{PatherID "amphibia"}
+
+	{extender "enumerator"}
+                          {extension "crew.ext"}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+		{thickness 15
+			{front	20}
+		}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+		{thickness 15
+			{front	20}
+		}
+	}
+	{volume "turret"
+		{component "turret"}
+		{tags "turret" "body"}
+		{thickness 19
+			    {front 25}
+		}
+	}
+	{Volume "gun"
+		{thickness 33}
+	}
+;	("armor_medium" turret(26 21 21 17) body(26 18 16 7))
+;алюминиевый лист имеет в полтора раза меньшую бронестойкость, чем гомогенная сталь той же толщины
+;Корпус - от БМД-1 с небольшими изменениями. Англ. Вики дает странные толщины брони, оставил бронирование БМД-1,
+; требования по защищенности там одинаковые. Да и Барятинский пишет, что БМД-2 со лба держит 12.7
+
+	("armor_light" turret(25 19 13 6) body(20 15 11 8))
+
+	{volume "engine"
+		{component "engine"}
+		{tags "engine"}
+		{thickness 16}
+	}
+
+
+
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon link_mmg"}
+		}
+		{box
+			{item "ammo fagot_concurs 9m113m1" 2}
+			{item "ammo bullet30_RUS ap" 70}
+			{item "ammo bullet30_RUS fg" 200}
+			{item "ammo pkm_ammo" 1750}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "30mm_2A42" filling "ammo bullet30_RUS ap" 30}
+			("abm_5")
+			{gunner "gunner"}
+			{charger "gunner"}
+			("CW_stab_abm" abm(0.35))
+			("CW_stab_no_suo")
+		}
+		{place "gun2"
+			{weapon "weapon 9k111fagot" filling "ammo fagot_concurs 9m113m1" 1}
+			{foresight "foresight6"}
+			{barrels 1}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+		}
+		{place "mgun"
+			{type "mgun_coaxial"}
+			{weapon "pkt" filled}
+			{foresight "foresight3"}
+			{gunner "driver"}
+			{charger "driver"}
+			{basic}
+			("CW_stab_abm" abm(0.53))
+			("CW_stab_no_suo")
+		}
+		{place "mgun2"
+			{type "mgun_hull"}
+			{weapon "pkt" filled}
+			{foresight "foresight5"}
+			{gunner "driver"}
+			{charger "driver"}
+			("CW_stab_no_stabiliser")
+		}
+
+	}
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_IR_1g"}
+		}
+		{visor "back"
+			{vision "tank_main-l"}
+			{bone "visor3"}
+		}
+	}
+
+	{mass 8225}
+	{props "gml_drive" "gml_v39"}
+	{Chassis
+                             ("tank_trace" fx("tracks_sm") step(0.3) len(0.73))
+		("CW_tracks"
+			Mass(8)
+			Width(2.7)
+			Power(240)
+			Realspeed(61)
+			Gamespeed(39)
+			Range(500)
+			Fuelvolume(400)
+		)
+	}
+	{props "cwfs_fuel_400"}
+
+	("CW_amphibia" Waterline(1.3) )
+	("two_headlights")
+	("cw_headlightt")
+	{Extension "bmd2.mdl"}
+	("missile_aimpoint_tanksize")
+
+	("cwts_buksir")
+	{bone "gun_rot"
+		{limits -60 6}
+
+	}
+	("CW_turr_speed" deg_per_s(30))
+
+}

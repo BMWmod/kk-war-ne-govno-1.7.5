@@ -1,0 +1,82 @@
+;Created by Pheonix
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+
+	{props "light_M" "turret_rotator" "turret" "vision_lev03" "sam" "sam_radar" "has_apu"}
+
+	{extension "crew.ext"}
+	{extender "enumerator"}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+
+	("armor_light" turret(8) body(9 9 9 9))
+	("armor_engine"  t(15 20 15 10))
+; 9.2 корпус и 8.3 башня http://pvo.guns.ru/shilka/shilka.htm
+;	("armor_medium" turret(8) body(9 9 9 9))
+;	("armor_engine"  t(10 10 10 10))
+
+	{extender "inventory"
+		{box  ;Боекомплект – 2000 выстрелов (2 коробки по 1000 патронов, в каждой 480 БЗТС и 520 ОФЗТС)
+			{Size 8 8}
+			{weight 8000}
+			{item "bullet23 bzt zenite" 860}
+			{item "bullet23 ofzt zenite" 1040}
+			{item "netting_kit" 5 {cell 0 8}}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "23mm_azp23_x4" filled}
+			{charger "gunner"}
+			{Barrels 4}
+			("CW_stab_abm" abm(0.28))
+			("CW_stab_autotrack_suo")
+		}
+
+	}
+	{mass 21000}
+	{props "gml_drive" "gml_v34"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.52) len(0.7))
+		("CW_tracks"
+			Mass(21)
+			Width(3.07)
+			Power(280)
+			Realspeed(50)
+			Gamespeed(34)
+			Range(450)
+			Fuelvolume(520)
+		)
+
+	}
+	{props "cwfs_fuel_500"}
+
+	{sensor
+		{visor "main"
+			{vision "radar_around"} ;радар
+		}
+		{visor "radar"
+			{vision "tank_main-l"} ;НЕ радар, а допприцел
+			{bone "visor3"}
+		}
+	}
+	("sam_radar" type(rus))
+
+	("two_headlights")
+	{Extension "shilka.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+
+	("CW_turr_speed" deg_per_s(60))
+}

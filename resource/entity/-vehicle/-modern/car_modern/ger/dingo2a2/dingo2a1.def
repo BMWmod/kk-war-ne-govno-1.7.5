@@ -1,0 +1,95 @@
+{game_entity
+
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc"  scale(0.9))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{mass 12500}
+    {props "turret" "wheeled" "4_wheels" "car" "remote_mgun" "armored_glass" "atf_dingo"}
+	{PatherId "vehicle.small"}
+	("armor_car_STANAG3a")
+	{extender "enumerator"}
+    {targetClass "armoredcar_DUM"}
+	("crew_2_human")
+	("board_animation"
+		place(driver)
+		board_begin(board_big-highcar_driver)
+		board_end(seat_driver_car)
+		base(doorleft)
+	)
+	("board_animation"
+		place(commander)
+		board_begin(board_big-highcar)
+		board_end(seat_passenger)
+		base(doorright)
+	)
+	{boarder
+		{anm "passenger"
+			{forward	{begin	"board_big-highcar"} {end "seat_passenger"} {base "doorright1"}}
+		        {reverse 	{end	"board_big-highcar" 1} {base "doorright1"}}
+		}
+		{anm "passenger1"
+			{forward	{begin	"board_big-highcar_driver"} {end "seat_passenger"} {base "doorleft1"}}
+		        {reverse 	{end	"board_big-highcar_driver" 1} {base "doorleft1"}}
+		}
+	}
+	("crew_human" place(seat1) bone(seat01) door(emit3)  animation(passenger1))
+	("crew_human" place(seat2) bone(seat02) door(emit4)  animation(passenger))
+	("crew_human" place(seat3) bone(seat03) door(emit3)  animation(passenger1))
+	("crew_human" place(seat4) bone(seat04) door(emit4)  animation(passenger))
+	("crew_human" place(seat5) bone(seat05) door(emit4)  animation(passenger))
+
+	{placer
+		{place "driver"		{group "crew"} {visor "driver"}}
+		{place "commander"	{group "crew"} {visor "main"}}
+
+	}
+
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+
+	{extender "inventory"
+		{box
+			{item "ammo 762nato" 2000}
+
+		}
+	}
+	;http://www.kmweg.com/home/wheeled-vehicles/dingo-family-part-1/dingo-2-nbc-recce/product-specification.html
+	{props "gml_drive" "gml_v51"}
+	{Chassis
+		("CW_wheels"
+			Mass(12.5)
+			Turnradius(14.4)
+			Power(222)
+			Realspeed(90)
+			Gamespeed(51)
+			Range(1000)
+			Fuelvolume(300)
+		)
+		("car_trace" fx("tracewheel04") step(0.08) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel04") step(0.08) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+	}
+	{props "cwfs_fuel_300"}
+
+	{Extension "dingo2a1.mdl"}
+	("missile_aimpoint_trucksize")
+
+
+	{bone "suspension_l1"
+		{limits -0.05 0.2}	; down/up move limit, meters
+		{speed2 0.5}		; suspension move speed, m/s
+	}
+	{bone "suspension_l2"
+		{limits -0.05 0.2}
+		{speed2 0.5}
+	}
+	{bone "suspension_r1"
+		{limits -0.05 0.2}
+		{speed2 0.5}
+	}
+	{bone "suspension_r2"
+		{limits -0.05 0.2}
+		{speed2 0.5}
+	}
+}

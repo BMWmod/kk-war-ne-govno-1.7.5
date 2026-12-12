@@ -1,0 +1,74 @@
+;Created by Pheonix
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "vision_lev04_spa" "can_paradrop_il-76td" "can_paradrop_an-12" "has_autoloader" "cw_artillery"}
+	{targetClass "light_tank"}
+
+	{extender "enumerator"}
+        {extension "crew.ext"}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	("armor_light" turret(12 12 12 10) body(15 12 10 8)) ;http://army.lv/ru/2s9/740/22
+	("armor_engine"  t(20))
+
+	{extender "inventory"
+		{box
+			{Size 8 8}
+			{weight 1500}
+			{item "ammo bullet120_RUS fg" 15}
+			{item "ammo bullet120_RUS rok" 5}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "120mm_2A51" filling "ammo bullet120_RUS fg" 1}
+			{gunner "gunner"}
+			{charger "charger"}
+			("CW_stab_artillery_rt" rechargetime(6))
+			{Rotate}
+		}
+
+	}
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_1g"}
+		}
+	}
+	{mass 8700}
+	{props "gml_drive" "gml_v39"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(0.45))
+		("CW_tracks"
+			Mass(8.8)
+			Width(2.63)
+			Power(240)
+			Realspeed(60)
+			Gamespeed(39)
+			Range(500)
+			Fuelvolume(400)
+		)
+	}
+	{props "cwfs_fuel_400"}
+
+	("CW_amphibia" Waterline(1.3) )
+
+	{Extension "2c9.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+	("two_headlights")
+	("CW_turr_speed" deg_per_s(30))
+	{bone "turret"
+		{limits -30 30}	;http://xn--80aajzhcnfck0a.xn--p1ai/Part?firmId=20213&productId=246712
+	}
+}

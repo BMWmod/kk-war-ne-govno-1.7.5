@@ -1,0 +1,118 @@
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+
+;	{props "light_M" "turret_rotator" "flak" "turret" "vision_lev05"}
+	{props "light_M" "turret_rotator" "turret" "vision_lev05" "has_apu" "remote_autocannon" "sam_radar" "autotrack_suo"}
+
+	{extension "crew.ext"}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{volume "turret2"
+		{tags "turret"}
+		{component "turret"}
+        }
+        {volume "gun_l"
+          {tags "no_target"}
+          {thickness 20}
+          {able {Visible 0} {Obstacle 0} {Contact 0}}
+          {component "gun"}
+        }
+        {volume "gun_r"
+          {tags "no_target"}
+          {thickness 20}
+          {able {Visible 0} {Obstacle 0} {Contact 0}}
+          {component "gun"}
+
+        }
+	("shield_BMP2D");похож по параметрам на щиток БМП-2Д
+	{extender "shield"
+		{on}
+	}
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldr1" {tags "shield"}}
+
+	("armor_light" turret(8) body(8 8 8 8))		;противопульная броня, более подробной инфы нет даже в советском мануале.
+	("armor_engine"  t(10 10 10 10))
+
+	{extender "inventory"
+		{box
+			{Size 10 7}
+			{weight 10000}
+			{item "bullet30_RUS fg ammo" 1000}	;Тунгуска совместима по снарядам с 2А42.
+			{item "9m311 ammo" 8}
+			{item "repair_kit" 1}
+			{item "netting_kit" 5 {cell 0 6}}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "30mm_2A38_x2" filling              "bullet30_RUS fg ammo" 200}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+                                ;{RestoreIKAfterAim}
+                                {Barrels 2}
+			{shooter "shooter"}
+            {basic}
+			("CW_stab_abm" abm(0.40))
+			("CW_stab_autotrack_suo")
+		}
+		{place "gun2"
+			{weapon "tunguska_9m311_x8" filled}
+			{foresight "foresight2"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			{Barrels 8}
+;			{shooter "R_shooter"}
+		}
+	}
+	{mass 36000}
+	{props "gml_drive" "gml_v41"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.52) len(0.7))
+		{Locomotion ("CW_track_moveparam"
+			Mass(34)
+			Width(3.40)
+			Power(840)
+			Realspeed(65)
+			Gamespeed(41)
+		)
+		{RearGears			0.12 0.29 0.5 0.68 1}}
+		("CW_fuelbag" Range(500) Fuelvolume(850))
+		("CW_speed_lev" Gamespeed(41))
+
+	}
+
+	{props "cwfs_fuel_800"}
+
+	{sensor
+		{visor "radar"
+			{vision "radar_around"}	;это - радар.
+			{bone "visor3"}
+		}
+		{visor "main"
+			{vision "tank_main-l"}
+		}
+	}
+	("sam_radar" type(rus))
+	("two_headlights")
+	{Extension "tunguska.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(100))
+
+}

@@ -1,0 +1,185 @@
+{Entity
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{collider "truck"}
+	{props "vehicle" "remote_turret" "turret_rotator" "sam_radar" "wheeled" "8_wheels" "windowed" "vision_lev05" "autotrack_suo" "cw_panorama" "pantsir"}
+	{targetSelector "missile"}
+	{able "emit_on_attack"}
+	("armor_car_truck")
+	{component "cabin"
+		{RepairTime 25}
+	}
+	{Volume "cabin"
+		{thickness 5}
+	}
+	{Volume "body1"			;имеется противопульная броня кабины
+          {thickness 6}
+	}
+	{Volume "body2"
+          {thickness 6}
+	}
+	{Volume "gunl"
+          {tags "no_target"}
+          {thickness 20}
+          {able {Visible 0} {Obstacle 0} {Contact 0}}
+          {component "gun"}
+	}
+	{Volume "gunr"
+          {tags "no_target"}
+          {thickness 20}
+          {able {Visible 0} {Obstacle 0} {Contact 0}}
+          {component "gun"}
+	}
+	{Volume "missle_l"
+          {tags "gun2"}
+          {thickness 5}
+          {able {Visible 0} {Obstacle 0} {Contact 0}}
+          {component "gun2"}
+	}
+	{Volume "missle_r"
+          {tags "gun2"}
+          {thickness 5}
+          {able {Visible 0} {Obstacle 0} {Contact 0}}
+          {component "gun2"}
+	}
+	{Volume "Commander_triplex"
+          {able {Contact 1} {Contact_ground 1}}
+	}
+	("crew_inside")
+	("crew_human" place(driver)		bone(driver)	door(emit1) animation(driver))
+	("board_animation"
+		place(driver)
+		board_begin(board_big-highcar_driver)
+		board_end(seat_driver_car)
+		base(doorleft)
+	)
+	("board_animation"
+		place(seat)
+		board_begin(board_big-highcar)
+		board_end(seat_passenger)
+		base(doorright)
+	)
+
+	{boarder
+		{anm "gunner"
+			{forward	{begin	"board_bigcar"} {end "seat_passenger"}{base "doorright2"}}
+			{reverse 	{end	"board_bigcar" -1}{base "doorright2" -1}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_bigcar"} {end "seat_passenger"}{base "doorleft2"}}
+			{reverse 	{end	"board_bigcar" -1}{base "doorleft2" -1}}
+		}
+	}
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"} {visor "%visor"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+	("crew_human" place(gunner)		door(emit3) group(crew)	    	animation(gunner)	    visor(main))
+	("crew_human" place(commander)		door(emit4) group(crew)	    	animation(commander)	    visor(rls))
+
+	{placer
+		{place "driver" 	{visor "driver"} {group "crew"}}
+		{place "commander" 	{visor "rls"} {group "crew"}}
+		{place "gunner"		{visor "main"}	{group "crew"}}
+	}
+
+
+
+
+
+
+
+	{extender "inventory"
+		{box
+			{Size 10 7}
+			{weight 10000}
+			{item "bullet30_RUS fg ammo" 1400}
+			{item "pantsir ammo" 12}
+			{item "repair_kit" 1}
+			{item "netting_kit" 5 {cell 0 6}}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "30mm_2A38_x2" filling  "bullet30_RUS fg ammo" 200}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+                                ;{RestoreIKAfterAim}
+                                {Barrels 2}
+			{shooter "shooter"}
+            {basic}
+			("CW_stab_abm" abm(0.40))
+			("CW_stab_autotrack_suo")
+		}
+		{place "gun2"
+			{weapon "pantsir_x12" filled}
+			{foresight "foresight2"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			{Barrels 12}
+;			{shooter "R_shooter"}
+		}
+	}
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("wheel" args "wheelright3")
+	("wheel" args "wheelleft3")
+	("wheel" args "wheelright4")
+	("wheel" args "wheelleft4")
+
+	{mass 38000}
+  {props "gml_drive" "gml_v51"}
+  {Chassis
+	("CW_wheels"
+		Mass(38.0)
+		Turnradius(16.1)
+		Power(400)
+		Realspeed(90)
+		Gamespeed(51)
+		Range(1100)
+		Fuelvolume(700)
+	)
+	("car_trace" fx("tracewheel02") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+	("car_trace" fx("tracewheel02") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+  }
+  {props "cwfs_ext_only" "cwfs_extfuel_700"}
+
+    {sensor
+		{visor "driver"
+			{vision "vehicle_main"}
+			{bone "Visor2"}
+		}
+		{visor "radar"
+			{vision "radar_pantsir_s1"}	;это - радар обнаружения.
+			{bone "visor3"}
+		}
+		{visor "radar_front"
+			{vision "radar_pantsir_s_front"}	;это - радар сопровождения.
+			{bone "visor4"}
+		}
+		{visor "main"
+			{vision "aircraft_optic_3g"}
+			{bone "visor1"}
+		}
+	}
+
+
+	("sam_radar" type(rus))
+	("two_headlights")
+	("cw_headlightt")
+	{Extension "pantsir_s1.mdl"}
+	("missile_aimpoint_trucksize")
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(110))
+
+}

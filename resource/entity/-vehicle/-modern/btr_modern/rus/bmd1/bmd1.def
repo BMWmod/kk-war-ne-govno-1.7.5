@@ -1,0 +1,123 @@
+;Created by Pheonix
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "amphibia" "vision_lev04" "can_paradrop_il-76td" "can_paradrop_an-12"
+	"sink_on_emit5"}
+	{PatherID "amphibia"}
+        {targetClass "light_tank"}
+
+	{extension "crew.ext"}
+	{extender "enumerator"}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+
+;	("armor_medium" turret(30 25 20 12) body(35 20 15 10))
+;алюминиевый лист имеет в полтора раза меньшую бронестойкость, чем гомогенная сталь той же толщины
+	("armor_light" turret(25 19 13 6) body(20 15 11 8))
+	("armor_engine"  t(15))
+
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon link_mmg"}
+		}
+		{box
+			{item "ammo pkm_ammo" 3250}
+			{item "ammo 9k14m" 2}
+			{item "ammo bullet73_RUS cm" 15}
+			{item "ammo bullet73_RUS fg" 24}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "73mm_2A28" filling "ammo bullet73_RUS cm" 1}
+			{gunner "gunner"}
+			{charger "gunner"}
+			("CW_stab_no_stabiliser")
+		}
+		{place "gun2"
+			{weapon "weapon 9k14mrocket" filling "ammo 9k14m" 1}
+			{foresight "foresight2"}
+			{barrels 1}
+			{linkbone "rocket00"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+		}
+		{place "mgun"
+			{type "mgun_coaxial"}
+			{weapon "pkt" filled}
+			{foresight "foresight3"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun1"
+			{type "mgun_hull"}
+			{weapon "pkt" filled}
+			{foresight "foresight4"}
+			{gunner "gunner1"}
+			{charger "gunner1"}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun2"
+			{type "mgun_hull"}
+			{weapon "pkt" filled}
+			{foresight "foresight5"}
+			{gunner "charger"}
+			{charger "charger"}
+			("CW_stab_no_stabiliser")
+		}
+
+	}
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_1g"}
+			{bone "visor1"}
+		}
+		{visor "back"
+			{vision "tank_main-l"}
+			{bone "visor3"}
+		}
+	}
+
+	{mass 7600}
+	{props "gml_drive" "gml_v39"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(0.45))
+		("CW_tracks"
+			Mass(7.2)
+			Width(2.63)
+			Power(240)
+			Realspeed(61)
+			Gamespeed(39)
+			Range(500)
+			Fuelvolume(400)
+		)
+	}
+	{props "cwfs_fuel_400"}
+
+	("CW_amphibia" Waterline(1.3) )
+	("cw_headlightt")
+	{Extension "bmd1.mdl"}
+	("missile_aimpoint_tanksize")
+
+	("cwts_buksir")
+	{bone "gun_rot"
+		{limits -30 5}
+
+	}
+	("CW_turr_speed" deg_per_s(20))	;http://ru.warriors.wikia.com/wiki/БМД-1
+
+}

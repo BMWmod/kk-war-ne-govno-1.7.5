@@ -1,0 +1,135 @@
+{game_entity
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{collider "truck"}
+	{props "vehicle" "car" "truck" "wheeled" "8_wheels" "windowed" "vision_lev03" "man_kat" "supply_5t"}
+	{able "emit_on_attack"}
+	("armor_car_truck")
+
+	(include "/set/resupply_generic.inc")
+	("mp_cwr_nato_common")
+
+	("crew_2_human")
+	("board_animation"
+		place(driver)
+		board_begin(board_big-highcar_driver)
+		board_end(seat_driver_car)
+		base(doorleft)
+	)
+	("board_animation"
+		place(commander)
+		board_begin(board_big-highcar)
+		board_end(seat_passenger)
+		base(doorright)
+	)
+
+
+	{boarder
+		{anm "passenger"
+			{forward	{begin	"board_big-highcar"} {end "seat_passenger"}{base "doorright"}}
+			{reverse 	{end	"board_big-highcar" } {base "doorright"}}
+		}
+		{anm "passenger1"
+			{forward	{begin	"board_body"} {end "seat_passenger"}}
+			{reverse 	{end	"emit_body" 1}}
+		}
+	}
+
+	("crew_human" place(seat1) bone(seat00) door(emit2)  animation(passenger))
+
+	{placer
+		{place "driver"		{group "crew"} {visor "driver"}}
+		{place "commander"	{group "crew"} {visor "main"}}
+
+		}
+
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("wheel" args "wheelright3")
+	("wheel" args "wheelleft3")
+	("wheel" args "wheelright4")
+	("wheel" args "wheelleft4")
+
+	{extender "enumerator"}
+
+  {extender "inventory"
+          {box
+            {size 7 7}
+;		{item "762nato" "ammo" 2000}
+;		{item "bullet120_ger" "apcr" "ammo" 20}
+;		{item "bullet120_ger" "fg" "ammo" 20}
+;		{item "bullet120_ger" "cm" "ammo" 20}
+;		{item "50nato" "ammo" 200}
+;		{item "mortar" "of" "ammo" 20}
+;		{item "trophy" "ammo" 20 }
+;		{item "bullet120_uk" "sm" "ammo" 10 }
+;		{item "bullet120_uk" "ap" "ammo" 10 }
+;		{item "ammo bullet120_UK apcr_h" 20}
+;		{item "bullet120_fr" "fg" "ammo" 20 }
+;		{item "milan-er" "ammo" 10}
+;		{item "40x53_gerpg" "ammo" "fg" 100}
+;		{item "40x53_gerpg" "ammo" "cm" 100}
+;		{item "81mm" "of" "ammo" 80}
+;		{item "spike-er" "ammo" 10}
+;		{item "tow2e" "ammo" 8}
+;		{item "mk30abm_abm" "fg" "ammo" 100}
+;		{item "mk30abm" "apcr" "ammo" 100}
+;		{item "spike-lr" "ammo" 8}
+;		{item "ammo vulcan20mmB" 400}
+;		{item "ammo fim-92a_ammo" 8}
+;		{item "ammo bullet20_139 ap" 300}
+;		{item "ammo bullet20_139 fg" 800}
+;		{item "ammo bullet40_NATO apcr" 100}
+;		{item "ammo bullet40_NATO abm" 100}
+;			{item "ammo bullet25_FR ap" 200}
+;			{item "ammo bullet25_FR fg" 300}
+;			{item "ammo bullet30_gb ap" 108}
+;			{item "ammo bullet30_gb fg" 114}
+;		        {item "ammo jav_rock" 10}
+;		        {item "ammo mmp_missile" 4}
+;			{item "ammo bullet105a_fr apcr" 13}
+;			{item "ammo bullet105a_fr cm" 5}
+;			{item "ammo bullet105a_fr fg" 19}
+;		{item "mp_cwr_nato_common" 1 }
+;		{item "mp_cwr_nato_common1" 1 }
+;		{item "mp_cwr_nato_common2" 1 }
+    }
+  }
+  (mod "mp"
+	 {extender "inventory"
+          {box
+            {size 7 7}
+            {clear}
+			{item "netting_kit" 5}
+			{item "mp_smallbox_nato" 3}
+			{item "repair_kit" 1}
+      }
+    }
+	)
+
+
+
+  {mass 14000}
+  {props "gml_drive" "gml_v51"}
+  {Chassis
+		("CW_wheels"
+			Mass(14.5)
+			Turnradius(14.6)
+			Power(360)
+			Realspeed(90)
+			Gamespeed(51)
+			Range(800)
+			Fuelvolume(441)
+		)
+	("car_trace" fx("tracewheel02") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+	("car_trace" fx("tracewheel02") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+  }
+	{props "cwfs_ext_only" "cwfs_extfuel_400"}
+
+	{Extension "man_kat_10t.mdl"}
+	("missile_aimpoint_trucksize")
+
+}

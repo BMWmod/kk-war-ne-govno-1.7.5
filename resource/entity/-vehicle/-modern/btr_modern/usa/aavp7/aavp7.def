@@ -1,0 +1,108 @@
+{Entity
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.0))
+
+	{props "vehicle" "armored_car_M" "tank" "turret" "with_gun" "vision_lev05" "amphibia" "4_barrels_smoke"}
+	{PatherID "amphibia"}
+	{targetClass "light_tank"}
+	{targetSelector "tank"}
+
+	{extension "crew.ext"}
+
+	("armor_light" turret(15 15 15 15) body(11 20 15 6))
+
+	("nera" thickness(6))
+
+        {extender "inventory"
+		{weapon "mgun"
+			{mask "weapon mgun"}
+		}
+		{box
+			{item "ammo mk19_ammo fg" 556}
+			{item "ammo 40x53_usapg cm" 278}
+			{item "ammo 50NatoAP" 1100}
+			{item "sraw weapon" 4 filled}
+		}
+	}
+	{Weaponry
+		{place "mgun"
+			{weapon "mk19 weapon" filling "ammo mk19_ammo fg" 30}
+			{foresight "foresight1"}
+			{LinkAnimation "off"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun2"
+			{type "mgun_coaxial"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{weapon "browning_m2hb_optic" filling "ammo 50NatoAP" 100}
+			{foresight "foresight4"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun17"			;эти номера заняты под дым гранатометы
+			{type "mgun_rear"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight20"}
+			{barrels 4}
+		;	{basic}
+		}
+		{place "mgun18"			;эти номера заняты под дым гранатометы
+			{type "mgun_rear"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 4}
+		;	{basic}
+		}
+	}
+	{sensor
+		{visor "driver"
+			{vision "tank_gunner_optic_1g"}
+			{bone "visor2"}
+		}
+		{visor "commander"
+			{vision "tank_gunner_optic_1g"}
+			{bone "visor3"}
+		}
+		{visor "gunner"
+			{vision "tank_gunner_optic_2g"}
+			{bone "visor4"}
+		}
+	}
+	{mass 23000}
+	{props "gml_drive" "gml_v44"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.52) len(1.4))
+		{Locomotion ("CW_track_moveparam"
+			Mass(23)
+			Width(3.27)
+			Power(400)
+			Realspeed(72)
+			Gamespeed(44)
+		)
+		{RearGears		0.20 0.39}}
+		("CW_fuelbag" Range(483) Fuelvolume(647))
+		("CW_speed_lev" Gamespeed(44))
+	}
+	{props "cwfs_fuel_600"}
+
+	("CW_amphibia" Waterline(2.1) )
+	("two_headlights")
+	{chassis "water"
+		{Locomotion
+			{MaxSpeed	45}
+		}
+	}
+	{Extension "aavp7.mdl"}
+	("missile_aimpoint_trucksize")
+	("cwts_buksir")
+
+}
