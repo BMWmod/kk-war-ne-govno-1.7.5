@@ -1,0 +1,147 @@
+;Created by StarMeh
+{game_entity
+	(include "/properties/armoredcar_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.0))
+	{props "vehicle" "armored_car_M" "tank" "turret" "wheeled" "with_gun" "vision_lev03" "amphibia" "8_wheels" "3_barrels_smoke"}
+	{PatherID "amphibia"}
+	{targetClass "armoredcar"}
+	{targetSelector "tank"}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body3"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body4"
+		{tags "body"}
+		{component "body"}
+	}
+	{extension "crew.ext"}
+
+	("armor_light_btr" turret(27 27 10 7) body(27 27 1 10))
+
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon link_mmg"}
+		}
+		{box
+			{item "ammo bullet30_RUS ap" 170}
+			{item "ammo bullet30_RUS fg" 300}
+			{item "ammo PKM_ammo" 1750}
+			{item "pkt" filled {user "mgun"}}
+			{item "ammo fagot_concurs 9m113m" 3}
+			{item "ammo mortar pdb" 370}
+			{item "repair_kit" 1}
+			;{item "ammo smoke_shtora" 6}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "30mm_2A42" filling "ammo bullet30_RUS ap" 30}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			("CW_stab_abm" abm(0.35))
+			("CW_stab_ld_suo")
+		}
+		{place "mgun"
+			{type "mgun_coaxial"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{weapon "PKT" filled}
+			{foresight "foresight4"}
+			{basic}
+			("CW_stab_abm" abm(0.53))
+			("CW_stab_ld_suo")
+		}
+		{place "gun2"
+			{weapon "9k111-1konkurs" filling "ammo fagot_concurs 9m113m" 1}
+			{foresight "foresight2"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{barrels 1}
+			{basic}
+		}
+		{place "gun1"
+			{weapon "ags30 weapon" filling "ammo mortar pdb" 30}
+			{foresight "foresight3"}
+			{LinkAnimation "off"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_2D_0_2class")
+		}
+		{place "mgun17"			;эти номера заняты под дым гранатометы
+			{type "mgun_rear"}
+			{weapon "3xsmokegun_bmp2" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight20"}
+			{barrels 3}
+		;	{basic}
+		}
+		{place "mgun18"			;эти номера заняты под дым гранатометы
+			{type "mgun_rear"}
+			{weapon "3xsmokegun_bmp2" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 3}
+		;	{basic}
+		}
+	}
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_2g"}
+		}
+		{visor "commander"
+			{vision "tank_gunner_optic_1g"}
+			{bone "visor3"}
+		}
+	}
+
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("wheel" args "wheelright3")
+	("wheel" args "wheelleft3")
+	("wheel" args "wheelright4")
+	("wheel" args "wheelleft4")
+
+
+	{mass 22000}
+	{props "gml_drive" "gml_v55"}
+	{Chassis
+		("car_trace" fx("tracewheel02") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel02") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+		{Locomotion ("CW_wheels_moveparam"
+				Mass(22)
+				Turnradius(7.8)
+				Power(510)
+				Realspeed(100)
+				Gamespeed(55)
+		)
+		{RearGears		0.12 0.29 0.5 0.68 1}
+		}
+		("CW_fuelbag" Range(800) Fuelvolume(300))
+	}
+	{props "cwfs_fuel_300"}
+
+	("CW_amphibia" Waterline(1.7) )
+	("two_headlights")
+	{Extension "btr90.mdl"}
+	("missile_aimpoint_trucksize")
+
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(30))
+
+}

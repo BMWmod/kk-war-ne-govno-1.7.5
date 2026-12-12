@@ -1,0 +1,150 @@
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.4))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "light_M" "turret_rotator" "vision_lev05" "remote_turret" "has_apu" "sam_radar"}
+	{targetSelector "missile"}
+	{extender "enumerator"}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body3"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+
+	("armor_light" turret(7 7 7 7) body(7 7 7 7))
+
+;===================================================================
+
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_tank"} {end "seat_gunner_stand"} {base "open1"}}
+			{reverse 	{end	"emit_tank_1_hold"} {base "open1" -1}}
+		}
+		{anm "right"
+			{forward	{begin	"board_tank"} {end "seat_gunner_stand"} {base "open2"}}
+			{reverse 	{end	"emit_tank_1_hold"} {base "open2" -1}}
+		}
+
+	}
+{boarder
+	{door "emit0"}
+	{link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+	{link "commander" "Seat4" }
+	{link "driver" "Seat3"}
+}
+
+(define "crew_human_visible"
+	{placer
+		{place "%place" {group "%group"} {visor "%visor"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+
+
+
+{placer
+	{crew}
+}
+
+;это мехвод. ¬ развернутом состо€нии неактивен, превращаетс€ в пассажира. ¬ неразвернутом ведет.
+("crew_human_visible" place(driver)		door(emit0) group(crew)		animation(driver)	    visor(driver))
+("crew_human_visible" place(Seat3)		door(emit0) group(crew)		animation(driver)	    visor(driver))
+;Ёто командир. ¬ развернутом облучает и обнаруживает, в неразвернутом - пассажир.
+("crew_human_visible" place(commander)		door(emit1) group(crew)	    animation(right)	    visor(visor_radar))
+("crew_human_visible" place(Seat4)		door(emit1) group(crew)	    animation(right))
+;ќстальные.
+("crew_human_visible" place(charger)		door(emit1) group(crew)	    animation(right)	    visor(main))
+("crew_human_visible" place(commander2)		door(emit1) group(crew)	    animation(right)	    visor(main))
+
+
+
+
+	{extender "cannon"
+		{animation
+			{move "" ""}
+			{reload "" ""}
+			{aim "" ""}
+		}
+		{animation
+			{switch close}
+		}
+		{move {workers "driver" "seat4"} {obstacle "open"}}
+		{attack {workers "seat3" "commander"} {obstacle "close"}}
+		{rotate_ik_Limit 0}
+	}
+;===================================================================
+	{extender "inventory"
+		{box
+			{Size 7 6}
+			{weight 3000}
+                {item "netting_kit" 5}
+		}
+	}
+
+	{Weaponry
+		{place "radar"
+			{weapon "targeting_radar_kupol" filled}
+			{foresight "radar_foresight"}
+			{charger "commander"}
+			{gunner "commander"}
+			{SequentialAim 0}
+			{RestoreIKAfterAim}
+			{StationaryFiring}
+		}
+	}
+
+;===================================================================
+	{Sensor
+		{RecognizeTime 0.01}
+		{Visor "driver"
+			{vision "vehicle_top_mgun"}
+			{bone "visor2"}
+		}
+		{Visor "char"
+			{vision "vehicle_top_mgun"}
+			{bone "visor3"}
+		}
+		{Visor "visor_radar"
+			{vision "radarX_kupol_160km"}	;A-10 на 410м
+			{bone "visor1"}
+		}
+	}
+	("sam_radar" type(rus_large))
+
+;===================================================================
+	{mass 32400}
+	{props "gml_drive" "gml_v41"}
+	{Chassis
+		("tank_trace" fx("tracks_big") step(0.47) len(1.2))
+		("CW_tracks"
+			Mass(32.4)
+			Width(3.25)
+			Power(750)
+			Realspeed(65)
+			Gamespeed(41)
+			Range(500)
+			Fuelvolume(990)
+		)
+		{DisableMoveWhileFiring}
+	}
+	{props "cwfs_fuel_800"}
+
+	("two_headlights")
+	{Extension "9s18_kupol.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+}

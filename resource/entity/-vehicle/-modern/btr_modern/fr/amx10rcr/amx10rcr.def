@@ -1,0 +1,151 @@
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.0))
+	{props "vehicle" "tank" "armored_car_M" "turret" "turret_rotator" "Shtora" "wheeled" "with_gun" "vision_lev03" "6_wheels" "cw_panorama" "amx10rc_common" "4_barrels_smoke"}
+	{targetClass "armoredcar"}
+
+	("armor_light_btr" turret(29 21 8 3) body(16 8 8 3))
+	("shield_Challie2")
+	{volume "Shtora" {thickness 15} {component "Shtora"}}
+	{component "Shtora"   {RepairTime 20}}
+
+	{extender "inventory"
+		{box
+			{item "ammo 762Nato" 3900}
+			{item "ammo bullet105a_fr apcr" 13}
+			{item "ammo bullet105a_fr cm" 5}
+			{item "ammo bullet105a_fr fg" 19}
+			;{item "ammo smoke_shtora" 8}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{SequentialAim 0}
+			{charger "charger"}
+			{gunner "gunner"}
+			{RestoreIKAfterAim}
+			{weapon "105mm_F2_MECA" filling "ammo bullet105a_fr apcr" 1}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun"
+			{SequentialAim 0}
+			{RestoreIKAfterAim}
+			{type "mgun_coaxial"}
+			{foresight "foresight3"}
+			{charger "charger"}
+			{gunner "gunner"}
+			{weapon "m240_optic" filled}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun19"
+			{SequentialAim 0}
+			{type "mgun_left"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight23"}
+			{barrels 4}
+			;{basic}
+		}
+		{place "mgun20"
+			{SequentialAim 0}
+			{type "mgun_right"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight24"}
+			{barrels 4}
+			;{basic}
+		}
+	}
+
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_pz4_driver"} {end "seat_gunner_stand"} {base "open_driver"}}
+			{reverse 	{end	"board_pz4_driver" -1} {base "open_driver" -1}}
+		}
+		{anm "left"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"} {base "open_charger"}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open_charger" -1}}
+		}
+		{anm "right"
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+	}
+(define "crew_human"
+	{placer
+		{place "%place"
+			{group "crew"}
+			{visor "%visor"}
+		}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%anm"} {forward putoff} {reverse puton}}
+	}
+)
+
+	("crew_human" place(driver)		door(emit1) anm(driver) visor(driver))
+	("crew_human" place(gunner)		door(emit3) anm(right) visor(main))
+	("crew_human" place(charger)	door(emit2) anm(left) visor(add2))
+	("crew_human" place(commander)	door(emit3) anm(right) visor(commander))
+
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_3g"}
+		}
+		{visor "commander"
+			{vision "tank_gunner_optic_2g"}
+			{bone "Visor4"}
+		}
+		{visor "add"
+			{vision "tank_gunner_optic_IR_2g"}
+			{bone "Visor4"}
+		}
+		{visor "add1"
+			{vision "tank_main-l"}
+			{bone "Visor5"}
+		}
+		{visor "add2"
+			{vision "tank_main-l"}
+			{bone "Visor6"}
+		}
+		{visor "add3"
+			{vision "tank_main-l"}
+			{bone "Visor7"}
+		}
+	}
+	{mass 15800}
+	{props "gml_drive" "gml_v49"}
+	{Chassis
+		("car_trace" fx("tracewheel02") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel02") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+		{Locomotion ("CW_track_moveparam"
+			Mass(15.8)
+			Width(2.94)
+			Power(300)
+			Realspeed(85)
+			Gamespeed(49)
+		)
+		{RearGears		0.12 0.29 0.5 0.68 1}}
+		("CW_fuelbag" Range(1000) Fuelvolume(400))
+		("CW_speed_lev" Gamespeed(49))
+	}
+
+	{props "cwfs_fuel_400"}
+
+	("two_headlights")
+	{Extension "amx10rcr.mdl"}
+	("missile_aimpoint_tanksize")
+;	("recoil_side_common")
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(25))
+	{bone "hydro_steering"
+;	    {speed 0.00018}
+	    {speed 0.001}
+	}
+}

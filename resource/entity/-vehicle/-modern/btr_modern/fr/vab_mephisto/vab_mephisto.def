@@ -1,0 +1,123 @@
+{Entity
+	(include "/properties/armoredcar_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.0))
+	{props "vehicle" "tank" "armored_car_M" "turret" "wheeled" "with_gun" "vision_lev03" "4_wheels" "remote_turret"
+	"sink_on_emit3" "sink_on_emit4" "4_barrels_smoke"}
+	{targetClass "armoredcar" "ap fg bullet"}
+
+
+{boarder
+		{anm "driver"
+			{forward	{begin	"board_big-highcar_driver"} {end "seat_driver_car"} {base "doorleft"}}
+			{reverse 	{end	"board_big-highcar_driver" -1} {base "doorleft" -1}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_big-highcar"} {end "seat_passenger"} {base "doorright"}}
+			{reverse 	{end	"board_big-highcar" -1} {base "doorright" -1}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_sd232_driver"} {end "seat_driver_car"} {base "doorleft1"}}
+			{reverse 	{end	"board_sd232_driver" -1} {base "doorleft1" -1}}
+		}
+		{anm "charger"
+			{forward	{begin	"board_sd232_driver"} {end "seat_gunner_stand"} {base "doorright1"}}
+			{reverse 	{end	"board_sd232_driver" -1} {base "doorright1" -1}}
+		}
+}
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"} {visor "%visor"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+	{placer
+		{place "driver" {linkbone "driver"}{turnoff {sensor} {shadow} {targetable}}}
+		{place "commander" {linkbone "commander"}{turnoff {sensor} {shadow} {targetable}}}
+	}
+("crew_human" place(driver)		door(Emit1) group(crew)		animation(driver) visor(driver))
+("crew_human" place(gunner)		door(Emit3) group(crew)	    animation(gunner) visor(main))
+("crew_human" place(charger)		door(emit4) group(crew)	    animation(charger)	    visor(add_visor))
+("crew_human" place(commander)		door(emit2) group(crew)	    animation(commander)	    visor(driver))
+
+	("armor_light_btr" turret(5 5 5 5) body(8 8 8 6))
+
+
+	{extender "inventory"
+		{box
+			{item "ammo hot_rock hot3" 8}
+			;{item "ammo smoke_shtora" 8}
+		}
+	}
+
+	{Weaponry
+		{place "gun2"
+			{weapon "weapon hot" filling "ammo hot_rock hot3" 4}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{barrels 4}
+			{basic}
+		}
+		{place "mgun18"
+			{type "mgun_left"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight22"}
+			{shooter "none"}
+			{barrels 4}
+			;{basic}
+		}
+		{place "mgun19"
+			{type "mgun_right"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight23"}
+			{shooter "none"}
+			{barrels 4}
+			;{basic}
+		}
+
+	}
+
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_IR_3g"}
+		}
+	}
+	{mass 13250}
+	{props "gml_drive" "gml_v51"}
+	{Chassis
+		("car_trace" fx("tracewheel02") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel02") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+		("CW_wheels"
+			Mass(13.25)
+			Turnradius(6.2)
+			Power(320)
+			Realspeed(90)
+			Gamespeed(51)
+			Range(1000)
+			Fuelvolume(310)
+		)
+
+	}
+	{props "cwfs_ext_only" "cwfs_extfuel_300"}
+
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+
+	("two_headlights")
+	{Extension "vab_mephisto.mdl"}
+	("missile_aimpoint_trucksize")
+
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(30))
+	("CW_amphibia" Waterline(1.5) )
+}

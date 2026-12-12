@@ -1,0 +1,134 @@
+{entity
+	(include "/properties/armoredcar.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.0))
+	{props "vehicle" "tank" "armored_car_M" "turret" "Shtora" "wheeled" "with_gun" "vision_lev03" "8_wheels" "remote_mgun" "remote_gun" "vbci_common" "4_barrels_smoke"}
+	{extension "crew.ext"}
+	("armor_btr" turret(39 14 1 34) body(39 14 1 34))
+	{armor
+		("aas_armor_component" volumes(front_wheels) thickness(20))	;противоминка по STANAG4
+	}
+	{extender "inventory"
+		{box
+			{item "ammo bullet25_FR ap" 36}
+			{item "ammo bullet25_FR fg" 273}
+			{item "ammo 762Nato" 1300}
+			{item "apilas weapon" 4 filling "heat_apilas ammo" 1}
+		}
+	}
+	{volume "Shtora" {thickness 15} {component "Shtora"}}
+	{component "Shtora"   {RepairTime 20}}
+	{Weaponry
+		{place "gun"
+			{weapon "25mm_M811" filling "ammo bullet25_FR ap" 100}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_abm" abm(0.66))	;no data, 2d stab plus LD
+			("CW_stab_ld_suo")
+		}
+		{place "mgun"
+			{type "mgun_coaxial"}
+			{foresight "foresight3"}
+			{charger "gunner"}
+			{gunner "gunner"}
+			{weapon "m240_optic" filled}
+			{basic}
+			("CW_stab_abm" abm(0.75))	;no data, 2d stab plus LD
+			("CW_stab_ld_suo")
+		}
+		{place "mgun15"
+			{type "mgun_left"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 4}
+		}
+		{place "mgun16"
+			{type "mgun_right"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight22"}
+			{barrels 4}
+			;{basic}
+		}
+		{place "mgun17"
+			{type "mgun_left"}
+			{weapon "3xsmokegun_m60" filling "smoke_shtora ammo" 3}
+			{gunner "commander"}
+			{charger "commander"}
+			{foresight "foresight23"}
+			{barrels 3}
+			;{basic}
+		}
+		{place "mgun18"
+			{type "mgun_right"}
+			{weapon "3xsmokegun_m60" filling "smoke_shtora ammo" 3}
+			{gunner "commander"}
+			{charger "commander"}
+			{foresight "foresight24"}
+			{barrels 3}
+			;{basic}
+		}
+		{place "mgun19"
+			{type "mgun_right"}
+			{weapon "2xsmokegun" filling "smoke_shtora ammo" 2}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight25"}
+			{barrels 2}
+			;{basic}
+		}
+	}
+	{sensor
+		{visor "gunner"
+			{vision "tank_gunner_optic_IR_3g"}	;unknown, but rather good
+			{bone "Visor1"}
+		}
+		{visor "add"
+			{vision "tank_main-l"}
+			{bone "visor3"}
+		}
+		{visor "panorama"
+			{vision "tank_gunner_optic_IR_2g"}	;unknown
+			{bone "visor4"}
+		}
+	}
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("wheel" args "wheelright3")
+	("wheel" args "wheelleft3")
+	("wheel" args "wheelright4")
+	("wheel" args "wheelleft4")
+
+	{mass 25600}
+
+	{props "gml_drive" "gml_v55"}
+	{Chassis
+		("car_trace" fx("tracewheel02") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel02") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL4") boner("FXtraceR4"))
+		{Locomotion ("CW_wheels_moveparam"
+			Mass(25.6)
+			Turnradius(5.0)
+			Power(550)
+			Realspeed(100)
+			Gamespeed(55)
+			)
+			{RearGears		0.12 0.27}
+		}
+		("CW_fuelbag" Range(500) Fuelvolume(500))
+	}
+	{props "cwfs_fuel_500"}
+
+	("two_headlights")
+	{Extension "vbci.mdl"}
+	("missile_aimpoint_trucksize")
+
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(60))
+}

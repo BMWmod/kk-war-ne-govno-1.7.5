@@ -1,0 +1,100 @@
+{game_entity
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{collider "truck"}
+	{props "vehicle" "car" "truck" "wheeled" "windowed" "vision_lev03" "shaanxi"}
+	{able "emit_on_attack"}
+	("armor_car_truck")
+
+	("crew_2_human")
+	("board_animation"
+		place(driver)
+		board_begin(board_big-highcar_driver)
+		board_end(seat_driver_car)
+		base(doorleft)
+	)
+	("board_animation"
+		place(commander)
+		board_begin(board_big-highcar)
+		board_end(seat_passenger)
+		base(doorright)
+	)
+
+
+	{boarder
+		{anm "passenger"
+			{forward	{begin	"board_big-highcar"} {end "seat_passenger"}{base "doorright"}}
+			{reverse 	{end	"board_big-highcar" } {base "doorright"}}
+		}
+		{anm "passenger1"
+			{forward	{begin	"board_body"} {end "seat_passenger"}}
+			{reverse 	{end	"emit_body" 1}}
+		}
+	}
+
+	("crew_human" place(seat1) bone(seat00) door(emit2)  animation(passenger)	group(passengers)))
+	("crew_human" place(seat2) bone(seat01) door(emit4)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat3) bone(seat02) door(emit3)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat4) bone(seat03) door(emit4)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat5) bone(seat04) door(emit3)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat6) bone(seat05) door(emit4)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat7) bone(seat06) door(emit3)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat8) bone(seat07) door(emit4)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat9) bone(seat08) door(emit3)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat10) bone(seat09) door(emit4)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat11) bone(seat10) door(emit3)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat12) bone(seat11) door(emit4)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat13) bone(seat12) door(emit3)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat14) bone(seat13) door(emit4)  animation(passenger1)	group(passengers)))
+	("crew_human" place(seat15) bone(seat14) door(emit3)  animation(passenger1)	group(passengers)))
+
+
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("wheel" args "wheelright3")
+	("wheel" args "wheelleft3")
+
+
+	{extender "enumerator"}
+
+  {extender "inventory"
+    {box
+      {size 8 10}
+    }
+  }
+	{extender "shield"
+			{on}
+	}
+	{component "shield"
+		{RepairTime 10}
+	}
+	{volume "shield"
+		{thickness 0.3}
+	}
+
+
+  {mass 11500}
+  {props "gml_drive" "gml_v50"}
+  {Chassis
+		("CW_wheels"
+			Mass(11.5)
+			Turnradius(8.8)
+			Power(280)
+			Realspeed(86)
+			Gamespeed(50)
+			Range(1000)
+			Fuelvolume(400)
+		)
+	("car_trace" fx("tracewheel02") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+	("car_trace" fx("tracewheel02") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+  }
+	{props "cwfs_fuel_400"}
+  ("two_headlights")
+
+	{Extension "shaanxi_sx2190_passenger.mdl"}
+	("missile_aimpoint_trucksize")
+
+}

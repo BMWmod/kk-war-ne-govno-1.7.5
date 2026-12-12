@@ -1,0 +1,110 @@
+;Created by Pheonix
+{ArmoredCar
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "amphibia" "vision_lev04" "remote_autocannon" "remote_mgun"}
+	{PatherID "amphibia"}
+        {targetClass "light_tank"}
+
+	{extension "crew.ext"}
+	{extender "enumerator"}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret1"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{volume "turret2"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{volume "turret3"
+		{tags "turret"}
+		{component "turret"}
+	}
+;	("armor_medium" turret(10 10 10 10) body(35 20 15 10))
+	("armor_IFV" turret(25 25 25 25) body(19 17 16 6))
+	("armor_engine"  t(16))
+
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon link_mmg"}
+		}
+		{box
+			{item "pkt" filled {user "mgun"}}
+			{item "ammo pkm_ammo" 1750}
+			{item "ammo bullet30_RUS ap" 50}
+			{item "ammo bullet30_RUS fg" 150}
+			{item "9m133 cm" 10}
+			{item "9m133 tb" 5}
+			{item "9m133 fg" 5}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "30mm_2A72" filling "ammo bullet30_RUS ap" 30}
+			{gunner "gunner"}
+			{charger "gunner"}
+			("CW_stab_abm" abm(0.35))
+			("CW_stab_ld_suo")
+		}
+		{place "gun2"
+			{weapon "9m133x4" filling "ammo 9m133 cm" 4}
+			{foresight "foresight2"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{shooter "shooterr"}
+			{barrels 4}
+			{basic}
+		}
+		{place "mgun"
+			{type "mgun_coaxial"}
+			{foresight "foresight5"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{LinkAnimation "off"}
+			{basic}
+			("CW_stab_abm" abm(0.73))
+			("CW_stab_ld_suo")
+		}
+
+	}
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_1g"}
+		}
+	}
+
+	{mass 13100}
+	{props "gml_drive" "gml_v41"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(0.45))
+		("CW_tracks"
+			Mass(13)
+			Width(2.94)
+			Power(300)
+			Realspeed(65)
+			Gamespeed(41)
+			Range(600)
+			Fuelvolume(462)
+		)
+	}
+	{props "cwfs_fuel_300" "cwfs_extfuel_400"}
+
+	("CW_amphibia" Waterline(1.4) )
+	("two_headlights")
+	{Extension "bmp1_kliver.mdl"}
+	("missile_aimpoint_tanksize")
+
+	("cwts_buksir")
+	}

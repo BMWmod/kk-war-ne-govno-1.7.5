@@ -1,0 +1,137 @@
+;Конвертация в игру Pheonix
+;Настрока ТТХ Timosh
+
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "truck" "tractor" "vision_lev04" "amphibia" "3_barrels_smoke"}
+            {targetClass "light_tank"}
+	{PatherID "amphibia"}
+
+	{extension "crew.ext"}
+	{extender "enumerator"}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+
+	("armor_light" turret(7 7 1 5) body(10 8 7 7))	;точные данные есть только про лоб, но машина легкая, не более 7мм броня.
+	("armor_engine"  t(20))
+
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon link_mmg"}
+		}
+		{box
+			{size 8 10}
+			{item "ammo bullet30_RUS_aph ap" 120}
+			{item "ammo bullet30_RUS fg" 150}
+                        {item "ammo pkm_ammo" 1750}
+			;{item "ammo smoke_shtora" 6}
+
+		}
+	}
+	{Weaponry
+                ("restore_ik_time")
+		{place "gun"
+                        {RestoreIKAfterAim}
+			{weapon "30mm_2A72_nosupport" filling "ammo bullet30_RUS_aph ap" 30}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun1"
+			{type "mgun_coaxial"}
+			{weapon "PKT" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight4"}
+			{LinkAnimation "off"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun17"			;нвЁ ­®¬Ґа  § ­пвл Ї®¤ ¤л¬ Ја ­ в®¬Ґвл
+			{type "mgun_right"}
+			{weapon "3xsmokegun_bmp2" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight20"}
+			{barrels 3}
+		;	{basic}
+		}
+		{place "mgun18"			;нвЁ ­®¬Ґа  § ­пвл Ї®¤ ¤л¬ Ја ­ в®¬Ґвл
+			{type "mgun_left"}
+			{weapon "3xsmokegun_bmp2" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 3}
+		;	{basic}
+
+		}
+	}
+
+
+
+
+	{sensor
+		{visor "driver"
+			{bone "Visor2"}
+		}
+		{visor "gunner"
+			{vision "tank_gunner_optic_1g"}	;1ПЗ-9
+			{bone "Visor1"}
+		}
+		{visor "com"
+			{vision "tank_main-l"} ;ТКН-3МК
+			{bone "Visor3"}
+		}
+	}
+        ;Используется БО от БТР-80А
+        ;Смотреть ТО на БТР-80А
+        ;прицел 1ПЗ-9  4x дневной
+        ;ночные прицелы ТПН3-42 или 1ПН96 в расчет не берутся.
+        ;ПН команд. ТКН-3МК 5x дневной
+        ;
+        ;
+
+
+	{mass 11900}
+	{props "gml_drive" "gml_v39"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(0.15))
+		("CW_tracks"
+			Mass(11.9)
+			Width(3.15)
+			Power(240)
+			Realspeed(60)
+			Gamespeed(39)
+			Range(600)
+			Fuelvolume(462)
+		)
+	}
+	{props "cwfs_fuel_400"}
+
+	("CW_amphibia" Waterline(1.3) )
+	("two_headlights")
+	{Extension "mtlb_6mb.mdl"}
+	("missile_aimpoint_wieselsize")
+
+	("cwts_buksir")
+	{bone "gun_rot"
+		{speed 0.01}
+		{limits -70 5}	;http://muromteplovoz.ru/product/mil_mtlb_m1b2.php
+	}
+	("CW_turr_speed" deg_per_s(30))
+	("cw_suspension_6tracks_alt" downmax(-0.1) upmax(0.2))
+}

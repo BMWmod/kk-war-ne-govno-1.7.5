@@ -1,0 +1,133 @@
+;Created by Pheonix
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "amphibia" "vision_lev04" "3_barrels_smoke"}
+	{PatherID "amphibia"}
+        {targetClass "light_tank"}
+
+	{extension "crew.ext"}
+	{extender "enumerator"}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+
+	("armor_IFV" turret(7 7 7 7) body(19 17 16 6))
+	("armor_engine"  t(16))
+
+
+
+	("shield" args 10)
+
+	{extender "shield"
+		{on}
+	}
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldl6" {tags "shield"}}
+	{component "shieldl7" {tags "shield"}}
+	{component "shieldl8" {tags "shield"}}
+	{component "shieldl9" {tags "shield"}}
+
+	{extender "inventory"
+		{box
+			{item "ammo bullet30_RUS apcr_cn ap" 60}
+			{item "ammo bullet30_RUS fg_cn fg" 240}
+			{item "ammo hj73 hj73c" 3}
+			{item "ammo pkm_ammo" 900}
+			;{item "ammo smoke_shtora" 8}
+			{item "pf89b weapon" 4 filling "pf89b_ammo ammo" 1}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "30mm_2A72" filling "ammo bullet30_RUS apcr_cn ap" 30}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_abm" abm(0.68))
+		}
+		{place "mgun"
+			{type "mgun_coaxial"}
+			{foresight "foresight3"}
+			{charger "gunner"}
+			{gunner "gunner"}
+			{weapon "Type86_762mm" filled}
+			{basic}
+			("CW_stab_abm" abm(0.68))
+		}
+		{place "gun2"
+			{weapon "weapon hj73x1" filling "ammo hj73 hj73c"}
+			{foresight "foresight5"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+		}
+		;{place "mgun18"
+		;	{type "mgun_left"}
+		;	{weapon "3xsmokegun_bmp2" filling "smoke_shtora ammo" 3}
+		;	{gunner "gunner"}
+		;	{charger "gunner"}
+		;	{foresight "foresight21"}
+		;	{barrels 63}
+		;	;{basic}
+		;}
+		;{place "mgun19"
+		;	{type "mgun_right"}
+		;	{weapon "3xsmokegun_bmp2" filling "smoke_shtora ammo" 3}
+		;	{gunner "gunner"}
+		;	{charger "gunner"}
+		;	{foresight "foresight20"}
+		;	{barrels 3}
+		;	;{basic}
+		;}
+	}
+
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_2g"}
+		}
+		{visor "add"
+			{vision "tank_main-l"}
+			{bone "visor3"}
+		}
+	}
+	{mass 13200}
+	{props "gml_drive" "gml_v41"}
+	{Chassis
+        ("tank_trace" fx("tracks_sm") step(0.15) len(0.45))
+		("CW_tracks"
+			Mass(13.2)
+			Width(2.94)
+			Power(300)
+			Realspeed(65)
+			Gamespeed(41)
+			Range(600)
+			Fuelvolume(462)
+		)
+	}
+	{props "cwfs_fuel_300" "cwfs_extfuel_400"}
+
+	("CW_amphibia" Waterline(1.5) )
+	("two_headlights")
+	("cw_headlightt")
+	{Extension "zbd86a.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+
+	("CW_turr_speed" deg_per_s(30))
+
+}

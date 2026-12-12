@@ -1,0 +1,105 @@
+{game_entity
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{collider "truck"}
+	{props "vehicle" "car" "truck" "wheeled" "8_wheels" "vision_lev04"}
+	{able "emit_on_attack"}
+	("armor_car_truck")
+
+	("crew_2_human")
+	("crew_human" place(seat1)	bone(seat1)	door(emit4)	animation(seat1))
+	("crew_human" place(seat2)	bone(seat2)	door(emit3)	animation(seat2))
+	("board_animation"
+		place(driver)
+		board_begin(board_tank_left)
+		board_end(seat_driver_car)
+		base(doorleft)
+	)
+	("board_animation"
+		place(commander)
+		board_begin(board_tank_right)
+		board_end(seat_passenger)
+		base(doorright)
+	)
+	("board_animation"
+		place(seat1)
+		board_begin(board_tank_left)
+		board_end(seat_passenger)
+		base(doorleft2)
+	)
+	("board_animation"
+		place(seat2)
+		board_begin(board_tank_right)
+		board_end(seat_passenger)
+		base(doorright2)
+	)
+
+
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("wheel" args "wheelright3")
+	("wheel" args "wheelleft3")
+	("wheel" args "wheelright4")
+	("wheel" args "wheelleft4")
+
+;	{component "cabin"	{RepairTime 12}}
+;	{volume "cabinl" {thickness 2}{component "cabin"}}
+;	{volume "cabinr" {thickness 2}{component "cabin"}}
+	{volume "engine" {thickness 2}}
+	{volume "glass1" {thickness 0.5}}
+	{volume "glass2" {thickness 0.5}}
+	{volume "glass3" {thickness 0.5}}
+	{volume "glass4" {thickness 0.5}}
+	{volume "glass5" {thickness 0.5}}
+	{volume "glass6" {thickness 0.5}}
+	{volume "glass7" {thickness 0.5}}
+	{volume "glass8" {thickness 0.5}}
+	{volume "glass9" {thickness 0.5}}
+	{volume "glass10" {thickness 0.5}}
+	{Volume "Body"
+		{tags "body"}
+		{component "body"}
+		{thickness 2}
+	}
+
+    {extender "inventory"
+          {box
+            {size 6 6}
+            {clear}
+		  }
+	}
+
+	{mass 22000}
+
+	{sensor
+		{visor "driver"
+			{bone "visor"}
+			{vision "vehicle_main"}
+		}
+
+	}
+	{props "gml_drive" "gml_v39"}
+	{Chassis
+		("car_trace" fx("tracewheel03b") step(0.3) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel03b") step(0.3) wheell("wlr1") wheelr("wrr1") bonel("FXtraceL4") boner("FXtraceR4"))
+		("CW_wheels"
+			Mass(39)
+			Turnradius(13.3)
+			Power(525)
+			Realspeed(60)
+			Gamespeed(39)
+			Range(650)
+			Fuelvolume(840)
+		)
+	}
+	{props "cwfs_fuel_800"}
+
+	("two_headlights")
+	("cw_headlightt")
+	{Extension "maz7410.mdl"}
+	("missile_aimpoint_trucksize")
+
+}

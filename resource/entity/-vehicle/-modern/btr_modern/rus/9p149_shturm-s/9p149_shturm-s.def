@@ -1,0 +1,88 @@
+;Конвертация в игру Pheonix
+;Настрока ТТХ Timosh
+
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "truck" "tractor" "with_gun" "turret" "vision_lev04" "amphibia" "mtlb" "cw_panorama"}
+    {targetClass "light_tank"}
+	{PatherID "amphibia"}
+
+	{extension "crew.ext"}
+	{extender "enumerator"}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "Gun2_task_director"
+		{tags "Gun2"}
+		{component "Gun2"}
+	}
+{volume "recoil_gun_central" {component "recoil_gun"}{thickness 30}{tags "gun_recoil"}{able clear  {NoWoundDecal}}}
+	("armor_light" turret(7 7 1 5) body(14 7 1 5))	;точные данные есть только про лоб, но машина легкая, не более 7мм броня.
+	("armor_engine"  t(20))
+
+	{extender "inventory"
+		{box
+			{size 8 10}
+			 {item "9m120 shturm cm ammo" 10}
+             {item "9m120 shturm fg ammo" 2}
+		}
+	}
+	{Weaponry
+		{place "gun2"
+			{weapon "weapon shturm-s" filled}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{barrels 1}
+			{basic}
+		}
+
+	}
+	{sensor
+	    {visor "main"
+			{vision "vehicle_main"}	;вообще нет приборов наблюдения, просто стекло.
+		}
+		{visor "mgun"
+			{vision "tank_gunner_optic_2g"}
+			{bone "foresight1"}
+		}
+	}
+
+	{mass 9700}
+	{props "gml_drive" "gml_v39"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(0.15))
+		("CW_tracks"
+			Mass(9.7)
+			Width(3.15)
+			Power(240)
+			Realspeed(60)
+			Gamespeed(39)
+			Range(600)
+			Fuelvolume(462)
+		)
+	}
+	{props "cwfs_fuel_400"}
+
+	("CW_amphibia" Waterline(1.1) )
+	("two_headlights")
+	{Extension "9p149_shturm-s.mdl"}
+	("missile_aimpoint_wieselsize")
+	("cwts_buksir")
+	("recoil_side_common")
+	("cw_suspension_6tracks_alt" downmax(-0.1) upmax(0.2))
+}

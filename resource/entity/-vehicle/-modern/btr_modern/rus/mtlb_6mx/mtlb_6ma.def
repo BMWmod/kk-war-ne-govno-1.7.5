@@ -1,0 +1,119 @@
+;Конвертация в игру Pheonix
+;Настрока ТТХ Timosh
+
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "truck" "tractor" "vision_lev04" "amphibia" "6_barrels_smoke"}
+            {targetClass "light_tank"}
+	{PatherID "amphibia"}
+
+	{extension "crew.ext"}
+	{extender "enumerator"}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+
+	("armor_light" turret(7 7 1 5) body(10 8 7 7))	;точные данные есть только про лоб, но машина легкая, не более 7мм броня.
+	("armor_engine"  t(20))
+
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon link_mmg"}
+		}
+		{box
+			{size 8 10}
+                        {item "ammo kpvt_ammo" 260 }
+			{item "ammo kpvt_mdz" 200 }
+			{item "ammo pkm_ammo" 1750}
+			;{item "ammo smoke_shtora" 6}
+		}
+	}
+	{Weaponry
+                ("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "kpvt" filling "ammo kpvt_ammo" 40}
+			{gunner "gunner"}
+			{charger "gunner"}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun1"
+			{type "mgun_coaxial"}
+			{weapon "PKT" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "Foresight4"}
+			{LinkAnimation "off"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun17"
+			{type "mgun_rear"}
+			{weapon "6xsmokegun_btr" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 6}
+			;{basic}
+
+		}
+	}
+
+
+
+	{sensor
+		{visor "driver"
+			{bone "Visor2"}
+		}
+		{visor "gunner"
+			{vision "tank_gunner_optic_IR_2g"}	;http://muromteplovoz.ru/product/mil_mtlb_m1b2.php
+			{bone "Visor1"}
+		}
+		{visor "com"
+			{vision "tank_main-l"}
+			{bone "Visor3"}
+		}
+	}
+
+
+
+
+	{mass 11500}
+	{props "gml_drive" "gml_v39"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(0.15))
+		("CW_tracks"
+			Mass(11.5)
+			Width(3.15)
+			Power(240)
+			Realspeed(60)
+			Gamespeed(39)
+			Range(600)
+			Fuelvolume(462)
+		)
+	}
+	{props "cwfs_fuel_400"}
+
+	("CW_amphibia" Waterline(1.3) )
+	("two_headlights")
+	{Extension "mtlb_6ma.mdl"}
+	("missile_aimpoint_wieselsize")
+
+	("cwts_buksir")
+	{bone "gun_rot"
+		{speed 0.01}
+		{limits -70 5}	;http://muromteplovoz.ru/product/mil_mtlb_m1b2.php
+	}
+	("CW_turr_speed" deg_per_s(30))
+	("cw_suspension_6tracks_alt" downmax(-0.1) upmax(0.2))
+}
