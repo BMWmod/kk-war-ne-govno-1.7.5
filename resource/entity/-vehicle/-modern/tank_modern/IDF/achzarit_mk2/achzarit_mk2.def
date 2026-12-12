@@ -1,0 +1,174 @@
+;Achzarit Mk.2 (IDF heavy APC): a captured T-55 hull rebuilt with about 14 t of add-on armour, a rear exit through a corridor
+;beside the engine, a raised commander's cupola with bulletproof glass and a 12.7 mm M2HB on a Samson remote weapon station.
+;Real data: 44 t, Detroit Diesel 8V-92TA 850 hp (19.3 hp/t), 65 km/h, range 600 km, crew 3 + 7, M2HB 100 ready + 1000.
+;Achzarit Mk.1 (achzarit_mk1) is the same vehicle with the 650 hp 8V-71TTA, 55 km/h and a 7.62 mm FN MAG.
+;Model: our Achzarit on T-55 running gear (Centurion road wheels), rig from the Cold War Namer (Blender: Achzarit mk1/_game_build).
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.4))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "heavy_M" "vision_lev05" "DUM"}
+	{targetSelector "tank"}
+	{targetClass "tank_DUM"}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+;armour, front side rear top: the T-55 hull (102 80 45 25) with the add-on armour, a little under the Namer (177 60 120 35)
+	("armor_heavy" turret(10 10 10 10) body(170 80 45 30))
+	{volume "ammo_storage_mgun" {thickness 15} {component "ammo_storage_mgun"}}
+	{volume "mgun_rot" {thickness 25}}
+;side skirts: spaced add-on plates over the tracks, as on the Namer
+	{volume "apploque_side1"	{Thickness 70}}
+	{volume "apploque_side2"	{Thickness 70}}
+	{volume "apploque_side3"	{Thickness 70}}
+	{volume "apploque_side4"	{Thickness 70}}
+	{armor
+		{setting "apploque_side"
+			{thickness 45 70 90 10}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "apploque_side*"}
+		}
+	}
+;the Samson has a thermal sight
+	{extender "vision_mode"
+		{timer_object
+			{tag		"thermal"}
+			{active_time	   36000}
+			{recharge_rate	  0.5}
+			{type	     "recharge"}
+		}
+	}
+;====================================
+;hatches: driver front left (open_driver), two roof hatches behind the cupola (open: left one, open2: right one),
+;troops through the rear door and the raised roof flap above the exit corridor (open_back)
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_pz4_driver"} {end "seat_gunner_stand"} {base "open_driver"}}
+			{reverse 	{end	"board_pz4_driver" -1} {base "open_driver" -1}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"} {base "open" 1}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open" -1}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"} {base "open2" 1}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open2" -1}}
+		}
+		{anm "back"
+			{forward	{begin	"board_SdKfz251-1"} {base "open_back"}}
+			{reverse 	{end	"emit_body"} {base "open_back" -1}}
+		}
+		{anm "armor2"
+			{forward	{begin	"board_lowArmor"} {end "pose_seat_armor_1"}}
+			{reverse 	{end	"emit_body"}}
+		}
+	}
+	("crew_inside")
+;crew of 3: driver, gunner (works the Samson from inside), commander in the cupola; 7 troops in the rear compartment
+	{placer
+		{place "driver" {group "crew"} {visor "driver"}}
+		{place "gunner" {group "crew"} {visor "rws"}}
+		{place "commander" {group "crew"} {visor "cupola"}}
+	}
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+	{boarder
+		{door "emit0"}
+		{door "emit1"}
+		{door "emit2"}
+		{door "emit3"}
+		{link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+		{link "emit1" "gunner" {anm "gunner"} {forward putoff} {reverse puton}}
+		{link "emit2" "commander" {anm "commander"} {forward putoff} {reverse puton}}
+	}
+	("crew_human" place(seat1)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat2)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat3)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat4)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat5)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat6)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat7)	door(emit3)  animation(back)	group(passengers))
+	{sensor
+		{visor "rws"
+			{vision "tank_gunner_optic_IR_3g"}
+			{bone "visor4"}
+		}
+		{visor "cupola"			;glass cupola: all-round view
+			{vision "vehicle_main_180"}
+			{bone "visor1"}
+		}
+	}
+;=================================================
+;M2HB 100 in the gun + 900 stowed; 12 smoke grenades
+	{extender "inventory"
+		{box
+			{item "ammo 50Nato" 900}
+			{item "ammo smoke_shtora" 12}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "mgun"			;12.7 mm M2HB on the Samson RCWS
+			{type "mgun_aa"}
+			{weapon "Browning_m2HB" filled}
+			{foresight "foresight3"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_abm" abm(0.81))
+			("CW_stab_no_suo")
+		}
+		{place "mgun18"			;smoke grenade launcher, left
+			{type "mgun_left"}
+			{weapon "6xsmokegun_adrams" filling "smoke_shtora ammo" 6}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 6}
+			{basic}
+		}
+		{place "mgun19"			;smoke grenade launcher, right
+			{type "mgun_right"}
+			{weapon "6xsmokegun_adrams" filling "smoke_shtora ammo" 6}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight20"}
+			{barrels 6}
+			{basic}
+		}
+	}
+	{mass 44000}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.3) len(0.85))
+		{Locomotion ("CW_track_moveparam" 
+			Mass(44.0)
+			Width(3.6)
+			Power(850)
+			Realspeed(65)
+			Gamespeed(41) 
+		)
+		{RearGears		0.20 0.40 0.51}}
+		("CW_fuelbag" Range(600) Fuelvolume(1000))
+		("CW_speed_lev" Gamespeed(41))
+	}
+	{props "cwfs_fuel_500"}
+	("two_headlights")
+	{Extension "achzarit_mk2.mdl"}
+	{texmod "isr"}
+	("missile_aimpoint_custom" height(1.1) front(1.5) side(0))
+	{props "cwps3_fixmarker3"}
+	("cwts_buksir")
+}

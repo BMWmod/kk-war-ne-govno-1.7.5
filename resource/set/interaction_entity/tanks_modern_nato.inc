@@ -757,6 +757,44 @@
 	"namer"		("merkava4_sound")		("auto_gren_launcher" mgun(gun1))
 }
 {
+	"achzarit_mk2"
+	;Achzarit Mk.2 (850 hp Detroit Diesel 8V-92TA): T-55 tracks and a Detroit Diesel two-stroke, so the T-72 track sound and the M113 engine
+	{
+		on "add_movement_sound" overload
+		{
+			link_sound "move"			"vehicle/tracks/T72_Tracks"
+		}
+		{
+			link_sound "engine"		"vehicle/engine/M113_work"
+		}
+		{
+			link_sound "exhaust"		"vehicle/engine/M113_start"
+		}
+		{
+			link_sound "engine_end"		"vehicle/engine/M113_end"
+		}
+	}
+}
+{
+	"achzarit_mk1"
+	;Achzarit Mk.1 (650 hp Detroit Diesel 8V-71TTA): T-55 tracks and a Detroit Diesel two-stroke, so the T-72 track sound and the M113 engine
+	{
+		on "add_movement_sound" overload
+		{
+			link_sound "move"			"vehicle/tracks/T72_Tracks"
+		}
+		{
+			link_sound "engine"		"vehicle/engine/M113_work"
+		}
+		{
+			link_sound "exhaust"		"vehicle/engine/M113_start"
+		}
+		{
+			link_sound "engine_end"		"vehicle/engine/M113_end"
+		}
+	}
+}
+{
 	"eitan"		("boxer_sound")		("zpu_params" gunner(gunner2) zpu_mgun(mgun2) anim(into_hatch_abrams) pose(seat_gunner_stand))
 	{
 		on fire "mgun2" overload

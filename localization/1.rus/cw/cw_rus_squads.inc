@@ -241,6 +241,8 @@
 			{"idf(usa)"								"<c(FFFFFF)e(shadow)>Пехотное отделение</c>"}
 			{"m113ai"								"<c(FFFFFF)e(shadow)>Отделение на М113</c>"}
 			{"nameri"								"<c(FFFFFF)e(shadow)>Отделение на Namer</c>"}
+			{"achzarit_mk2i"							"<c(FFFFFF)e(shadow)>Отделение на Achzarit Mk.2</c>"}
+			{"achzarit_mk1i"							"<c(FFFFFF)e(shadow)>Отделение на Achzarit Mk.1</c>"}
 			{"idf_at_rifle(usa)"					"<c(FFFFFF)e(shadow)>12.7мм Снайперская пара</c>"}
 			{"idf_sniper(usa)"						"<c(FFFFFF)e(shadow)>Снайперская пара</c>"}
 	;армия сша

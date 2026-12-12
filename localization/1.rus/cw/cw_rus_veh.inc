@@ -1163,6 +1163,8 @@
 					{"merkava_mk3d"						"<c(FFFFFF)e(shadow)>Merkava Mk.3D</c>"}
 				{"magach7"								"<c(FFFFFF)e(shadow)>Magach 7C</c>"}
 				{"namer"								"<c(FFFFFF)e(shadow)>Namer</c>"}
+				{"achzarit_mk2"							"<c(FFFFFF)e(shadow)>Achzarit Mk.2</c>"}
+				{"achzarit_mk1"							"<c(FFFFFF)e(shadow)>Achzarit Mk.1</c>"}
 			;nato
 				{"pt-91"								"<c(FFFFFF)e(shadow)>PT-91 Twardy</c>"}
 				{"t72m4cz"								"<c(FFFFFF)e(shadow)>T-72M4CZ</c>"}
