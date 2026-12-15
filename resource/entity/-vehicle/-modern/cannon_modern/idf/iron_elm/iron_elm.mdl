@@ -1,0 +1,315 @@
+;EL/M-2084 radar of the Iron Dome on a towed M860 semi-trailer
+;launcher and radar from Nobody Except Us 2.0.25 (model: MoCKBu4), trailer from the Cold War MIM-104; put together and exported with GEMWERK (Blender), 2026-12-15
+{Skeleton
+	{animation
+		{sequence "close" {Speed 0.3} {smooth 0.3}}
+		{sequence "radar" {Speed 0.2}}
+	}
+	{bone "basis"
+		{Parameters "Wheelradius=0.63;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{Parameters "ID=body;"}
+			{Matrix34
+				-1	0	0
+				0	-1	0
+				0	0	1
+				-0.257564	-2.5786	25.9107
+			}
+			{VolumeView "body.ply"}
+			{bone "fxstop2"
+				{Position -74.1416 -9.542166 -3.111841}
+			}
+			{bone "fxstop1"
+				{Position -74.1416 5.805302 -3.111862}
+			}
+			{bone "link1"
+				{Position 117.8424 -2.578582 12.08928}
+			}
+			{bone revolute "wheell2"
+				{Parameters "ID=Wheelleft2;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					-14.3281	-23.3214	-12.2325
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell1"
+				{Parameters "ID=Wheelleft1;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					-43.9912	-23.3187	-12.1921
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheelr2"
+				{Parameters "ID=Wheelright2;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					-14.3813	17.9744	-12.2331
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr1"
+				{Parameters "ID=Wheelright1;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					-44.0445	17.9351	-12.1928
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "gun_rot"
+				{Limits -180 180}
+				{Speed 1}
+				{Position -32.11498 -2.578605 126.0893}
+				{bone revolute "foresight_radar"
+					{Limits -1 85}
+					{Speed 1}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						4.441151	0	-0.1819722
+					}
+				}
+			}
+			{bone "jack_fl"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					23.31641	-31.57773	-25.65459
+				}
+				{VolumeView "jack_fl.ply"}
+			}
+			{bone "jack_fr"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					23.33307	26.42053	-25.6546
+				}
+				{VolumeView "jack_fr.ply"}
+			}
+			{bone "jack_rl"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-64.42339	-31.57774	-25.65459
+				}
+				{VolumeView "jack_rl.ply"}
+			}
+			{bone "jack_rr"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-64.42339	26.42052	-25.6546
+				}
+				{VolumeView "jack_rr.ply"}
+			}
+			{bone revolute "turret"
+				{Parameters "ID=turret;"}
+				{Matrix34
+					0	-1	0
+					0	0	-1
+					1	0	0
+					-30.43136	-2.758741	8.196624
+				}
+				{VolumeView "turret.ply"}
+				{bone "cyl1"
+					{Matrix34
+						0	-1	0.000716269
+						0	-0.0007163376	-1
+						1	0	0
+						0.01986361	-8.092677	11.77381
+					}
+					{VolumeView "cyl1.ply"}
+				}
+				{bone "gun"
+					{Parameters "ID=gun;"}
+					{Position 0 0.01328966 -0.04430067}
+					{VolumeView "gun.ply"}
+				}
+				{bone "rod1"
+					{Matrix34
+						0	-1	0.000716269
+						0	-0.0007163376	-1
+						1	0	0
+						0.01986361	-77.89268	11.82381
+					}
+					{VolumeView "rod1.ply"}
+				}
+			}
+			{bone "visor_base"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-15.71251	6.774549	117.0312
+				}
+				{bone "visor1"
+					{Position 16.40247 9.353151 -1.329834}
+				}
+			}
+		}
+		{bone "pivot_front"
+			{Matrix34
+				0.999991	0.004351672	0
+				-0.004351672	0.999991	-3.100611e-05
+				0	3.100609e-05	1
+				44.7707	0	-1.962945e-06
+			}
+			{bone "fxtracer2"
+				{Matrix34
+					0.999991	-0.004351432	0
+					0.004351432	0.999991	3.100611e-05
+					0	-3.100609e-05	1
+					0.1116368	20.84269	0.0006466008
+				}
+			}
+			{bone "fxtracel2"
+				{Matrix34
+					0.999991	-0.004351432	0
+					0.004351432	0.999991	3.100611e-05
+					0	-3.100609e-05	1
+					-0.07354391	-21.71261	-0.000673285
+				}
+			}
+		}
+		{bone "pivot_back"
+			{Matrix34
+				0.999991	0.004351672	0
+				-0.004351672	0.999991	-3.100611e-05
+				0	3.100609e-05	1
+				14.0251	0	-1.962945e-06
+			}
+			{bone "fxtracel1"
+				{Matrix34
+					0.999991	-0.004351432	0
+					0.004351432	0.999991	3.100611e-05
+					0	-3.100609e-05	1
+					-0.2537692	-21.71181	-0.000673285
+				}
+			}
+			{bone "fxtracer1"
+				{Matrix34
+					0.999991	-0.004351432	0
+					0.004351432	0.999991	3.100611e-05
+					0	-3.100609e-05	1
+					-0.06859229	20.84349	0.0006466008
+				}
+			}
+		}
+		{bone "support1"
+			{Parameters "Group=driver;"}
+			{Position -118.1 0 13.34887}
+		}
+		{bone "support3"
+			{Parameters "Group=driver;"}
+			{Position 43.6129 -23.4222 13.3489}
+		}
+		{bone "support4"
+			{Parameters "Group=driver;"}
+			{Position 43.6129 22.6103 13.3489}
+		}
+	}
+}
+{Volume "wheelleft1"
+	{Cylinder 12.5741 7.91841}
+	{Bone "wheell1"}
+	{Matrix34
+		1	0	0
+		0	-1	0
+		0	0	-1
+		-0.0097027	-0.903268	0.270308
+	}
+}
+{Volume "wheelleft2"
+	{Cylinder 12.5741 7.91841}
+	{Bone "wheell2"}
+	{Matrix34
+		1	0	0
+		0	-1	0
+		0	0	-1
+		0.0443706	-0.862891	0.26766
+	}
+}
+{Volume "wheelright1"
+	{Cylinder 12.5741 7.91841}
+	{Bone "wheelr1"}
+	{Matrix34
+		1	0	0
+		0	-1	0
+		0	0	-1
+		0.0435962	-0.902609	-1.40607
+	}
+}
+{Volume "wheelright2"
+	{Cylinder 12.5741 7.91841}
+	{Bone "wheelr2"}
+	{Matrix34
+		1	0	0
+		0	-1	0
+		0	0	-1
+		0.09766	-0.862289	-1.36685
+	}
+}
+{Volume "body"
+	{Box 150.5 27.00002 8.100022}
+	{Bone "body"}
+	{Position 0.4924399 -2.5786 -2.460699}
+}
+{Volume "body1"
+	{Box 49.50001 52.00001 23.34934}
+	{Bone "body"}
+	{Position 101.9924 -2.578584 21.76395}
+}
+{Volume "body2"
+	{Box 85.33675 31.89851 8.938979}
+	{Bone "body"}
+	{Position -20.41699 -2.727537 6.127042}
+}
+{Volume "body3"
+	{Box 24.86377 45.63386 26.95914}
+	{Bone "body"}
+	{Position 41.9533 -2.03921 17.78425}
+}
+{Volume "body4"
+	{Box 7.272727 41.56862 15.36105}
+	{Bone "body"}
+	{Position 11.26995 -2.727538 15.87091}
+}
+{Volume "radar"
+	{Polyhedron "radar.vol"}
+	{Bone "gun"}
+	{Matrix34
+		0	0	-1
+		0	-1	0
+		-1	0	0
+		-0.180141	-67.49389	10.7958
+	}
+}
+{Volume "turret"
+	{Polyhedron "turret.vol"}
+	{Bone "turret"}
+	{Matrix34
+		0	0	-1
+		0	-1	0
+		-1	0	0
+		-0.1801369	-10.7283	-4.54201
+	}
+}

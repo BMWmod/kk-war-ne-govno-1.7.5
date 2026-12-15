@@ -54,8 +54,9 @@
 {"f-15c_aa_isr" {fore -1.4} ("v_explicit" c(450) sc(340) g(extra6) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(1) cw(0) cp(50) t(all_nz aircraft duel_fighter nobot support_frontline) c1(f-15c_aa_idf)) {content "f-15c_aa_idf ( mp2/idf/pilot:1 )"}}
 {"f-16c_aa_isr" {fore -1.4} ("v_explicit" c(400) sc(260) g(air) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(2) cw(0) cp(40) t(all_nz additional aircraft duel_fighter nobot support_frontline) c1(f-16c_aa_idf)) {content "f-16c_aa_idf ( mp2/idf/pilot:1 )"}}
 {"f-35c_stealthaa_isr" {fore 0} ("v_explicit" c(720) sc(290) g(antiair) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(3) cw(0) cp(50) t(all_nz aircraft support_frontline) c1(f-35c_stealthaa_idf)) {content "f-35c_stealthaa_idf ( mp2/idf/pilot:1 )"}}
-{"patriot_launcher_isr" {fore 0} ("v_explicit" c(1000) sc(300) g(pvo45) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(5) cw(0) cp(55) t(all_nz art support_frontline) c1(patriot_truck_idf) c2(patriot_launcher_idf)) {content "patriot_truck_idf ( mp2/idf/vehicle_supporter:2 ) patriot_launcher_idf ( )"}}
-{"patriot_radar_isr" {fore 0.07} ("v_explicit" c(1000) sc(450) g(pvo46) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(6) cw(0) cp(55) t(all_nz art cannon heavy_art fixed support_frontline) c1(patriot_truck_idf) c2(patriot_radar_idf)) {content "patriot_truck_idf ( mp2/idf/vehicle_supporter:2 ) patriot_radar_idf ( )"}}
+; Iron Dome вместо Patriot (2026-12-15): пусковая 20 Tamir и ещё 40 в запасе, РЛС EL/M-2084 по цене РЛС Patriot
+{"iron_dome" {fore 0} ("v_explicit" c(1000) sc(400) g(pvo45) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(5) cw(0) cp(55) t(all_nz art support_frontline) c1(patriot_truck_idf) c2(iron_dome)) {content "patriot_truck_idf ( mp2/idf/vehicle_supporter:2) iron_dome ()"}}
+{"iron_elm" {fore 0.07} ("v_explicit" c(1000) sc(450) g(pvo46) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(6) cw(0) cp(55) t(all_nz art cannon heavy_art fixed support_frontline) c1(patriot_truck_idf) c2(iron_elm)) {content "patriot_truck_idf ( mp2/idf/vehicle_supporter:2) iron_elm ()"}}
 {"hawk_rls_isr" {fore 0.9} ("v_explicit" c(300) sc(90) g(radar1) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(7) cw(0) cp(5) t(all_nz art cannon heavy_art fixed support_frontline) c1(hmmwv_m998_idf) c2(hawk_rls_idf)) {content "hmmwv_m998_idf ( mp2/idf/vehicle_supporter:2 ) hawk_rls_idf ( )"}}
 {"m939_art_pvo_isr" {fore 1} ("v_explicit" c(900) sc(100) g(supply4) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(8) cw(0) cp(2) t(all_nz supply support_frontline) c1(m939_art_pvo_idf)) {content "m939_art_pvo_idf ( mp2/idf/vehicle_supporter:2 )"}}
 
@@ -105,5 +106,5 @@
 ;=============================== 35-я парашютная бригада и спецназ ===========================================
 ("squad_with11types_custom" side(isr) crew_nation(idf) name(sayeret) c(240) g(elite) c1(sayeret_matkal_com:1) c2(sayeret_matkal_smg:2) c3(sayeret_matkal_mgun:1) c4(sayeret_matkal_bazooker:1) c5(sayeret_matkal_marksman:1) c6(sayeret_matkal_smg2:1) b(spec_il_hqcar) brig(spec_il) t(all_nz infantry) cost(110) f(1) info(idf_squad_elite))
 
-;--- Ещё не сделано (план): Harop/Hero, «Железный купол», «Праща Давида», SPYDER,
+;--- Ещё не сделано (план): Harop/Hero, «Праща Давида», SPYDER,
 ;    ATMOS «Роэм», PULS «Лахав», «Меркава» Mk3, «Нагмахон»/«Пума», D9R, парашютисты.

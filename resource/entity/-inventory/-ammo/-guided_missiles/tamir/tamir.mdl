@@ -1,0 +1,66 @@
+;Exported by: MOCKVu4
+;Date:        Fri Dec 15 03:31:42 2023
+;File:        D:\!Neu\model\!ammo\tamir.max
+{Skeleton
+	{bone "body"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "body.ply"}
+		{bone "tail"
+			{parameters "Voxels=0;"}
+			{Matrix34
+				1	0	0
+				0	0.999748	0.0224281
+				0	-0.0224285	0.999748
+				-31.2341	-0.0448924	0.0361531
+			}
+		}
+	}
+}
+{Volume "body"
+	{Cylinder 1.5748 59.0551}
+	{Bone "body"}
+	{Matrix34
+		0	-0.999749	-0.0224291
+		0	-0.0224291	0.999749
+		-1	0	0
+		-0.756607	0.00661892	-0.294817
+	}
+}
+{Volume "select"
+	{Cylinder 1.5748 59.0551}
+	{Bone "body"}
+	{Matrix34
+		0	-0.999749	-0.0224291
+		0	-0.0224291	0.999749
+		-1	0	0
+		-0.756571	0.00661892	-0.294817
+	}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin -6.60921	-212.31	-5.63217}
+			{lookat -3.26937	-112.572	-3.05543}
+			{fov 16.5929}
+			{horizon 179.875}
+		}
+		{lights
+			{"0"
+				{type point}
+				{position -0.364796	-113.962	6.91224}
+			}
+			{"1"
+				{type directional}
+				{direction -0.079378	0.37037	-0.326382}
+			}
+			{"2"
+				{type point}
+				{position -8.99943	-113.237	4.12774}
+			}
+		}
+	}
+}

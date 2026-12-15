@@ -343,3 +343,147 @@
 {"gml_v72"}
 {"gml_v74"}
 {"gml_v78"}
+
+;Iron Dome launcher (model from Nobody Except Us 2.0.25): 20 Tamir in one weapon. The pack does not turn, so the missile leaves along the aim bone gun_rot and engages all round
+{"iron_dome"
+	{on spawn
+		{add_view "flash_gun_big" "shooter00" "shooter00"}
+		{add_view "flash_gun_big" "shooter01" "shooter01"}
+		{add_view "flash_gun_big" "shooter02" "shooter02"}
+		{add_view "flash_gun_big" "shooter03" "shooter03"}
+		{add_view "flash_gun_big" "shooter04" "shooter04"}
+		{add_view "flash_gun_big" "shooter05" "shooter05"}
+		{add_view "flash_gun_big" "shooter06" "shooter06"}
+		{add_view "flash_gun_big" "shooter07" "shooter07"}
+		{add_view "flash_gun_big" "shooter08" "shooter08"}
+		{add_view "flash_gun_big" "shooter09" "shooter09"}
+		{add_view "flash_gun_big" "shooter10" "shooter10"}
+		{add_view "flash_gun_big" "shooter11" "shooter11"}
+		{add_view "flash_gun_big" "shooter12" "shooter12"}
+		{add_view "flash_gun_big" "shooter13" "shooter13"}
+		{add_view "flash_gun_big" "shooter14" "shooter14"}
+		{add_view "flash_gun_big" "shooter15" "shooter15"}
+		{add_view "flash_gun_big" "shooter16" "shooter16"}
+		{add_view "flash_gun_big" "shooter17" "shooter17"}
+		{add_view "flash_gun_big" "shooter18" "shooter18"}
+		{add_view "flash_gun_big" "shooter19" "shooter19"}
+		{add_view "startsmoke_big" "shooter00" "tail00"}
+		{add_view "startsmoke_big" "shooter01" "tail01"}
+		{add_view "startsmoke_big" "shooter02" "tail02"}
+		{add_view "startsmoke_big" "shooter03" "tail03"}
+		{add_view "startsmoke_big" "shooter04" "tail04"}
+		{add_view "startsmoke_big" "shooter05" "tail05"}
+		{add_view "startsmoke_big" "shooter06" "tail06"}
+		{add_view "startsmoke_big" "shooter07" "tail07"}
+		{add_view "startsmoke_big" "shooter08" "tail08"}
+		{add_view "startsmoke_big" "shooter09" "tail09"}
+		{add_view "startsmoke_big" "shooter10" "tail10"}
+		{add_view "startsmoke_big" "shooter11" "tail11"}
+		{add_view "startsmoke_big" "shooter12" "tail12"}
+		{add_view "startsmoke_big" "shooter13" "tail13"}
+		{add_view "startsmoke_big" "shooter14" "tail14"}
+		{add_view "startsmoke_big" "shooter15" "tail15"}
+		{add_view "startsmoke_big" "shooter16" "tail16"}
+		{add_view "startsmoke_big" "shooter17" "tail17"}
+		{add_view "startsmoke_big" "shooter18" "tail18"}
+		{add_view "startsmoke_big" "shooter19" "tail19"}
+	}
+	{on fire "gun2"
+		(define "fire_barrel"
+			name "%0"
+			{spawn "startsmoke" "shooter%0" x}
+			{delay 0.1 {spawn "tamir_carrier" "gun_rot" x}}
+			{view start "shooter%0"}
+			{spawn "dust_shot_big_2" "basis"}
+			{delay 0.42 {view pause "shooter%0"}}
+		)
+		{if
+			("fire_barrel" args 00)
+			else ("fire_barrel" args 01)
+			else ("fire_barrel" args 02)
+			else ("fire_barrel" args 03)
+			else ("fire_barrel" args 04)
+			else ("fire_barrel" args 05)
+			else ("fire_barrel" args 06)
+			else ("fire_barrel" args 07)
+			else ("fire_barrel" args 08)
+			else ("fire_barrel" args 09)
+			else ("fire_barrel" args 10)
+			else ("fire_barrel" args 11)
+			else ("fire_barrel" args 12)
+			else ("fire_barrel" args 13)
+			else ("fire_barrel" args 14)
+			else ("fire_barrel" args 15)
+			else ("fire_barrel" args 16)
+			else ("fire_barrel" args 17)
+			else ("fire_barrel" args 18)
+			else ("fire_barrel" args 19)
+		}
+		("cw_check_shooting" weap_id(gun2))
+	}
+}
+
+;EL/M-2084, the Iron Dome radar: the antenna turns, in tow the radar is off, after unhooking it comes back when the antenna is up.
+;Plain handlers, no radar_params macro: called from a custom file it once broke guided weapons on every map.
+{"iron_elm"
+	{on spawn
+		{delay 0.1 {call "elm_link_check"}}
+	}
+	{on "elm_link_check"
+		{delay 1.5
+			{if linked
+				{tags add "elm_folded"}
+				{if not tagged "radar_off" {call "cwsh_radar_off"}}
+			else tagged "elm_folded"
+				{tags remove "elm_folded"}
+				{tags add "elm_rising"}
+				{delay 6 {tags remove "elm_rising"}}
+			else not tagged "elm_rising"
+				{if not tagged "cwsh_passive"
+					{if tagged "radar_off"
+						{if work "body"
+							{if work "commander_triplex" {call "cwsh_radar_on"}}
+						}
+					}
+				}
+			}
+			{call "elm_link_check"}
+		}
+	}
+	{on "cwsh_radar_on"
+		{if work "commander_triplex"
+			{ani_play "radar" loop}
+			{delay 0.1 {ani_play "visor1" -1}}
+			{with_linked_entity "vehicle9" {call "start"}}
+		}
+	}
+	{on "cwsh_radar_off"
+		{ani_stop "radar"}
+		{delay 0.1 {ani_play "visor1"}}
+		{with_linked_entity "vehicle9" {call "stop"}}
+	}
+	{on "update_radar"
+		{if tagged "radar_off"
+			{weapon_work "radar" 0}
+		else not work "commander_triplex"
+			{weapon_work "radar" 0}
+		else not work "body"
+			{weapon_work "radar" 0}
+		else not work "turret"
+			{weapon_work "radar" 0}
+		else tagged "no_power"
+			{weapon_work "radar" 0}
+		else
+			{weapon_work "radar" 1}
+		}
+	}
+	{on break
+		{if component "commander_triplex" {call "cwsh_radar_off"}}
+	}
+	{on repair
+		{if component "commander_triplex" {call "cwsh_radar_on"}}
+	}
+	{on "_explosion"
+		{impulse up 0.1}
+	}
+}
