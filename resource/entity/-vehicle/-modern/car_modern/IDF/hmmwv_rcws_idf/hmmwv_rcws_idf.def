@@ -1,0 +1,142 @@
+;HMMWV M1151 of the IDF with a remote weapon station: the gunner works the M2HB from inside by a day/thermal sight.
+;Data: 5.1 t, 190 hp, 113 km/h. Model: WarFighter for Call to Arms (humvee_hmg_rcws_idf).
+{Entity
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc"  scale(0.9))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{props "vehicle" "turret" "wheeled" "4_wheels" "car" "hmmwv_rcws" "vision_lev05"}
+	{targetClass "armoredcar"}
+	{PatherId "vehicle.small"}
+	("armor_car_STANAG2b")
+	{Volume "body1"
+		{tags "body"}
+		{component "body"}
+		{thickness 12}
+	}
+	{Volume "body2"
+		{tags "body"}
+		{component "body"}
+		{thickness 12}
+	}
+	{Volume "engine"
+		{tags "engine"}
+		{component "engine"}
+		{thickness 10}
+	}
+	{Volume "mgun"
+		{tags "turret"}
+		{component "turret"}
+		{thickness 10}
+	}
+	{Volume "glass_doorl1"
+		{tags "body"}
+		{component "body"}
+		{thickness 10}
+		{able {NoWoundDecal}}
+	}
+	{Volume "glass_doorl2"
+		{tags "body"}
+		{component "body"}
+		{thickness 10}
+		{able {NoWoundDecal}}
+	}
+	{Volume "glass_doorr1"
+		{tags "body"}
+		{component "body"}
+		{thickness 10}
+		{able {NoWoundDecal}}
+	}
+	{Volume "glass_doorr2"
+		{tags "body"}
+		{component "body"}
+		{thickness 10}
+		{able {NoWoundDecal}}
+	}
+	{Volume "glass_front"
+		{tags "body"}
+		{component "body"}
+		{thickness 10}
+		{able {NoWoundDecal}}
+	}
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("crew_2_human")
+	("crew_human" place(gunner) bone(gunner) door(emit3) animation(gunner))
+	("crew_human" place(seat1) bone(seat01) door(emit4) animation(passenger2))
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_Kubel_driver"} {end "seat_driver_car"} {base "doorleft"}}
+			{reverse 	{end	"board_Kubel_driver" -1} {base "doorleft" -1}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_Kubel_commander"} {end "seat_passenger"} {base "doorright"}}
+			{reverse 	{end	"board_Kubel_commander" -1} {base "doorright" -1}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_Kubel_leftpassenger"} {end "seat_passenger"} {base "doorleft1"}}
+			{reverse 	{end	"board_Kubel_leftpassenger" -1} {base "doorleft1" -1}}
+		}
+		{anm "passenger2"
+			{forward	{begin	"board_Kubel_rightpassenger"} {end "seat_passenger"} {base "doorright1"}}
+			{reverse 	{end	"board_Kubel_rightpassenger" -1} {base "doorright1" -1}}
+		}
+	}
+	{placer
+		{place "driver"		{group "crew"} {visor "driver"}}
+		{place "commander"	{group "crew"} {visor "driver"}}
+		{place "gunner"		{group "crew"} {visor "rws"}}
+	}
+	{sensor
+		{visor "driver"
+			{bone "visor2"}
+			{vision "moto_crew"}
+		}
+		{visor "rws"
+			{bone "visor1"}
+			{vision "tank_gunner_optic_IR_2g"}
+		}
+	}
+	{extender "inventory"
+		{Box
+			{Size 6 10}
+			{weight 1500}
+			{item "ammo 50Nato" 800}
+			{item "ammo 50NatoAP" 200}
+		}
+	}
+	{Weaponry
+		{place "mgun"
+			{type "mgun_aa"}
+			{weapon "browning_m2hb" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight3"}
+			{basic}
+			("CW_stab_abm" abm(0.81))
+			("CW_stab_no_suo")
+		}
+	}
+	{mass 5100}
+	{props "gml_drive" "gml_v60"}
+	{Chassis
+		("CW_wheels"
+			Mass(5.1)
+			Turnradius(7.8)
+			Power(190)
+			Realspeed(113)
+			Gamespeed(60)
+			Range(413)
+			Fuelvolume(95)
+		)
+		("car_trace" fx("tracewheel04") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel04") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+	}
+	{props "cwfs_fuel_80"}
+	("two_headlights")
+	{Extension "hmmwv_rcws_idf.mdl"}
+	{bone "turret" {speed 0.025}}
+	{bone "mgun_rot" {limits -15 40}}
+	("missile_aimpoint_tanksize")
+}

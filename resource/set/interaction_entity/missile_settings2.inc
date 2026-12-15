@@ -687,6 +687,11 @@
 	{on "link_effects" overload
 		{delay 0.1 {with_linked_entity "missile" {ani_play "move" loop}}}
 	}
+}
+{("CWPS_proj" missilename(hero120) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(21) tail(none) eng_time(1))("speed_slow" coeff(0.8))
+	{on "link_effects" overload
+		{delay 0.1 {with_linked_entity "missile" {ani_play "move" loop}}}
+	}
 };ручное управление
 {("CWPS_proj" missilename(fpv_drone) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(21) tail(none) eng_time(1))("speed_slow" coeff(0.8))
 	{on "link_effects" overload

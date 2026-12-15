@@ -299,6 +299,8 @@
 	("spawn_proj_5" country(usa) type(active) weapon_tag(tamir_target) decoytype(chaff) decoyprob(0.05) min_alt(-100))
 	else stuff "switchblade600_ammo ammo"				
 	("spawn_proj_5" country(usa) type(other) weapon_tag(switchblade600_ammo_target) decoytype(optic) decoyprob(0) min_alt(-100))
+	else stuff "hero120_ammo ammo"				
+	("spawn_proj_5" country(usa) type(other) weapon_tag(hero120_ammo_target) decoytype(optic) decoyprob(0) min_alt(-100))
 
 	else stuff "fpv_drone_ammo ammo"				
 	("spawn_proj_5" country(usa) type(other) weapon_tag(fpv_drone_ammo_target) decoytype(optic) decoyprob(0) min_alt(-100))

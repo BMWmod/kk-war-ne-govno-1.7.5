@@ -1014,6 +1014,28 @@
 	}
 }
 {
+	"hero120_catapult"
+	{
+		on spawn
+		{
+			tags add "cannon_proj"
+		}
+	}
+	{
+		on fire "gun" overload
+		{
+			ani_play "fire" callback
+		}
+		("cw_check_shooting" weap_id(gun))
+	}
+	{
+		on animation_end "fire"
+		{
+			spawn "hero120" "foresight1" x
+		}
+	}
+}
+{
 	"ch901_catapult"
 	{
 		on spawn

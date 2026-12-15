@@ -5489,6 +5489,15 @@
 	"jackal2"		("jackal2_sound")		("commonzpu_params" gunner(gunner) zpu_mgun(mgun) anim(into_hatch_common) pose(seat_m7_mgunner))
 }
 {
+	"ram_idf"		("hmmwv_sound")		("commonzpu_params" gunner(gunner2) zpu_mgun(mgun) anim(into_hatch_car) pose(seat_gunner_stand))
+}
+{
+	"hmmwv_rcws"		("hmmwv_sound")
+}
+{
+	"desert_raider_idf"		("uaz_sound")
+}
+{
 	"shahed136_truck"		("man_kat_sound")
 	{
 		on fire "gun2"			(define "fire_barrel"				name "%0"

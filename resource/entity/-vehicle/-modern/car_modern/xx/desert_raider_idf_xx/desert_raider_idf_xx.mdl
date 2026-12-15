@@ -1,0 +1,300 @@
+{Skeleton
+	{bone "basis"
+		{parameters "Wheelradius=0.48;SteerMax=28;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "emit2"
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				4.07986	-25.9172	0
+			}
+		}
+		{bone "emit1"
+			{Matrix34
+				0	-1	0
+				1	0	0
+				0	0	1
+				4.07986	24.9405	0
+			}
+		}
+		{bone "pivot_front"
+			{Position 25.1436	0.0697084	12.3212}
+			{bone revolute "steer_r1"
+				{Matrix34
+					1	0	0
+					0	-1	0
+					0	0	-1
+					0	-13.4234	-2.58887
+				}
+				{bone prizmatic "suspension_r1"
+					{limits -0.3 0.1}
+					{Matrix34
+						1	-3.48091e-05	0
+						-3.48091e-05	-1	0
+						0	0	-1
+						-0.490351	1.123	-0.128116
+					}
+					{bone revolute "wheelr1"
+						{parameters "ID=wheelright1;"}
+						{Matrix34
+							1	-3.48091e-05	0
+							0	0	-1
+							3.48091e-05	1	0
+							0.249712	-1.90555	-0.115103
+						}
+						{VolumeView "wheelr1.ply"}
+					}
+				}
+			}
+			{bone revolute "steer_l1"
+				{Matrix34
+					1	0	0
+					0	-1	0
+					0	0	-1
+					0	12.7718	-2.58887
+				}
+				{bone prizmatic "suspension_l1"
+					{limits -0.3 0.1}
+					{Matrix34
+						1	-3.48091e-05	0
+						-3.48091e-05	-1	0
+						0	0	-1
+						-0.491203	-1.71264	-0.128119
+					}
+					{bone revolute "wheell1"
+						{parameters "ID=wheelleft1;"}
+						{Matrix34
+							1	-3.48091e-05	0
+							0	0	-1
+							3.48091e-05	1	0
+							0.579271	1.19931	-0.113856
+						}
+						{VolumeView "wheell1.ply"}
+					}
+				}
+			}
+		}
+		{bone "pivot_back"
+			{Position -26.3969	0.0697084	12.1788}
+			{bone prizmatic "suspension_r2"
+				{limits -0.3 0.1}
+				{Matrix34
+					1	3.48091e-05	0
+					-3.48091e-05	1	0
+					0	0	1
+					-0.401384	-14.5471	-2.58086
+				}
+				{bone "spring_r2"
+					{Matrix34
+						1	-3.48091e-05	0
+						3.48091e-05	1	0
+						0	0	1
+						-0.394457	1.12368	0.134414
+					}
+					{bone revolute "wheelr2"
+						{parameters "ID=wheelright2;"}
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							0.594807	-2.48342	-0.212738
+						}
+						{VolumeView "wheelr2.ply"}
+					}
+				}
+			}
+			{bone prizmatic "suspension_l2"
+				{limits -0.3 0.1}
+				{Matrix34
+					1	3.48091e-05	0
+					-3.48091e-05	1	0
+					0	0	1
+					-0.402098	14.4735	-2.58086
+				}
+				{bone "spring_l2"
+					{Matrix34
+						1	-3.48091e-05	0
+						3.48091e-05	1	0
+						0	0	1
+						0.309935	-1.70169	-0.0534563
+					}
+					{bone revolute "wheell2"
+						{parameters "ID=wheelleft2;"}
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							0.219635	3.45702	-0.0236635
+						}
+						{VolumeView "wheell2.ply"}
+					}
+				}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position -3.61628	0.111652	24.1753}
+			{VolumeView "body.ply"}
+			{bone "engine"
+				{parameters "ID=engine;"}
+				{Position 25.3651	-0.407501	-5.37435}
+				{VolumeView "engine.ply"}
+				{bone "fxlight"
+					{Position 12.845	0.0630083	0.325439}
+				}
+				{bone "headlightr"
+					{Position 9.00859	-8.79311	-1.96832}
+				}
+				{bone "headlightl"
+					{Position 9.24686	8.62448	-1.96832}
+				}
+			}
+			{bone "detail"
+				{parameters "ID=body;"}
+				{Position -4.79205	-17.4531	-0.4646}
+				{VolumeView "detail.ply"}
+			}
+			{bone revolute "steerrudder"
+				{parameters "ID=WheelRadius=0.2;"}
+				{Matrix34
+					0.287204	0	0.957869
+					0	1	0
+					-0.957869	0	0.287204
+					15.0591	7.44692	-1.01745
+				}
+				{VolumeView "steerrudder.ply"}
+			}
+			{bone "fxstop1"
+				{Position -34.3233	13.0976	-0.652161}
+			}
+			{bone "fxstop2"
+				{Position -34.5816	-12.5355	-0.652161}
+			}
+			{bone "fxsmoke1"
+				{Matrix34
+					0.954671	-0.297664	0
+					0.297664	0.954671	0
+					0	0	1
+					-10.1517	-17.5694	-13.2585
+				}
+			}
+			{bone "fxsmoke2"
+				{Matrix34
+					0.282834	-0.959169	0
+					0.959169	0.282834	0
+					0	0	1
+					-9.69753	17.6098	-13.2585
+				}
+			}
+			{bone "commander"
+				{Matrix34
+					0.851362	0.524577	0.00107813
+					-0.524325	0.851013	-0.0293418
+					-0.0163095	0.0244152	0.999569
+					4.92317	-8.46171	-11.6499
+				}
+			}
+			{bone "driver"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					4.92317	8.36675	-13.4178
+				}
+			}
+			{bone "visor"
+				{Position 21.9149	7.5134	7.5731}
+			}
+		}
+	}
+}
+{Volume "body1"
+	{Box 72.3633 24.0801 2.42044}
+	{Bone "body"}
+	{Position 1.85643	0.0587334	-13.1752}
+}
+{Volume "body2"
+	{Box 14.9987 32.1199 16.6291}
+	{Bone "body"}
+	{Position 2.79613	0.0281525	-4.2246}
+}
+{Volume "body3"
+	{Box 17.1865 33.5626 1.5867}
+	{Bone "body"}
+	{Position -25.4219	0.608109	0.513461}
+}
+{Volume "body4"
+	{Box 22.6247 16.8296 10.623}
+	{Bone "body"}
+	{Position -22.856	-0.0324626	-5.12081}
+}
+{Volume "body5"
+	{Box 11.1981 30.5342 8.91431}
+	{Bone "body"}
+	{Position -11.0737	0.418956	-0.401785}
+}
+{Volume "body6"
+	{Box 6.74476 22.6571 9.1394}
+	{Bone "body"}
+	{Position 19.8915	-0.865604	-7.34216}
+}
+{Volume "body7"
+	{Box 7.3474 29.9906 4.60983}
+	{Bone "body"}
+	{Position 12.1631	-0.831205	-12.2959}
+}
+{Volume "engine"
+	{Polyhedron "engine.vol"}
+	{Bone "engine"}
+	{Position 7.03645	0.0580595	0.631115}
+}
+{Volume "fuel"
+	{Box 6.61551 2.47633 8.80464}
+	{Bone "detail"}
+	{Position 0.0597773	-0.0318642	0.0545635}
+}
+{Volume "wheelleft1"
+	{Cylinder 9.36529 6.3264}
+	{Bone "steer_l1"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		0.0774918	-2.97308	0.255944
+	}
+}
+{Volume "wheelleft2"
+	{Cylinder 9.36529 6.3264}
+	{Bone "spring_l2"}
+	{Matrix34
+		1	0	0
+		0	0	1
+		0	-1	0
+		0.0246544	3.5145	-0.0680637
+	}
+}
+{Volume "wheelright1"
+	{Cylinder 9.36529 6.3264}
+	{Bone "steer_r1"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		-0.0657864	3.04313	-0.0752621
+	}
+}
+{Volume "wheelright2"
+	{Cylinder 9.36529 6.3264}
+	{Bone "spring_r2"}
+	{Matrix34
+		1	0	0
+		0	0	1
+		0	-1	0
+		0.728428	-2.37723	-0.255936
+	}
+}

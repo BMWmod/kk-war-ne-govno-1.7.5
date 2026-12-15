@@ -106,6 +106,7 @@
 )
 (define "UAV_kamikadze_usa"
 	{item "switchblade600 ammo" 1 {max 5}{value 50}}
+	{item "hero120 ammo" 1 {max 5}{value 50}}
 )
 (define "smallarms_west"	;common for USA and NATO
 	{item "standart ammo" 10 {max 30}{value 1}}				

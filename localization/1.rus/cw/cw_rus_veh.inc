@@ -1168,6 +1168,12 @@
 				{"namer_30mm"							"<c(FFFFFF)e(shadow)>Namer (30 мм)</c>"}
 				{"achzarit_mk2"							"<c(FFFFFF)e(shadow)>Achzarit Mk.2</c>"}
 				{"achzarit_mk1"							"<c(FFFFFF)e(shadow)>Achzarit Mk.1</c>"}
+				{"nagmachon"						"<c(FFFFFF)e(shadow)>Нагмахон</c>"}
+				{"hmmwv_rcws_idf"						"<c(FFFFFF)e(shadow)>HMMWV (M2HB)</c>"}
+				{"ram_idf"						"<c(FFFFFF)e(shadow)>RAM (M2HB)</c>"}
+				{"desert_raider_idf"						"<c(FFFFFF)e(shadow)>Дезерт Рейдер</c>"}
+				{"hero120_catapult"						"<c(FFFFFF)e(shadow)>Hero-120</c>"}
+				{"hero120"						"<c(FFFFFF)e(shadow)>Hero-120</c>"}
 			;nato
 				{"pt-91"								"<c(FFFFFF)e(shadow)>PT-91 Twardy</c>"}
 				{"t72m4cz"								"<c(FFFFFF)e(shadow)>T-72M4CZ</c>"}

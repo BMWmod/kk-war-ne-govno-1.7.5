@@ -64,6 +64,27 @@
 			{"idf_vdv(isr)"						"<c(FFFFFF)e(shadow)>Отделение Sayeret Matkal</c>"}
 			{"idf_sniper(isr)"						"<c(FFFFFF)e(shadow)>Снайперская пара</c>"}
 			{"idf_at_rifle(isr)"						"<c(FFFFFF)e(shadow)>12.7мм Снайперская пара</c>"}
+			{"arm_inf(isr)"						"<c(FFFFFF)e(shadow)>Мотопехота 7-й бригады</c>"}
+			{"arm_saper(isr)"						"<c(FFFFFF)e(shadow)>Сапёры</c>"}
+			{"givati_scout(isr)"						"<c(FFFFFF)e(shadow)>Разведка «Шакед»</c>"}
+			{"givati_mg(isr)"						"<c(FFFFFF)e(shadow)>Группа огневой поддержки</c>"}
+			{"givati_at(isr)"						"<c(FFFFFF)e(shadow)>Противотанковая группа</c>"}
+			{"tzanhanim(isr)"						"<c(FFFFFF)e(shadow)>Парашютисты «Цанханим»</c>"}
+			{"maglan(isr)"						"<c(FFFFFF)e(shadow)>ПТ-группа «Маглан»</c>"}
+			{"spec_sniper(isr)"						"<c(FFFFFF)e(shadow)>Снайперская группа спецназа</c>"}
+			{"idf_fpv(isr)"						"<c(FFFFFF)e(shadow)>Оператор FPV-дронов</c>"}
+			{"hmmwv_palsar7"						"<c(FFFFFF)e(shadow)>HMMWV разведки «Палсар 7»</c>"}
+			{"nameri_arm"						"<c(FFFFFF)e(shadow)>Мотопехота 7-й бригады на Namer</c>"}
+			{"m939i_givati"						"<c(FFFFFF)e(shadow)>Пехота на M939</c>"}
+			{"eitan_apc_agsi"						"<c(FFFFFF)e(shadow)>Пехотное отделение на Eitan (Mk19)</c>"}
+			{"hmmwv_sayeret"						"<c(FFFFFF)e(shadow)>Sayeret Matkal на HMMWV</c>"}
+			{"uh60_sayeret"						"<c(FFFFFF)e(shadow)>Sayeret Matkal на UH-60 «Яншуф»</c>"}
+			{"nagmachon_arm"						"<c(FFFFFF)e(shadow)>Мотопехота на «Нагмахоне»</c>"}
+			{"hmmwv_rcws_idf"						"<c(FFFFFF)e(shadow)>HMMWV (M2HB, дистанционный)</c>"}
+			{"ram_idf"						"<c(FFFFFF)e(shadow)>RAM (M2HB)</c>"}
+			{"desert_raider_sayeret"						"<c(FFFFFF)e(shadow)>Sayeret Matkal на «Дезерт Рейдер»</c>"}
+			{"hero120_catapult"						"<c(FFFFFF)e(shadow)>Hero-120</c>"}
+			{"yahalom(isr)"						"<c(FFFFFF)e(shadow)>Сапёры «Яхалом»</c>"}
 ;________________________________________________________________________________________________________
 ;Китай
 	;общие войска

@@ -1,0 +1,16 @@
+{from "pattern proj_impactor"
+	{entity "hero120_impactor_direct_hit"}
+              {inventory
+		{weight 100}
+		{size 5 1}
+	}
+	{tag "no_ricochet" "big" "size2" "88to105" "pierce" "rpg_shell" "fx_90_110" "fx_cm"} 
+	;БЧ от Javelin
+	;2.67 кг ВВ - БЧ 8,4, кумулятивный расчет 
+	{tag "he_2to4_5"}
+	{damage blastwave {energy 1.5} {area 5 6}}
+        {damage add blastwave {energy 3.5} {area 2.6 3}}
+        {damage add blastwave {energy 8} {area 0.5 0.5}}
+	{damage cumulative {damage 650} {distance 3}}
+ 
+}

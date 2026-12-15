@@ -1,0 +1,218 @@
+;Nagmachon (IDF heavy APC): a Centurion hull without the turret, with an armoured casemate on the roof, Blazer ERA and thick side
+;skirts; four 7.62 mm FN MAG fire from the casemate, two forward and two to the rear, each with its own gunner.
+;Data: 52 t, 750 hp diesel; crew of driver + 4 gunners, 8 troops.
+;Model: Hotmod1968 fork "UFO Aftermath" (nagmachon); ERA tiles renamed to the Cold War d_aN scheme.
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.4))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "heavy_M" "vision_lev05"}
+	{targetSelector "tank"}
+	{targetClass "tank"}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+;armour, front side rear top: the Centurion hull (118 51 38 25) with the add-on armour; the casemate is proof against heavy machine guns
+	("armor_heavy" turret(70 60 60 30) body(160 80 45 30))
+;Blazer tiles on the glacis and round the casemate: every tile fires once and disappears
+("ERA_element" args 1) ("ERA_element" args 2) ("ERA_element" args 3) ("ERA_element" args 4) ("ERA_element" args 5) ("ERA_element" args 6) ("ERA_element" args 7) ("ERA_element" args 8)
+("ERA_element" args 9) ("ERA_element" args 10) ("ERA_element" args 11) ("ERA_element" args 12) ("ERA_element" args 13) ("ERA_element" args 14) ("ERA_element" args 15) ("ERA_element" args 16)
+("ERA_element" args 17) ("ERA_element" args 18) ("ERA_element" args 19) ("ERA_element" args 20) ("ERA_element" args 21) ("ERA_element" args 22) ("ERA_element" args 23) ("ERA_element" args 24)
+("ERA_element" args 25) ("ERA_element" args 26) ("ERA_element" args 27) ("ERA_element" args 28) ("ERA_element" args 29) ("ERA_element" args 30) ("ERA_element" args 31) ("ERA_element" args 32)
+("ERA_element" args 33) ("ERA_element" args 34) ("ERA_element" args 35) ("ERA_element" args 36) ("ERA_element" args 37) ("ERA_element" args 38) ("ERA_element" args 39) ("ERA_element" args 40)
+	("d_a_super_blazer")
+;side skirts: spaced plates over the tracks, as on the Achzarit and the Namer
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldr1" {tags "shield"}}
+	{component "shieldr2" {tags "shield"}}
+	{component "shieldr3" {tags "shield"}}
+	{component "shieldr4" {tags "shield"}}
+	{component "shieldr5" {tags "shield"}}
+	{extender "shield"
+		{on}
+	}
+	{armor
+		{setting "shield"
+			{thickness 45}
+			{durability {blast {value 60}} {pierce {koef 999}}}
+			{threshold {blast {value 20}}}
+			{volumes "shield*"}
+		}
+	}
+;====================================
+;hatches: driver front (open_driver), troops and gunners through the two side doors of the hull roof (open_left, open_right)
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_pz4_driver"} {end "seat_gunner_stand"} {base "open_driver"}}
+			{reverse 	{end	"board_pz4_driver" -1} {base "open_driver" -1}}
+		}
+		{anm "left"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"} {base "open_left"}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open_left"}}
+		}
+		{anm "right"
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"} {base "open_right"}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open_right"}}
+		}
+	}
+	("crew_inside")
+	{placer
+		{place "driver" {group "crew"} {visor "driver"}}
+		{place "gunner" {group "crew"} {visor "mgun"}}
+		{place "gunner3" {group "crew"} {visor "mgun2"}}
+		{place "gunner4" {group "crew"} {visor "mgun3"}}
+		{place "gunner5" {group "crew"} {visor "mgun4"}}
+	}
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+	{boarder
+		{door "emit0"}
+		{door "emit1"}
+		{door "emit2"}
+		{link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+		{link "emit1" "gunner" {anm "left"} {forward putoff} {reverse puton}}
+		{link "emit2" "gunner3" {anm "right"} {forward putoff} {reverse puton}}
+		{link "emit1" "gunner4" {anm "left"} {forward putoff} {reverse puton}}
+		{link "emit2" "gunner5" {anm "right"} {forward putoff} {reverse puton}}
+	}
+	("crew_human" place(seat1)	door(emit1)  animation(left)	group(passengers))
+	("crew_human" place(seat2)	door(emit2)  animation(right)	group(passengers))
+	("crew_human" place(seat3)	door(emit1)  animation(left)	group(passengers))
+	("crew_human" place(seat4)	door(emit2)  animation(right)	group(passengers))
+	("crew_human" place(seat5)	door(emit1)  animation(left)	group(passengers))
+	("crew_human" place(seat6)	door(emit2)  animation(right)	group(passengers))
+	("crew_human" place(seat7)	door(emit1)  animation(left)	group(passengers))
+	("crew_human" place(seat8)	door(emit2)  animation(right)	group(passengers))
+	{sensor
+		{visor "mgun"			;front left
+			{vision "vehicle_main"}
+			{bone "mgun1"}
+		}
+		{visor "mgun2"			;front right
+			{vision "vehicle_main"}
+			{bone "mgun2"}
+		}
+		{visor "mgun3"			;rear left
+			{vision "vehicle_main"}
+			{bone "mgun3"}
+		}
+		{visor "mgun4"			;rear right
+			{vision "vehicle_main"}
+			{bone "mgun4"}
+		}
+	}
+;=================================================
+	{extender "inventory"
+		{box
+			{item "ammo 762Nato" 9000}
+			{item "ammo smoke_shtora" 12}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "mgun"
+			{type "mgun_left"}
+			{weapon "FN_MAG" filled}
+			{foresight "foresight3"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun1"
+			{type "mgun_right"}
+			{weapon "FN_MAG" filled}
+			{foresight "foresight4"}
+			{gunner "gunner3"}
+			{charger "gunner3"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun2"
+			{type "mgun_left"}
+			{weapon "FN_MAG" filled}
+			{foresight "foresight5"}
+			{gunner "gunner4"}
+			{charger "gunner4"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun3"
+			{type "mgun_right"}
+			{weapon "FN_MAG" filled}
+			{foresight "foresight6"}
+			{gunner "gunner5"}
+			{charger "gunner5"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun18"			;smoke grenade launcher, left
+			{type "mgun_left"}
+			{weapon "6xsmokegun_adrams" filling "smoke_shtora ammo" 6}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 6}
+			{basic}
+		}
+		{place "mgun19"			;smoke grenade launcher, right
+			{type "mgun_right"}
+			{weapon "6xsmokegun_adrams" filling "smoke_shtora ammo" 6}
+			{gunner "gunner3"}
+			{charger "gunner3"}
+			{foresight "foresight20"}
+			{barrels 6}
+			{basic}
+		}
+	}
+;every gun covers its own corner; the mounts are cut from the aim chain of the hull
+	{mass 52000}
+	{props "gml_drive" "gml_v32"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.47) len(1.54))
+		{Locomotion ("CW_track_moveparam"
+			Mass(52.0)
+			Width(3.4)
+			Power(750)
+			Realspeed(45)
+			Gamespeed(32)
+		)
+		{RearGears		0.20 0.40 0.51}}
+		("CW_fuelbag" Range(300) Fuelvolume(1000))
+		("CW_speed_lev" Gamespeed(32))
+	}
+	{props "cwfs_fuel_500"}
+	("two_headlights")
+	{Extension "nagmachon.mdl"}
+	{bone "turret_mgun1" {limits -15 90} {speed 0.03} {terminator}}
+	{bone "mgun1" {limits -15 10} {speed 0.007}}
+	{bone "turret_mgun2" {limits -90 15} {speed 0.03} {terminator}}
+	{bone "mgun2" {limits -15 10} {speed 0.007}}
+	{bone "turret_mgun3" {limits -90 15} {speed 0.03} {terminator}}
+	{bone "mgun3" {limits -15 10} {speed 0.007}}
+	{bone "turret_mgun4" {limits -15 90} {speed 0.03} {terminator}}
+	{bone "mgun4" {limits -15 10} {speed 0.007}}
+	("missile_aimpoint_custom" height(1.3) front(0) side(0))
+	{props "cwps3_fixmarker3"}
+	("cwts_buksir")
+}

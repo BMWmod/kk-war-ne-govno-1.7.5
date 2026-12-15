@@ -1,0 +1,128 @@
+;RAM (RAMTA light armoured car): open-topped 4x4, 8 mm steel against rifle fire and splinters, M2HB at the front right, 4 seats.
+;Data: 4.3 t, 170 hp, 96 km/h, range 750 km. Model: Hotmod1968 fork "UFO Aftermath" (ram_recce), repainted in our IDF colour.
+{Entity
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc"  scale(0.9))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{props "vehicle" "turret" "wheeled" "4_wheels" "car" "ram_idf" "with_open_zpu" "vision_lev03"}
+	{targetClass "armoredcar"}
+	{PatherId "vehicle.small"}
+	("armor_car_STANAG2a")
+	{Volume "body1"
+		{tags "body"}
+		{component "body"}
+		{thickness 9}
+	}
+	{Volume "body2"
+		{tags "body"}
+		{component "body"}
+		{thickness 9}
+	}
+	{Volume "detail1"
+		{tags "body"}
+		{component "body"}
+		{thickness 3}
+	}
+	{Volume "shieldl1"
+		{tags "body"}
+		{component "body"}
+		{thickness 9}
+	}
+	{Volume "shieldr1"
+		{tags "body"}
+		{component "body"}
+		{thickness 9}
+	}
+	{Volume "engine"
+		{tags "engine"}
+		{component "engine"}
+		{thickness 8}
+	}
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("crew_2_human")
+	{placer {place "commander" remove}}
+	("crew_human" place(gunner2) bone(gunner2) door(emit2) animation(gunner2))
+	("crew_human" place(seat1) bone(seat1) door(emit3) animation(passenger))
+	("crew_human" place(seat2) bone(seat2) door(emit3) animation(passenger))
+	("crew_human" place(seat3) bone(seat3) door(emit4) animation(passenger2))
+	("crew_human" place(seat4) bone(seat4) door(emit4) animation(passenger2))
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_tank_left"} {end "seat_Willis_driver"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+		{anm "gunner2"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+		{anm "passenger"
+			{forward	{begin	"board_tank_left"} {end "seat_Willis_passenger"}}
+			{reverse 	{end	"emit_tank_2_hold" 1}}
+		}
+		{anm "passenger2"
+			{forward	{begin	"board_tank_right"} {end "seat_Willis_passenger"}}
+			{reverse 	{end	"emit_tank_2_hold" 1}}
+		}
+	}
+	{placer
+		{place "driver"		{group "crew"} {visor "driver"}}
+		{place "gunner2"	{group "crew"} {visor "mgun"} {turnoff {targetable 0}}}
+	}
+	{sensor
+		{visor "driver"
+			{bone "visor2"}
+			{vision "moto_crew"}
+		}
+		{visor "mgun"
+			{bone "visor1"}
+			{vision "vehicle_top_mgun"}
+		}
+	}
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon mgun"}
+		}
+		{Box
+			{Size 6 10}
+			{weight 1500}
+			{item "ammo 50Nato" 1000}
+			{item "ammo 50NatoAP" 200}
+			{item "browning_m2hb" filled {user "mgun"}}
+		}
+	}
+	{Weaponry
+		{place "mgun"
+			{type "mgun_aa"}
+			{gunner "gunner2"}
+			{charger "gunner2"}
+			{LinkBone "mgun"}
+			{LinkAnimation "off"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+	}
+	{mass 4300}
+	{props "gml_drive" "gml_v57"}
+	{Chassis
+		("CW_wheels"
+			Mass(4.3)
+			Turnradius(7.5)
+			Power(170)
+			Realspeed(96)
+			Gamespeed(57)
+			Range(750)
+			Fuelvolume(160)
+		)
+		("car_trace" fx("tracewheel04") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel04") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+	}
+	{props "cwfs_fuel_80"}
+	("two_headlights")
+	{Extension "ram_idf.mdl"}
+	{bone "turret_mgun" {limits -50 50} {speed 0.03}}
+	{bone "mgun_rot" {limits -10 20}}
+	("missile_aimpoint_tanksize")
+}

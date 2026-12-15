@@ -1,0 +1,105 @@
+{Skeleton
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{parameters "CommonMesh;ID=body;"}
+			{Matrix34
+				0.998728	0	-0.0504339
+				-0.00218556	0.999061	-0.04328
+				0.0503865	0.0433352	0.997789
+				0.0528094	-0.0338297	5.99584
+			}
+			{VolumeView "body.ply"}
+			{bone revolute "turret_mgun"
+				{parameters "ID=body;"}
+				{Position 20.2921	-10.6456	22.0158}
+				{VolumeView "turret_mgun.ply"}
+			}
+			{bone "engine"
+				{parameters "ID=body;"}
+				{Position -24.8545	0.0338299	19.6786}
+				{VolumeView "engine.ply"}
+			}
+			{bone "shieldl1"
+				{parameters "ID=shieldL1;"}
+				{Position 38.3186	16.0058	4.49139}
+				{VolumeView "shieldl1.ply"}
+			}
+			{bone "shieldr1"
+				{parameters "ID=shieldR1;"}
+				{Position 38.3186	-15.9382	4.4914}
+				{VolumeView "shieldr1.ply"}
+			}
+		}
+		{bone "pivot_front"
+			{parameters "ID=body;"}
+			{Position 37.8647	1.42143	7.74005}
+			{VolumeView "pivot_front.ply"}
+			{bone revolute "steer_r1"
+				{Matrix34
+					1	0	0
+					0	-1	0
+					0	0	-1
+					-0.746964	-16.9056	-2.64645
+				}
+				{bone revolute "wheelr1"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						-1	0	0
+						0	0	-1
+						0	-1	0
+						-0.00457001	3.17637	0.444274
+					}
+					{VolumeView "wheelr1.ply"}
+				}
+			}
+			{bone revolute "steer_l1"
+				{Matrix34
+					1	0	0
+					0	-1	0
+					0	0	-1
+					-0.746964	13.8768	-2.64645
+				}
+				{bone revolute "wheell1"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						-0.00457382	-3.24699	0.444304
+					}
+					{VolumeView "wheell1.ply"}
+				}
+			}
+		}
+		{bone "pivot_back"
+			{parameters "ID=body;"}
+			{Position -32.0172	1.42143	5.69293}
+			{VolumeView "pivot_back.ply"}
+			{bone revolute "wheelr2"
+				{parameters "ID=wheelright2;"}
+				{Matrix34
+					-1	0	0
+					0	0	1
+					0	1	0
+					-3.46503	-20.0819	-1.04361
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheell2"
+				{parameters "ID=wheelleft2;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-3.46503	17.1238	-1.04362
+				}
+				{VolumeView "wheell2.ply"}
+			}
+		}
+	}
+}
