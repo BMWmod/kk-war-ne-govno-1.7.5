@@ -1169,6 +1169,8 @@
 				{"achzarit_mk2"							"<c(FFFFFF)e(shadow)>Achzarit Mk.2</c>"}
 				{"achzarit_mk1"							"<c(FFFFFF)e(shadow)>Achzarit Mk.1</c>"}
 				{"nagmachon"						"<c(FFFFFF)e(shadow)>Нагмахон</c>"}
+				{"zelda_idf"						"<c(FFFFFF)e(shadow)>M113 «Зельда»</c>"}
+				{"m113_robot_idf"						"<c(FFFFFF)e(shadow)>M113-камикадзе</c>"}
 				{"hmmwv_rcws_idf"						"<c(FFFFFF)e(shadow)>HMMWV (M2HB)</c>"}
 				{"ram_idf"						"<c(FFFFFF)e(shadow)>RAM (M2HB)</c>"}
 				{"desert_raider_idf"						"<c(FFFFFF)e(shadow)>Дезерт Рейдер</c>"}

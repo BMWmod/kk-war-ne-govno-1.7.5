@@ -1,0 +1,89 @@
+{Skeleton
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{parameters "CommonMesh;ID=body;"}
+			{Position -1.7285	-0.00359967	15.8491}
+			{VolumeView "body.ply"}
+			{bone revolute "turret_mgun"
+				{parameters "ID=body;"}
+				{Position 0.966326	-0.0179749	20.8196}
+				{VolumeView "turret_mgun.ply"}
+			}
+			{bone revolute "wheell1"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					42.4397	21.3239	-3.93493
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheell7"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-38.3475	21.2322	-6.06202
+				}
+				{VolumeView "wheell7.ply"}
+			}
+			{bone revolute "wheelr1"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					-1	0	0
+					0	0	1
+					0	1	0
+					42.4397	-21.3167	-3.93493
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "wheelr7"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					-1	0	0
+					0	0	1
+					0	1	0
+					-38.3475	-21.225	-6.06202
+				}
+				{VolumeView "wheelr7.ply"}
+			}
+			{bone "shieldr1"
+				{parameters "ID=body;"}
+				{Position 5.183	0.00359967	10.0613}
+				{VolumeView "shieldr1.ply"}
+			}
+			{bone "anten"
+				{parameters "ID=turret;"}
+				{Position -22.2617	-22.3147	25.1782}
+				{VolumeView "anten.ply"}
+			}
+		}
+		{bone "wheelsl"
+			{parameters "ID=trackleft;"}
+			{Position 3.9174	17.0563	8.74428}
+			{VolumeView "wheelsl.ply"}
+			{bone "trackl"
+				{parameters "CommonMesh;ID=trackleft;"}
+				{Position -3.22106	3.74325	0.419493}
+				{VolumeView "trackl.ply"}
+			}
+		}
+		{bone "wheelsr"
+			{parameters "ID=trackright;"}
+			{Position 3.91739	-17.0918	8.74427}
+			{VolumeView "wheelsr.ply"}
+			{bone "trackr"
+				{parameters "CommonMesh;ID=trackright;"}
+				{Position -3.22106	-3.71506	0.419497}
+				{VolumeView "trackr.ply"}
+			}
+		}
+	}
+}

@@ -80,6 +80,9 @@
 			{"hmmwv_sayeret"						"<c(FFFFFF)e(shadow)>Sayeret Matkal на HMMWV</c>"}
 			{"uh60_sayeret"						"<c(FFFFFF)e(shadow)>Sayeret Matkal на UH-60 «Яншуф»</c>"}
 			{"nagmachon_arm"						"<c(FFFFFF)e(shadow)>Мотопехота на «Нагмахоне»</c>"}
+			{"zelda_idf"						"<c(FFFFFF)e(shadow)>M113 «Зельда»</c>"}
+			{"zelda_idfi"						"<c(FFFFFF)e(shadow)>Отделение на «Зельде»</c>"}
+			{"m113_robot_idf"						"<c(FFFFFF)e(shadow)>M113-камикадзе</c>"}
 			{"hmmwv_rcws_idf"						"<c(FFFFFF)e(shadow)>HMMWV (M2HB, дистанционный)</c>"}
 			{"ram_idf"						"<c(FFFFFF)e(shadow)>RAM (M2HB)</c>"}
 			{"desert_raider_sayeret"						"<c(FFFFFF)e(shadow)>Sayeret Matkal на «Дезерт Рейдер»</c>"}

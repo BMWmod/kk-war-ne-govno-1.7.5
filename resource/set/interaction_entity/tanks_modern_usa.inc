@@ -752,6 +752,275 @@
 	("radar_params" triplex(additional_triplex) visor(visor3) anim_rotate(radar_loop) marker(antirad_generator_usa))
 }
 {
+	"zelda_idf"
+	;M2HB gunner in the cupola, two MAG gunners in the cargo hatch; they duck and come up together
+	("m113_sound")
+	{
+		on "cwsh_update_hatch" overload			("update_hatch" wind(false) place(gunner2))			("update_hatch" wind(false) place(gunner3))
+	}
+	{
+		on "update_hatch_on_spawn"  overload			("update_hatch" wind(true) place(gunner2))			("update_hatch" wind(true) place(gunner3))
+		{
+			tags remove "cw_panorama_work"
+		}
+		{
+			call "update_cw_panorama"
+		}
+	}
+	("update_hatch_event" event(operatable on) place(gunner3))		("update_hatch_event" event(operatable off) place(gunner3))		("update_hatch_event" event(crew in) place(gunner3))		("update_hatch_event" event(crew out) place(gunner3))
+	{
+		on "update_zpu"
+		{
+			if tagged "cwsh_zpu_off"
+			{
+				with_linked_entity "gunner2"
+				{
+					ani_wind "into_hatch_high" end
+				}
+			}
+			{
+				with_linked_entity "gunner3"
+				{
+					ani_wind "into_hatch_high" end
+				}
+			}
+			{
+				with_linked_entity "gunner4"
+				{
+					ani_wind "into_hatch_high" end
+				}
+			}
+		}
+		{
+			kill_delay "cwsh_disable_zpu"
+		}
+		{
+			if tagged "cwsh_tempdisable_zpu"
+			{
+				delay 15 "cwsh_disable_zpu"
+				{
+					if  tagged "cwsh_tempdisable_zpu"
+					{
+						tags remove "cwsh_tempdisable_zpu"
+					}
+					{
+						call "cwsh_enable_zpu"
+					}
+				}
+			}
+		}
+	}
+	{
+		on "cwsh_gunner_in" overload
+		{
+			with_linked_entity "gunner2"
+			{
+				ani_play "into_hatch_high"
+			}
+		}
+		{
+			with_linked_entity "gunner3"
+			{
+				ani_play "into_hatch_high"
+			}
+		}
+		{
+			with_linked_entity "gunner4"
+			{
+				ani_play "into_hatch_high"
+			}
+		}
+	}
+	{
+		on "cwsh_gunner_out" overload
+		{
+			with_linked_entity "gunner2"
+			{
+				ani_play "into_hatch_high" -1
+			}
+		}
+		{
+			with_linked_entity "gunner3"
+			{
+				ani_play "into_hatch_high" -1
+			}
+		}
+		{
+			with_linked_entity "gunner4"
+			{
+				ani_play "into_hatch_high" -1
+			}
+		}
+		{
+			delay 1.5
+			{
+				if not tagged "cwsh_tempdisable_zpu"
+				{
+					if not tagged "cwsh_zpu_off"
+					{
+						with_linked_entity "gunner2"
+						{
+							ani_wind "seat_gunner_stand" end
+						}
+					}
+					{
+						with_linked_entity "gunner3"
+						{
+							ani_wind "seat_gunner_stand" end
+						}
+					}
+					{
+						with_linked_entity "gunner4"
+						{
+							ani_wind "seat_gunner_stand" end
+						}
+					}
+				}
+			}
+		}
+	}
+	{
+		on "zpu_gunner2_hatch_open"
+		{
+			ani_wind "open" end
+		}
+	}
+	{
+		on "zpu_gunner2_hatch_close"
+		{
+			ani_wind "open" begin
+		}
+	}
+	{
+		on "zpu_gunner2_hatch_opening"
+		{
+			ani_play "open" resume
+		}
+	}
+	{
+		on "zpu_gunner2_hatch_closing"
+		{
+			ani_play "open" -1 resume
+		}
+	}
+	{
+		on "zpu_gunner3_hatch_open"
+		{
+			ani_wind "open_top" end
+		}
+	}
+	{
+		on "zpu_gunner3_hatch_close"
+		{
+			ani_wind "open_top" begin
+		}
+	}
+	{
+		on "zpu_gunner3_hatch_opening"
+		{
+			ani_play "open_top" resume
+		}
+	}
+	{
+		on "zpu_gunner3_hatch_closing"
+		{
+			ani_play "open_top" -1 resume
+		}
+	}
+	{
+		on "update_mgun" overload
+		{
+			if work "mgun"
+			{
+				if tagged "cwsh_zpu_off"
+				{
+					weapon_work "mgun" 0
+				}
+				else
+				{
+					inherited
+				}
+			}
+		}
+	}
+	{
+		on "update_mgun2" overload
+		{
+			if work "mgun2"
+			{
+				if tagged "cwsh_zpu_off"
+				{
+					weapon_work "mgun2" 0
+				}
+				else
+				{
+					inherited
+				}
+			}
+		}
+	}
+	{
+		on "update_mgun3" overload
+		{
+			if work "mgun3"
+			{
+				if tagged "cwsh_zpu_off"
+				{
+					weapon_work "mgun3" 0
+				}
+				else
+				{
+					inherited
+				}
+			}
+		}
+	}
+}
+{
+	"m113_robot_idf"
+	;the charge goes off on an attack order (the robot dies with it) or when the robot is knocked out, once either way
+	("m113_sound")
+	{
+		on fire "gun"
+		{
+			delay 0.1
+			{
+				call "_explosion"
+			}
+		}
+	}
+	{
+		on "robot_cookoff"
+		{
+			if not "robot_detonated"
+			{
+				set "robot_detonated" 1
+			}
+			{
+				stuff_detonate
+			}
+		}
+	}
+	{
+		on "_explosion" overload
+		{
+			call "robot_cookoff"
+		}
+		{
+			inherited
+		}
+	}
+	{
+		on "_burnout" overload
+		{
+			call "robot_cookoff"
+		}
+		{
+			inherited
+		}
+	}
+}
+{
 	"m113a"		("m113_sound")
 	{
 		on "update_hatch_on_spawn"			("update_hatch" wind(true) place(gunner))

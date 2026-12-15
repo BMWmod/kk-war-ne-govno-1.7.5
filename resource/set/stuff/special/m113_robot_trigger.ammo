@@ -1,0 +1,13 @@
+;The trigger of the M113 robot: a harmless round, the real charge (500kg_kamikadze in the stuff extender) is set off by the "fire" event.
+;A round with a blast must not be used here: the engine moves the aim point of an order out to the safe distance of its blast,
+;far beyond the 7 m range, and the order never fires.
+{bullet
+	{tag "ammo"}
+	{tag "fpv_attack"}
+	{tag "no_ricochet"}
+	{inventory
+		{size 0 0}
+		{weight 1}
+	}
+	{mass 0.001}
+}

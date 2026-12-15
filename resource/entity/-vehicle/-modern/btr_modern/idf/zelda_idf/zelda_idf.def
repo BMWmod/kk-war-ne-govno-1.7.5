@@ -1,0 +1,171 @@
+;Zelda: the IDF's M113 with the Toga add-on armour (spaced steel plates over the front and the sides), M2HB at the commander's
+;cupola and two FN MAG at the cargo hatch; driver + 3 gunners, 8 troops.
+;Data: 12.3 t with the armour, 215 hp. The plates cost it the ability to swim.
+;Model: Hotmod1968 fork "UFO Aftermath" (vayzata), repainted in our IDF colour.
+{ArmoredCar
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "vision_lev04" "with_open_zpu" "zelda_idf"}
+	{targetClass "light_tank"}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+;armour, front side rear top: the same aluminium hull as our M113
+	("armor_light" turret(15 15 15 15) body(13 13 13 11))
+	("armor_engine"  t(20))
+;Toga: the plates stand off from the hull, stop heavy machine guns and set off HEAT rounds early
+	{component "shieldr1" {tags "shield"}}
+	{extender "shield"
+		{on}
+	}
+	{armor
+		{setting "shield"
+			{thickness 15}
+			{durability {blast {value 60}} {pierce {koef 999}}}
+			{threshold {blast {value 20}}}
+			{volumes "shield*"}
+		}
+	}
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_tank_left"} {base "open_driver"}}
+			{reverse 	{end	"board_tank_left" -1} {base "open_driver" -1}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"board_tank_right" -1}}
+		}
+		{anm "gunner_l"
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"board_tank_left" -1}}
+		}
+		{anm "passengers1"
+			{forward	{begin	"board_sd222_driver"} {base "open_back"}}
+			{reverse 	{end	"board_sd222_driver" -1} {base "open_back" -1}}
+		}
+	}
+	{placer
+		{place "driver"  {group "crew"} {visor "driver"}}
+		{place "gunner2" {group "crew"} {linkbone "gunner2"} {turnoff {targetable 0}} {visor "mgun"} {openForCrush}}
+		{place "gunner3" {group "crew"} {linkbone "gunner3"} {turnoff {targetable 0}} {visor "mgun2"} {openForCrush}}
+		{place "gunner4" {group "crew"} {linkbone "gunner4"} {turnoff {targetable 0}} {visor "mgun3"} {openForCrush}}
+	}
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+	{boarder
+		{door "emit1"}
+		{door "emit2"}
+		{link "emit1" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+		{link "emit2" "gunner2" {anm "gunner"} {forward putoff} {reverse puton}}
+		{link "emit1" "gunner3" {anm "gunner_l"} {forward putoff} {reverse puton}}
+		{link "emit2" "gunner4" {anm "gunner"} {forward putoff} {reverse puton}}
+	}
+	("crew_human" place(seat1)	door(emit3)  animation(passengers1)	group(passengers))
+	("crew_human" place(seat2)	door(emit4)  animation(passengers1)	group(passengers))
+	("crew_human" place(seat3)	door(emit3)  animation(passengers1)	group(passengers))
+	("crew_human" place(seat4)	door(emit4)  animation(passengers1)	group(passengers))
+	("crew_human" place(seat5)	door(emit3)  animation(passengers1)	group(passengers))
+	("crew_human" place(seat6)	door(emit4)  animation(passengers1)	group(passengers))
+	("crew_human" place(seat7)	door(emit3)  animation(passengers1)	group(passengers))
+	("crew_human" place(seat8)	door(emit4)  animation(passengers1)	group(passengers))
+	{sensor
+		{visor "driver"
+			{vision "tank_driver"}
+			{bone "visor2"}
+		}
+		{visor "mgun"
+			{vision "vehicle_top_mgun"}
+			{bone "visor1"}
+		}
+		{visor "mgun2"
+			{vision "vehicle_top_mgun"}
+			{bone "mgun2"}
+		}
+		{visor "mgun3"
+			{vision "vehicle_top_mgun"}
+			{bone "mgun3"}
+		}
+	}
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon mgun"}
+		}
+		{Box
+			{size 8 10}
+			{item "ammo 50Nato" 1200}
+			{item "ammo 762Nato" 4000}
+			{item "browning_m2hb" filled {user "mgun"}}
+		}
+	}
+	{Weaponry
+		{place "mgun"
+			{type "mgun_aa"}
+			{LinkBone "mgun"}
+			{LinkAnimation "off"}
+			{gunner "gunner2"}
+			{charger "gunner2"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun2"
+			{type "mgun_left"}
+			{weapon "fn_mag" filled}
+			{LinkBone "mgun2"}
+			{LinkAnimation "off"}
+			{gunner "gunner3"}
+			{charger "gunner3"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun3"
+			{type "mgun_right"}
+			{weapon "fn_mag" filled}
+			{LinkBone "mgun3"}
+			{LinkAnimation "off"}
+			{gunner "gunner4"}
+			{charger "gunner4"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+	}
+	{mass 12300}
+	{props "gml_drive" "gml_v36"}
+	{Chassis
+		("tank_trace" fx("tracks_sm") step(0.15) len(0.45))
+		("CW_tracks"
+			Mass(12.3)
+			Width(2.69)
+			Power(215)
+			Realspeed(58)
+			Gamespeed(36)
+			Range(480)
+			Fuelvolume(360)
+		)
+	}
+	{props "cwfs_fuel_300"}
+	("two_headlights")
+	{Extension "zelda_idf.mdl"}
+;every mount is a small turret of its own: cut from the aim chain of the hull
+	{bone "turret_mgun" {limits -60 60} {speed 0.03} {terminator}}
+	{bone "mgun_rot" {limits -10 25}}
+	{bone "turret_mgun2" {limits -50 60} {speed 0.03} {terminator}}
+	{bone "mgun_rot2" {limits -10 20}}
+	{bone "turret_mgun3" {limits -60 50} {speed 0.03} {terminator}}
+	{bone "mgun_rot3" {limits -10 20}}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+}
