@@ -529,6 +529,7 @@
 			;rus
 				;9k72
 					{"9k72"								"<c(FFFFFF)e(shadow)>9К72 Эльбрус</c>"}
+					{"s2_sopka"   "<c(FFFFFF)e(shadow)>С-2 «Сопка»</c>"}
 					{"9k72_for_single"					"<c(FFFFFF)e(shadow)>9К72 Эльбрус</c>"}
 				;bm-30_tornado_s
 					{"bm-30_smerch"						"<c(FFFFFF)e(shadow)>БМ-30 Смерч</c>"}

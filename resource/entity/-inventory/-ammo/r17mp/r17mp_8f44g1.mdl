@@ -1,0 +1,31 @@
+{Skeleton
+	{bone "body"
+		{Orientation 1 0 0 0 -1 0 0 0 1}
+		{VolumeView "r17mp_8f44g1.ply"}
+		{bone "tail" {Position -212 0 0}}
+	}
+}
+{Volume "body"
+	{Box 236 20 20}
+	{Bone "body"}
+	{Position -90 0 0}
+}
+{Volume "select"
+	{Box 262 32 32}
+	{Bone "body"}
+	{Position -81 0 0}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin -85 -530 70}
+			{lookat -81 0 0}
+			{fov 31}
+			{horizon 180}
+		}
+		{lights
+			{"0" {type point} {position -60 -65 60}}
+			{"1" {type directional} {direction -0.15 0.5 -0.5}}
+		}
+	}
+}

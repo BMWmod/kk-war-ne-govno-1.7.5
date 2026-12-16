@@ -167,6 +167,31 @@
 {
 	"vehicle_common"
 	{
+		on blast_hit
+		{if stuff "r17mp_suppression"
+			{if operatable
+				{if not tagged "r17mp_suppressed"
+					{tags add "r17mp_suppressed"}
+					{damage_report "body" "component/shock"}
+					{weapon_work "gun" 0}
+					{weapon_work "gun1" 0}
+					{weapon_work "gun2" 0}
+					{weapon_work "gun3" 0}
+					{weapon_work "mgun" 0}
+					{weapon_work "mgun1" 0}
+					{weapon_work "mgun2" 0}
+					{weapon_work "mgun3" 0}
+					{delay 12
+						{tags remove "r17mp_suppressed"}
+						{if not tagged "dont_see_anything"
+							{if not tagged "destroyed" {call "update_weaponry"}}
+						}
+					}
+				}
+			}
+		}
+	}
+	{
 		inflammation_time 10
 	}
 	{
@@ -731,7 +756,7 @@
 	{
 		on bullet_hit
 		{
-			if stuff "gbu39_gps ammo"					("proj_point_spawn_distributor" bomb(gbu39))				else stuff "gbu53b_gps ammo"					("proj_point_spawn_distributor" bomb(gbu53b))				else stuff "jdam_er_gps ammo"					("proj_point_spawn_distributor" bomb(jdam_er))		else stuff "aasm_gps ammo"			("proj_point_spawn_distributor" bomb(aasm))				else stuff "umpk_500_gps ammo"					("proj_point_spawn_distributor" bomb(umpk_500))				else stuff "ls6_gps ammo"					("proj_point_spawn_distributor" bomb(ls6))				else stuff "csbbm2_gps ammo"					("proj_point_spawn_distributor" bomb(csbbm2)) else stuff "umpk_3000_gps ammo"			("proj_point_spawn_distributor" bomb(umpk_3000))	else stuff "storm_shadow_gps ammo"	("proj_point_spawn_distributor" bomb(storm_shadow))
+			if stuff "gbu39_gps ammo"					("proj_point_spawn_distributor" bomb(gbu39))				else stuff "gbu53b_gps ammo"					("proj_point_spawn_distributor" bomb(gbu53b))				else stuff "jdam_er_gps ammo"					("proj_point_spawn_distributor" bomb(jdam_er))		else stuff "aasm_gps ammo"			("proj_point_spawn_distributor" bomb(aasm))				else stuff "umpk_500_gps ammo"					("proj_point_spawn_distributor" bomb(umpk_500))				else stuff "ls6_gps ammo"					("proj_point_spawn_distributor" bomb(ls6))				else stuff "csbbm2_gps ammo"					("proj_point_spawn_distributor" bomb(csbbm2)) else stuff "umpk_3000_gps ammo"			("proj_point_spawn_distributor" bomb(umpk_3000))	else stuff "storm_shadow_gps ammo"	("proj_point_spawn_distributor" bomb(storm_shadow)) else stuff "s2_sopka_gps ammo" {spawn "proj_point_s2_sopka_gps_ground_00" ("proj_point_settings")}
 		}
 		{
 			if stuff "blinding_laser"

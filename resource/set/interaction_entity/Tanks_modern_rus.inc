@@ -2321,6 +2321,67 @@
 	"Shilka"		("Shilka_sound")	                                            	                                                  		("small_multibarrel_gun" shooter(shooter) fxshell(fxshell))		("radar_params" triplex(commander_triplex) visor(visor1) anim_rotate(radar) marker(antirad_generator_rus))
 }
 {
+	"r17mp_mount"
+	{
+		on spawn
+		{
+			tags add "shown_8f44 shown_9n78 shown_8f44g1 shown_hwasong5"
+		}
+		{
+			call "sync_round"
+		}
+	}
+	{
+		on "mounted_charge_view"
+		(define "r17mp_round"
+			{
+				if stuff_filled "%round" 0
+				{
+					if not tagged "shown_%round"
+					{
+						bone show "model_%round"
+					}
+					{
+						view show "model_%round"
+					}
+					{
+						tags add "shown_%round"
+					}
+				}
+				else
+				{
+					if tagged "shown_%round"
+					{
+						bone hide "model_%round"
+					}
+					{
+						view hide "model_%round"
+					}
+					{
+						tags remove "shown_%round"
+					}
+				}
+			}
+		)
+		("r17mp_round" round(8f44))
+		("r17mp_round" round(9n78))
+		("r17mp_round" round(8f44g1))
+		("r17mp_round" round(hwasong5))
+	}
+	{
+		on "sync_round"
+		{
+			call "mounted_charge_view"
+		}
+		{
+			delay 0.08
+			{
+				call "sync_round"
+			}
+		}
+	}
+}
+{
 	"9k72_common"
 	{
 		on spawn

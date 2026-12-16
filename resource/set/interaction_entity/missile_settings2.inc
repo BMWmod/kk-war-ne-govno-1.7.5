@@ -898,6 +898,21 @@
 	}
 	{on "destroyed_by_kaz" overload}
 }
+; Same X clock as center_fast. Do not replay the ascent on carrier handoff.
+{("CWPS_proj_3stage" missilename(s2_sopka) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range80plus(40) tail(proj_jet) eng_time(5))
+    ; Keep the model on one carrier during the dive. Double the clip travel at half playback speed.
+    ("speed_normal" coeff(0.5))
+    {on "launch_procedures"
+        {delay 0.02
+            {if not tagged "cwps_not_first_stage"
+                {ani_play "sopka_rise" 0.5625}
+                {with_linked_entity "missile" {ani_play "on_start" 0.5625}}
+            }
+        }
+    }
+    {on "top_attack" {delay 0.9 {call "detonate"}}}
+    {on "destroyed_by_kaz" overload}
+}
 ;Storm Shadow GPS slot 00: 3-stage carrier = 120 stages (was 2-stage, 80); wings deploy only on the first carrier
 {("CWPS_proj_3stage" missilename(storm_shadow_00) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range80plus(40) tail(proj_jet_main) eng_time(3))
 	{on "launch_procedures"

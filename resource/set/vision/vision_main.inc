@@ -586,6 +586,14 @@
     ("v_fov" v(180))
     ("vision_missile")
 }
+; Only the last part of the flight tracks the dispersed ground point.
+{"s2_sopka_terminal"
+    ("radius" r(175))
+    ("uncover" u(175))
+    ("h_fov" h(360))
+    ("v_fov" v(180))
+    ("vision_missile")
+}
 {"vertical_LRmissile"
     ("radius" r(690))
     ("uncover" u(420))

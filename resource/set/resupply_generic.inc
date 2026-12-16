@@ -1752,9 +1752,7 @@
 	}
 	("supply_decal")
 )
-(define "mp_cwr_irg_heavy_boep"
-	{extender "supply_zone"
-		{resupply
+(define "irg_heavy_items"
 		
 			("fpv")
 			("smallarms_rus")
@@ -1833,13 +1831,34 @@
 			("air_stuff_rus")
 			("air_stuff_usa")
 			("air_stuff_nato")
-					("hj400")
-	
-		}
+			("hj400")
+)
+(define "irg_heavy_zone_settings"
 		{radius 			22}
 		{resupplyPeriod 	5}
 		{regenerationPeriod 7.8}
 		{limit 				2000}
+)
+(define "mp_cwr_irg_heavy_boep"
+	{extender "supply_zone"
+		{resupply ("irg_heavy_items")}
+		("irg_heavy_zone_settings")
+	}
+	("supply_decal")
+)
+(define "mtlb_heavy_boep"
+	{extender "supply_zone"
+		{resupply
+			("irg_heavy_items")
+			(mod "mp"
+				{item "ammo s2_sopka_round" 1 {max 1} {value 200}}
+				{item "ammo r17mp 8f44" 1 {max 2} {value 300}}
+				{item "ammo r17mp 9n78" 1 {max 1} {value 400}}
+				{item "ammo r17mp 8f44g1" 1 {max 1} {value 300}}
+				{item "ammo r17mp hwasong5" 1 {max 1} {value 400}}
+			)
+		}
+		("irg_heavy_zone_settings")
 	}
 	("supply_decal")
 )

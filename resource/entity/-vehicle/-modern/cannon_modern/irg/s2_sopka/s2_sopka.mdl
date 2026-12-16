@@ -1,0 +1,93 @@
+{Skeleton
+ {animation {sequence "close"} {sequence "recoil"}}
+ {bone revolute "basis"
+  {parameters "Wheelradius=0.51;SteerMax=32;"}
+  {Orientation 1 0 0 0 -1 0 0 0 1}
+  {bone "body"
+   {parameters "ID=body;"}
+   {VolumeView "chassis.ply"}
+   {bone revolute "turret"
+    {parameters "ID=turret;"}
+    {VolumeView "turret.ply"}
+    {bone "beam"
+     {Matrix34 0.9799247 0 0.1993679 0 1 0 -0.1993679 0 0.9799247 0 0 37}
+     {VolumeView "rail.ply"}
+     {bone "rocket00" {parameters "ID=Rocket00;"} {Position -39 0 15} {VolumeView "s2.ply"}}
+     {bone "exhaust" {Position -117 0 15}}
+    }
+    {bone "sopka_start" {Position -41.21 0 43.925}}
+    {bone "visor" {Position 0 0 36}}
+    {bone "gunner" {Position -16 23 0}}
+    {bone "commander" {Position -16 -23 0}}
+    ; Virtual pointer only. At 60 m above level ground the depression stop
+    ; is atan(60/200). The visible beam has its own deployment animation.
+    {bone revolute "gun_rot"
+     {limits -16.7 5}
+     {Matrix34 1 0 0 0 0 1 0 -1 0 0 0 1200}
+     {bone "gun"
+      {parameters "ID=gun;"}
+      {Orientation 1 0 0 0 0 -1 0 1 0}
+      {bone "foresight1" {Position 0.1 0 0}}
+      {bone "shooter00" {Position 0.1 0 0}}
+     }
+    }
+   }
+  }
+  {bone "drawbar"
+   {Matrix34 0.98384369 0 0.17902957 0 1 0 -0.17902957 0 0.98384369 -56 0 12}
+   {VolumeView "drawbar.ply"}
+   {bone "link1" {Matrix34 -1 0 0 0 -1 0 0 0 1 -87 0 6.76}}
+  }
+  {bone "pivot_front" {Position 53 0 0}}
+  {bone "pivot_back" {Position -53 0 0}}
+  {bone "emit" {Position -77 0 0}}
+  {bone "visor2" {Position 0 0 38}}
+  {bone "driver1" {Position -26 25 0}}
+  {bone "seat1" {Position -25 13 24}}
+  {bone "emit1" {Position -23 35 0}}
+  {bone "emit3" {Position 23 35 0}}
+  {bone revolute "wheell1"
+   {parameters "ID=wheelleft1;Support=1;Radius=0.51;"}
+   {Matrix34 1 0 0 0 0 -1 0 1 0 53 16 10}
+   {VolumeView "wheel.ply"}
+  }
+  {bone "FXtraceL1" {Position 53 16 0}}
+  {bone "jackL1" {Position 35 20 0} {VolumeView "jack.ply"}}
+  {bone revolute "wheell2"
+   {parameters "ID=wheelleft2;Support=1;Radius=0.51;"}
+   {Matrix34 1 0 0 0 0 -1 0 1 0 -53 16 10}
+   {VolumeView "wheel.ply"}
+  }
+  {bone "FXtraceL2" {Position -53 16 0}}
+  {bone "jackL2" {Position -35 20 0} {VolumeView "jack.ply"}}
+
+  {bone "driver2" {Position -26 -25 0}}
+  {bone "seat2" {Position -25 -13 24}}
+  {bone "emit2" {Position -23 -35 0}}
+  {bone "emit4" {Position 23 -35 0}}
+  {bone revolute "wheelr1"
+   {parameters "ID=wheelright1;Support=1;Radius=0.51;"}
+   {Matrix34 1 0 0 0 0 1 0 -1 0 53 -16 10}
+   {VolumeView "wheel.ply"}
+  }
+  {bone "FXtraceR1" {Position 53 -16 0}}
+  {bone "jackR1" {Position 35 -20 0} {VolumeView "jack.ply"}}
+  {bone revolute "wheelr2"
+   {parameters "ID=wheelright2;Support=1;Radius=0.51;"}
+   {Matrix34 1 0 0 0 0 1 0 -1 0 -53 -16 10}
+   {VolumeView "wheel.ply"}
+  }
+  {bone "FXtraceR2" {Position -53 -16 0}}
+  {bone "jackR2" {Position -35 -20 0} {VolumeView "jack.ply"}}
+
+ }
+}
+{Volume "body" {Box 131 21 9} {Bone "body"} {Position 0 0 12}}
+{Volume "gun" {Box 210 12 11} {Bone "beam"}}
+{Volume "turret" {Box 45 32 15} {Bone "turret"} {Position 0 0 26}}
+{Volume "wheell1" {Cylinder 9.9 7.6} {Bone "wheell1"}}
+{Volume "wheell2" {Cylinder 9.9 7.6} {Bone "wheell2"}}
+{Volume "standl" {Box 81 2 3} {Bone "drawbar"} {Position -45 4 3}}
+{Volume "wheelr1" {Cylinder 9.9 7.6} {Bone "wheelr1"}}
+{Volume "wheelr2" {Cylinder 9.9 7.6} {Bone "wheelr2"}}
+{Volume "standr" {Box 81 2 3} {Bone "drawbar"} {Position -45 -4 3}}

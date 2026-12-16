@@ -4,6 +4,20 @@
 		inflammation_time 0.25
 	}
 	{
+		on blast_hit
+		{if stuff "r17mp_suppression"
+			{if not linked
+				{if not dead
+					{if not senseless
+						{knockdown 16 4}
+						{if senseless {log "R17MP_TEST down"}}
+						{delay 22 {if not senseless {if not dead {log "R17MP_TEST up"}}}}
+					}
+				}
+			}
+		}
+	}
+	{
 		on spawn
 		{
 			add_view	"cigarettesmoke"		"smoke"		"head"

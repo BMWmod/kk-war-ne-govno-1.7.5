@@ -274,6 +274,21 @@
 }
 
 ;Storm Shadow GPS markers live 45 s instead of the generic 25 s
+{"s2_sopka"
+    {on fire "gun" overload
+        ("low_speed_bullet")
+        {ani_play "recoil"}
+        {spawn "startsmoke" "exhaust" x}
+        {delay 0.1 {spawn "s2_sopka_carrier" "sopka_start" x}}
+        ("cw_check_shooting" weap_id(gun))
+    }
+}
+{"s2_sopka_marker"
+    {on spawn
+        {delay 0.1 {kill_delay "gps_marker_life"}}
+        {delay 45 {delete}}
+    }
+}
 {"storm_shadow_gps_marker"
 	{on spawn
 		{delay 0.1 {kill_delay "gps_marker_life"}}

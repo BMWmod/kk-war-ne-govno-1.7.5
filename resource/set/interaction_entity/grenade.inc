@@ -1155,7 +1155,15 @@
 			{
 				spawn "ex_air_big"
 			}
-			("cluster_shell_200" subm("m77_mlrs_submunition") spread(13))			else stuff "ATACMS cl"
+			("cluster_shell_200" subm("m77_mlrs_submunition") spread(13))			else stuff "r17mp hwasong5"
+			{
+				spawn "ex_air_big"
+			}
+			("cluster_shell_100" subm("9n235_submunition") spread(13))
+			{
+				bullet_detonate
+			}
+			else stuff "ATACMS cl"
 			{
 				spawn "ex_air_big"
 			}

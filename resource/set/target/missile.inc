@@ -257,3 +257,9 @@
 )
 ("storm_shadow_selector" x(00) a(01))
 ("storm_shadow_selector" x(01) a(00))
+{selector
+    {type "s2_sopka"}
+    {group
+        {sort {in_range 5000} {class proj_s2_sopka_gps} distance}
+    }
+}

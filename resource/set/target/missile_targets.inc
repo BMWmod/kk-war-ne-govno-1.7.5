@@ -468,3 +468,7 @@
 )
 ("storm_shadow_selector" n(00))
 ("storm_shadow_selector" n(01))
+{proj_s2_sopka_gps
+    {"usa_gps cwps2" {volume "target"}}
+    {"usa_gps cwps2" {ground}}
+}

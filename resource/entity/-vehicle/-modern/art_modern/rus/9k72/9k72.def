@@ -172,16 +172,29 @@
 	{extender "inventory"
 		{box
 			{Size 17 17}
-			{weight 3000}
-			 {item "ammo r17 tb" 3}
-			 {item "ammo r17" 4}
+			(mod not "mp"
+				{weight 3000}
+				{item "ammo r17 tb" 3}
+				{item "ammo r17" 4}
+			)
+			(mod "mp"
+				{weight 18000}
+				{item "ammo r17mp 8f44" 2}
+				{item "ammo r17mp 9n78" 1}
+				{item "ammo r17mp 8f44g1" 1}
+				{item "ammo r17mp hwasong5" 1}
+			)
 		}
 	}
 
 
 	{Weaponry
 		{place "gun"
-			{weapon "R17_launcher" filling "r17 tb" 1}
+			(mod not "mp" {weapon "R17_launcher" filling "r17 tb" 1})
+			(mod "mp"
+				{weapon "r17mp_launcher" filling "r17mp 8f44" 1}
+				{linkbone "rocket00"}
+			)
 			{gunner "gunner"}
 			{charger "gunner"}
 			{foresight "foresight3"}
