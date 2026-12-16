@@ -792,6 +792,7 @@
 }
 
 {"vehicle_top_mgun"
+    ("uncover" u(5))	;without it the own crew, hatches and shields next to the eye block the whole view
     ("h_fov" h(90))
     ("v_fov" v(140))
     ("vision_human")

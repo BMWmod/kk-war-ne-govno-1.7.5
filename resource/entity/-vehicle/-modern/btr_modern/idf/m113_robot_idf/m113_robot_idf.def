@@ -60,8 +60,12 @@
 		{item "500kg_kamikadze ammo"}
 	}
 	{sensor
-		{visor "main"
-			{vision "tank_main-l"}
+		{visor "main"		;wide camera on the mast
+			{vision "vehicle_main_180"}
+			{bone "cam_mast"}
+		}
+		{visor "cam"		;narrow zoom camera on the mast
+			{vision "tank_gunner_optic_1g"}
 			{bone "cam_mast"}
 		}
 	}
