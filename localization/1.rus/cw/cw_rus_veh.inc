@@ -39,7 +39,7 @@
 {"l39_isis"						"<c(FFFFFF)e(shadow)>L-39 Albatros</c>"}
 {"btr3e_whth_pt"						"<c(FFFFFF)e(shadow)>БТР-3</c>"}
 {"btr3e"						"<c(FFFFFF)e(shadow)>БТР-3</c>"}
-{"mtlb_kamikadze"						"<c(FFFFFF)e(shadow)>МТ-ЛБ</c>"}
+{"mtlb_kamikadze"						"<c(FFFFFF)e(shadow)>МТ-ЛБ-камикадзе</c>"}
 {"leopard_2a6_dz"						"<c(FFFFFF)e(shadow)>Leopard 2A6 К1</c>"}
 {"kamaz_hj400"							"<c(FFFFFF)e(shadow)>Камаz с ракетой из трубы</c>"}
 {"zulfiqar-3"							"<c(FFFFFF)e(shadow)>Зульфикар</c>"}
@@ -1444,3 +1444,45 @@
 {"eitan_apc_ags"						"<c(FFFFFF)e(shadow)>Eitan (Mk19)</c>"}
 {"eitan_apc_mg"						"<c(FFFFFF)e(shadow)>Eitan (M2HB)</c>"}
 {"eitan_30mm"						"<c(FFFFFF)e(shadow)>Eitan (30 мм)</c>"}
+
+;ИЗИС: названия, которых не было (2026-12-15)
+{"m48"						"<c(FFFFFF)e(shadow)>M48A5</c>"}
+{"bmp1_isis"						"<c(FFFFFF)e(shadow)>БМП-1</c>"}
+{"ee9_cascavel"						"<c(FFFFFF)e(shadow)>EE-9 Cascavel</c>"}
+{"spike_lr_stan"						"<c(FFFFFF)e(shadow)>Spike-LR</c>"}
+
+;Названия, которых не было (2026-12-15)
+;ООН
+{"m113a_un"						"<c(FFFFFF)e(shadow)>M113 ООН</c>"}
+{"ypr_765_un"						"<c(FFFFFF)e(shadow)>YPR-765 ООН</c>"}
+{"ptur_tow_un"						"<c(FFFFFF)e(shadow)>BMG-71 TOW</c>"}
+{"milan_stan_un"						"<c(FFFFFF)e(shadow)>MILAN-ER</c>"}
+{"brdm2_un"						"<c(FFFFFF)e(shadow)>БРДМ-2 ООН</c>"}
+{"btr80_2_new_un"						"<c(FFFFFF)e(shadow)>БТР-80 ООН</c>"}
+{"t72b_un"						"<c(FFFFFF)e(shadow)>Т-72Б ООН</c>"}
+{"m101_KK_WAR"						"<c(FFFFFF)e(shadow)>M101 (105 мм)</c>"}
+{"leopard_1a4_un"						"<c(FFFFFF)e(shadow)>Leopard 1A4 ООН</c>"}
+{"leclerc_un"						"<c(FFFFFF)e(shadow)>Leclerc ООН</c>"}
+{"mi17_un"						"<c(FFFFFF)e(shadow)>Миротворцы на Ми-17</c>"}
+{"btr60_un"						"<c(FFFFFF)e(shadow)>БТР-60 ООН</c>"}
+{"btr70_un"						"<c(FFFFFF)e(shadow)>БТР-70 ООН</c>"}
+{"bmp1_un"						"<c(FFFFFF)e(shadow)>БМП-1 ООН</c>"}
+{"bmp2_un"						"<c(FFFFFF)e(shadow)>БМП-2 ООН</c>"}
+{"f-15e_support"						"<c(FFFFFF)e(shadow)>F-15E поддержки</c>"}
+;ОДКБ
+{"metis_m_odkb"						"<c(FFFFFF)e(shadow)>9К115-1 Метис-М</c>"}
+{"ptur_konkurs_3"						"<c(FFFFFF)e(shadow)>9К111-1 Конкурс</c>"}
+{"2b11_odkb"						"<c(FFFFFF)e(shadow)>2С12 Сани</c>"}
+{"kraz_6322_sup"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с боеприпасами</c>"}
+{"kraz_6322_eng"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 инженерный</c>"}
+{"kraz_6322_fuel"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с топливом</c>"}
+{"su24m_support"						"<c(FFFFFF)e(shadow)>Су-24М поддержки</c>"}
+{"su27"						"<c(FFFFFF)e(shadow)>Су-27</c>"}
+{"kraz_6322_avi"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с авиабоеприпасами</c>"}
+{"giatsint_b"						"<c(FFFFFF)e(shadow)>2А36 Гиацинт-Б</c>"}
+{"kraz_6322_art_pvo"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 (арт/ПВО)</c>"}
+{"shershen_d_stan_4"						"<c(FFFFFF)e(shadow)>Шершень-Д</c>"}
+;Ополчение
+{"brdm2_shmel"						"<c(FFFFFF)e(shadow)>БРДМ-2 Шмель</c>"}
+{"m110_isr"						"<c(FFFFFF)e(shadow)>M110A2 «Кардом»</c>"}
+{"m110_idf"						"<c(FFFFFF)e(shadow)>M110A2 «Кардом»</c>"}

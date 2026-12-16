@@ -141,6 +141,21 @@
 
 
 
+{"m110_idf"
+	("paladin_sound")
+	{on spawn
+		{add_view "exhaust_dark" "engine_steam1" "FXsmoke1"}
+		{add_view "smoke_zenit" "zenite_smoke" "foresight1"}
+	}
+	{on fire "gun"	;as "135-180mm_sph_gun", with the recoil clip
+		("tank_gun")
+		{ani_play "fire"}
+		{spawn "dust_shot_big" "basis"}
+		{spawn "canon_gaub_fire" "Foresight1" x}
+		{blastwave c4 1 r0 1.0 r1 3 bone "Foresight1"}
+	}
+}
+
 {"2s7_pion"	  
 	("Shilka_sound")	
 

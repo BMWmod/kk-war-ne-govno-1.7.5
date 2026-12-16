@@ -122,7 +122,8 @@
 	{props "cwfs_fuel_80"}
 	("two_headlights")
 	{Extension "ram_idf.mdl"}
-	{bone "turret_mgun" {limits -50 50} {speed 0.03}}
+	;to the left only 15 degrees: the gunner stands behind the gun and would swing out through the right side
+	{bone "turret_mgun" {limits -50 15} {speed 0.03}}
 	{bone "mgun_rot" {limits -10 20}}
 	("missile_aimpoint_tanksize")
 }

@@ -16,7 +16,15 @@
 		{component "turret"}
 	}
 
-	("armor_heavy" turret(45 25 25 10) body(177 60 120 35))
+	("armor_heavy" turret(90 60 50 45) body(177 60 120 35))
+	;turret armour against .50 cal: a round starts to pierce at 2/3 of the thickness, sloped faces use the top value (2026-12-15)
+	{armor
+		("aas_armor_component_custom" volumes(stabilizer) thickness(60) dur_b(8) dur_p(8) thr_b(8) thr_p(35))
+		{setting "gun"			;gun, mortar and the Spike box
+			{thickness 45}
+			{threshold {blast {value 8}} {pierce {value 30}}}
+		}
+	}
 
 	{volume "apploque_inter1"	{Thickness 30}}
 	{volume "apploque_inter2"	{Thickness 30}}

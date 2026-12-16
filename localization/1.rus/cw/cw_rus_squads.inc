@@ -374,3 +374,114 @@
 {"eitan_apc_ags"						"<c(FFFFFF)e(shadow)>Eitan (Mk19)</c>"}
 {"eitan_apc_mgi"						"<c(FFFFFF)e(shadow)>Пехотное отделение на Eitan</c>"}
 {"eitan_30mmi"						"<c(FFFFFF)e(shadow)>Пехотное отделение на Eitan (30 мм)</c>"}
+
+;ИЗИС: названия, которых не было (2026-12-15)
+{"churki(iregular)"						"<c(FFFFFF)e(shadow)>Отряд спецназа</c>"}
+{"sbr(iregular)"						"<c(FFFFFF)e(shadow)>Отряд быстрого реагирования</c>"}
+{"ural-4320_fuel_isis"						"<c(FFFFFF)e(shadow)>Топливозаправщик Урал-4320</c>"}
+{"1s91_kub_radar_isis"						"<c(FFFFFF)e(shadow)>СУРН 1С91 «Куб»</c>"}
+{"zulfiqar-3_isis"						"<c(FFFFFF)e(shadow)>Зульфикар-3</c>"}
+{"btr80_ISIS"						"<c(FFFFFF)e(shadow)>БТР-80</c>"}
+{"btr80_2_newi"						"<c(FFFFFF)e(shadow)>Спецназ на БТР-80</c>"}
+{"saper_squad"						"<c(FFFFFF)e(shadow)>Сапёры на Toyota Hilux</c>"}
+{"2K22_isis"						"<c(FFFFFF)e(shadow)>2К22 «Тунгуска»</c>"}
+{"spike_lr_stan_isis"						"<c(FFFFFF)e(shadow)>Spike-LR</c>"}
+{"ee9_cascavel_isis"						"<c(FFFFFF)e(shadow)>EE-9 Cascavel</c>"}
+
+;Названия, которых не было (2026-12-15)
+;ООН
+{"smg(globalUN)"						"<c(FFFFFF)e(shadow)>Миротворцы ООН</c>"}
+{"pzrk(globalUN)"						"<c(FFFFFF)e(shadow)>Расчёт ПЗРК</c>"}
+{"at_sqd(globalUN)"						"<c(FFFFFF)e(shadow)>Противотанковая группа</c>"}
+{"tankman(globalUN)"						"<c(FFFFFF)e(shadow)>Танкист</c>"}
+{"vehicle_supporter(globalUN)"						"<c(FFFFFF)e(shadow)>Операторы воор./техн.</c>"}
+{"pilot(globalUN)"						"<c(FFFFFF)e(shadow)>Пилот</c>"}
+{"m939_un_i"						"<c(FFFFFF)e(shadow)>Миротворцы на M939</c>"}
+{"m113a_un_i"						"<c(FFFFFF)e(shadow)>Миротворцы на M113</c>"}
+{"ypr_765_un_i"						"<c(FFFFFF)e(shadow)>Миротворцы на YPR-765</c>"}
+{"pzrk2_un"						"<c(FFFFFF)e(shadow)>Мобильный отряд ПЗРК</c>"}
+{"vab_reco_un_e"						"<c(FFFFFF)e(shadow)>VAB Reco</c>"}
+{"hmmwv_tow_un"						"<c(FFFFFF)e(shadow)>HMMWV TOW</c>"}
+{"mtlb_supl_un"						"<c(FFFFFF)e(shadow)>МТ-ЛБ с универсальными боеприпасами</c>"}
+{"ural-4320_fuel_un"						"<c(FFFFFF)e(shadow)>Топливозаправщик Урал-4320</c>"}
+{"brem-1_un"						"<c(FFFFFF)e(shadow)>БРЭМ-1</c>"}
+{"btr60_un_i"						"<c(FFFFFF)e(shadow)>Миротворцы на БТР-60</c>"}
+{"btr70_un_i"						"<c(FFFFFF)e(shadow)>Миротворцы на БТР-70</c>"}
+{"btr80_2_new_un_i"						"<c(FFFFFF)e(shadow)>Миротворцы на БТР-80</c>"}
+{"bmp1_un_i"						"<c(FFFFFF)e(shadow)>Миротворцы на БМП-1</c>"}
+{"bmp2_un_i"						"<c(FFFFFF)e(shadow)>Миротворцы на БМП-2</c>"}
+{"t62m_un"						"<c(FFFFFF)e(shadow)>Т-62М обр.1983</c>"}
+{"zsl-92b_un_e"						"<c(FFFFFF)e(shadow)>ZSL-92B</c>"}
+{"zsl-92b_un"						"<c(FFFFFF)e(shadow)>Миротворцы на ZSL-92B</c>"}
+{"FR_CAR_un"						"<c(FFFFFF)e(shadow)>Французские миротворцы на Renault GBC 180</c>"}
+{"vab_reco_un"						"<c(FFFFFF)e(shadow)>Французские миротворцы на VAB Reco</c>"}
+{"vbl_mistral_reco_un"						"<c(FFFFFF)e(shadow)>VBL Reco 12.7</c>"}
+{"amx10rcr_un"						"<c(FFFFFF)e(shadow)>AMX-10RCR</c>"}
+{"l118_un"						"<c(FFFFFF)e(shadow)>L118</c>"}
+{"spike_stan_un"						"<c(FFFFFF)e(shadow)>SPIKE-ER</c>"}
+{"mh6_un565"						"<c(FFFFFF)e(shadow)>Миротворцы на MH-6</c>"}
+{"nh90_un565"						"<c(FFFFFF)e(shadow)>Миротворцы на NH90</c>"}
+{"z-10_support_un"						"<c(FFFFFF)e(shadow)>Z-10W</c>"}
+{"mi-24vmiun"						"<c(FFFFFF)e(shadow)>Ми-35М3</c>"}
+{"f-16c_strike_un453"						"<c(FFFFFF)e(shadow)>F-16C ударный</c>"}
+{"tornado_gr4_bomber1_un453"						"<c(FFFFFF)e(shadow)>Tornado GR4 бомбардировочный</c>"}
+{"tornado_gr1_carpet_un4534"						"<c(FFFFFF)e(shadow)>Tornado GR1 кассетный</c>"}
+{"a10c_bomber_un453"						"<c(FFFFFF)e(shadow)>A-10C бомбардировочный</c>"}
+{"f-15e_support_un453"						"<c(FFFFFF)e(shadow)>F-15E поддержки</c>"}
+;ОДКБ
+{"bazookers2(odkb)"						"<c(FFFFFF)e(shadow)>Истребители танков</c>"}
+{"pzrk(odkb)"						"<c(FFFFFF)e(shadow)>Расчёт ПЗРК</c>"}
+{"tankman(odkb)"						"<c(FFFFFF)e(shadow)>Танкист</c>"}
+{"vehicle_supporter(odkb)"						"<c(FFFFFF)e(shadow)>Операторы воор./техн.</c>"}
+{"pilot(odkb)"						"<c(FFFFFF)e(shadow)>Пилот</c>"}
+{"ukr_peha(odkb)"						"<c(FFFFFF)e(shadow)>Пехотное отделение Украины</c>"}
+{"odkb_peha(odkb)"						"<c(FFFFFF)e(shadow)>Мотострелки Беларуси</c>"}
+{"bel_rezerv(odkb)"						"<c(FFFFFF)e(shadow)>Резервисты Беларуси</c>"}
+{"kz_peh(odkb)"						"<c(FFFFFF)e(shadow)>Мотострелки Казахстана</c>"}
+{"kamazi"						"<c(FFFFFF)e(shadow)>Таджикская пехота на КамАЗе</c>"}
+{"btr80_2_newaodkbi"						"<c(FFFFFF)e(shadow)>Таджикская пехота на БТР-80</c>"}
+{"zu23-2odkb"						"<c(FFFFFF)e(shadow)>ЗУ-23-2</c>"}
+{"ags17odkb"						"<c(FFFFFF)e(shadow)>АГС-17</c>"}
+{"pzrk2_odkb"						"<c(FFFFFF)e(shadow)>Мобильный отряд ПЗРК</c>"}
+{"su-25sm_support_light_odkb"						"<c(FFFFFF)e(shadow)>Су-25СМ поддержки легкий</c>"}
+{"d30i"						"<c(FFFFFF)e(shadow)>Д-30А</c>"}
+{"Strela_odkb"						"<c(FFFFFF)e(shadow)>9К35 Стрела-10М3</c>"}
+{"kupolodkb"						"<c(FFFFFF)e(shadow)>9С18 Купол</c>"}
+{"kamazi_ukr"						"<c(FFFFFF)e(shadow)>Пехота Украины на КамАЗе</c>"}
+{"bmd2_inf"						"<c(FFFFFF)e(shadow)>Пехота Украины на БМД-2</c>"}
+{"btr-3e_sq"						"<c(FFFFFF)e(shadow)>Пехота Украины на БТР-3Е</c>"}
+{"btr-4e_sq"						"<c(FFFFFF)e(shadow)>Пехота Украины на БТР-4Е</c>"}
+{"btr_odkb"						"<c(FFFFFF)e(shadow)>Мотострелки Беларуси на БТР-82А</c>"}
+{"kamaz_kz"						"<c(FFFFFF)e(shadow)>Мотострелки Казахстана на КамАЗе</c>"}
+{"bmp1_new_2433"						"<c(FFFFFF)e(shadow)>Мотострелки Казахстана на БМП-1</c>"}
+{"bmp2_newii"						"<c(FFFFFF)e(shadow)>Мотострелки Казахстана на БМП-2</c>"}
+{"bmpti"						"<c(FFFFFF)e(shadow)>БМПТ</c>"}
+;Ополчение
+{"srbsk_non_mech_peha(srbsk)"						"<c(FFFFFF)e(shadow)>Пехота ополчения</c>"}
+{"srbsk_light_peha(srbsk)"						"<c(FFFFFF)e(shadow)>Гражданское ополчение</c>"}
+{"tankman(srbsk)"						"<c(FFFFFF)e(shadow)>Танкисты</c>"}
+{"vehicle_supporter(srbsk)"						"<c(FFFFFF)e(shadow)>Операторы воор./техн.</c>"}
+{"pilot(srbsk)"						"<c(FFFFFF)e(shadow)>Пилот</c>"}
+{"VDV_Z_NEBA_PRIVET(srbsk)"						"<c(FFFFFF)e(shadow)>Отделение ВДВ</c>"}
+{"srusich(srbsk)"						"<c(FFFFFF)e(shadow)>Отделение «Русич»</c>"}
+{"hagy_wagner(srbsk)"						"<c(FFFFFF)e(shadow)>Отделение ЧВК 'Хаги Вагнер групп'</c>"}
+{"geyskie_kazaki(srbsk)"						"<c(FFFFFF)e(shadow)>Казачий отряд</c>"}
+{"btr70i"						"<c(FFFFFF)e(shadow)>Ополченцы на БТР-70</c>"}
+{"btr80_2_newii"						"<c(FFFFFF)e(shadow)>Ополченцы на БТР-80</c>"}
+{"Strela_SERB"						"<c(FFFFFF)e(shadow)>9К35 Стрела-10М3</c>"}
+{"2K22"						"<c(FFFFFF)e(shadow)>2К22 «Тунгуска»</c>"}
+{"ural-4320_fuel_serb"						"<c(FFFFFF)e(shadow)>Топливозаправщик Урал-4320</c>"}
+{"Shilka_SERB"						"<c(FFFFFF)e(shadow)>ЗСУ-23-4 Шилка</c>"}
+{"pzrk_serbs"						"<c(FFFFFF)e(shadow)>Мобильный отряд ПЗРК</c>"}
+{"uaz469_spg9_serb"						"<c(FFFFFF)e(shadow)>УАЗ-469 с СПГ-9</c>"}
+{"bmd1_inf"						"<c(FFFFFF)e(shadow)>Отделение ВДВ на БМД-1</c>"}
+{"brdm2_atgm_SERB"						"<c(FFFFFF)e(shadow)>9П148 Конкурс</c>"}
+{"bmp2_new2_2"						"<c(FFFFFF)e(shadow)>БМП-2</c>"}
+{"2c3_akaciyarus"						"<c(FFFFFF)e(shadow)>2С3 Акация</c>"}
+{"ural_grad_ser"						"<c(FFFFFF)e(shadow)>9К51 «Град»</c>"}
+{"2c4_tulpan_ser"						"<c(FFFFFF)e(shadow)>2С4 Тюльпан</c>"}
+{"su-25sm_support_light_ser"						"<c(FFFFFF)e(shadow)>Су-25СМ поддержки легкий</c>"}
+{"chekan_i"						"<c(FFFFFF)e(shadow)>Отделение «Русич» на «Чекане»</c>"}
+{"kazachki"						"<c(FFFFFF)e(shadow)>Казаки на БТР-80</c>"}
+{"at_serbs"						"<c(FFFFFF)e(shadow)>ПТ-группа на УАЗ Патриот</c>"}
+{"eleron_catapult_serb"						"<c(FFFFFF)e(shadow)>Элерон-3СВ</c>"}

@@ -1427,6 +1427,7 @@
             ("105mm_idf")
 			("105mm_usa")
 			("155mm_USA")
+			("203mm")	;M110A2 of Israel
 			("120mm_USA")
 			("120mm_NATO_mine")
 			
@@ -1450,6 +1451,7 @@
 	{extender "supply_zone"
 		{resupply
 			("155mm_USA")
+			("203mm")	;M110A2 of Israel
             ("105mm_usa")
 
 			("atacms")
