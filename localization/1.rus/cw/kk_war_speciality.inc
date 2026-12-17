@@ -1187,6 +1187,11 @@
 			{"avia_il_mp_flag"							"<c(FFFF00)>Флаг</c>"}
 			{"pvo_il_mp_flag"							"<c(FFFF00)>Флаг</c>"}
 			{"art_il_mp_flag"							"<c(FFFF00)>Флаг</c>"}
+			{"isis_vvs_mp_flag" "<c(FFFF00)>Флаг</c>"}
+			{"iart_mp_flag" "<c(FFFF00)>Флаг</c>"}
+			{"iregular_mot_mp_flag" "<c(FFFF00)>Флаг</c>"}
+			{"iregular_specbr_mp_flag" "<c(FFFF00)>Флаг</c>"}
+			{"isis_foreign_mp_flag" "<c(FFFF00)>Флаг</c>"}
 			{"golani_il_mp_flag"							"<c(FFFF00)>Флаг</c>"}
 			{"givati_il_mp_flag"							"<c(FFFF00)>Флаг</c>"}
 			{"arm_il_mp_flag"							"<c(FFFF00)>Флаг</c>"}
@@ -1338,6 +1343,7 @@
 ;ИЗИС
 {"gaz_66i"						"<c(FFFF00)>Грузовой автомобиль с пехотой</c>"}
 {"btr60i"						"<c(FFFF00)>Бронетранспортёр с пехотой</c>"}
+{"al_khansa(iregular)" "<c(FFFF00)>Бригады аль-Хансы · лёгкая пехота, 6 бойцов</c>"}
 {"pzrk2_iregular"						"<c(FFFF00)>Автомобиль с расчётом ПЗРК</c>"}
 {"ural-4320_fuel_isis"						"<c(FFFF00)>Топливозаправщик</c>"}
 {"brdm2_strelaii"						"<c(FFFF00)>Зенитный ракетный комплекс</c>"}
@@ -1363,6 +1369,7 @@
 {"grad_p"						"<c(FFFF00)>Переносная реактивная установка</c>"}
 {"m48"						"<c(FFFF00)>Средний танк</c>"}
 {"spike_lr_stan"						"<c(FFFF00)>Противотанковый ракетный комплекс</c>"}
+{"almas_stan_irg"						"<c(FFFF00)>Противотанковый ракетный комплекс</c>"}
 {"spike_lr_stan_isis"						"<c(FFFF00)>Противотанковый ракетный комплекс</c>"}
 {"ee9_cascavel_isis"						"<c(FFFF00)>Боевая разведывательная машина</c>"}
 {"kornet_base_stan_isis"						"<c(FFFF00)>Противотанковый ракетный комплекс</c>"}

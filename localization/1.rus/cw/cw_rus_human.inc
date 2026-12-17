@@ -45,6 +45,8 @@
 				{"pmc_zek3" "<c(FFFFFF)>Солдат-зек ЧВК<c(FFFFFF)>"}
 			}
 			{"iregular"
+				{"khansa_a" "<c(FFFFFF)>Стрелок бригад аль-Хансы</c>"}
+				{"khansa_b" "<c(FFFFFF)>Стрелок бригад аль-Хансы</c>"}
 				{"spotter" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
 			 	{"army_com" "<c(FFFFFF)>Командир отделения<c(FFFFFF)>"}
 				{"army_mgun" "<c(FFFFFF)>Пулеметчик<c(FFFFFF)>"}

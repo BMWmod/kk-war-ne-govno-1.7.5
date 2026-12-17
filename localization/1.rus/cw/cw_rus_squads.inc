@@ -376,6 +376,7 @@
 {"eitan_30mmi"						"<c(FFFFFF)e(shadow)>Пехотное отделение на Eitan (30 мм)</c>"}
 
 ;ИЗИС: названия, которых не было (2026-12-15)
+{"al_khansa(iregular)" "<c(FFFFFF)e(shadow)>Аль-Ханса</c>"}
 {"churki(iregular)"						"<c(FFFFFF)e(shadow)>Отряд спецназа</c>"}
 {"sbr(iregular)"						"<c(FFFFFF)e(shadow)>Отряд быстрого реагирования</c>"}
 {"ural-4320_fuel_isis"						"<c(FFFFFF)e(shadow)>Топливозаправщик Урал-4320</c>"}
@@ -385,7 +386,7 @@
 {"btr80_2_newi"						"<c(FFFFFF)e(shadow)>Спецназ на БТР-80</c>"}
 {"saper_squad"						"<c(FFFFFF)e(shadow)>Сапёры на Toyota Hilux</c>"}
 {"2K22_isis"						"<c(FFFFFF)e(shadow)>2К22 «Тунгуска»</c>"}
-{"spike_lr_stan_isis"						"<c(FFFFFF)e(shadow)>Spike-LR</c>"}
+{"spike_lr_stan_isis"						"<c(FFFFFF)e(shadow)>Almas</c>"}
 {"ee9_cascavel_isis"						"<c(FFFFFF)e(shadow)>EE-9 Cascavel</c>"}
 
 ;Названия, которых не было (2026-12-15)

@@ -1332,6 +1332,11 @@
 			{"avia_il_mp_flag"							"<c(FFFFFF)e(shadow)>ВВС Израиля</c>"}
 			{"pvo_il_mp_flag"							"<c(FFFFFF)e(shadow)>ПВО Израиля</c>"}
 			{"art_il_mp_flag"							"<c(FFFFFF)e(shadow)>Артиллерийский корпус ЦАХАЛ</c>"}
+			{"isis_vvs_mp_flag" "<c(FFFFFF)e(shadow)>ВВС и ПВО</c>"}
+			{"iart_mp_flag" "<c(FFFFFF)e(shadow)>Артиллерия</c>"}
+			{"iregular_mot_mp_flag" "<c(FFFFFF)e(shadow)>Бригада Ирака и Леванта</c>"}
+			{"iregular_specbr_mp_flag" "<c(FFFFFF)e(shadow)>Бригада ингимаси</c>"}
+			{"isis_foreign_mp_flag" "<c(FFFFFF)e(shadow)>Иностранные бойцы</c>"}
 			{"golani_il_mp_flag"							"<c(FFFFFF)e(shadow)>Пехотная бригада «Голани»</c>"}
 			{"givati_il_mp_flag"							"<c(FFFFFF)e(shadow)>Пехотная бригада «Гивати»</c>"}
 			{"arm_il_mp_flag"							"<c(FFFFFF)e(shadow)>7-я бронетанковая бригада ЦАХАЛ</c>"}
@@ -1452,6 +1457,7 @@
 {"bmp1_isis"						"<c(FFFFFF)e(shadow)>БМП-1</c>"}
 {"ee9_cascavel"						"<c(FFFFFF)e(shadow)>EE-9 Cascavel</c>"}
 {"spike_lr_stan"						"<c(FFFFFF)e(shadow)>Spike-LR</c>"}
+{"almas_stan_irg"						"<c(FFFFFF)e(shadow)>Almas</c>"}
 
 ;Названия, которых не было (2026-12-15)
 ;ООН
