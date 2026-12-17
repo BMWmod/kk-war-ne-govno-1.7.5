@@ -960,12 +960,17 @@
 				{"spike_nlos_fg_carrier"				"<c(FFFF00)>Противотанковая управляемая ракета</c>"}
 				{"switchblade300_carrier"				"<c(FFFF00)>Барражирующий боеприпас</c>"}
 				{"shahed136_base_carrier"				"<c(FFFF00)>Барражирующий боеприпас</c>"}
+				{"tu141_base_carrier"						"<c(FFFF00)>Реактивный ударный БПЛА</c>"}
 				{"geran5_base_carrier"				"<c(FFFF00)>Барражирующий боеприпас</c>"}
 				{"fpv_drone_carrier"					"<c(FFFF00)>FPV-дрон-камикадзе</c>"}
 				{"fpv_drone120_carrier"				"<c(FFFF00)>FPV-дрон-камикадзе</c>"}
 				{"an196_base_carrier"				"<c(FFFF00)>Барражирующий боеприпас</c>"}
 			;sam_carrier
 				{"x59m_carrier"							"<c(FFFF00)>Ракета воздух-земля</c>"}
+				{"agm-130_carrier"						"<c(FFFF00)>Ракета воздух-земля</c>"}
+				{"slam_er_carrier"						"<c(FFFF00)>Ракета воздух-земля</c>"}
+				{"c802akg_carrier"						"<c(FFFF00)>Ракета воздух-земля</c>"}
+				{"tl4_cm_carrier"						"<c(FFFF00)>Противотанковая управляемая ракета</c>"}
 		;tank_modern
 			;cn
 				{"ztz-96a"								"<c(FFFF00)>Основной боевой танк</c>"}
@@ -1301,6 +1306,8 @@
 {"f-15c_aa"						"<c(FFFF00)>Истребитель завоевания превосходства в воздухе</c>"}
 {"f-15c_aa_idf"						"<c(FFFF00)>Истребитель завоевания превосходства в воздухе</c>"}
 {"switchblade600_catapult"						"<c(FFFF00)>Катапульта</c>"}
+{"switchblade600"						"<c(FFFF00)>Барражирующий боеприпас</c>"}
+{"switchblade600_carrier"						"<c(FFFF00)>Барражирующий боеприпас</c>"}
 {"eitan_apc_ags"						"<c(FFFF00)>Бронетранспортёр</c>"}
 {"eitan_apc_mg"						"<c(FFFF00)>Бронетранспортёр</c>"}
 {"eitan_30mm"						"<c(FFFF00)>Боевая машина пехоты</c>"}
@@ -1333,6 +1340,8 @@
 {"ram_idf"						"<c(FFFF00)>Лёгкий бронеавтомобиль</c>"}
 {"desert_raider_sayeret"						"<c(FFFF00)>Багги со спецназом</c>"}
 {"hero120_catapult"						"<c(FFFF00)>Катапульта</c>"}
+{"hero120"						"<c(FFFF00)>Барражирующий боеприпас</c>"}
+{"hero120_carrier"						"<c(FFFF00)>Барражирующий боеприпас</c>"}
 {"namer_30mmi"						"<c(FFFF00)>Тяжёлая боевая машина пехоты с пехотой</c>"}
 {"achzarit_mk2i"						"<c(FFFF00)>Тяжёлый бронетранспортёр с пехотой</c>"}
 {"achzarit_mk1i"						"<c(FFFF00)>Тяжёлый бронетранспортёр с пехотой</c>"}

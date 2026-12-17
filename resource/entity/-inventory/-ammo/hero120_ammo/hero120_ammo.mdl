@@ -1,9 +1,8 @@
-;Exported by: Timosh
-;Date:        Mon Dec 11 12:32:54 2023
-;File:        G:\?????? ? Pheonix\??????????????\??????\????????\Switchblade_600\switchblade 600 item final.max
+;HERO-120 (UVision): own low-poly model after the manufacturer's pictures, skeleton names as before
+;exported with GEMWERK (Blender), 2026-12-17
 {Skeleton
 	{animation
-		{sequence "move" {speed 0.6}}
+		{sequence "move" {Speed 0.6}}
 	}
 	{bone "body"
 		{Orientation
@@ -13,30 +12,14 @@
 		}
 		{VolumeView "body.ply"}
 		{bone "kolpak"
-			{parameters "ID=body;"}
-			{Position -11.0782	0	0.629921}
+			{Parameters "ID=body;"}
+			{Position -16.526 0 0.5999975}
 			{VolumeView "kolpak.ply"}
 			{bone "propeller_work1"
-				{Matrix34
-					0	-0.520844	0.853652
-					0	-0.853652	-0.520844
-					1	0	0
-					0.268443	-0.000303268	0.0119377
-				}
-				{visibility 0}
+				{Visibility 0}
 				{VolumeView "propeller_work1.ply"}
 			}
 		}
-	}
-}
-{Volume "body"
-	{Polyhedron "body.vol"}
-	{Bone "body"}
-	{Matrix34
-		0	0	-1
-		0	1	0
-		1	0	0
-		-10.3991	0	0.60059
 	}
 }
 {Volume "select"
@@ -49,27 +32,17 @@
 		0.521183	0.78101	0.845798
 	}
 }
+{Volume "body"
+	{Polyhedron "body.vol"}
+	{Bone "body"}
+}
 {Extender "preview"
-	{"Stuff"
-		{camera
-			{origin 47.1027	-91.7563	15.2978}
-			{lookat 1.33385	-4.0601	1.88165}
-			{fov 16.5929}
-			{horizon 2.83048}
-		}
+	{Stuff
+		{camera {origin 47.1027 -91.7563 15.2978} {lookat 1.33385 -4.0601 1.88165} {fov 16.5929} {horizon 2.83048}}
 		{lights
-			{"0"
-				{type point}
-				{position 4.23843	-5.67377	11.8156}
-			}
-			{"1"
-				{type directional}
-				{direction -0.0793779	0.377597	-0.317993}
-			}
-			{"2"
-				{type point}
-				{position -4.39621	-4.88662	9.04809}
-			}
+			{"0" {type point} {diffuse 0x404040} {position 4.23843 -5.67377 11.8156}}
+			{"1" {type directional} {diffuse 0x505050} {direction -0.0793779 0.377597 -0.317993}}
+			{"2" {type point} {diffuse 0x404040} {position -4.39621 -4.88662 9.04809}}
 		}
 	}
 }

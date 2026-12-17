@@ -135,6 +135,7 @@
 			{"tatra_t810i"							"<c(FFFFFF)e(shadow)>Отделение пехоты Чехии на TATRA T810</c>"}
 			{"cz(nato)"								"<c(FFFFFF)e(shadow)>Отделение пехоты Чехии</c>"}
 			{"vab_t20i"								"<c(FFFFFF)e(shadow)>Отряд пехоты Чехии на VAB T20</c>"}
+			{"cv9040i"						"<c(FFFFFF)e(shadow)>Отряд пехоты Чехии на CV9040 Mk II</c>"}
 			
 	;бригада поддержки
 			{"tankman(nato)"						"<c(FFFFFF)e(shadow)>Танкисты</c>"}
@@ -156,16 +157,20 @@
 		    {"frg(nato)"							"<c(FFFFFF)e(shadow)>Отделение панцергренадеров</c>"}
 		    {"man_passenjeri"						"<c(FFFFFF)e(shadow)>Отделение панцергренадеров на Man Kat1</c>"}
 			{"marder_1a3i"							"<c(FFFFFF)e(shadow)>Отделение панцергренадеров на Marder 1A3</c>"}
+			{"marder_1a3_B"						"<c(FFFFFF)e(shadow)>Marder 1A3</c>"}
 			{"boxer_mguni"							"<c(FFFFFF)e(shadow)>Отделение панцергренадеров на Boxer A1</c>"}
 			{"boxer_gmgi"							"<c(FFFFFF)e(shadow)>Отделение панцергренадеров на Boxer A2</c>"}
+			{"boxer_gun_B"						"<c(FFFFFF)e(shadow)>Boxer Block 1</c>"}
 			{"boxer_guni"							"<c(FFFFFF)e(shadow)>Отделение панцергренадеров на Boxer IFV Lance</c>"}
 			{"pumai"								"<c(FFFFFF)e(shadow)>Отделение панцергренадеров на SpZ Puma</c>"}
 			{"puma_pturi"							"<c(FFFFFF)e(shadow)>Отделение панцергренадеров на SpZ Puma с ПТУР</c>"}
+			{"puma_noptur_B"						"<c(FFFFFF)e(shadow)>SPz Puma</c>"}
 	;вооруженные силы моего величества
 			{"brit_squad_elite(nato)"				"<c(FFFFFF)e(shadow)>Отделение ССО SAS</c>"}
 			{"gb(nato)"								"<c(FFFFFF)e(shadow)>Отделение пехоты"}
 			{"man_sx44i"							"<c(FFFFFF)e(shadow)>Отделение пехоты на Man SX44</c>"}
 			{"warriori"								"<c(FFFFFF)e(shadow)>Отделение пехоты на MCV-80 Warrior</c>"}
+			{"warrior23234"						"<c(FFFFFF)e(shadow)>MCV-80 Warrior</c>"}
 			{"warrior_wrap2i"						"<c(FFFFFF)e(shadow)>Отделение пехоты на MCV-80 Warrior WRAP-2</c>"}
 			{"fv432_mk2i"							"<c(FFFFFF)e(shadow)>Отделение пехоты на FV432</c>"}
 			{"boxer_gun_noptur_gbi"					"<c(FFFFFF)e(shadow)>Отделение пехоты на ARTEC Boxer</c>"}
@@ -180,6 +185,8 @@
 			{"renault_gbc_180i"						"<c(FFFFFF)e(shadow)>Отделение пехоты на Renault GBC 180"}
 			{"vbci_vpci"							"<c(FFFFFF)e(shadow)>Отделение пехоты с ПТРК на VBCI VPC</c>"}
 			{"vbcii"								"<c(FFFFFF)e(shadow)>Отделение пехоты на VBCI</c>"}
+			{"vbci3243"						"<c(FFFFFF)e(shadow)>VBCI</c>"}
+			{"vbci_245"						"<c(FFFFFF)e(shadow)>VBCI-2</c>"}
 			{"vbci_2i"								"<c(FFFFFF)e(shadow)>Отделение пехоты на VBCI-2</c>"}	
 ;________________________________________________________________________________________________________
 ;россия
@@ -217,6 +224,7 @@
 			{"ural375i_mot"							"<c(FFFFFF)e(shadow)>Отделение мотострелков(контр.) на Урал-4320</c>"} 
             {"BMP2_newi"							"<c(FFFFFF)e(shadow)>Отделение мотострелков(контр.) на БМП-2</c>"} 			
 			{"bmp3_2i"								"<c(FFFFFF)e(shadow)>Отделение мотострелков(контр.) на БМП-3</c>"}
+			{"bmp3_2022_sh1i"						"<c(FFFFFF)e(shadow)>Отделение спецназа на БМП-3 обр.2022</c>"}
 			{"bmp2m_newi"							"<c(FFFFFF)e(shadow)>Отделение мотострелков(контр.) на БМП-2М Бережок</c>"} 
 			{"minmen(rus)"							"<c(FFFFFF)e(shadow)>Стрелок с РГ-6</c>"}
 			{"snipers2(rus)"						"<c(FFFFFF)e(shadow)>Снайперская пара</c>"}
@@ -478,6 +486,10 @@
 {"bmd1_inf"						"<c(FFFFFF)e(shadow)>Отделение ВДВ на БМД-1</c>"}
 {"brdm2_atgm_SERB"						"<c(FFFFFF)e(shadow)>9П148 Конкурс</c>"}
 {"bmp2_new2_2"						"<c(FFFFFF)e(shadow)>БМП-2</c>"}
+{"bmp2_irani"						"<c(FFFFFF)e(shadow)>Иранские мотострелки на БМП-2</c>"}
+{"toyota_hilux_transporti"						"<c(FFFFFF)e(shadow)>Иранские мотострелки на Toyota Hilux</c>"}
+{"toyota_hilux_transporti2"						"<c(FFFFFF)e(shadow)>Иранская ПТ-группа на Toyota Hilux</c>"}
+{"spotter"						"<c(FFFFFF)e(shadow)>Операторы FPV-дронов на Toyota Hilux</c>"}
 {"2c3_akaciyarus"						"<c(FFFFFF)e(shadow)>2С3 Акация</c>"}
 {"ural_grad_ser"						"<c(FFFFFF)e(shadow)>9К51 «Град»</c>"}
 {"2c4_tulpan_ser"						"<c(FFFFFF)e(shadow)>2С4 Тюльпан</c>"}

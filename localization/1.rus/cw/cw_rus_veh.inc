@@ -227,6 +227,7 @@
 
    ;Коммон
    {"liaz_ukr_s"								    "<c(FFFFFF)e(shadow)>Срочники на ЛиАЗе</c>"}
+   {"bus_liaz"						"<c(FFFFFF)e(shadow)>ЛиАЗ</c>"}
    {"btr70_ukr_if"								    "<c(FFFFFF)e(shadow)>БТР-70 с ПТ-десантом</c>"}
    {"bmp2_new_ukr"								    "<c(FFFFFF)e(shadow)>БМП-2</c>"}
    {"bmp2_new_ukr_INF"								    "<c(FFFFFF)e(shadow)>БМП-2 с десантом</c>"}
@@ -236,6 +237,7 @@
    {"toyota_hilux_ammo_ukr"								    "<c(FFFFFF)e(shadow)>Toyota Hilux с боеприпасами</c>"}
    {"mtlb_supl_h8l8l"								    "<c(FFFFFF)e(shadow)>МТ-ЛБ с универсальными боеприпасами</c>"}
    {"novator_ukr"								    "<c(FFFFFF)e(shadow)>Новатор с сапёрами</c>"}
+   {"novator"						"<c(FFFFFF)e(shadow)>Новатор</c>"}
    {"vasilek_ukr"								    "<c(FFFFFF)e(shadow)>2Б9 Василёк</c>"}
 
    ;НГУ
@@ -256,6 +258,7 @@
    ;Арта и ПВО
    {"d30_ukr"								    "<c(FFFFFF)e(shadow)>Д-30</c>"}
    {"caesar_ukr_ukr"								    "<c(FFFFFF)e(shadow)>CAESAR</c>"}
+   {"caesar_ukr"						"<c(FFFFFF)e(shadow)>CAESAR</c>"}
    {"hawkeye_armor"								    "<c(FFFFFF)e(shadow)>Hawkeye (бронированный HMMWV)</c>"}
    {"hawkeye_armor_ukr"							    "<c(FFFFFF)e(shadow)>Hawkeye (бронированный HMMWV)</c>"}
    {"bohdana_bg"								    "<c(FFFFFF)e(shadow)>2С22 «Богдана-БГ»</c>"}
@@ -279,6 +282,7 @@
    {"uaz469_spg9_ukr"								    "<c(FFFFFF)e(shadow)>УАЗ-469 с СПГ-9</c>"}
    {"pzh2000_ukr"								    "<c(FFFFFF)e(shadow)>PzH 2000</c>"}
    {"m142_atacams_ukr"								    "<c(FFFFFF)e(shadow)>M142 HIMARS с ATACMS</c>"}
+   {"m142_himars_atacams_ukr"						"<c(FFFFFF)e(shadow)>M142 HIMARS с ATACMS</c>"}
 
    ;Израиль
    {"pzrk2_isr"								"<c(FFFFFF)e(shadow)>Мобильный отряд ПЗРК «Стингер»</c>"}
@@ -398,6 +402,7 @@
 					{"mi17"								"<c(FFFFFF)e(shadow)>Mи-8МТВ</c>"}
 					{"mi17_b8"							"<c(FFFFFF)e(shadow)>Mи-8МТВ</c>"}
 					{"mi17_china"						"<c(FFFFFF)e(shadow)>Ми-171Ш</c>"}
+					{"mi17_iran"						"<c(FFFFFF)e(shadow)>Ми-17 (Иран)</c>"}
 					{"mi17_unarmed"						"<c(FFFFFF)e(shadow)>Mи-8МТВ</c>"}
 				;mi8amtsh
 					{"mi8amtsh"							"<c(FFFFFF)e(shadow)>Mи-8АМТШ</c>"}
@@ -478,6 +483,7 @@
 					{"f-16c_support"					"<c(FFFFFF)e(shadow)>F-16C поддержки</c>"}
 					{"f-16c_support_idf"					"<c(FFFFFF)e(shadow)>F-16I «Суфа» поддержки</c>"}
 					{"f-16c_support_pol"				"<c(FFFFFF)e(shadow)>F-16C поддержки</c>"}
+					{"f-16c_sdb_pol"						"<c(FFFFFF)e(shadow)>F-16C с бомбами SDB</c>"}
 				;f-22
 					{"f-22_antiair"						"<c(FFFFFF)e(shadow)>F-22 УРВВ</c>"}
 					{"f-22_fighter-bomber"				"<c(FFFFFF)e(shadow)>F-22 УРВВ+КАБ</c>"}
@@ -617,6 +623,7 @@
 				{"puma_noptur"							"<c(FFFFFF)e(shadow)>SPz Puma</c>"}
 				{"wiesel1_gun"							"<c(FFFFFF)e(shadow)>Wiesel 1 Mk20</c>"}
 				{"wiesel1_tow"							"<c(FFFFFF)e(shadow)>Wiesel 1 TOW</c>"}
+				{"wiesel_2_leflasys"						"<c(FFFFFF)e(shadow)>Wiesel 2 LeFlaSys</c>"}
 			;pol
 				{"kto_rosomak"							"<c(FFFFFF)e(shadow)>KTO Rosomak</c>"}
 			;rus
@@ -638,6 +645,7 @@
 				;bmp2_new
 					{"bmp2_new"							"<c(FFFFFF)e(shadow)>БМП-2</c>"}
 					{"bmp2_new2"						"<c(FFFFFF)e(shadow)>БМП-2</c>"}
+					{"bmp2_iran"						"<c(FFFFFF)e(shadow)>БМП-2 (Иран)</c>"}
 					{"bmp2_new_without_ptyr"			"<c(FFFFFF)e(shadow)>БМП-2</c>"}
 				;bmp3
 					{"bmp3"								"<c(FFFFFF)e(shadow)>БМП-3 обр.1987</c>"}
@@ -742,6 +750,7 @@
 				{"type_pp87"							"<c(FFFFFF)e(shadow)>Type 87</c>"}
 			;fr
 				{"mistral_stan"							"<c(FFFFFF)e(shadow)>Mistral</c>"}
+				{"starstreak_stan"						"<c(FFFFFF)e(shadow)>Starstreak LML</c>"}
 				{"mmp_stan"								"<c(FFFFFF)e(shadow)>MMP</c>"}
 				{"mo_81_llr_f1"							"<c(FFFFFF)e(shadow)>MO-81 LLR F1</c>"}
 				{"mortarfr"								"<c(FFFFFF)e(shadow)>MO-120 RT61</c>"}
@@ -821,6 +830,7 @@
 				{"hq-16b_radar"							"<c(FFFFFF)e(shadow)>HQ-16B IBIS 150</c>"}
 				{"llq305_radar"							"<c(FFFFFF)e(shadow)>LLQ-305A</c>"}
 				{"lyt2021"								"<c(FFFFFF)e(shadow)>LYT-2021</c>"}
+				{"lyt2021_qlz04"						"<c(FFFFFF)e(shadow)>LYT-2021 с QLZ-04</c>"}
 				{"pcp001_cs_sm1"						"<c(FFFFFF)e(shadow)>PCP-001</c>"}
 				{"shaanxi_sx2190_passenger"				"<c(FFFFFF)e(shadow)>Shaanxi SX2190</c>"}
 				{"shaanxi_sx2190_repair"				"<c(FFFFFF)e(shadow)>Инженерный Shaanxi SX2190</c>"}
@@ -967,6 +977,13 @@
 			{"prado"									"<c(FFFFFF)e(shadow)>Toyota Land Cruiser Prado 150</c>"}
 			{"toyota_hilux"								"<c(FFFFFF)e(shadow)>Toyota Hilux</c>"}
 			{"toyota_hilux_ammo"						"<c(FFFFFF)e(shadow)>Toyota Hilux боеприпасы</c>"}
+			{"box_weapon_cn_krasnopol"						"155мм корректируемый<c(FFAF00)> 3ОФ39<c(FFFFFF)><c(00FF00)> «Краснополь»<c(FFFFFF)>"}
+			{"box_weapon_rus_krasnopol"						"152мм корректируемый<c(FFAF00)> 3ОФ39<c(FFFFFF)><c(00FF00)> «Краснополь»<c(FFFFFF)>"}
+			{"box_weapon_nato_vulcan"						"155mm корректируемый<c(FFAF00)><c(00FF00)> «Vulcan»<c(FFFFFF)>"}
+			{"box_weapon_usa_excalibur"						"155mm корректируемый<c(FFAF00)> M982<c(FFFFFF)><c(00FF00)> «Excalibur»<c(FFFFFF)> Block 1A-2"}
+			{"box_weapon_rus_smerch_tb"						"Смерч<c(FFAF00)> Термобарический<c(FFFFFF)>"}
+			{"box_weapon_usa_gmlrs_cl"						"GMLRS<c(FFAF00)> M31A1 кассетный<c(FFFFFF)>"}
+			{"toyota_hilux_ammo_mp"						"<c(FFFFFF)e(shadow)>Toyota Hilux с боеприпасами</c>"}
 			{"toyota_hilux_dshkm"						"<c(FFFFFF)e(shadow)>Toyota Hilux с ДШКМ</c>"}
 			{"toyota_hilux_spg9"						"<c(FFFFFF)e(shadow)>Toyota Hilux с СПГ-9</c>"}
 			{"toyota_hilux_transport"					"<c(FFFFFF)e(shadow)>Toyota Hilux</c>"}
@@ -1124,12 +1141,18 @@
 				{"spike_nlos_fg_carrier"				"<c(FFFFFF)e(shadow)>Spike NLOS - ОФ</c>"}
 				{"switchblade300_carrier"				"<c(FFFFFF)e(shadow)>Switchblade 300</c>"}
 				{"shahed136_base_carrier"				"<c(FFFFFF)e(shadow)>Shahed-136</c>"}
+				{"tu141_base_carrier"						"<c(FFFFFF)e(shadow)>Ту-141 Стриж</c>"}
 				{"geran5_base_carrier"				"<c(FFFFFF)e(shadow)>Герань-5</c>"}
 				{"fpv_drone_carrier"					"<c(FFFFFF)e(shadow)>FPV-дрон (кумулятивный, ПГ-7)</c>"}
 				{"fpv_drone120_carrier"				"<c(FFFFFF)e(shadow)>FPV-дрон (фугасный, 120-мм мина)</c>"}
 				{"an196_base_carrier"				"<c(FFFFFF)e(shadow)>АН-196 «Лютый»</c>"}
 			;sam_carrier
 				{"x59m_carrier"							"<c(FFFFFF)e(shadow)>Х-59М Овод-М  изд. Д-9М</c>"}
+				{"x59x_carrier"						"<c(FFFFFF)e(shadow)>Х-59</c>"}
+				{"agm-130_carrier"						"<c(FFFFFF)e(shadow)>AGM-130</c>"}
+				{"slam_er_carrier"						"<c(FFFFFF)e(shadow)>AGM-84H SLAM-ER</c>"}
+				{"c802akg_carrier"						"<c(FFFFFF)e(shadow)>C-802AKG</c>"}
+				{"tl4_cm_carrier"						"<c(FFFFFF)e(shadow)>TL-4</c>"}
 		;tank_modern
 			;cn
 				{"ztz-96a"								"<c(FFFFFF)e(shadow)>ZTZ-96A</c>"}
@@ -1178,6 +1201,7 @@
 				{"desert_raider_idf"						"<c(FFFFFF)e(shadow)>Дезерт Рейдер</c>"}
 				{"hero120_catapult"						"<c(FFFFFF)e(shadow)>Hero-120</c>"}
 				{"hero120"						"<c(FFFFFF)e(shadow)>Hero-120</c>"}
+				{"hero120_carrier"						"<c(FFFFFF)e(shadow)>Hero-120</c>"}
 			;nato
 				{"pt-91"								"<c(FFFFFF)e(shadow)>PT-91 Twardy</c>"}
 				{"t72m4cz"								"<c(FFFFFF)e(shadow)>T-72M4CZ</c>"}
@@ -1196,6 +1220,7 @@
 						{"t72_yral"						"<c(FFFFFF)e(shadow)>T-72 Урал</c>"}
 						{"t72a"							"<c(FFFFFF)e(shadow)>T-72A обр.1982</c>"}
 						{"t72m1"						"<c(FFFFFF)e(shadow)>T-72M1 обр.1982</c>"}
+						{"t72m1_iran"						"<c(FFFFFF)e(shadow)>Т-72М1 (Иран)</c>"}
 						{"t72m_siriya"					"<c(FFFFFF)e(shadow)>T-72M обр.1980</c>"}
 					;t72b3_2017
 						{"t72b3_2017"					"<c(FFFFFF)e(shadow)>T-72Б3 обр.2016</c>"}
@@ -1448,6 +1473,8 @@
 {"f-15c_aa"						"<c(FFFFFF)e(shadow)>F-15C Eagle</c>"}
 {"f-15c_aa_idf"						"<c(FFFFFF)e(shadow)>F-15C «Баз»</c>"}
 {"switchblade600_catapult"						"<c(FFFFFF)e(shadow)>Switchblade-600</c>"}
+{"switchblade600"						"<c(FFFFFF)e(shadow)>Switchblade-600</c>"}
+{"switchblade600_carrier"						"<c(FFFFFF)e(shadow)>Switchblade-600</c>"}
 {"eitan_apc_ags"						"<c(FFFFFF)e(shadow)>Eitan (Mk19)</c>"}
 {"eitan_apc_mg"						"<c(FFFFFF)e(shadow)>Eitan (M2HB)</c>"}
 {"eitan_30mm"						"<c(FFFFFF)e(shadow)>Eitan (30 мм)</c>"}
