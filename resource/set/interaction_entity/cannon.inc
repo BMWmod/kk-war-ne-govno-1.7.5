@@ -1362,7 +1362,7 @@
 	}
 }
 {
-	"spike_lr_stan"
+	"spike_lr"	; shared prop of spike_lr_stan and almas_stan_irg
 	{
 		on fire "gun"
 		{
