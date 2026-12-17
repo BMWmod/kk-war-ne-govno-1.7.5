@@ -1852,6 +1852,7 @@
 			("irg_heavy_items")
 			(mod "mp"
 				{item "ammo s2_sopka_round" 1 {max 1} {value 200}}
+				{item "ammo luna_m_he" 1 {max 1} {value 225}}
 				{item "ammo r17mp 8f44" 1 {max 2} {value 300}}
 				{item "ammo r17mp 9n78" 1 {max 1} {value 400}}
 				{item "ammo r17mp 8f44g1" 1 {max 1} {value 300}}

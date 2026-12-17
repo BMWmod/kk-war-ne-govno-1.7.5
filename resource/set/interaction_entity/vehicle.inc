@@ -166,31 +166,71 @@
 }
 {
 	"vehicle_common"
-	{
-		on blast_hit
-		{if stuff "r17mp_suppression"
-			{if operatable
-				{if not tagged "r17mp_suppressed"
-					{tags add "r17mp_suppressed"}
-					{damage_report "body" "component/shock"}
-					{weapon_work "gun" 0}
-					{weapon_work "gun1" 0}
-					{weapon_work "gun2" 0}
-					{weapon_work "gun3" 0}
-					{weapon_work "mgun" 0}
-					{weapon_work "mgun1" 0}
-					{weapon_work "mgun2" 0}
-					{weapon_work "mgun3" 0}
-					{delay 12
-						{tags remove "r17mp_suppressed"}
-						{if not tagged "dont_see_anything"
-							{if not tagged "destroyed" {call "update_weaponry"}}
+	(mod "mp"
+		{on blast_hit
+			{if stuff "r17mp_suppression"
+				{if operatable
+					{if not tagged "destroyed"
+						{if not tagged "r17mp_suppressed"
+							{tags add "r17mp_suppressed"}
+							{stunned 1}
+							{reset_manual_control}
+							{damage_report "body" "component/shock"}
+							{delay 15 {call "r17mp_recover"}}
+							{call "r17mp_hold_fire"}
 						}
 					}
 				}
 			}
 		}
-	}
+		{on "r17mp_hold_fire"
+			{if tagged "r17mp_suppressed"
+				{if not tagged "contusion"
+					{tags add "contusion r17mp_crew_shock"}
+					{call "update_turret"}
+				}
+				{weapon_work "gun" 0}
+				{weapon_work "gun1" 0}
+				{weapon_work "gun2" 0}
+				{weapon_work "gun3" 0}
+				{weapon_work "mgun" 0}
+				{weapon_work "mgun1" 0}
+				{weapon_work "mgun2" 0}
+				{weapon_work "mgun3" 0}
+				{delay 0.5 "r17mp_hold" {call "r17mp_hold_fire"}}
+			}
+		}
+		{on "r17mp_recover"
+			{kill_delay "r17mp_hold"}
+			{tags remove "r17mp_suppressed"}
+			{stunned 0}
+			{if tagged "r17mp_crew_shock"
+				{tags remove "contusion r17mp_crew_shock"}
+			}
+			{if not tagged "destroyed"
+				{if not tagged "contusion"
+					{call "update_turret"}
+					{if not tagged "dont_see_anything"
+						{if work "body"
+							{if not tagged "no_power"
+								{if work "gun" {weapon_work "gun" 1}}
+								{if work "gun1" {weapon_work "gun1" 1}}
+								{if work "gun2" {weapon_work "gun2" 1}}
+								{if work "gun3" {weapon_work "gun3" 1}}
+								{if work "mgun" {weapon_work "mgun" 1}}
+								{if work "mgun1" {weapon_work "mgun1" 1}}
+								{if work "mgun2" {weapon_work "mgun2" 1}}
+								{if work "mgun3" {weapon_work "mgun3" 1}}
+							}
+						}
+						{call "update_gun"}
+						{call "update_gun1"}
+						{call "update_weaponry"}
+					}
+				}
+			}
+		}
+	)
 	{
 		inflammation_time 10
 	}

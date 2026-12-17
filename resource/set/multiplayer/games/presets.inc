@@ -1,5 +1,5 @@
 (define "unit_limits"
-{unitLimits "9k72=1;s2_sopka=1;rogatka=1;susemx59=2;tankman=6;strike=1;vs=4;p=2;t14=2;max5=5;shahed136=20;an196=20;tu141=20;max6=6;precision_munition=5;geran5_carrier=1"}
+{unitLimits "9k72=1;s2_sopka=1;luna_m=1;rogatka=1;susemx59=2;tankman=6;strike=1;vs=4;p=2;t14=2;max5=5;shahed136=20;an196=20;tu141=20;max6=6;precision_munition=5;geran5_carrier=1"}
 )
 (define "buttons"
 {buttons "common supl vvs_hqcar pvo_hqcar artbr_hqcar vdv_hqcar mot_hqcar armbr_hqcar specbr_hqcar usaf_hqcar usaaa_hqcar usart_hqcar usarmy_hqcar usmc_hqcar nrf_hqcar natoaa_hqcar abn_hqcar bund_hqcar gb_hqcar fra_hqcar cnair_hqcar cnsam_hqcar cnart_hqcar cnheavy_hqcar cnmed_hqcar iran_hqcar cnsco_hqcar iart_hqcar iregular_mot_hqcar iregular_specbr_hqcar  srbs_mot_hqcar srbs_vdv_hqcar srbs_art_hqcar srbs_pmc_hqcar avia_odkb_hqcar art_odkb_hqcar ukr_odkb_hqcar bel_odkb_hqcar kz_odkb_hqcar isis_vvs_hqcar avia_ua_hqcar ppo_ua_hqcar art_ua_hqcar vsu_ua_hqcar ngu_ua_hqcar sso_ua_hqcar brt_ua_hqcar avia_il_hqcar pvo_il_hqcar art_il_hqcar golani_il_hqcar givati_il_hqcar arm_il_hqcar spec_il_hqcar mchbrun_hqcar frenchun_hqcar chinaun_hqcar"}

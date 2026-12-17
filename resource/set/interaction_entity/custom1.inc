@@ -273,6 +273,22 @@
 	}
 }
 
+{"luna_m"
+    {on engine on
+        {ani_play "wipers" loop}
+    }
+    {on engine off
+        {ani_stop "wipers"}
+        {ani_wind "wipers" begin}
+    }
+    {on fire "gun" overload
+        {ani_play "recoil"}
+        {spawn "startsmoke_otrk" "exhaust"}
+        {spawn "dust_shot_big_3" "basis"}
+        ("cw_check_shooting" weap_id(gun))
+    }
+}
+
 ;Storm Shadow GPS markers live 45 s instead of the generic 25 s
 {"s2_sopka"
     {on fire "gun" overload

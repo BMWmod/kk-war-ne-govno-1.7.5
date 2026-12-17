@@ -42,6 +42,7 @@
 {"mtlb_kamikadze"						"<c(FFFFFF)e(shadow)>МТ-ЛБ-камикадзе</c>"}
 {"leopard_2a6_dz"						"<c(FFFFFF)e(shadow)>Leopard 2A6 К1</c>"}
 {"kamaz_hj400"							"<c(FFFFFF)e(shadow)>Камаz с ракетой из трубы</c>"}
+{"luna_m"       "<c(FFFFFF)e(shadow)>9К52 «Луна-М»</c>"}
 {"zulfiqar-3"							"<c(FFFFFF)e(shadow)>Зульфикар</c>"}
 
 {"btr4e1_ptur"						"<c(FFFFFF)e(shadow)>БТР-4 Буцефал</c>"}

@@ -3,20 +3,23 @@
 	{
 		inflammation_time 0.25
 	}
-	{
-		on blast_hit
-		{if stuff "r17mp_suppression"
-			{if not linked
-				{if not dead
-					{if not senseless
-						{knockdown 16 4}
-						{if senseless {log "R17MP_TEST down"}}
-						{delay 22 {if not senseless {if not dead {log "R17MP_TEST up"}}}}
+	(mod "mp"
+		{on blast_hit
+			{if stuff "r17mp_suppression"
+				{if not linked
+					{if not dead
+						{if not senseless
+							{if not tagged "r17mp_suppressed"
+								{tags add "r17mp_suppressed"}
+								{knockdown 16 4}
+								{delay 16 {tags remove "r17mp_suppressed"}}
+							}
+						}
 					}
 				}
 			}
 		}
-	}
+	)
 	{
 		on spawn
 		{
@@ -1316,6 +1319,8 @@
 	}
 	{
 		on blast overload
+		; The MP status signal is already handled once in blast_hit. Skip damage and bleeding per volume.
+		{if not stuff "r17mp_suppression"
 		{
 			if min_energy 2.5
 			{
@@ -1475,6 +1480,7 @@
 				}
 			}
 			("bleed" bleed_big(0.10) bleed_med(0.10) bleed_small(0.10))
+		}
 		}
 	}
 	{
