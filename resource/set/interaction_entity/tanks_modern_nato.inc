@@ -814,6 +814,134 @@
 	}
 }
 {
+	"achzarit_rcws30"
+	;Achzarit with the Rafael RCWS-30: sounds of the other Achzarits; 30 mm and cases as the Puma; the armoured Spike box opens before a missile leaves
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel5"		"Foresight5"
+		}
+	}
+	{
+		on "add_movement_sound" overload
+		{
+			link_sound "move"			"vehicle/tracks/T72_Tracks"
+		}
+		{
+			link_sound "engine"		"vehicle/engine/M113_work"
+		}
+		{
+			link_sound "exhaust"		"vehicle/engine/M113_start"
+		}
+		{
+			link_sound "engine_end"		"vehicle/engine/M113_end"
+		}
+	}
+	{
+		on fire "mgun" overload
+		{
+			view start "flashbarrel5"
+		}
+		("cw_check_shooting" weap_id(mgun))
+	}
+	("autocannon")		("25-50mm_gilza" fxshell(fxshell))
+	{
+		on "init_gun2"
+		{
+			add_view 	"rok_tail"		"tail00"			"tail00"
+		}
+		{
+			add_view 	"rok_tail"		"tail01"			"tail01"
+		}
+	}
+	{
+		on fire "gun2" overload
+		{
+			kill_delay "pod_cover"
+		}
+		{
+			if not "pod_opened"
+			{
+				ani_play "pod_open" 2
+			}
+			{
+				set "pod_opened" 1
+			}
+		}
+		{
+			if name "00"
+			{
+				bone show "rocket00"
+			}
+			{
+				delay 0.3
+				{
+					spawn "spike-lr_carrier" "shooter00"   x
+				}
+				{
+					bone hide "rocket00"
+				}
+				{
+					view start "tail00"
+				}
+				{
+					spawn "startsmoke" "shooter00" x
+				}
+				{
+					spawn "startsmoke" "tail00" x
+				}
+				{
+					delay 0.4
+					{
+						view pause "tail00"
+					}
+				}
+			}
+			else name "01"
+			{
+				bone show "rocket01"
+			}
+			{
+				delay 0.3
+				{
+					spawn "spike-lr_carrier" "shooter01"   x
+				}
+				{
+					bone hide "rocket01"
+				}
+				{
+					view start "tail01"
+				}
+				{
+					spawn "startsmoke" "shooter01" x
+				}
+				{
+					spawn "startsmoke" "tail01" x
+				}
+				{
+					delay 0.4
+					{
+						view pause "tail01"
+					}
+				}
+			}
+		}
+		{
+			delay 4 "pod_cover"
+			{
+				if "pod_opened"
+				{
+					ani_play "pod_open" -1
+				}
+				{
+					set "pod_opened" 0
+				}
+			}
+		}
+		("cw_check_shooting" weap_id(gun2))
+	}
+}
+{
 	"nagmachon"
 	;Centurion hull with the AVDS-1790 diesel: the M60's sound
 	("m60_sound")

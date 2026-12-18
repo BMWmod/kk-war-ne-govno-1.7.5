@@ -1,0 +1,220 @@
+;Achzarit with the Rafael RCWS-30 (IDF heavy APC on a captured T-55 hull): Rafael's test vehicle of the unmanned 30 mm station.
+;30 mm Mk44 Bushmaster II with airburst rounds, 7.62 mm FN MAG coaxial, two Spike LR in an armoured box that opens before the shot.
+;The station does not go through the roof, so the 7 troops stay. The hull, the 850 hp engine and the rear door are those of achzarit_mk2.
+;Model: our Achzarit + the RCWS-30 of the 1968 Hotmod Namer (cAwX), rebuilt after Rafael's vehicle (Blender: Achzarit RCWS-30/_game_build).
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.4))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "heavy_M" "tank" "turret" "vision_lev05" "turret_rotator" "remote_turret" "remote_autocannon" "remote_mgun"}
+	{targetSelector "tank"}
+	{targetClass "tank_DUM"}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{volume "turret1"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{volume "turret2"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{volume "turret4"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{volume "turret5"
+		{tags "turret"}
+		{component "turret"}
+	}
+;armour, front side rear top: the hull as achzarit_mk2; the station stops 12.7 mm (a round starts to pierce at 2/3 of the thickness), not 14.5 mm and autocannons
+	("armor_heavy" turret(50 45 40 40) body(170 80 45 30))
+	{armor
+		("aas_armor_component_custom" volumes(stabilizer) thickness(60) dur_b(8) dur_p(8) thr_b(8) thr_p(35))
+		{setting "gun"			;gun and the Spike box
+			{thickness 45}
+			{threshold {blast {value 8}} {pierce {value 30}}}
+		}
+	}
+;side skirts: spaced add-on plates over the tracks, as on the Namer
+	{volume "apploque_side1"	{Thickness 70}}
+	{volume "apploque_side2"	{Thickness 70}}
+	{volume "apploque_side3"	{Thickness 70}}
+	{volume "apploque_side4"	{Thickness 70}}
+	{armor
+		{setting "apploque_side"
+			{thickness 45 70 90 10}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "apploque_side*"}
+		}
+	}
+;the station has a thermal sight
+	{extender "vision_mode"
+		{timer_object
+			{tag		"thermal"}
+			{active_time	   36000}
+			{recharge_rate	  0.5}
+			{type	     "recharge"}
+		}
+	}
+;====================================
+;hatches, all in front of the station: driver front left (open_driver), commander under the dome in the middle (open2, climbs on from the left),
+;gunner under the square lid on the right (open_gunner, climbs on from the right); never plain open: the Cold War vehicle scripts wind that name;
+;troops through the rear door and the raised roof flap above the exit corridor (open_back)
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_pz4_driver"} {end "seat_gunner_stand"} {base "open_driver"}}
+			{reverse 	{end	"board_pz4_driver" -1} {base "open_driver" -1}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"} {base "open_gunner" 1}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open_gunner" -1}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"} {base "open2" 1}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open2" -1}}
+		}
+		{anm "back"
+			{forward	{begin	"board_SdKfz251-1"} {base "open_back"}}
+			{reverse 	{end	"emit_body"} {base "open_back" -1}}
+		}
+	}
+	("crew_inside")
+;crew of 3: driver, gunner (works the station from inside), commander; 7 troops in the rear compartment
+	{placer
+		{place "driver" {group "crew"} {visor "driver"}}
+		{place "gunner" {group "crew"} {visor "rws"}}
+		{place "commander" {group "crew"} {visor "cupola"}}
+	}
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+	{boarder
+		{door "emit0"}
+		{door "emit1"}
+		{door "emit2"}
+		{door "emit3"}
+		{link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+		{link "emit1" "commander" {anm "commander"} {forward putoff} {reverse puton}}
+		{link "emit2" "gunner" {anm "gunner"} {forward putoff} {reverse puton}}
+	}
+	("crew_human" place(seat1)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat2)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat3)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat4)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat5)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat6)	door(emit3)  animation(back)	group(passengers))
+	("crew_human" place(seat7)	door(emit3)  animation(back)	group(passengers))
+	{sensor
+		{visor "rws"			;the sight on the station, turns and tilts with the gun
+			{vision "tank_gunner_optic_IR_3g"}
+			{bone "visor4"}
+		}
+		{visor "cupola"			;dome hatch with periscopes
+			{vision "vehicle_main"}
+			{bone "visor1"}
+		}
+	}
+;=================================================
+;ammunition as namer_30mm
+	{extender "inventory"
+		{box
+			{item "ammo mk30abm apcr_h" 78}
+			{item "ammo mk30abm_abm fg" 68}
+			{item "ammo 762Nato" 1000}
+			{item "ammo spike-lr" 2}
+			{item "ammo smoke_shtora" 12}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "30mm_Mk44_bushmaster2" filling "ammo mk30abm_abm fg" 10}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_abm" abm(0.37))
+			("CW_stab_ldwind_suo")
+		}
+		{place "gun2"			;Spike LR, two ready rounds in the armoured box
+			{RestoreIKAfterAim}
+			{weapon "weapon spike-lr_x2" filling "ammo spike-lr" 2}
+			{foresight "foresight"}
+			{shooter "shooter"}
+			{barrels 2}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+		}
+		{place "mgun"
+			{type "mgun_coaxial"}
+			{weapon "FN_MAG" filled}
+			{foresight "foresight5"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_abm" abm(0.85))
+			("CW_stab_ldwind_suo")
+		}
+		{place "mgun18"			;smoke grenade launcher, left
+			{type "mgun_left"}
+			{weapon "6xsmokegun_adrams" filling "smoke_shtora ammo" 6}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 6}
+			{basic}
+		}
+		{place "mgun19"			;smoke grenade launcher, right
+			{type "mgun_right"}
+			{weapon "6xsmokegun_adrams" filling "smoke_shtora ammo" 6}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight20"}
+			{barrels 6}
+			{basic}
+		}
+	}
+	{mass 45400}
+	{props "gml_drive" "gml_v41"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.3) len(0.85))
+		{Locomotion ("CW_track_moveparam"
+			Mass(45.4)
+			Width(3.6)
+			Power(850)
+			Realspeed(65)
+			Gamespeed(41)
+		)
+		{RearGears		0.20 0.40 0.51}}
+		("CW_fuelbag" Range(600) Fuelvolume(1000))
+		("CW_speed_lev" Gamespeed(41))
+	}
+	{props "cwfs_fuel_500"}
+	("two_headlights")
+	{Extension "achzarit_rcws30.mdl"}
+	{texmod "isr"}
+	("missile_aimpoint_custom" height(1.1) front(1.5) side(0))
+	{props "cwps3_fixmarker3"}
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(40))
+}

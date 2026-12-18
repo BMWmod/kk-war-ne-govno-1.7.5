@@ -1193,6 +1193,7 @@
 				{"namer_30mm"							"<c(FFFFFF)e(shadow)>Namer (30 мм)</c>"}
 				{"achzarit_mk2"							"<c(FFFFFF)e(shadow)>Achzarit Mk.2</c>"}
 				{"achzarit_mk1"							"<c(FFFFFF)e(shadow)>Achzarit Mk.1</c>"}
+				{"achzarit_rcws30"						"<c(FFFFFF)e(shadow)>Achzarit (30 мм)</c>"}
 				{"nagmachon"						"<c(FFFFFF)e(shadow)>Нагмахон</c>"}
 				{"zelda_idf"						"<c(FFFFFF)e(shadow)>M113 «Зельда»</c>"}
 				{"m113_robot_idf"						"<c(FFFFFF)e(shadow)>M113-камикадзе</c>"}

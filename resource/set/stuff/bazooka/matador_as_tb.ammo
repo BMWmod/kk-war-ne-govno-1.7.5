@@ -1,0 +1,31 @@
+;thermobaric round of the MATADOR-AS (Israel, 2026-12-17): blast, fire and flash of the TBG-7V, tags of a 90 mm MATADOR round
+{from "pattern rpg_ammo"
+	{tag "big" "size3" "88to105" "no_ricochet" "fg" "fragmentary" "antiinf" "fx_shmel" "rpg_shell"}
+	{tag "rpg_he"}
+	{entity "matador_as_tb"}
+	{view "matador_as_tb"
+		{tail "bazooka_tail" "tail"}
+	}
+	{inventory
+		{weight 100}
+		{size 5 1}
+	}
+	{possibleDamageRadius 15}
+	{tag "he_07to2"}
+	{damage fire
+		{radius 4}
+		{heating 15}
+		{time 2}
+	}
+	{damage add fire
+		{radius 0.7}
+		{heating 50}
+		{time 1}
+	}
+	{damage add blastwave {energy 1.2} {area 11.3 13.1}}
+	{damage add blastwave {energy 2.5} {area 3.2 3.7}}
+	{damage add blastwave
+		{energy 6.5}
+		{area 0.6 0.65}
+	}
+}

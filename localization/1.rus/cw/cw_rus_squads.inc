@@ -276,6 +276,7 @@
 			{"namer_30mmi"								"<c(FFFFFF)e(shadow)>Отделение на Namer (30 мм)</c>"}
 			{"achzarit_mk2i"							"<c(FFFFFF)e(shadow)>Отделение на Achzarit Mk.2</c>"}
 			{"achzarit_mk1i"							"<c(FFFFFF)e(shadow)>Отделение на Achzarit Mk.1</c>"}
+			{"achzarit_rcws30i"							"<c(FFFFFF)e(shadow)>Штурмовое отделение на Achzarit (30 мм)</c>"}
 			{"idf_at_rifle(usa)"					"<c(FFFFFF)e(shadow)>12.7мм Снайперская пара</c>"}
 			{"idf_sniper(usa)"						"<c(FFFFFF)e(shadow)>Снайперская пара</c>"}
 	;армия сша

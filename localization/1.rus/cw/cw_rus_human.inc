@@ -339,6 +339,7 @@
 				{"vehicle_supporter" "<c(FFFFFF)>Оператор воор./техн.<c(FFFFFF)>"}
 				{"idf_bazooker" "<c(FFFFFF)>Гранатометчик<c(FFFFFF)>"}
 				{"idf_bazooker2" "<c(FFFFFF)>Гранатометчик<c(FFFFFF)>"}
+				{"idf_matador" "<c(FFFFFF)>Гранатометчик (Matador-AS)<c(FFFFFF)>"}
 				{"idf_com" "<c(FFFFFF)>Ком. отделения<c(FFFFFF)>"}
 				{"idf_marksman" "<c(FFFFFF)>Меткий стрелок<c(FFFFFF)>"}
 				{"idf_mgun" "<c(FFFFFF)>Пулеметчик<c(FFFFFF)>"}
