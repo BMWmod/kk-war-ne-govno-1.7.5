@@ -83,6 +83,7 @@
 		{"switchblade600_impactor_direct_hit"		"Switchblade 600: боевая часть"}
 		{"harpy_prr_impactor_direct_hit fg"		"Harpy: боевая часть"}
 		{"500kg_kamikadze"		"Заряд взрывчатки"}
+		{"m113_robot_blast"		"Заряд взрывчатки"}
 		{"bullet130_rus fg"		"130мм ОФ<c(FFAF00)> ОФ-482М<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>3,64<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>325<c(FFFFFF)> м."}
 		{"bullet130_rus irn"		"130мм ОФ<c(FFAF00)> увеличенной дальности<c(FFFFFF)>\n дальность - <c(FFAF00)>348<c(FFFFFF)> м.\n - донный газогенератор - "}
 		{"bullet130_rus korr"		"130мм<c(FFAF00)> корректируемый<c(FFFFFF)>\n дальность - <c(FFAF00)>305<c(FFFFFF)> м."}
@@ -289,6 +290,6 @@
 		{"geran5_mark"		"<c(FFAF00)>Герань-5<c(FFFFFF)> атака цели"}
 		{"an196_mark"		"<c(FFAF00)>АН-196<c(FFFFFF)> атака цели"}
 		{"tu141_mark"		"<c(FFAF00)>Ту-141<c(FFFFFF)> атака цели"}
-		{"matador_as"		"<c(00FF00)>Matador-AS<c(FFFFFF)> с термобарической гранатой\n сила взрыва - <c(FF1F00)>как у ТБГ-7В<c(FFFFFF)>\n дальность - <c(FFAF00)>75<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 8<c(FFFFFF)> moa.\n - против пехоты, укрытий и лёгкой техники"}
+		{"matador_as"		"<c(00FF00)>Matador-AS<c(FFFFFF)> с термобарической гранатой\n боевая часть - <c(FF1F00)>термобарическая<c(FFFFFF)> (объёмный взрыв)\n дальность - <c(FFAF00)>75<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 8<c(FFFFFF)> moa.\n - против пехоты, укрытий и лёгкой техники"}
 		{"500kg_kamikadze"		"Заряд взрывчатки"}
 	}

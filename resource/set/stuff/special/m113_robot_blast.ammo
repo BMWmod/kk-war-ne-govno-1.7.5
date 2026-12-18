@@ -1,0 +1,39 @@
+; Charge of the M113 robot (m113_robot_idf), 2026-12-18: the shared 500kg_kamikadze blast with all radii halved
+; (4 times smaller area, user: the blast was far too big in a match); the hidden wave he_over30 -> he_8to30.
+{bullet
+	{tag "ammo"}
+	{tag "itemin2hands"}
+	{tag "no_ricochet" "fg" "big" "fragmentary" "size4" "fx_upto1000kg"}
+	{tag "bomb"}
+	{inventory
+		{size 0 0}
+		{weight 500}
+	}
+	{entity "500kg_kamikadze"}
+	{mass 500}
+	{tag "he_8to30"}
+	{damage blastwave	 ; fragmentary
+		{energy 1.8}
+		{area 32 32}
+	}
+	{damage add blastwave	 ; HE antipersonnel
+		{energy 3}
+		{area 26 26}
+	}
+	{damage add blastwave	 ; HE, FG anti-APC
+		{energy 6.5}
+		{area 20 20}
+	}
+	{damage add blastwave	 ; HE, FG anti-IFV
+		{energy 15}
+		{area 9 18}
+	}
+	{damage add blastwave	 ; HE, FG antitank
+		{energy 28}
+		{area 7 9.5}
+	}
+	{damage add blastwave	 ; HE, kinetic, direct hit
+		{energy 45}
+		{area 5 6}
+	}
+}
