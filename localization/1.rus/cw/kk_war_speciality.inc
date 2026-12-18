@@ -1649,6 +1649,8 @@
 ; Iran
 {"ural375_irn" "<c(FFFF00)e(shadow)>Транспортный грузовик</c>"}
 {"ural_art_irn" "<c(FFFF00)e(shadow)>Снабжение пехоты, БМП-2 и танков</c>"}
+{"ural_art_pvo_irn" "<c(FFFF00)e(shadow)>Снабжение артиллерии, ПВО и пусковых БПЛА</c>"}
+{"ural_avia_irn" "<c(FFFF00)e(shadow)>Снабжение самолётов, вертолётов и БПЛА</c>"}
 {"ural_eng_irn" "<c(FFFF00)e(shadow)>Машина технической помощи</c>"}
 {"ural-4320_fuel_irn" "<c(FFFF00)e(shadow)>Топливозаправщик</c>"}
 {"artesh_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}

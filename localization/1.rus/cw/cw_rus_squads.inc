@@ -505,6 +505,8 @@
 {"ir_dragon_team(irn)" "<c(FFFFFF)e(shadow)>ПТРК Dragon</c>"}
 {"ural375_irn" "<c(FFFFFF)e(shadow)>Урал-375</c>"}
 {"ural_art_irn" "<c(FFFFFF)e(shadow)>Урал-4320 с боеприпасами</c>"}
+{"ural_art_pvo_irn" "<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы Урал-4320</c>"}
+{"ural_avia_irn" "<c(FFFFFF)e(shadow)>Авиабоеприпасы Урал-4320</c>"}
 {"ural_eng_irn" "<c(FFFFFF)e(shadow)>Урал-4320 ремонтный</c>"}
 {"ural-4320_fuel_irn" "<c(FFFFFF)e(shadow)>Урал-4320, топливозаправщик</c>"}
 {"ir_tankmen(irn)" "<c(FFFFFF)e(shadow)>Танкисты</c>"}
