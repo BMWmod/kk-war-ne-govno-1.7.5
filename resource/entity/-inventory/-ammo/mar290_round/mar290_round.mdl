@@ -1,0 +1,39 @@
+;290 mm rocket of the MAR-290 in flight and in the inventory
+{Skeleton
+	{bone "body"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "rocket.ply"}
+		{bone "tail"
+			{Matrix34
+				-1	0	0
+				0	-1	0
+				0	0	1
+				-57.4	0	0
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 109 6 6}
+	{Bone "body"}
+	{Position -2.4	0	0}
+}
+{Volume "select"
+	{Box 109 8 8}
+	{Bone "body"}
+	{Position -2.4	0	0}
+}
+{Extender "preview"
+	{Stuff
+		{camera {origin 60 -150 62} {lookat -2.5 0 0} {fov 36} {horizon 0}}
+		{lights
+			{"0" {type point} {diffuse 0x404040} {position 30 -60 60}}
+			{"1" {type directional} {diffuse 0x707070} {direction -0.35 0.55 -0.6}}
+			{"2" {type point} {diffuse 0x404040} {position -60 -50 -20}}
+		}
+	}
+}

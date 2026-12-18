@@ -1,0 +1,100 @@
+{Entity
+	;MAR-290 "Eshel ha-Yarden": four 290 mm launch tubes in a turning cab on the Centurion hull, IDF
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.4))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{collider "tank.heavy"}
+	{props "heavy_M" "turret_rotator" "vision_lev03" "cw_artillery" "mar290_idf"}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{volume "gun"	;the tubes are half of the picture: let them be clicked
+		{able {select}}
+	}
+	("armor_heavy" turret(12 12 12 8) body(76 51 38 29))
+	{armor
+		{setting "turret"	;steel cab of the launcher: stops bullets and splinters
+			{thickness 12 12 12 8}
+			{durability {blast {koef 1} {value 25}} {pierce {koef 999}}}
+			{threshold {blast {koef 1} {value 8}}}
+		}
+		{setting "gun"		;launch tubes
+			{thickness 10}
+			{durability {blast {value 30}} {pierce {value 12}}}
+			{threshold {blast {value 8}} {pierce {value 7}}}
+		}
+	}
+
+	("crew_4_human")
+	{sensor
+		{visor "main"
+			{vision "vehicle_main"}
+			{bone "visor1"}
+		}
+		{visor "driver"
+			{vision "tank_driver"}
+			{bone "visor2"}
+		}
+	}
+	{extender "inventory"
+		{box
+			{Size 8 10}
+			{weight 10000}
+			{item "ammo mar290_he" 4}	;a second salvo; the truck refills up to this number
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "mar290_launcher" filling "ammo mar290_he" 4}
+			{gunner "gunner"}
+			{charger "charger"}
+			{foresight "foresight"}
+			{shooter "shooter"}
+			{Barrels 4}
+			{RestoreIKAfterAim}
+			{SequentialAim 0}	;turns and lifts at the same time
+			("CW_stab_artillery")
+			{basic}
+		}
+	}
+	(mod "mp"
+		{Weaponry
+			{place "gun1"
+				{weapon "spot" filled}
+			}
+		}
+		{brain
+			{properties
+				{fire_mode hold}	;in MP it waits for an order, like the other rocket launchers
+			}
+		}
+	)
+	{mass 50800}
+	{props "gml_drive" "gml_v32"}
+	{Chassis
+		("tank_trace" fx("tracks_big") step(0.5) len(-0.5524))
+		("CW_tracks"
+			Mass(50.8)
+			Width(3.39)
+			Power(750)
+			Realspeed(43)
+			Gamespeed(32)
+			Range(490)
+			Fuelvolume(1037)
+		)
+		{DisableMoveWhileFiring}
+	}
+	{props "cwfs_fuel_1000"}
+
+	("two_headlights")
+	{Extension "mar290_idf.mdl"}
+	("missile_aimpoint_tanksize")
+	("CW_turr_speed" deg_per_s(8))
+	("CW_gun_rot_speed" deg_per_s(5))
+}

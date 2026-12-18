@@ -156,6 +156,32 @@
 	}
 }
 
+;MAR-290 "Eshel ha-Yarden": four 290 mm tubes on the Centurion hull, two exhausts, smoke in front of and behind the tube that fires
+{"mar290_idf"
+	("m60_sound")
+	{on spawn
+		{add_view "exhaust_dark" "engine_steam1" "FXsmoke1"}
+		{add_view "exhaust_dark" "engine_steam2" "FXsmoke2"}
+	}
+	{on fire "gun"
+		{ani_play "fire"}
+		{spawn "dust_shot_big_2" "basis"}
+		{if name "00"
+			{spawn "startsmoke_big" "shooter00" x}
+			{spawn "startsmoke_big" "rok_tail00" x}
+		else name "01"
+			{spawn "startsmoke_big" "shooter01" x}
+			{spawn "startsmoke_big" "rok_tail01" x}
+		else name "02"
+			{spawn "startsmoke_big" "shooter02" x}
+			{spawn "startsmoke_big" "rok_tail02" x}
+		else
+			{spawn "startsmoke_big" "shooter03" x}
+			{spawn "startsmoke_big" "rok_tail03" x}
+		}
+	}
+}
+
 {"2s7_pion"	  
 	("Shilka_sound")	
 

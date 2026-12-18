@@ -1488,6 +1488,9 @@
 (define "atgm_idf"
 	{item "spike-lr ammo" 1 {max 4}{value 30}}	;2 in the launcher + 2 stowed
 )
+(define "mar290"
+	{item "mar290_he ammo" 4 {max 4}{value 480}}	;290 mm rockets of the MAR-290: a whole salvo at once, else it loads what is there and fires it alone
+)
 (define "mp_cwr_idf_common"
 	{extender "supply_zone"
 		{resupply
@@ -1553,6 +1556,7 @@
 			("105mm_usa")
 			("atacms")
 			("m270")
+			("mar290")
 			("UAV_kamikadze_usa")
 			("kaz")
 			("mines")

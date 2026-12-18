@@ -1,0 +1,43 @@
+;290 mm rocket: 600 kg, 320 kg high-explosive warhead; the blast lies between FAB-250 and FAB-500
+{bullet
+	{tag "big" "shell" "fg" "no_ricochet" "fragmentary" "mar290_fg" "fx_upto250kg" "fg_150_shell" "he_over30"}
+	{inventory
+		{size 8 2}
+		{weight 600}
+	}
+	{mass 600}
+	{entity "mar290_round"}
+	{view "mar290_round"
+		{tail "rocket_smokebig_short" "tail"}
+	}
+	{detonationThickness 1}
+	{applyProjectile}
+	{damage blastwave	 ; fragmentary
+		{energy 0.7}
+		{area 26.5 30.5}
+	}
+	{damage add blastwave	 ; HE antipersonnel
+		{energy 1.2}
+		{area 21.8 25}
+	}
+	{damage add blastwave	 ; HE, FG anti-APC
+		{energy 2.5}
+		{area 16.4 18.9}
+	}
+	{damage add blastwave	 ; HE, FG anti-IFV
+		{energy 6.5}
+		{area 12.4 14.2}
+	}
+	{damage add blastwave	 ; HE, FG antitank
+		{energy 11}
+		{area 5.7 6.6}
+	}
+	{damage add blastwave
+		{energy 22}
+		{area 3 4}
+	}
+	{damage add blastwave	 ; HE, kinetic, direct hit
+		{energy 40}
+		{area 0.4 0.8}
+	}
+}

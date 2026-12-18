@@ -1522,3 +1522,5 @@
 {"brdm2_shmel"						"<c(FFFFFF)e(shadow)>БРДМ-2 Шмель</c>"}
 {"m110_isr"						"<c(FFFFFF)e(shadow)>M110A2 «Кардом»</c>"}
 {"m110_idf"						"<c(FFFFFF)e(shadow)>M110A2 «Кардом»</c>"}
+{"mar290_isr"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
+{"mar290_idf"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}

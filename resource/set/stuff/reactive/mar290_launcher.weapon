@@ -1,0 +1,28 @@
+;MAR-290: four 290 mm rockets in about ten seconds; loading takes ten minutes in reality
+{weapon_bullet
+	{tag "gun" "weapon" "skill_tankgun" "bullet"}	;"bullet" is needed for work of levelling and skills
+	("heavy_artillery")
+	{filling "ammo mar290_he" 4}
+	{fillingVisible "rocket"}	;rocket00..rocket03 in the tubes: the fired one disappears
+	{fireSound "reactive/missile_big"}
+	{burst {min 0} {noaiming}}
+	{recoveryTime 2.5}
+	{rechargeTime 240}
+	{range 480 480}	;not the reach (see "mar290_he" below): the adaptive aim lifts the tubes by 45 degrees x distance / this number,
+			;so they stand at 31 degrees at 330 m; nearer to 45 the engine cannot place the scatter behind the target and throws it aside
+	{gravity 1.1}
+	("speed_mrls")
+	{aimtype adaptive}
+	("CW_acc_artillery" mils(8))	;unguided, nearly as wide as the Grad
+	{Spreading
+		{SpreadPower	1.70}
+		{SpreadXYRatio	1.7}
+	}
+	{cursor "cannon_on_fg_14"}
+	{cursorReloading "cannon_reload_fg_timer_240"}
+	{parameters "mar290_he"
+		{range 330 330}	;25 km (Grad 20.4 km - 290, M110 22.9 km - 320)
+		{cursor "cannon_on_fg_14"}
+		{cursorReloading "cannon_reload_fg_timer_240"}
+	}
+}
