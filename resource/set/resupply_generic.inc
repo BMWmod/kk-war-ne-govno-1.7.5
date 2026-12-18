@@ -678,7 +678,7 @@
 ;	{item "milan_rock cm ammo" 1 {max 4}{value 4}}				
 	{item "milan_rock milan-er ammo" 1 {max 4}{value 6}}				
 	{item "spike-er spike-er ammo" 1 {max 3}{value 65}}				
-	{item "spike-lr ammo" 1 {max 3}{value 51}}
+	{item "spike-lr ammo" 1 {max 3}{value 30}}
     {item "spike_nlos cm ammo" 1 {max 4}{value 60}}                                             	
 	{item "eryx_rock ammo" 1 {max 2}{value 3}}				
 	{item "mmp_missile ammo" 1 {max 2}{value 51}}
@@ -1427,7 +1427,6 @@
             ("105mm_idf")
 			("105mm_usa")
 			("155mm_USA")
-			("203mm")	;M110A2 of Israel
 			("120mm_USA")
 			("120mm_NATO_mine")
 			
@@ -1451,7 +1450,6 @@
 	{extender "supply_zone"
 		{resupply
 			("155mm_USA")
-			("203mm")	;M110A2 of Israel
             ("105mm_usa")
 
 			("atacms")
@@ -1486,6 +1484,95 @@
 	("supply_decal")
 )
 
+;===========Israel (2026-12-17): the US lists plus Spike LR, 120 mm of the Merkava, 203 mm of the M110 and the Soviet types
+(define "atgm_idf"
+	{item "spike-lr ammo" 1 {max 4}{value 30}}	;2 in the launcher + 2 stowed
+)
+(define "mp_cwr_idf_common"
+	{extender "supply_zone"
+		{resupply
+			("smallarms_west")
+			("smallarms_usa")
+			("hmgun_usa")
+			("hmgun_nato")
+			("mk19_usa")
+			("mortar_usa")
+			("fpv")
+			("autocannons_usa")
+			("hydra")
+			("105mm_idf")
+			("105mm_usa")
+			("120mm_IDF")
+			("120mm_GER")
+			("120mm_USA")
+			("120mm_NATO_mine")
+			("155mm_USA")
+			("203mm")
+			("rpg_usa")
+			("atgm_idf")
+			("atgm_usa")
+			("manpads_usa")
+			("smokes")
+			("kaz")
+			;Soviet types
+			("smallarms_rus")
+			("hmgun_rus")
+			("ags30")
+			("mortar_rus")
+			("UAV_rus")
+			("autocannons_rus")
+			("73mm")
+			("c5")
+			("c8")
+			("c13")
+			("100mm")
+			("100mm_bmp3")
+			("100mm_rapira")
+			("115mm")
+			("120mm_RUS_mine")
+			("122mm")
+			("125mm")
+			("152mm")
+			("grad")
+			("rpg_rus")
+			("atgm_rus")
+			("manpads_rus")
+		}
+		{radius 			10}
+		{resupplyPeriod 	5}
+		{regenerationPeriod 4.4}
+		{limit 				200}
+	}
+	("supply_decal")
+)
+(define "mp_cwr_idf_artpvo"
+	{extender "supply_zone"
+		{resupply
+			("155mm_USA")
+			("203mm")
+			("105mm_usa")
+			("atacms")
+			("m270")
+			("UAV_kamikadze_usa")
+			("kaz")
+			("mines")
+			("sam_usa")
+			;Soviet types
+			("122mm")
+			("152mm")
+			("grad")
+			("smerch")
+			("type63_cn")
+			("autocannons_rus")
+			("sam_rus")
+		}
+		{radius 			10}
+		{resupplyPeriod 	8}
+		{regenerationPeriod 2.4}
+		{limit 				500}
+	}
+	("supply_decal")
+)
 (define "mp_cwr_nato_common"
 	{extender "supply_zone"
 		{resupply
