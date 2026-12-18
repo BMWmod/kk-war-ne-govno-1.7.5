@@ -1,0 +1,10 @@
+{actor
+    (include "/properties/projectile.ext")
+    {Extension "sam_carrier_offset_far_forward_proximity.mdl"}
+    ("missile_placer" missile("sam358_irn_impactor") country(sam358) type(ir) calibre(70)
+        speed(slow) guidance(propsam))
+    ("maneuvrability_SAMs_short_cwps3" deg_per_s(115))
+ {sensor {Visor "main" {vision "radar_around_skynex"} {bone "missle_foresight"}}}
+ {targetSelector "sam358_seeker"}
+ {brain "vehicle" {state "vehicle"} {properties {control user} {fire_mode open}}}
+}

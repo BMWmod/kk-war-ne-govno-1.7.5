@@ -1552,7 +1552,8 @@
 {"lyt2021_qlz04"						"<c(FFFF00)>Бронеавтомобиль с автоматическим гранатомётом</c>"}
 {"ee9_cascavel"						"<c(FFFF00)>Боевая разведывательная машина</c>"}
 {"bmp2_iran"						"<c(FFFF00)>Боевая машина пехоты</c>"}
-{"bmp2_irani"						"<c(FFFF00)>Боевая машина пехоты с пехотой</c>"}
+{"bmp2_sadid_irn" "<c(FFFF00)e(shadow)>БМП КСИР с ПТУР верхней атаки</c>"}
+{"bmp2_irani"						"<c(FFFF00)>БМП с отделением мотопехоты</c>"}
 {"t72m1_iran"						"<c(FFFF00)>Основной боевой танк</c>"}
 {"toyota_hilux_ammo_mp"						"<c(FFFF00)>Автомобиль с боеприпасами</c>"}
 {"mi17_iran"						"<c(FFFF00)>Многоцелевой вертолёт</c>"}
@@ -1645,3 +1646,94 @@
 {"pereh"						"<c(FFFF00)>Самоходный ракетный комплекс</c>"}
 {"mar290_isr"						"<c(FFFF00)>Реактивная система залпового огня</c>"}
 {"mar290_idf"						"<c(FFFF00)>Реактивная система залпового огня</c>"}
+; Iran
+{"ural375_irn" "<c(FFFF00)e(shadow)>Транспортный грузовик</c>"}
+{"ural_art_irn" "<c(FFFF00)e(shadow)>Снабжение пехоты, БМП-2 и танков</c>"}
+{"ural_eng_irn" "<c(FFFF00)e(shadow)>Машина технической помощи</c>"}
+{"ural-4320_fuel_irn" "<c(FFFF00)e(shadow)>Топливозаправщик</c>"}
+{"artesh_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"irgc_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"proxy_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"art_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"btr50_irn" "<c(FFFF00)e(shadow)>Гусеничный бронетранспортёр</c>"}
+{"ee9_cascavel_irn" "<c(FFFF00)e(shadow)>Колёсная разведывательная машина</c>"}
+{"tosan_irn" "<c(FFFF00)e(shadow)>Лёгкий разведывательный танк</c>"}
+{"m113a_irn" "<c(FFFF00)e(shadow)>Гусеничный бронетранспортёр</c>"}
+{"m113ai_irn" "<c(FFFF00)e(shadow)>Бронетранспортёр с десантом</c>"}
+{"ir_proxy_grad_p" "<c(FFFF00)e(shadow)>Ливанская лёгкая реактивная артиллерия</c>"}
+{"ir_proxy_shilka" "<c(FFFF00)e(shadow)>Иракская зенитная самоходная установка</c>"}
+{"ir_proxy_t80bv" "<c(FFFF00)e(shadow)>Основной боевой танк хуситов</c>"}
+{"almas_lbn_irn" "<c(FFFF00)e(shadow)>Переносной противотанковый комплекс</c>"}
+{"ir_proxy_btr80" "<c(FFFF00)e(shadow)>Мотопехота хуситов</c>"}
+{"ir_proxy_bmp1" "<c(FFFF00)e(shadow)>Иракская механизированная пехота</c>"}
+{"ir_reserve_ural" "<c(FFFF00)e(shadow)>Резервисты на грузовике</c>"}
+{"d30_irn" "<c(FFFF00)e(shadow)>122-мм буксируемая гаубица</c>"}
+{"m46_irn" "<c(FFFF00)e(shadow)>130-мм буксируемая пушка</c>"}
+{"2c1_irn" "<c(FFFF00)e(shadow)>122-мм самоходная гаубица</c>"}
+{"heidar41_irn" "<c(FFFF00)e(shadow)>122-мм колёсная САУ</c>"}
+{"pvo_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"missile_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"safir_dshk_irn" "<c(FFFF00)e(shadow)>Разведывательный автомобиль</c>"}
+{"m60a1_irn" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
+{"makran_irn" "<c(FFFF00)e(shadow)>Боевая машина пехоты</c>"}
+{"makran_irn_i" "<c(FFFF00)e(shadow)>БМП с отделением КСИР</c>"}
+{"m109a1b_irn" "<c(FFFF00)e(shadow)>155-мм самоходная гаубица</c>"}
+{"haseb_irn" "<c(FFFF00)e(shadow)>107-мм буксируемая РСЗО</c>"}
+{"hm20_irn" "<c(FFFF00)e(shadow)>122-мм РСЗО</c>"}
+{"mig29a_irn" "<c(FFFF00)e(shadow)>Истребитель ПВО</c>"}
+{"sam358_irn" "<c(FFFF00)e(shadow)>ЗРК с самонаведением ракет</c>"}
+{"sam358_irn_air" "<c(FFFF00)e(shadow)>Одноразовый перехватчик БПЛА</c>"}
+{"shahed136_rail_irn" "<c(FFFF00)e(shadow)>ПУ тяжёлого барражирующего боеприпаса</c>"}
+{"shahed136_rail_irn_air" "<c(FFFF00)e(shadow)>Барражирующий боеприпас</c>"}
+{"meraj521_irn_air" "<c(FFFF00)e(shadow)>Лёгкий барражирующий боеприпас</c>"}
+{"meraj521_irn_dive" "<c(FFFF00)e(shadow)>Meraj-521 в атаке</c>"}
+{"shahed136_rail_irn_carrier" "<c(FFFF00)e(shadow)>Барражирующий боеприпас</c>"}
+{"boragh_irn" "<c(FFFF00)e(shadow)>Гусеничный бронетранспортёр</c>"}
+{"boragh_irni" "<c(FFFF00)e(shadow)>БТР с отделением мотопехоты</c>"}
+{"fajr5_irn" "<c(FFFF00)e(shadow)>333-мм тяжёлая РСЗО</c>"}
+{"ababil_t_irn" "<c(FFFF00)e(shadow)>ПУ лёгкого БПЛА с тепловизором</c>"}
+{"ababil_t_irn_air" "<c(FFFF00)e(shadow)>Лёгкий барражирующий боеприпас</c>"}
+{"ababil_t_irn_carrier" "<c(FFFF00)e(shadow)>Лёгкий барражирующий боеприпас</c>"}
+{"zu23_truck_irn" "<c(FFFF00)e(shadow)>23-мм самоходная зенитная установка</c>"}
+{"safir74_irn" "<c(FFFF00)e(shadow)>Резервный средний танк</c>"}
+{"shahed129_irn" "<c(FFFF00)e(shadow)>Ударный БПЛА с двумя типами бомб</c>"}
+{"shahed285_irn" "<c(FFFF00)e(shadow)>Разведывательно-ударный вертолёт</c>"}
+{"bell214a_irn" "<c(FFFF00)>Десантный вертолёт</c>"}
+{"kavosh_irn" "<c(FFFF00)e(shadow)>Обзорная РЛС ПВО</c>"}
+{"mersad_irn" "<c(FFFF00)e(shadow)>Буксируемый зенитный ракетный комплекс</c>"}
+{"m110_irn" "<c(FFFF00)e(shadow)>203-мм самоходная гаубица</c>"}
+{"m107_irn" "<c(FFFF00)e(shadow)>175-мм самоходная пушка</c>"}
+{"fateh110_irn" "<c(FFFF00)e(shadow)>Оперативно-тактический ракетный комплекс</c>"}
+{"zelzal2_irn" "<c(FFFF00)e(shadow)>Тяжёлая ракетная установка</c>"}
+{"khordad3_irn" "<c(FFFF00)e(shadow)>Самоходный зенитный ракетный комплекс</c>"}
+{"khordad15_irn" "<c(FFFF00)e(shadow)>ЗРК дальнего действия</c>"}
+{"f4e_aa_irn" "<c(FFFF00)e(shadow)>Истребитель ПВО</c>"}
+{"f14a_irn" "<c(FFFF00)e(shadow)>Дальний перехватчик ПВО</c>"}
+{"mohajer6_irn" "<c(FFFF00)e(shadow)>Противотанковый БПЛА</c>"}
+{"ah1j_irn" "<c(FFFF00)e(shadow)>Противотанковый вертолёт</c>"}
+{"toofan_mrap_irn" "<c(FFFF00)e(shadow)>Транспортный бронеавтомобиль КСИР</c>"}
+{"haidar_irn" "<c(FFFF00)e(shadow)>Бронетранспортёр с динамической защитой</c>"}
+{"toofan_assault_irn" "<c(FFFF00)e(shadow)>Бронеавтомобиль со штурмовой группой КСИР</c>"}
+{"haidar_basij_irn" "<c(FFFF00)e(shadow)>Бронетранспортёр с отрядом Басидж</c>"}
+{"safir_toophan_irn" "<c(FFFF00)e(shadow)>Самоходный ПТРК КСИР</c>"}
+{"pirooz_irn" "<c(FFFF00)e(shadow)>Самоходный ПТРК КСИР</c>"}
+{"basij_moto_at_irn" "<c(FFFF00)e(shadow)>Противотанковый расчёт КСИР</c>"}
+{"basij_moto_irn" "<c(FFFF00)e(shadow)>Разведывательный мотоцикл КСИР</c>"}
+{"boragh120_irn" "<c(FFFF00)e(shadow)>Самоходный миномёт</c>"}
+{"chieftain5p_irn" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
+{"avia_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"fajr3_irn" "<c(FFFF00)e(shadow)>240-мм РСЗО</c>"}
+{"raad2_sph_irn" "<c(FFFF00)e(shadow)>155-мм самоходная гаубица</c>"}
+{"f5e_irn" "<c(FFFF00)e(shadow)>Штурмовик</c>"}
+{"karrar_irn" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
+{"t72s_irn" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
+{"samavat_irn" "<c(FFFF00)e(shadow)>Спаренная буксируемая зенитная установка</c>"}
+{"majid_aras_irn" "<c(FFFF00)e(shadow)>ЗРК ближнего действия</c>"}
+{"tor_m1_irn" "<c(FFFF00)e(shadow)>Зенитный ракетный комплекс</c>"}
+{"ababil3_aa_irn" "<c(FFFF00)e(shadow)>Разведчик с круговым обзором и бомбами Qaem</c>"}
+{"su22m4_irn" "<c(FFFF00)e(shadow)>Истребитель-бомбардировщик</c>"}
+{"su22m4_nasr_irn" "<c(FFFF00)e(shadow)>Носитель крылатых ракет</c>"}
+{"su24mk_irn" "<c(FFFF00)e(shadow)>Фронтовой бомбардировщик</c>"}
+{"soleiman402_irn" "<c(FFFF00)e(shadow)>Модернизированный M60A1</c>"}
+{"safir_m40_irn" "<c(FFFF00)e(shadow)>106-мм безоткатное орудие</c>"}
+{"karrar_aa_irn" "<c(FFFF00)e(shadow)>Реактивный БПЛА-перехватчик</c>"}

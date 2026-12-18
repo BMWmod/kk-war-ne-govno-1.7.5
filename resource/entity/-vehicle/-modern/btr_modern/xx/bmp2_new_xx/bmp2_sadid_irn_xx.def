@@ -1,0 +1,23 @@
+{game_entity
+	{Extension "bmp2_sadid_irn_xx.mdl"}
+	(include "/properties/shadow/tank.inc"  scale(1))
+	{Volume "body"
+		{tags "body"}
+		{component "body"}
+		{thickness 400}
+	}
+	{Volume "body2"
+		{tags "body"}
+		{component "body"}
+		{thickness 400}
+	}
+	
+	
+	
+	{Volume "turret"
+                {tags "turret"}
+		{component "turret"}
+		{thickness 600}
+	}
+    {Volume "or" {tags "gun"} {component "gun"} {thickness 600}}
+}

@@ -1,0 +1,72 @@
+{game_entity
+ (include "/properties/car.ext")
+ (include "/properties/shadow/tank.inc" scale(1.0))
+ (include "/properties/selection/vehicle.inc" scale(1.1))
+ {mass 13500}
+ {props "vehicle" "car" "wheeled" "truck" "4_wheels" "vision_lev03" "cw_artillery" "-tractor" "gml_drive" "gml_v49" "cwfs_fuel_200"}
+ {collider "truck"}
+ ("armor_car_truck")
+ ("glass_volume" args "glass")
+ ("glass_volume" args "glass2")
+ ("wheel" args "wheelleft1")
+ ("wheel" args "wheelright1")
+ ("wheel" args "wheelleft2")
+ ("wheel" args "wheelright2")
+ ("crew_human" place(driver) bone(driver) door(emit1) animation(driver))
+ ("crew_human" place(gunner) bone(gunner) door(emit3) animation(gunner))
+ ("crew_human" place(charger) bone(charger) door(emit4) animation(charger))
+ {boarder
+  {anm "driver"
+   {forward {begin "board_big-highcar_driver"} {end "seat_driver_car"}}
+   {reverse {end "board_big-highcar_driver" -1}}
+  }
+  {anm "gunner"
+   {forward {begin "board_big-highcar"} {end "seat_passenger"}}
+   {reverse {end "board_big-highcar" -1}}
+  }
+  {anm "charger"
+   {forward {begin "board_big-highcar"} {end "seat_passenger"}}
+   {reverse {end "board_big-highcar" -1}}
+  }
+ }
+ {placer
+  {place "driver" {group "crew"} {visor "driver"} {turnoff {targetable 0}}}
+  {place "gunner" {group "crew"} {visor "main"} {turnoff {targetable 0}}}
+  {place "charger" {group "crew"} {visor "loader"} {turnoff {targetable 0}}}
+ }
+ {sensor
+  {visor "loader" {bone "visor2"} {vision "moto_crew"}}
+  {visor "driver" {bone "visor1"} {vision "moto_crew"}}
+  {visor "main" {bone "optic"} {vision "vehicle_main"}}
+ }
+ {extender "inventory"
+   {box {Size 10 8} {weight 1200}
+    {item "ammo bullet_heidar41_irn fg" 17}
+    {item "ammo bullet_heidar41_irn sm" 6}
+   }
+ }
+ {Weaponry
+  {place "gun"
+   {weapon "122mm_heidar41_irn" filling "ammo bullet_heidar41_irn fg" 1}
+   {foresight "foresight1"} {shooter "shell_exit"} {Barrels 1}
+   {basic} {charger "charger"} {gunner "gunner"} {RestoreIKAfterAim} {StationaryFiring}
+   ("CW_stab_no_stabiliser")
+  }
+ }
+ {Chassis
+  ("CW_wheels" Mass(13.5) Turnradius(9.7) Power(330) Realspeed(85) Gamespeed(49) Range(600) Fuelvolume(200))
+  ("car_trace" fx("tracewheel03") step(0.08) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+  ("car_trace" fx("tracewheel03") step(0.08) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+  {DisableMoveWhileFiring}
+ }
+ ("two_headlights")
+ {Extension "heidar41_irn.mdl"}
+ ("missile_aimpoint_trucksize")
+ ("CW_turr_speed" deg_per_s(24))
+ ("CW_gun_rot_speed" deg_per_s(20))
+ {Volume "gun" {tags "gun"} {component "gun"} {thickness 7}}
+ {Volume "turret" {tags "turret"} {component "turret"} {thickness 8}}
+ {Volume "magazine" {component "ammo_storage_main"} {thickness 5}}
+ {component "gun" {RepairTime 12}}
+ {component "turret" {RepairTime 14}}
+}

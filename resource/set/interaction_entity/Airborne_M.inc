@@ -11193,3 +11193,5 @@
 	}
 }
 )	(include "Airborne_modern_defines.inc")	(include "Airborne_modern.inc")
+(include "f5e_irn.inc")
+(include "irn_uav_flight.inc")

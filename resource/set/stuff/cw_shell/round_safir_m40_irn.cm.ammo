@@ -1,0 +1,11 @@
+{from "pattern cm"
+ {entity "shell_safir_m40_irn_cm"}
+ {view "shell_safir_m40_irn_cm"}
+ {inventory {size 5 1} {weight 80}}
+ {trace {view "/texture/fx/trace" {ScaleY 0.22}} {length 2}}
+ {tag "ammo shell itemin2hands cm no_ricochet cumulative size2 -fragmentary -antiinf low_speed" "fx_90_110" "fx_cm"}
+ {mass 8.1}
+ {damage add blastwave {energy 1.2} {area 1.6 1.9}}
+ {damage add blastwave {energy 2.5} {area 0.4 0.5}}
+ {damage cumulative {damage 455} {distance 3}}
+}

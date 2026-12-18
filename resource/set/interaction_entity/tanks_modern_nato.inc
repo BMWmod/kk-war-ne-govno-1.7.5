@@ -2445,3 +2445,4 @@
 		}
 	}
 }
+(include "chieftain5p_irn.inc")

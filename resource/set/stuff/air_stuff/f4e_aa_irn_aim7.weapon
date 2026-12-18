@@ -1,0 +1,28 @@
+{from "pattern proj_weapon_air"
+    {tag "gun" "prepare"}
+    {Special
+        {Mode aim}
+        {PrepareTime 0}
+        {PrepareCursor "aimed_shot_aa"}
+    }
+    {spreading 0.01
+        {SpreadRadius 0.01}
+        {radiusTable
+            {0 0}
+            {420 0}
+        }
+    }
+    {AimingTolerance 2}
+    {filling "ammo r_27er" 2}
+    {fillingVisible "aim7_"}
+    {foresight "foresight2"}
+    {fireSound "reactive/missile_large/"}
+    {mass 50}
+    {recoveryTime 2}
+    {rechargeTime 160}
+    {inventory {noView}}
+    {maxRange 256}
+    {aimRange 217}
+    {cursor "cannon_on_aa"}
+    {cursorReloading "cannon_reload_fg"}
+}

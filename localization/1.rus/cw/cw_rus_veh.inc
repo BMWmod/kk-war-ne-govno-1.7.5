@@ -43,7 +43,7 @@
 {"leopard_2a6_dz"						"<c(FFFFFF)e(shadow)>Leopard 2A6 К1</c>"}
 {"kamaz_hj400"							"<c(FFFFFF)e(shadow)>Камаz с ракетой из трубы</c>"}
 {"luna_m"       "<c(FFFFFF)e(shadow)>9К52 «Луна-М»</c>"}
-{"zulfiqar-3"							"<c(FFFFFF)e(shadow)>Зульфикар</c>"}
+{"zulfiqar-3"							"<c(FFFFFF)e(shadow)>Зульфикар-3</c>"}
 
 {"btr4e1_ptur"						"<c(FFFFFF)e(shadow)>БТР-4 Буцефал</c>"}
 {"btr4e1"						"<c(FFFFFF)e(shadow)>БТР-4 Буцефал</c>"}
@@ -1486,6 +1486,7 @@
 {"ee9_cascavel"						"<c(FFFFFF)e(shadow)>EE-9 Cascavel</c>"}
 {"spike_lr_stan"						"<c(FFFFFF)e(shadow)>Spike-LR</c>"}
 {"almas_stan_irg"						"<c(FFFFFF)e(shadow)>Almas</c>"}
+{"almas_lbn_irn" "<c(FFFFFF)e(shadow)>ПТРК Almas</c>"}
 
 ;Названия, которых не было (2026-12-15)
 ;ООН
@@ -1526,3 +1527,95 @@
 {"pereh"						"<c(FFFFFF)e(shadow)>Pereh</c>"}
 {"mar290_isr"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
 {"mar290_idf"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
+; Iran
+{"ural375_irn" "<c(FFFFFF)e(shadow)>Урал-375</c>"}
+{"ural_art_irn" "<c(FFFFFF)e(shadow)>Урал-4320 с боеприпасами</c>"}
+{"ural_eng_irn" "<c(FFFFFF)e(shadow)>Урал-4320 ремонтный</c>"}
+{"ural-4320_fuel_irn" "<c(FFFFFF)e(shadow)>Урал-4320, топливозаправщик</c>"}
+{"bmp2_iran" "<c(FFFFFF)e(shadow)>БМП-2</c>"}
+{"bmp2_sadid_irn" "<c(FFFFFF)e(shadow)>БМП-2 с Sadid-365</c>"}
+{"mi17_iran" "<c(FFFFFF)e(shadow)>Ми-17 Десантный</c>"}
+{"artesh_irn_mp_flag" "<c(FFFFFF)e(shadow)>Артеш — Армия Ирана</c>"}
+{"irgc_irn_mp_flag" "<c(FFFFFF)e(shadow)>Корпус стражей исламской революции</c>"}
+{"proxy_irn_mp_flag" "<c(FFFFFF)e(shadow)>Ось сопротивления</c>"}
+{"art_irn_mp_flag" "<c(FFFFFF)e(shadow)>Артиллерия Ирана</c>"}
+{"btr50_irn" "<c(FFFFFF)e(shadow)>БТР-50ПК</c>"}
+{"ee9_cascavel_irn" "<c(FFFFFF)e(shadow)>EE-9 Cascavel</c>"}
+{"tosan_irn" "<c(FFFFFF)e(shadow)>Tosan</c>"}
+{"m113a_irn" "<c(FFFFFF)e(shadow)>M113A1</c>"}
+{"t72m1_iran" "<c(FFFFFF)e(shadow)>Т-72М1</c>"}
+{"d30_irn" "<c(FFFFFF)e(shadow)>Д-30 с тягачом</c>"}
+{"m46_irn" "<c(FFFFFF)e(shadow)>М-46 с тягачом</c>"}
+{"2c1_irn" "<c(FFFFFF)e(shadow)>2С1 «Гвоздика»</c>"}
+{"heidar41_irn" "<c(FFFFFF)e(shadow)>Heidar-41 «Хейдар»</c>"}
+{"pvo_irn_mp_flag" "<c(FFFFFF)e(shadow)>Противовоздушная оборона Ирана</c>"}
+{"missile_irn_mp_flag" "<c(FFFFFF)e(shadow)>Ракетные войска и дроны Ирана</c>"}
+{"safir_dshk_irn" "<c(FFFFFF)e(shadow)>Safir с ДШК</c>"}
+{"m60a1_irn" "<c(FFFFFF)e(shadow)>M60A1</c>"}
+{"makran_irn" "<c(FFFFFF)e(shadow)>Makran</c>"}
+{"m109a1b_irn" "<c(FFFFFF)e(shadow)>M109A1B</c>"}
+{"haseb_irn" "<c(FFFFFF)e(shadow)>Haseb с тягачом</c>"}
+{"hm20_irn" "<c(FFFFFF)e(shadow)>Hadid HM-20</c>"}
+{"mig29a_irn" "<c(FFFFFF)e(shadow)>МиГ-29А УРВВ</c>"}
+{"sam358_irn" "<c(FFFFFF)e(shadow)>Aras-2 · ЗРК 358</c>"}
+{"sam358_irn_loaded" "<c(FFFFFF)e(shadow)>Перехватчик 358 с ускорителем</c>"}
+{"sam358_irn_air" "<c(FFFFFF)e(shadow)>Перехватчик 358</c>"}
+{"sam358_irn_carrier" "<c(FFFFFF)e(shadow)>ЗУР 358</c>"}
+{"sam358_irn_impactor" "<c(FFFFFF)e(shadow)>ЗУР 358</c>"}
+{"sam358_dash" "<c(FFFFFF)e(shadow)>358 на перехвате</c>"}
+{"shahed136_rail_irn" "<c(FFFFFF)e(shadow)>ПУ Shahed-136</c>"}
+{"shahed136_rail_irn_loaded" "<c(FFFFFF)e(shadow)>Shahed-136 для одиночной ПУ</c>"}
+{"shahed136_rail_irn_air" "<c(FFFFFF)e(shadow)>Shahed-136</c>"}
+{"meraj521_irn_air" "<c(FFFFFF)e(shadow)>Meraj-521</c>"}
+{"meraj521_irn_dive" "<c(FFFFFF)e(shadow)>Meraj-521</c>"}
+{"shahed136_rail_irn_carrier" "<c(FFFFFF)e(shadow)>Shahed-136</c>"}
+{"boragh_irn" "<c(FFFFFF)e(shadow)>Boragh с ДШК</c>"}
+{"fajr5_irn" "<c(FFFFFF)e(shadow)>Fajr-5</c>"}
+{"ababil_t_irn" "<c(FFFFFF)e(shadow)>ПУ Ababil-T</c>"}
+{"ababil_t_irn_loaded" "<c(FFFFFF)e(shadow)>Ababil-T для направляющей</c>"}
+{"ababil_t_irn_air" "<c(FFFFFF)e(shadow)>Ababil-T</c>"}
+{"ababil_t_irn_carrier" "<c(FFFFFF)e(shadow)>Ababil-T</c>"}
+{"zu23_truck_irn" "<c(FFFFFF)e(shadow)>ЗУ-23-2 на Land Cruiser 79</c>"}
+{"safir74_irn" "<c(FFFFFF)e(shadow)>Safir-74 / Type 72Z</c>"}
+{"shahed129_irn" "<c(FFFFFF)e(shadow)>Shahed-129 Ударный</c>"}
+{"shahed285_irn" "<c(FFFFFF)e(shadow)>Shahed-285A НАР</c>"}
+{"bell214a_irn" "<c(FFFFFF)e(shadow)>Bell 214A Десантный</c>"}
+{"kavosh_irn" "<c(FFFFFF)e(shadow)>РЛС Кавош</c>"}
+{"mersad_irn" "<c(FFFFFF)e(shadow)>ЗРК Mersad с тягачом</c>"}
+{"m110_irn" "<c(FFFFFF)e(shadow)>M110</c>"}
+{"m107_irn" "<c(FFFFFF)e(shadow)>M107</c>"}
+{"fateh110_irn" "<c(FFFFFF)e(shadow)>Fateh-110</c>"}
+{"zelzal2_irn" "<c(FFFFFF)e(shadow)>Zelzal-2</c>"}
+{"khordad3_irn" "<c(FFFFFF)e(shadow)>3-й Хордад</c>"}
+{"khordad15_irn" "<c(FFFFFF)e(shadow)>15-й Хордад</c>"}
+{"f4e_aa_irn" "<c(FFFFFF)e(shadow)>F-4E УРВВ</c>"}
+{"f14a_irn" "<c(FFFFFF)e(shadow)>F-14A УРВВ</c>"}
+{"mohajer6_irn" "<c(FFFFFF)e(shadow)>Mohajer-6 ПТУР</c>"}
+{"ah1j_irn" "<c(FFFFFF)e(shadow)>AH-1J ПТУР</c>"}
+{"toofan_mrap_irn" "<c(FFFFFF)e(shadow)>Toofan MRAP</c>"}
+{"haidar_irn" "<c(FFFFFF)e(shadow)>Haidar</c>"}
+{"safir_toophan_irn" "<c(FFFFFF)e(shadow)>Safir с ПТРК Toophan</c>"}
+{"pirooz_irn" "<c(FFFFFF)e(shadow)>Pirooz с ПТРК Dehlaviyeh</c>"}
+{"basij_moto_at_irn" "<c(FFFFFF)e(shadow)>Мотоциклисты Басидж с РПГ-29</c>"}
+{"basij_moto_irn" "<c(FFFFFF)e(shadow)>Falat CRF 200</c>"}
+{"boragh120_irn" "<c(FFFFFF)e(shadow)>Boragh 120 мм</c>"}
+{"chieftain5p_irn" "<c(FFFFFF)e(shadow)>Chieftain Mk.5P</c>"}
+{"avia_irn_mp_flag" "<c(FFFFFF)e(shadow)>ВВС армии и КСИР</c>"}
+{"fajr3_irn" "<c(FFFFFF)e(shadow)>Fajr-3</c>"}
+{"raad2_sph_irn" "<c(FFFFFF)e(shadow)>Raad-2</c>"}
+{"f5e_irn" "<c(FFFFFF)e(shadow)>F-5E Штурмовик</c>"}
+{"karrar_irn" "<c(FFFFFF)e(shadow)>Танк Karrar</c>"}
+{"t72s_irn" "<c(FFFFFF)e(shadow)>Т-72С</c>"}
+{"samavat_irn" "<c(FFFFFF)e(shadow)>Samavat 35 мм с тягачом</c>"}
+{"majid_aras_irn" "<c(FFFFFF)e(shadow)>Маджид на Aras-2</c>"}
+{"tor_m1_irn" "<c(FFFFFF)e(shadow)>Тор-М1</c>"}
+{"ababil3_aa_irn" "<c(FFFFFF)e(shadow)>Ababil-3 Разведчик</c>"}
+{"qaem_irn" "<c(FFFFFF)e(shadow)>Qaem</c>"}
+{"qaem_irn_guided_00" "<c(FFFFFF)e(shadow)>Qaem</c>"}
+{"qaem_irn_guided_01" "<c(FFFFFF)e(shadow)>Qaem</c>"}
+{"su22m4_irn" "<c(FFFFFF)e(shadow)>Су-22М4 КАБ</c>"}
+{"su22m4_nasr_irn" "<c(FFFFFF)e(shadow)>Су-22М4 Крылатые ракеты</c>"}
+{"su24mk_irn" "<c(FFFFFF)e(shadow)>Су-24МК Бомбардировщик</c>"}
+{"soleiman402_irn" "<c(FFFFFF)e(shadow)>Soleiman-402</c>"}
+{"safir_m40_irn" "<c(FFFFFF)e(shadow)>Safir с M40</c>"}
+{"karrar_aa_irn" "<c(FFFFFF)e(shadow)>Karrar УРВВ</c>"}

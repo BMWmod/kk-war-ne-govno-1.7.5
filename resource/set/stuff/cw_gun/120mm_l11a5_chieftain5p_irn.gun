@@ -1,0 +1,44 @@
+{from "pattern tank_gun"
+	{filling "bullet120_UK" 3}
+	{fireSound "gun/120mm_Challenger2"}
+	{reloadSound "Abrams-Reload"}
+	{RecoveryTime 8.5}
+	{rechargeTime 8.5}
+	{range 145 150}
+	("speed" s(670))
+	{gravity 0.8}
+	("100-128caliber")
+	{calibre 15}
+	{projectileDamageTable {1 460}}
+	("CW_acc_common" mils(0.28))
+	("CW_acc_common_140" mils(0.28))
+	{cursor "cannon_on_fg_4"}
+	{cursorReloading "cannon_reload_fg"}
+	{parameters "apcr"
+		("CW_APCR_damage_WC1500" penetr_2000m(385))
+		{range 145 150}
+		{RecoveryTime 8.5}
+		("CW_acc_common" mils(0.23))
+		("CW_acc_common_140" mils(0.23))
+		{cursor "cannon_on_apcr"}
+		{cursorReloading "cannon_reload_apcr"}
+		("speed" s(1450))
+	}
+	{parameters "apcr_h"
+		("CW_APCR_damage_WC1500" penetr_2000m(385))
+		{range 145 150}
+		{RecoveryTime 8.5}
+		("CW_acc_common" mils(0.23))
+		("CW_acc_common_140" mils(0.23))
+		{cursor "cannon_on_apcr_5"}
+		{cursorReloading "cannon_reload_apcr"}
+		("speed" s(1450))
+	}
+    {parameters "sm"
+		{range 145 150}
+		("CW_acc_common" mils(0.28))
+		("CW_acc_common_140" mils(0.28))
+		{cursor "cannon_on_sm_0"}
+		{cursorReloading "cannon_reload_sm"}
+	}
+}

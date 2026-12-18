@@ -1,0 +1,17 @@
+{from "pattern proj_impactor"
+    {tag "ammo" "bomb" "no_ricochet" "fg" "fragmentary"}
+    {tag "big" "size3" "122to128fg" "low_speed" "fx_111_145"}
+    {inventory {size 6 2} {weight 100} {noView} {fsm "stuff"}}
+    {mass 22}
+    {entity "qaem_irn"}
+    {view "qaem_irn" {tail ""}}
+    ; Gameplay equivalent 5 kg HE. Light guided bomb class.
+    {tag "he_4_5to8"}
+    {possibleDamageRadius 14}
+    {damage blastwave     {energy 0.7} {area 12 14}}
+    {damage add blastwave {energy 1.2} {area 10 12}}
+    {damage add blastwave {energy 2.5} {area 7 8}}
+    {damage add blastwave {energy 6.5} {area 4 5}}
+    {damage add blastwave {energy 11}  {area 2 2.5}}
+    {damage add blastwave {energy 17}  {area 0.1 0.1}}
+}

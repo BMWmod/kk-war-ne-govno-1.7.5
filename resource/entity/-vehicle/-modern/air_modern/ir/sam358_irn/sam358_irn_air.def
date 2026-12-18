@@ -1,0 +1,59 @@
+{Entity
+	(include "/properties/airborne_M.ext")
+	{PatherID  "airborne"}
+	(include "/properties/shadow/airborn.inc" scale(0.39))
+	(include "/properties/selection/airborne.inc" scale(1.5))
+	(include "/properties/car_crew.ext")
+	{props "airborne_M" "fighter" "vision_lev_small_UAV" "small_UAV" "loitering_uav"  "-smalluav_irn" "altmax_40m" "-radar_spo" "-IR_spo" "cw_autotakeoff"}
+	{props "ecm_vulnerable_rus"}
+	{Extension "sam358_irn_air.mdl"}
+		("missile_aimpoint_custom" height(0) front(0) side(0))
+	{collider "particle.big"}
+	{targetClass 	"medium_UAV"}
+	{targetSelector "sam358_focus"}
+	{mass 65}
+	{Volume "engine" {Thickness 2}}
+ {Volume "ols" {Thickness 1}}
+ {Volume "fuel_tank_internal_a" {Thickness 1}}
+ {armor
+		("air_armor" body(1) wing(1) avionics(1) engine(3) hydrosystem(3) electronics(1) fuel(2))
+	}
+	{extender "inventory"
+		{box
+			{clear}
+		}
+	}
+	{Weaponry
+ {place "mark"
+  {weapon "sam358_round" filling "bullet358 fg ammo" 1}
+  {foresight "foresight1"} {barrels 1} {basic}
+ }
+}
+("Chassis_parameters"
+	Speed(40) TurnRadius(10)
+	Fuel(60) Fuel_remain(59) Fuel_rate(0.05)
+	Acc_hor(2.15) Maneuvrability_hor(7)
+	Acc_ver(5) Maneuvrability_ver(5)
+)
+ {Chassis "wheel"
+	{locomotion ("locomotion")
+		{MaxSpeed 1}
+		{StartTime 		1  }
+		{BrakeTime 		0.01  }
+		{StopTime		0.01  }
+	}
+ }
+	{Sensor {visor "main" {vision "radar_around_skynex"} {bone "basis"}}}
+ {brain "vehicle" {state "vehicle"} {properties {control user} {fire_mode open}}}
+ {Chassis "airborne"
+			{Altitude 4}
+		}
+	{ChassisManager
+			{Current "airborne"}
+	}
+       {autooperatable 1}
+       {placer
+          {crew 0}
+          {place "driver" remove}
+       }
+}

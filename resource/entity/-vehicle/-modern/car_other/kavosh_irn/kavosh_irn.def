@@ -1,0 +1,78 @@
+{game_entity
+ (include "/properties/car.ext")
+ (include "/properties/shadow/tank.inc" scale(1.0))
+ (include "/properties/selection/vehicle.inc" scale(1.1))
+ {collider "truck"}
+ {PatherId "vehicle.large"}
+ {able "emit_on_attack"}
+ {props "vehicle" "car" "truck" "wheeled" "6_wheels" "windowed" "vision_lev03" "sam_radar" "-tractor" "gml_drive" "gml_v51" "cwfs_fuel_400"}
+ {props "irn_paint_kavosh_irn"}
+ ("armor_car_truck")
+ {placer
+  {place "driver" {group "crew"} {linkbone "driver"} {visor "driver"}}
+  {place "commander" {group "crew"} {linkbone "commander"} {visor "radar"}}
+ }
+ {boarder
+  {door "emit1"}
+  {door "emit2"}
+  {link "emit1" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+  {link "emit2" "commander" {anm "commander"} {forward putoff} {reverse puton}}
+ }
+ {boarder
+  {anm "driver"
+   {forward {begin "board_big-highcar_driver"} {end "seat_driver_car"}}
+   {reverse {end "board_big-highcar_driver" -1}}
+  }
+  {anm "commander"
+   {forward {begin "board_big-highcar"} {end "seat_passenger"}}
+   {reverse {end "board_big-highcar" -1}}
+  }
+ }
+ {sensor
+  {visor "driver" {bone "visor2"} {vision "vehicle_main"}}
+  {visor "radar" {bone "visor1"} {vision "radar_hawx_anmpq50"}}
+  {RecognizeTime 0.1}
+ }
+ {extender "inventory" {box {Size 8 8} {clear} {item "repair_kit" 1}}}
+ {mass 13000}
+ {Chassis
+  ("CW_wheels" Mass(13.0) Turnradius(11.4) Power(380) Realspeed(90) Gamespeed(51) Range(600) Fuelvolume(400))
+  ("car_trace" fx("tracewheel02") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+  ("car_trace" fx("tracewheel02") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL3") boner("FXtraceR3"))
+ }
+ ("sam_radar" type(usa_large))
+ ("two_headlights")
+ {Extension "kavosh_irn.mdl"}
+ ("missile_aimpoint_trucksize")
+ {component "commander_triplex" {RepairTime 50}}
+ ("glass_volume" args "glass")
+ ("wheel" args "wheelleft1")
+ ("wheel" args "wheelright1")
+ ("glass_volume" args "glass1")
+ ("wheel" args "wheelleft2")
+ ("wheel" args "wheelright2")
+ ("glass_volume" args "glass2")
+ ("wheel" args "wheelleft3")
+ ("wheel" args "wheelright3")
+ {Volume "shelter" {component "bodyback"} {tags "bodyback"} {thickness 5}}
+ {Volume "generator" {component "bodyback"} {tags "bodyback"} {thickness 5}}
+ {Volume "mast" {component "bodyback"} {tags "bodyback"} {thickness 5}}
+ {Volume "bumper" {component "body"} {tags "body"} {thickness 5}}
+ {Volume "cabin1" {component "body"} {tags "body"} {thickness 5}}
+ {Volume "cabin2" {component "body"} {tags "body"} {thickness 5}}
+ {Volume "cabin3" {component "body"} {tags "body"} {thickness 5}}
+ {Volume "cabinl" {component "body"} {tags "body"} {thickness 5}}
+ {Volume "cabinr" {component "body"} {tags "body"} {thickness 5}}
+ {Volume "commander_triplex" {component "commander_triplex"} {tags "commander_triplex"} {thickness 5} {able clear {bullet 1} {BLAST 1} {contact 1} {contact_ground 1} {NoWoundDecal}}}
+ {Volume "commander_triplexl" {component "commander_triplex"} {tags "commander_triplex"} {thickness 5} {able clear {bullet 1} {BLAST 1} {contact 1} {contact_ground 1} {NoWoundDecal}}}
+ {Volume "commander_triplexr" {component "commander_triplex"} {tags "commander_triplex"} {thickness 5} {able clear {bullet 1} {BLAST 1} {contact 1} {contact_ground 1} {NoWoundDecal}}}
+ {Volume "horn" {component "commander_triplex"} {tags "commander_triplex"} {thickness 5} {able clear {bullet 1} {BLAST 1} {contact 1} {contact_ground 1} {NoWoundDecal}}}
+ {Volume "legl" {component "bodyback"} {tags "bodyback"} {thickness 5}}
+ {Volume "legr" {component "bodyback"} {tags "bodyback"} {thickness 5}}
+ {Volume "rearlegl" {component "bodyback"} {tags "bodyback"} {thickness 5}}
+ {Volume "rearlegr" {component "bodyback"} {tags "bodyback"} {thickness 5}}
+ {Volume "frontlegl" {component "bodyback"} {tags "bodyback"} {thickness 5}}
+ {Volume "frontlegr" {component "bodyback"} {tags "bodyback"} {thickness 5}}
+ {Volume "backlegl" {component "bodyback"} {tags "bodyback"} {thickness 5}}
+ {Volume "backlegr" {component "bodyback"} {tags "bodyback"} {thickness 5}}
+}

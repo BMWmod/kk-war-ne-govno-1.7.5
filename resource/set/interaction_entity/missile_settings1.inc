@@ -169,6 +169,10 @@
 	("spawn_proj_15" country(rus) type(other) weapon_tag(hj-10b_target) decoytype(optic) decoyprob(0) min_alt(-100))
 	else stuff "akd-10 ammo"	                              			
 	("spawn_proj_7" country(rus) type(laser) weapon_tag(akd-10_target) decoytype(optic) decoyprob(0.07) min_alt(-100))	
+	else stuff "almas_irn ammo"
+	("spawn_proj_15" country(usa) type(other) weapon_tag(almas_irn_ammo_target) decoytype(optic) decoyprob(0) min_alt(-100))
+	else stuff "sadid365 ammo"
+	("spawn_proj_15" country(usa) type(other) weapon_tag(sadid365_target) decoytype(optic) decoyprob(0) min_alt(-100))
 	else stuff "ag300m ammo"				
 	("spawn_proj_7" country(rus) type(laser) weapon_tag(ag300m_ammo_target) decoytype(optic) decoyprob(0.07) min_alt(-100))
 	else stuff "shahed136_base_ammo ammo"				
@@ -201,6 +205,8 @@
 ;MANPADs
 	else stuff "igla_S ammo"		
 	("spawn_proj_5" country(rus) type(ir) weapon_tag(igla_S_target) decoytype(flare) decoyprob(0.04) min_alt(4))
+	else stuff "majid_ad08_irn ammo"
+	("spawn_proj_7" country(usa) type(ir) weapon_tag(majid_ad08_irn_target) decoytype(flare) decoyprob(0.04) min_alt(1))
 	else stuff "fim-92a_ammo ammo"	
 	("spawn_proj_5" country(usa) type(ir) weapon_tag(fim-92a_target) decoytype(flare) decoyprob(0.04) min_alt(5))
 	else stuff "fn6a_ammo ammo"	
@@ -243,6 +249,8 @@
 	else stuff "9m338 ammo"	
 	("spawn_proj_7" country(rus) type(active) weapon_tag(9m338_target) decoytype(chaff) decoyprob(0.03) min_alt(6))
 ;AA missiles
+	else stuff "fakour90_irn ammo"
+	("spawn_proj_7" country(usa) type(active) weapon_tag(fakour90_irn_target) decoytype(chaff) decoyprob(0.10) min_alt(10))
 	else stuff "magic2_ammo ammo"
  ("spawn_proj_7" country(usa) type(ir) weapon_tag(magic2_target) decoytype(flare) decoyprob(0.07) min_alt(4))
 	else stuff "aim-9l_ammo ammo"	

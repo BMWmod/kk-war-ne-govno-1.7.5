@@ -1296,6 +1296,16 @@
 	("ee9_cascavel_sound")		("90-105mm_gun_with_cm")		("no_gilza_ejection")
 }
 {
+	"ee9_cascavel_irn"
+	{
+		on spawn
+		{
+			add_view "flash_gun_big" "flashbarrel2" "Foresight1"
+		}
+	}
+	("ee9_cascavel_sound")		("90-105mm_gun_with_cm")		("no_gilza_ejection")
+}
+{
 	"zulfiqar-3"
 	{
 		on spawn

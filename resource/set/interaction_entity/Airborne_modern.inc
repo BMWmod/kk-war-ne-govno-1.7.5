@@ -8227,3 +8227,17 @@
  {on "detonate" overload {inherited} {stuff_detonate}}
  {on "underground_detonate" overload {inherited} {stuff_detonate}}
 }
+(include "shahed136_rail_irn_air.inc")
+(include "ababil_t_irn_air.inc")
+(include "meraj521_irn.inc")
+(include "ababil3_aa_irn.inc")
+(include "su24mk_irn.inc")
+(include "karrar_aa_irn.inc")
+(include "su22m4_irn.inc")
+(include "su22m4_nasr_irn.inc")
+(include "mohajer6_irn.inc")
+(include "f4e_aa_irn.inc")
+(include "f14a_irn.inc")
+(include "shahed129_irn.inc")
+
+(include "irn_guided_release.inc")

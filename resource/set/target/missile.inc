@@ -228,6 +228,21 @@
 ("ls6_selector" x(02) a(01) b(00) c(03))
 ("ls6_selector" x(03) a(01) b(02) c(00))
 
+(define "qaem_irn_selector"
+{selector
+    {type "qaem_irn_%x"}
+    {group
+        {sort {in_range 5000} {class proj_qaem_irn_gps_%x}}
+        {ignore {class proj_qaem_irn_gps_%a}}
+    }
+}
+)
+("qaem_irn_selector" x(00) a(01))
+("qaem_irn_selector" x(01) a(00))
+(include "yasin_irn_missile.inc")
+(include "nasr_irn_missile.inc")
+(include "sadid_irn_missile.inc")
+
 (define "csbbm2_selector"
 {selector
 	{type "csbbm2_%x"}
@@ -263,3 +278,5 @@
         {sort {in_range 5000} {class proj_s2_sopka_gps} distance}
     }
 }
+(include "sam358_focus.inc")
+(include "samavat_irn.inc")

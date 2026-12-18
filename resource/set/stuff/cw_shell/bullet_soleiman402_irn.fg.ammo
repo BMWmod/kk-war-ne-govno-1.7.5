@@ -1,0 +1,22 @@
+{from "pattern fg"
+	{tag "big" "size2" "100to105fg" "fx_90_110"}
+	{tag "fg_100_shell"}
+	{mass 27}
+	{inventory
+		{size 5 1}
+	}
+	{entity "shell_soleiman402_irn_fg"}
+	{view "fg_fly"}
+	{trace
+		{view "/texture/fx/trace" {ScaleY 0.2}}
+		{length 2}
+	}
+	{tag "he_07to2"}
+        {damage blastwave {energy 0.7} {area 8.1 9.4}}
+        {damage add blastwave {energy 1.2} {area 6.3 7.3}}
+        {damage add blastwave {energy 2.5} {area 1.7 2}}
+	{damage add blastwave
+		{energy 4.5}
+		{area 0.1 0.2}
+	}
+}

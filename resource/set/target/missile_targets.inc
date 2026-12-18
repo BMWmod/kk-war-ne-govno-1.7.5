@@ -448,6 +448,18 @@
 ("ls6_selector" n(02))
 ("ls6_selector" n(03))
 
+(define "qaem_irn_selector"
+    {proj_qaem_irn_gps_%n
+        {"irn_gps cwps2" {volume "target_gorka"}}
+        {"irn_gps cwps2" {ground}}
+    }
+)
+("qaem_irn_selector" n(00))
+("qaem_irn_selector" n(01))
+(include "yasin_irn_missile_targets.inc")
+(include "nasr_irn_missile_targets.inc")
+(include "sadid_irn_missile_targets.inc")
+
 (define "csbbm2_selector"	
 	{proj_csbbm2_gps_%n
 		{"rus_gps cwps2" {volume "target_gorka"}}

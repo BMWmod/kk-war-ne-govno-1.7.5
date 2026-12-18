@@ -1,0 +1,91 @@
+{game_entity
+ (include "/properties/car.ext")
+ (include "/properties/shadow/tank.inc" scale(1.14))
+ (include "/properties/selection/vehicle.inc" scale(1.19))
+ {mass 14000}
+ {props "vehicle" "car" "wheeled" "turn_over" "vision_lev03" "armored_glass" "4_wheels" "-tractor" "gml_drive" "gml_v51" "cwfs_fuel_300"}
+ {PatherId "vehicle.large"}
+ ("armor_car_STANAG3a")
+ ("wheel" args "wheelleft1")
+ ("wheel" args "wheelright1")
+ ("wheel" args "wheelleft2")
+ ("wheel" args "wheelright2")
+ ("crew_human" place(driver) bone(driver) door(emit1) animation(driver))
+ ("crew_human" place(gunner) bone(gunner) door(emit3) animation(gunner))
+ ("crew_human" place(seat1) bone(seat1) door(emit3) animation(passenger))
+ ("crew_human" place(seat2) bone(seat2) door(emit3) animation(passenger))
+ ("crew_human" place(seat3) bone(seat3) door(emit3) animation(passenger))
+ ("crew_human" place(seat4) bone(seat4) door(emit3) animation(passenger))
+ ("crew_human" place(seat5) bone(seat5) door(emit3) animation(passenger))
+ ("crew_human" place(seat6) bone(seat6) door(emit3) animation(passenger))
+ ("crew_human" place(seat7) bone(seat7) door(emit2) animation(front))
+ {boarder
+  {anm "front"
+   {forward {begin "board_big-highcar"} {end "seat_passenger"} {base "doorr"}}
+   {reverse {end "board_big-highcar" -1} {base "doorr" -1}}
+  }
+  {anm "passenger"
+   {forward {begin "board_highArmor"} {end "seat_passenger"} {base "rdoor"}}
+   {reverse {end "board_highArmor" -1} {base "rdoor" -1}}
+  }
+  {anm "driver" 
+   {forward {begin "board_big-highcar_driver"} {end "seat_driver_car"} {base "doorl"}}
+   {reverse {end "board_big-highcar_driver" -1} {base "doorl" -1}}
+  }
+  {anm "gunner"
+   {forward {begin "board_highArmor"} {end "seat_gunner_stand"} {base "rdoor"}}
+   {reverse {end "board_highArmor" -1} {base "rdoor" -1}}
+  }
+ }
+ {placer
+  {place "driver" {group "crew"} {visor "driver"} {turnoff {targetable 0}}}
+  {place "gunner" {group "crew"} {visor "main"} {turnoff {targetable 0}}}
+ }
+ {sensor
+  {visor "driver" {bone "visor1"} {vision "moto_crew"}}
+  {visor "main" {bone "visor-mgun"} {vision "vehicle_top_mgun"}}
+ }
+ {extender "inventory"
+  {box
+   {Size 8 9}
+   {weight 1200}
+   {item "ammo Hcb_ammo" 300}
+  }
+ }
+ {Weaponry
+  {place "gun"
+   {weapon "Dshk_m" filling "ammo Hcb_ammo" 50}
+   {foresight "foresight1"}
+   {basic}
+   {charger "gunner"}
+   {gunner "gunner"}
+   ("CW_stab_no_stabiliser")
+  }
+ }
+ {Chassis
+  ("CW_wheels" Mass(14) Turnradius(12) Power(300) Realspeed(90) Gamespeed(51) Range(600) Fuelvolume(300))
+  ("car_trace" fx("tracewheel04") step(0.08) wheell("wlf") wheelr("wrf") bonel("FXtraceL2") boner("FXtraceR2"))
+  ("car_trace" fx("tracewheel04") step(0.08) wheell("wlr") wheelr("wrr") bonel("FXtraceL3") boner("FXtraceR3"))
+ }
+ ("two_headlights")
+ {props "irn_paint_toofan_mrap_irn"}
+ {targetClass "armoredcar"}
+ {collider "truck"}
+ {able "-emit_on_attack" "-emit_passangers_on_enemy"}
+ {Extension "toofan_mrap_irn.mdl"}
+ ("missile_aimpoint_trucksize")
+ {Volume "glass" {tags "glass"} {thickness 12} {component "body"}}
+ {Volume "glass1" {tags "glass"} {thickness 12} {component "body"}}
+ {Volume "glass2" {tags "glass"} {thickness 12} {component "body"}}
+ {Volume "glass3" {tags "glass"} {thickness 12} {component "body"}}
+ {Volume "glass4" {tags "glass"} {thickness 12} {component "body"}}
+ {Volume "glass5" {tags "glass"} {thickness 12} {component "body"}}
+ {Volume "glass6" {tags "glass"} {thickness 12} {component "body"}}
+ {Volume "glass7" {tags "glass"} {thickness 12} {component "body"}}
+ {Volume "glass8" {tags "glass"} {thickness 12} {component "body"}}
+ {Volume "glass9" {tags "glass"} {thickness 12} {component "body"}}
+ {Volume "glass10" {tags "glass"} {thickness 12} {component "body"}}
+ {Volume "gun" {tags "gun"} {component "gun"} {thickness 3}}
+ {Volume "gun1" {tags "gun"} {component "gun"} {thickness 3}}
+ {component "gun" {RepairTime 10}}
+}

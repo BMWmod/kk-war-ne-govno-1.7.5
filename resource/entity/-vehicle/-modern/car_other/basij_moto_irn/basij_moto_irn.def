@@ -1,0 +1,34 @@
+{game_entity
+ (include "/properties/moto.ext")
+ (include "/properties/selection/vehicle.inc" scale(0.52))
+ {props "explosion_throw_crew" "turn_over" "windowed" "vision_lev02" "-tractor" "no_hatch_sound" "gml_drive" "gml_v70" "cwfs_fuel_10" "irn_paint_basij_moto_irn"}
+ {patherId "moto"}
+ {sensor
+  {visor "driver" {vision "moto_crew"} {bone "visor"}}
+  {visor "main" {vision "mp_officer"} {bone "lookout"}}
+ }
+ {volume "body" {tags "body"} {component "body"} {thickness 1}}
+ {volume "engine" {tags "engine"} {component "engine"} {thickness 1}}
+ {volume "steer" {tags "body"} {component "body"} {thickness 1}}
+ {volume "wheel1" {tags "wheel"} {component "wheel1"} {thickness 1}}
+ {volume "wheel2" {tags "wheel"} {component "wheel2"} {thickness 1}}
+ {placer
+  {place "driver" {group "crew"} {LinkBone "driver"} {visor "driver"} {turnoff {targetable 0} {sensor} {shadow}}}
+  {place "passenger" {LinkBone "commander"} {visor "main"} {openForCrush} {turnoff {shadow}} {attach squat_lie}}
+ }
+ {boarder
+  {door "emit1"} {door "emit2"}
+  {anm "driver" {forward {end "seat_driver_moto"} {base "seat"}}}
+  {anm "passenger" {forward {end "seat_passenger"} {base "seat"}}}
+  {link "emit1" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+  {link "emit2" "passenger" {anm "passenger"}}
+ }
+ {volume "passenger" {tags "attach" "attach_passenger"} {able clear {bullet 0} {touch 1}}}
+ {extender "inventory" {box {Size 5 3} {weight 40}}}
+ {mass 135}
+ {chassis
+  ("CW_wheels" Mass(0.135) Turnradius(3.2) Power(14) Realspeed(105) Gamespeed(70) Range(260) Fuelvolume(8))
+ }
+ {Extension "basij_moto_irn.mdl"}
+ ("missile_aimpoint_wieselsize")
+}

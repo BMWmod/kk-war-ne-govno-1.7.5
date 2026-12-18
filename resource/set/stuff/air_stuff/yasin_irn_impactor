@@ -1,0 +1,22 @@
+{from "pattern proj_impactor"
+	{entity "yasin_irn"}
+    {view "yasin_irn" {tail ""}}
+ {tag "ammo" "bomb" "fragmentary"}
+ {inventory
+		{weight 100}
+		{size 7 1}
+	}
+	{tag "no_ricochet" "fg" "big" "size5" "88to105" "fx_upto250kg"} 
+
+	{tag "he_over30"}
+{damage blastwave {energy 7} {area 18.76 20.77}}
+{damage add blastwave {energy 10} {area 15.81 17.42}}
+{damage add blastwave {energy 15} {area 12.06 13.40}}
+{damage add blastwave {energy 22} {area 9.38 10.72}}
+{damage add blastwave {energy 30} {area 4.02 4.69}}
+{damage add blastwave {energy 60} {area 2.01 3.35}}	
+{damage add blastwave {energy 69} {area 0.34 0.67}}	
+
+
+
+}

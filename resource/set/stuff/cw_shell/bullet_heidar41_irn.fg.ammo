@@ -1,0 +1,22 @@
+{from "pattern fg"
+	{tag "big" "size4" "122to128fg" "fx_111_145"}
+	{tag "fg_120_shell"}
+	{PossibleDamageRadius 35}
+    {detonationThickness 40}
+	{mass 28.2}
+	{inventory
+		{size 6 1}
+	}
+	{entity "shell_rus_fg_122"}
+	{view "fg_fly_how"}
+	{tag "he_2to4_5"}
+	{damage blastwave {energy 0.7} {area 12.3 14.2}}
+	{damage add blastwave {energy 1.2} {area 10.6 12.2}}
+	{damage add blastwave {energy 2.5} {area 7 8}}
+	{damage add blastwave {energy 6.5} {area 4.1 4.8}}
+	{damage add blastwave {energy 11} {area 2 2.4}}
+	{damage add blastwave
+		{energy 20}
+		{area 0.1 0.1}
+	}
+}

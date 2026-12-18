@@ -858,6 +858,8 @@
 	{item "rvv-sd ammo" 1 {max 10}{value 5}}	
 	
 	{item "cs-bbm2 ammo" 1 {max 4}{value 5}}	
+	{item "almas_irn ammo" 2 {max 2}{value 5}}
+	{item "sadid365 ammo" 3 {max 3}{value 5}}
 	{item "ag300m ammo" 2 {max 8}{value 5}}	
 
 
@@ -1067,6 +1069,121 @@
 		{limit 				300}
 	}
 	("supply_decal")
+)
+(define "irn_infantry_supply"
+    ("smallarms_rus")
+    ("rpg_rus")
+    {item "556nato ammo" 30 {max 180} {value 1}}
+    {item "762nato ammo" 100 {max 600} {value 4}}
+    {item "m47dragon_rock ammo" 1 {max 2} {value 10}}
+)
+(define "land_troops_flag_irn"
+    {extender "supply_zone"
+        {resupply
+            ("irn_infantry_supply")
+        }
+        {radius 10}
+        {resupplyPeriod 5}
+        {regenerationPeriod 1.2}
+        {limit 300}
+    }
+    ("supply_decal")
+)
+(define "mp_cwr_irn_common"
+    {extender "supply_zone"
+        {resupply
+            ("irn_infantry_supply")
+            ("hmgun_rus")
+            {item "bullet125_h_rus rok ammo" 1 {max 6}{value 10}}
+            {item "tur_kobra ammo" 1 {max 6}{value 10}}
+            {item "tur_kombat ammo" 1 {max 6}{value 10}}
+            {item "bullet125_RUS rok ammo" 1 {max 6}{value 10}}
+            {item "bullet125_RUS_z apcr ammo" 1 {max 20}{value 2}}
+            {item "bullet125_RUS_m apcr ammo" 1 {max 20}{value 2}}
+            {item "bullet125_RUS_v apcr ammo" 1 {max 20}{value 2}}
+            {item "bullet125_RUS apcr ammo" 1 {max 20}{value 2}}
+            {item "bullet125_RUS_s2 apcr ammo" 1 {max 20}{value 2}}
+            {item "bullet125_RUS apcr_h ammo" 1 {max 20}{value 2}}
+            {item "bullet125_RUS_s1 apcr ammo" 1 {max 20}{value 2}}
+            {item "bullet125_RUS_a cm ammo" 1 {max 20}{value 3}}
+            {item "bullet125_RUS_b cm ammo" 1 {max 20}{value 3}}
+            {item "bullet125_RUS cm ammo" 1 {max 20}{value 3}}
+            {item "bullet125_RUS cm_e ammo" 1 {max 10}{value 3}}
+            {item "bullet125_RUS fg ammo" 1 {max 25}{value 3}}
+            ("smokes")
+            ("type63_cn")
+            {item "bullet125_RUS_o fg ammo" 1 {max 22} {value 3}}
+            {item "50Nato ammo" 50 {max 1000} {value 1}}
+            {item "bullet90_fr cm bullet90_nato ammo" 1 {max 19} {value 4}}
+            {item "bullet90_fr fg bullet90_nato ammo" 1 {max 24} {value 4}}
+            {item "bullet122_RUS fg d30ammo ammo" 1 {max 24} {value 10}}
+            {item "bullet122_RUS rok d30ammo ammo" 1 {max 5} {value 15}}
+            {item "bullet122_RUS cm d30ammo ammo" 1 {max 5} {value 3}}
+            {item "bullet122_RUS sm d30ammo ammo" 1 {max 5} {value 3}}
+            {item "bullet130_RUS fg ammo" 1 {max 15} {value 15}}
+            {item "bullet130_RUS korr ammo" 1 {max 4} {value 15}}
+            {item "bullet130_RUS IRN ammo" 1 {max 5} {value 15}}
+            {item "bullet_soleiman402_irn apcr ammo" 1 {max 32} {value 2}}
+            {item "bullet_soleiman402_irn cm ammo" 1 {max 13} {value 2}}
+            {item "bullet_soleiman402_irn fg ammo" 1 {max 17} {value 2}}
+            {item "bullet105_USA apcr bullet105_NATO ammo" 1 {max 32} {value 2}}
+            {item "bullet105_USA cm bullet105_NATO ammo" 1 {max 13} {value 2}}
+            {item "bullet105_USA fg bullet105_NATO ammo" 1 {max 15} {value 2}}
+            {item "bullet105_USA sm bullet105_NATO ammo" 1 {max 2} {value 2}}
+            {item "grad rok ammo" 8 {max 40} {value 100}}
+            {item "bullet_m109a1b_irn fg ammo" 1 {max 23} {value 15}}
+            {item "bullet_m109a1b_irn sm ammo" 1 {max 4} {value 4}}
+            {item "bullet_raad2_irn fg ammo" 1 {max 15} {value 15}}
+            {item "bullet_raad2_irn erfb ammo" 1 {max 6} {value 22}}
+            {item "bullet_raad2_irn korr ammo" 1 {max 2} {value 45}}
+            {item "bullet_raad2_irn sm ammo" 1 {max 4} {value 4}}
+{item "sam358_irn base ammo" 1 {max 2} {value 50}}
+            {item "shahed136_rail_irn base ammo" 1 {max 2} {value 70}}
+            {item "ababil_t_irn base ammo" 1 {max 2} {value 45}}
+            {item "bullet23 ofzt zenite" 10 {max 400} {value 2}}
+            {item "bullet23 bzt zenite" 10 {max 200} {value 2}}
+            {item "sadid_irn ammo" 1 {max 4} {value 9}}
+            {item "pkm_ammo ammo" 100 {max 600} {value 4}}
+            {item "bullet_m110_irn fg ammo" 1 {max 5} {value 15}}
+            {item "bullet_m107_irn fg ammo" 1 {max 7} {value 20}}
+            {item "fateh110_irn fg ammo" 1 {max 1} {value 150}}
+            {item "zelzal2_irn fg ammo" 1 {max 1} {value 110}}
+            {item "9m38 buk ammo" 1 {max 3} {value 50}}
+            {item "r_27er ammo" 1 {max 2} {value 5}}
+            {item "aim-9l_ammo ammo" 1 {max 4} {value 5}}
+            {item "M61ammo vulcan20mmA ammo" 20 {max 500} {value 2}}
+            {item "tow_missile tow_rock ammo" 1 {max 4} {value 8}}
+            {item "bullet120_rus_mine bullet120_2b11_mine sm ammo" 1 {max 6} {value 3}}
+            {item "bullet120_rus_mine bullet120_2b11_mine fg ammo" 2 {max 30} {value 5}}
+            {item "bullet120_UK sm ammo" 1 {max 8} {value 2}}
+            {item "bullet120_UK hesh ammo" 1 {max 24} {value 2}}
+            {item "bullet120_UK apcr ammo" 1 {max 31} {value 2}}
+            {item "fajr5_irn fg ammo" 1 {max 4} {value 50}}
+            {item "9m330 ammo" 2 {max 8} {value 20}}
+            {item "bullet35 fg ammo" 10 {max 200} {value 2}}
+            {item "bullet35 ap ammo" 10 {max 80} {value 2}}
+            {item "majid_ad08_irn ammo" 1 {max 4} {value 2}}
+            {item "fajr3_irn fg ammo" 2 {max 12} {value 30}}
+            {item "round_safir_m40_irn cm ammo" 1 {max 7} {value 4}}
+            {item "round_safir_m40_irn fg ammo" 1 {max 4} {value 4}}
+            {item "bullet23_115 bzt zenite" 10 {max 100} {value 3}}
+            {item "bullet23_115 ofzt zenite" 10 {max 300} {value 3}}
+            {item "fab_500 ammo" 1 {max 6} {value 12}}
+            {item "yasin_irn ammo" 1 {max 2} {value 30}}
+            {item "nasr_irn ammo" 1 {max 2} {value 90}}
+            {item "r60_su25 ammo" 1 {max 2} {value 5}}
+            {item "M61ammo vulcan20mm ammo" 20 {max 500} {value 2}}
+            {item "Bullet70_Hydra ammo" 9 {max 38} {value 3}}
+            {item "GSH-30_ammo ap ammo" 10 {max 150} {value 2}}
+            {item "bullet30_RUS_aph ap ammo" 30 {max 130} {value 2}}
+            {item "bullet30_RUS fg ammo" 30 {max 340} {value 2}}
+        }
+        {radius 10}
+        {resupplyPeriod 5}
+        {regenerationPeriod 4.4}
+        {limit 200}
+    }
+    ("supply_decal")
 )
 (define "land_troops_flag_cn"
 	{extender "supply_zone"

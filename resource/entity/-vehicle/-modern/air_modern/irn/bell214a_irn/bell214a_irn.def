@@ -1,0 +1,101 @@
+{actor
+ (include "/properties/Helicopter_M.ext")
+ {PatherID "airborne"}
+ (include "/properties/shadow/airborn.inc" scale(1.05))
+ (include "/properties/selection/airborne.inc" scale(2.8))
+ (include "/properties/car_crew.ext")
+ {props "Helicopter_M" "irn_heli_rotors" "bell214a_irn" "steel" "vision_lev_heli" "heli_with_ropes"}
+ {Extension "bell214a_irn.mdl"}
+ ("missile_aimpoint_air")
+ {targetClass "Helicopter"}
+ {mass 6260}
+ {volume "body1" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body2" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body3" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body4" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body5" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body6" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body7" {tags "body"} {component "body"} {thickness 3}}
+ {volume "cabin1" {tags "glass"} {component "body"} {thickness 3}}
+ {volume "cabin2" {tags "glass"} {component "body"} {thickness 3}}
+ {volume "pilotdoorl" {tags "body"} {component "body"} {thickness 2}}
+ {volume "pilotdoorr" {tags "body"} {component "body"} {thickness 2}}
+ {volume "doorl" {tags "body"} {component "body"} {thickness 2}}
+ {volume "doorr" {tags "body"} {component "body"} {thickness 2}}
+ ("air_armor" main_rotor(9) tail_rotor(6) cabin(3) engine(7) mechanics(5) electronics(4) fuel(4))
+ {extender "inventory" {box {Size 8 12} {weight 6000}}}
+ ("CW_heli_skeed_chassis" Maxspeed(40) turnRadius(14) Acc(4.96) Climb(5.63)
+  Fuel(1000) Fuel_rate(0.48) Fuel_remain(800))
+ {props "cwfs_fuel_1000"}
+ ("part" args "propeller")
+ {volume "propeller_tail" {tags "propeller_tail" "part"} {component "tail_rotor"} {thickness 6}}
+ ("part" args "elevator1")
+ ("part" args "elevator2")
+ ("part" args "wheelleft")
+ ("part" args "wheelright")
+ {Sensor {Visor "main" {bone "visor1"}}}
+{boarder
+		{anm "driver"
+			{forward	{begin	"board_sd222_driver"} {end "seat_driver_car"} {base "pilot_open_r"}}
+			{reverse 	{end	"board_sd222_driver" -1} {base "pilot_open_r" -1}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_sd222_driver"} {end "seat_driver_car"} {base "pilot_open_l"}}
+			{reverse 	{end	"board_sd222_driver" -1} {base "pilot_open_l" -1}}
+		}
+		{anm "passanger"
+			{forward	{begin	"board_SdKfz251-1"} {end "seat_passenger"} {base "open"}}
+			{reverse 	{end	"emit_body"} {base "open" -1}}
+		}
+		{anm "down"
+			{forward {speed 3} {loop "climb_down_rope" 1} {fix_orientation}}
+		}
+
+		{door "ropel_node5"}
+		{node "ropel_point1a"}
+		{node "emit_ropel"}
+
+
+		{link "ropel_point1a" "ropel_node5"	{anm "down"}}
+		{link "emit_ropel"	"ropel_point1a"}
+{door "roper_node5"}
+		{node "roper_point1a"}
+		{node "emit_roper"}
+
+
+		{link "roper_point1a" "roper_node5"	{anm "down"}}
+		{link "emit_roper"	"roper_point1a"}
+	}
+
+	("crew_human" place(driver) bone(driver) door(emit1) animation(driver))
+	("crew_human" place(commander) bone(commander) door(emit2) animation(commander))
+
+	{Placer
+		{place "driver" {turnOff {targetable}}{visor "main"}}			
+		{place "commander" {turnOff {targetable}}{visor "main"}}			
+	}
+	
+(define "bell214a_pax"
+	{placer
+		{place "%place"
+			{group "passengers"}
+			{linkbone "%bone"}
+			{turnoff {sensor} {shadow}}
+		}
+	}
+	{boarder
+		{link "emit_roper" "%place" {anm "passanger"}}
+        {link "emit_ropel" "%place" {anm "passanger"}}	
+
+	}
+)
+
+	("bell214a_pax" place(seat1) bone(seat01) animation(passanger))
+	("bell214a_pax" place(seat2) bone(seat02) animation(passanger))
+	("bell214a_pax" place(seat3) bone(seat03) animation(passanger))
+	("bell214a_pax" place(seat4) bone(seat04) animation(passanger))
+	("bell214a_pax" place(seat5) bone(seat05) animation(passanger))
+	("bell214a_pax" place(seat6) bone(seat06) animation(passanger))
+	("bell214a_pax" place(seat7) bone(seat07) animation(passanger))
+	("bell214a_pax" place(seat8) bone(seat08) animation(passanger))
+	}

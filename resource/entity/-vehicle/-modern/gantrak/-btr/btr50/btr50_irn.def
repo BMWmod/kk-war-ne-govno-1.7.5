@@ -1,0 +1,80 @@
+; Iranian BTR-50PK, enclosed unarmed troop carrier.
+{game_entity
+    actor
+    (include "/properties/tank_unarmed_M.ext")
+    (include "/properties/shadow/tank.inc" scale(1.2))
+    (include "/properties/selection/vehicle.inc" scale(1.2))
+    {texmod "irn_btr50"}
+    {collider "tank.light"}
+    {props "light_M" "vision_lev04" "amphibia" "-turret"}
+    {targetClass "light_tank"}
+    {PatherID "amphibia"}
+    {volume "body1" {tags "body"} {component "body"}}
+    {volume "body2" {tags "body"} {component "body"}}
+    ("armor_light" turret(0 0 0 0) body(13 10 10 7))
+    ("armor_engine" t(30 30 20 22))
+
+    {boarder
+        {anm "front"
+            {forward {begin "board_tank_right"} {end "seat_passenger"}}
+            {reverse {end "emit_tank_2_hold"}}
+        }
+        {anm "cupola"
+            {forward {begin "board_tank_left"} {end "seat_passenger"} {base "open"}}
+            {reverse {end "emit_tank_2_hold"} {base "open"}}
+        }
+        {anm "open_left"
+            {forward {begin "board_tank_right"} {end "seat_passenger"} {base "openl"}}
+            {reverse {end "emit_body" 1} {base "openl"}}
+        }
+        {anm "open_right"
+            {forward {begin "board_tank_left"} {end "seat_passenger"} {base "openr"}}
+            {reverse {end "emit_body" 1} {base "openr"}}
+        }
+    }
+
+    (define "btr50_irn_seat"
+        {placer
+            {place "%place" {group "%group"} {turnoff {sensor} {shadow}}}
+        }
+        {boarder
+            {door "%door"}
+            {link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+        }
+    )
+    ("btr50_irn_seat" place(driver) door(emit1) group(crew) animation(front))
+    ("btr50_irn_seat" place(commander) door(emit2) group(crew) animation(cupola))
+    ("btr50_irn_seat" place(seat1) door(emit3) group(passengers) animation(open_left))
+    ("btr50_irn_seat" place(seat2) door(emit4) group(passengers) animation(open_right))
+    ("btr50_irn_seat" place(seat3) door(emit3) group(passengers) animation(open_left))
+    ("btr50_irn_seat" place(seat4) door(emit4) group(passengers) animation(open_right))
+    ("btr50_irn_seat" place(seat5) door(emit3) group(passengers) animation(open_left))
+    ("btr50_irn_seat" place(seat6) door(emit4) group(passengers) animation(open_right))
+    ("btr50_irn_seat" place(seat7) door(emit3) group(passengers) animation(open_left))
+    ("btr50_irn_seat" place(seat8) door(emit4) group(passengers) animation(open_right))
+    ("btr50_irn_seat" place(seat9) door(emit3) group(passengers) animation(open_left))
+    ("btr50_irn_seat" place(seat10) door(emit4) group(passengers) animation(open_right))
+    ("btr50_irn_seat" place(seat11) door(emit3) group(passengers) animation(open_left))
+
+    {placer
+        {place "driver" {visor "driver"}}
+        {place "commander" {visor "main"}}
+    }
+    {mass 14500}
+    {props "gml_drive" "gml_v41" "cwfs_fuel_400"}
+    {Chassis
+        ("tank_trace" fx("tracks_sm") step(0.15) len(0.45))
+        ("CW_tracks"
+            Mass(14.5)
+            Width(3.15)
+            Power(300)
+            Realspeed(65)
+            Gamespeed(41)
+            Range(600)
+            Fuelvolume(462)
+        )
+    }
+    ("CW_amphibia" Waterline(1.35))
+	{props "irn_paint_btr50_irn"}
+    {Extension "btr50_irn.mdl"}
+}

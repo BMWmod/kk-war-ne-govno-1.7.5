@@ -6805,6 +6805,7 @@
 		}
 	}
 }
+(include "irn_heli_rotors.inc")
 {
 	"heli_with_ropes"
 	{
@@ -7256,6 +7257,9 @@
 	}
 }
 (include "Helicopter_modern.inc")
+(include "shahed285_irn.inc")
+(include "bell214a_irn.inc")
+(include "ah1j_irn.inc")
 {
  "mv22_transport"
  {on spawn

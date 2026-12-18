@@ -24,7 +24,7 @@ function readAllUnits(sq,units,army)
 	local army = BotApi.Instance.army
 	--print(" parsing units for " .. army)
 
-	local sq = path .. "nz_units.set"	
+	local sq = path .. (army:lower() == "irn" and "nz_irn.set" or "nz_units.set")
 	readUnitsRaw(sq,units,army)
 
 	

@@ -1,0 +1,30 @@
+{placer
+    {place "driver" {group "crew"} {visor "driver"}}
+    {place "gunner" {group "crew"} {visor "main"}}
+    {place "seat1" {group "passengers"}}
+    {place "seat2" {group "passengers"}}
+    {place "seat3" {group "passengers"}}
+    {place "seat4" {group "passengers"}}
+    {place "seat5" {group "passengers"}}
+    {place "seat6" {group "passengers"}}
+    {place "seat7" {group "passengers"}}
+    {place "seat8" {group "passengers"}}
+}
+{boarder
+{door "emit1"}
+{door "emit2"}
+{door "emit3"}
+{door "emit4"}
+    {link "emit2" "driver" {anm "left"} {forward putoff} {reverse puton}}
+    {link "emit1" "gunner" {anm "right"} {forward putoff} {reverse puton}}
+    {link "emit3" "seat1" {anm "right"} {forward putoff} {reverse puton}}
+    {link "emit4" "seat2" {anm "left"} {forward putoff} {reverse puton}}
+    {link "emit3" "seat3" {anm "right"} {forward putoff} {reverse puton}}
+    {link "emit4" "seat4" {anm "left"} {forward putoff} {reverse puton}}
+    {link "emit3" "seat5" {anm "right"} {forward putoff} {reverse puton}}
+    {link "emit4" "seat6" {anm "left"} {forward putoff} {reverse puton}}
+    {link "emit3" "seat7" {anm "right"} {forward putoff} {reverse puton}}
+    {link "emit4" "seat8" {anm "left"} {forward putoff} {reverse puton}}
+    {anm "left" {forward {begin "board_tank_left"}} {reverse {end "emit_tank_1_hold"}}}
+    {anm "right" {forward {begin "board_tank_right"}} {reverse {end "emit_tank_1_hold"}}}
+}

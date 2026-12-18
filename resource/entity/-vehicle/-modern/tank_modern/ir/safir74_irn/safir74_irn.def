@@ -1,0 +1,143 @@
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "medium_M" "turret_rotator" "vision_lev05" "with_open_zpu"}
+
+	{targetSelector "tank"}
+ {volume "turret" {tags "turret"} {component "turret"}}
+ {component "supplemental_armor"}
+ {volume "skirt0" {thickness 14} {component "supplemental_armor"}}
+ {volume "skirt1" {thickness 14} {component "supplemental_armor"}}
+ {volume "glacis" {thickness 32} {component "supplemental_armor"}}
+ {volume "cheek0" {thickness 38} {component "supplemental_armor"}}
+ {volume "cheek1" {thickness 38} {component "supplemental_armor"}}
+ {volume "cheek2" {thickness 38} {component "supplemental_armor"}}
+ {volume "cheek3" {thickness 38} {component "supplemental_armor"}}
+ {volume "cheek4" {thickness 38} {component "supplemental_armor"}}
+ {volume "cheek5" {thickness 38} {component "supplemental_armor"}}
+
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	("armor_heavy" turret(200 90 65 30) body(102 80 45 25))
+	("armor_mantlet" t(45))
+
+	
+ ("crew_inside")
+ {placer
+  {place "driver" {group "crew"} {visor "driver"}}
+  {place "gunner" {group "crew"} {visor "main"}}
+  {place "charger" {group "crew"} {linkbone "gunner2"} {turnoff {sensor} {shadow}} {visor "up"} {openForCrush}}
+  {place "commander" {group "crew"} {linkbone "gunner3"} {turnoff {sensor} {shadow}} {visor "commander"} {openForCrush}}
+ }
+ {boarder
+  {door "emit0"}
+  {door "emit1"}
+  {door "emit2"}
+  {link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+  {link "emit1" "gunner" {anm "left"} {forward putoff} {reverse puton}}
+  {link "emit2" "charger" {anm "loader"} {forward putoff} {reverse puton}}
+  {link "emit1" "commander" {anm "commander"} {forward putoff} {reverse puton}}
+  {anm "driver"
+   {forward {begin "board_pz4_driver"} {end "seat_gunner_stand"} {base "open_driver"}}
+   {reverse {end "board_pz4_driver" -1} {base "open_driver" -1}}
+  }
+  {anm "left"
+   {forward {begin "board_tank_right"} {end "seat_gunner_stand"}}
+   {reverse {end "emit_tank_2_hold"}}
+  }
+  {anm "loader"
+   {forward {begin "board_Is-2"} {end "t72_zpy"} {base "open" 1}}
+   {reverse {end "emit_tank_1_hold"} {base "open" -1}}
+  }
+  {anm "commander"
+   {forward {begin "board_tank_right"} {end "seat_gunner_stand"} {base "open2" 1}}
+   {reverse {end "emit_tank_2_hold"} {base "open2" -1}}
+  }
+ }
+ {sensor
+  {visor "main" {vision "tank_gunner_optic_IR_1g"} {bone "visor1"}}
+  {visor "up" {vision "vehicle_top_mgun"} {bone "visor3"}}
+  {visor "commander" {vision "tank_gunner_optic_1g"} {bone "visor4"}}
+ }
+ {extender "inventory"
+		{box
+			{item "ammo Hcb_ammo" 250}
+			{item "ammo PKM_ammo" 1750}
+			{item "ammo bullet105_USA apcr bullet105_NATO" 19}
+			{item "ammo bullet105_USA cm bullet105_NATO" 9}
+			{item "ammo bullet105_USA fg bullet105_NATO" 12}
+			{item "ammo bullet105_USA sm bullet105_NATO" 2}
+
+		}
+	}
+
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "105mm_M68" filling "ammo bullet105_USA apcr bullet105_NATO" 1}
+			{gunner "gunner"}
+			{charger "charger"}
+			("CW_stab_abm" abm(0.37))
+			("CW_stab_ld_suo")
+		}
+		{place "mgun"
+			{type "mgun_aa"}
+			{weapon "Dshk_m" filled}
+			{foresight "foresight2"}
+			{gunner "charger"}
+			{charger "charger"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "spot"
+   {weapon "spot" filled}
+   {foresight "foresight6"}
+   {gunner "commander"}
+   {SequentialAim 0}
+  }
+  {place "mgun1" 
+			{type "mgun_coaxial"}
+			{weapon "PKT" filled}
+			{foresight "foresight3"}
+			{gunner "gunner"}
+			{charger "charger"}
+			("CW_stab_abm" abm(0.63))
+			("CW_stab_ld_suo")
+			{basic}
+		}
+	}
+
+	{mass 39500}
+	{props "gml_drive" "gml_v36"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.52) len(2.1))
+		("CW_tracks"
+			Mass(39.5)
+			Width(3.56)
+			Power(780)
+			Realspeed(55)
+			Gamespeed(36)
+			Range(500)
+			Fuelvolume(1000)
+		)
+	}
+	{props "cwfs_fuel_1000"}
+
+	("two_headlights")
+	{props "irn_paint_safir74_irn"}
+	{Extension "safir74_irn.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+
+	{bone "turret_mgun"
+		{speed 0.045}
+	}
+	("CW_turr_speed" deg_per_s(18))
+
+
+}

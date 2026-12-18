@@ -1,0 +1,156 @@
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "medium_M" "turret_rotator" "vision_lev05" "remote_mgun" "Shtora" "laser_spo" "4_barrels_smoke"}
+
+	{volume "Shtora" {thickness 10} {component "Shtora"}}
+ {volume "Shtora1" {thickness 10} {component "Shtora"}}
+ {component "Shtora" {RepairTime 20}}
+ {volume "electronics" {thickness 7} {component "electronics"}}
+ {component "electronics" {RepairTime 20}}
+ {component "supplemental_armor"}
+ {volume "rcws" {thickness 12} {component "mgun"}}
+ {volume "skirt0" {thickness 12} {component "supplemental_armor"}}
+ {volume "skirt1" {thickness 12} {component "supplemental_armor"}}
+ {volume "cheek0" {thickness 44} {component "supplemental_armor"}}
+ {volume "cheek1" {thickness 44} {component "supplemental_armor"}}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	("armor_heavy" turret(303 140 57 25) body(143 50 35 114))
+	("armor_mantlet" t(45))
+
+	("crew_4_human_extended")
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_pz4_driver"} {end "seat_gunner_stand"} {base "open_driver"}}
+			{reverse 	{end	"board_pz4_driver" -1} {base "open_driver" -1}}
+		}
+		{anm "left"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+		{anm "right"
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+		{anm "armor"
+			{forward	{begin	"board_highArmor"} 	{end "pose_seat_armor_1"}}
+			{reverse 	{end	"emit_tank_2"}}
+		}
+		{anm "armor1"
+			{forward	{begin	"board_lowArmor"} {end "pose_seat_armor_2"}}
+			{reverse 	{end	"emit_body"}}
+		}
+		{anm "armor2"
+			{forward	{begin	"board_lowArmor"} {end "pose_seat_armor_1"}}
+			{reverse 	{end	"emit_body"}}
+		}
+	}
+	{sensor
+        {visor "shtora"
+            {vision "shtora_visor"}
+            {bone "shtora_visor"}
+        }
+		{visor "main"
+			{vision "tank_gunner_optic_IR_2g"}
+		}
+		{visor "back"
+			{vision "tank_gunner_optic_IR_2g"}
+			{bone "visor3"}
+		}
+	}
+	{extender "inventory"
+		{box
+			{item "ammo 50Nato" 800}
+			{item "ammo 762Nato" 5800}
+			{item "ammo bullet_soleiman402_irn apcr" 32}
+			{item "ammo bullet_soleiman402_irn cm" 13}
+			{item "ammo bullet_soleiman402_irn fg" 17}
+
+		}
+	}
+
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "105mm_m68_soleiman402_irn" filling "ammo bullet_soleiman402_irn apcr" 1}
+			{gunner "gunner"}
+			{charger "charger"}
+			("CW_stab_abm" abm(0.54))
+			("CW_stab_ldwind_suo")
+		}
+		{place "mgun"
+			{type "mgun_aa"}
+			{weapon "rcws_soleiman402_irn" filled}
+			{foresight "foresight2"}
+			{gunner "commander"}
+			{charger "commander"}
+			{basic}
+			("CW_stab_abm" abm(0.52))
+			("CW_stab_no_suo")
+		}
+		{place "mgun1"
+			{type "mgun_coaxial"}
+			{weapon "m73_m60a1_irn" filled}
+			{foresight "foresight3"}
+			{gunner "gunner"}
+			{charger "charger"}
+			("CW_stab_abm" abm(0.81))
+			("CW_stab_ldwind_suo")
+			{basic}
+		}
+	
+  {place "mgun17"
+   {type "mgun_right"}
+   {weapon "4xsmokegun_bredly" filled}
+   {gunner "commander"}
+   {charger "commander"}
+   {foresight "foresight16"}
+   {barrels 4}
+   {basic}
+  }
+
+  {place "mgun18"
+   {type "mgun_left"}
+   {weapon "4xsmokegun_bredly" filled}
+   {gunner "commander"}
+   {charger "commander"}
+   {foresight "foresight20"}
+   {barrels 4}
+   {basic}
+  }
+}
+
+	{mass 55200}
+	{props "gml_drive" "gml_v33"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.52) len(2.1))
+		("CW_tracks"
+			Mass(55.2)
+			Width(3.63)
+			Power(750)
+			Realspeed(45)
+			Gamespeed(33)
+			Range(480)
+			Fuelvolume(1457)
+		)
+	}
+	{props "cwfs_fuel_1000"}
+
+	("two_headlights")
+	{Extension "soleiman402_irn.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+
+	{bone "turret_mgun"
+		{speed 0.045}
+	}
+	("CW_turr_speed" deg_per_s(22.5))
+
+
+}

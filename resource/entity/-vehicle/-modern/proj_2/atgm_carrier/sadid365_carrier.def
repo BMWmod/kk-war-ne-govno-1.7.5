@@ -1,0 +1,14 @@
+{actor
+    (include "/properties/projectile.ext")
+    {Extension "atgm_carrier_forward.mdl"}
+    {props "tandem" "ecm_vulnerable_rus"}
+    ("missile_placer" missile("sadid365_impactor_link") country(usa) type(other) calibre(130) speed(slow) guidance(prop))
+    ("maneuvrability_cwps3" deg_per_s(65))
+    {sensor
+        {Visor "add" {vision "tank_gunner_optic_IR_3g"} {bone "missle_foresight"}}
+    }
+    ("cwps_top_attack")
+    ("arc_attack" country(usa) type(other) weapon(missilets_arc_320))
+    ("allow_manual_control")
+    ("targetable_missile")
+}

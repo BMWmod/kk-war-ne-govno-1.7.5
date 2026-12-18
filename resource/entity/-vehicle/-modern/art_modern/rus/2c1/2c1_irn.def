@@ -1,0 +1,117 @@
+;By cAwX
+
+{ArmoredCar
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+
+	{props "medium_M" "turret_rotator" "vision_lev03" "cw_artillery" "amphibia"}
+	{targetClass "light_tank"}
+	{PatherID "amphibia"}
+	{texmod "irn_2c1"}
+
+	("armor_light" turret(12 12 12 10) body(15 12 10 8))
+	("armor_engine"  t(20))
+
+
+
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_pz4_driver"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"board_pz4_driver" -1}}
+		}
+		{anm "left"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+		{anm "right"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_1_hold"}}
+		}
+		{anm "open_back"
+			{forward	{begin	"board_sd222_driver"} {end "pose_gunner_isu"}}
+			{reverse 	{end	"emit_body" 1}}
+		}
+	}
+
+	{placer
+		{place "driver" {group "crew"} {visor "driver"}}
+		{place "gunner" {group "crew"} {visor "gunner"}}
+		{place "commander" {group "crew"} {visor "commander"}}
+		{place "charger" {group "crew"} {visor "gunner"}}
+	}
+	{boarder
+		{door "emit0"}
+		{door "emit1"}
+		{door "emit2"}
+		{link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+		{link "emit1" "gunner" {anm "left"} {forward putoff} {reverse puton}}
+		{link "emit1" "commander" {anm "right"} {forward putoff} {reverse puton}}
+		{link "emit2" "charger" {anm "open_back"} {forward putoff} {reverse puton}}
+	}
+
+	{extender "inventory"
+		{box
+			{Size 8 7}
+			{weight 3000}
+			{item "ammo bullet122_RUS fg" 24}
+			{item "ammo bullet122_RUS rok" 5}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "122mm_2A31" filling "ammo bullet122_RUS fg" 1}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "charger"}
+			("CW_stab_artillery_rt" rechargetime(10))
+		}
+
+	}
+	{brain
+		{properties
+			{fire_mode hold}
+		}
+	}
+	{sensor
+		{visor "gunner"
+			{bone "visor1"}
+			{vision "tank_gunner_optic_IR_2g"}
+		}
+        {visor "driver"
+			{bone "visor2"}
+			{vision "tank_driver"}
+		}
+        {visor "commander"
+			{bone "visor3"}
+			{vision "tank_gunner_optic_IR_2g"}
+		}
+	}
+
+	{mass 15700}
+	{props "gml_drive" "gml_v32"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(2.0))
+		{Locomotion ("CW_track_moveparam"
+			Mass(15.7)
+			Width(3.25)
+			Power(300)
+			Realspeed(52)
+			Gamespeed(32)
+		)
+		{RearGears		0.20 0.34}}
+		("CW_fuelbag" Range(500) Fuelvolume(830))
+		("CW_speed_lev" Gamespeed(41))
+	}
+	{props "cwfs_fuel_800"}
+
+	("CW_amphibia" Waterline(1.2) )
+	("two_headlights")
+	{props "irn_paint_2c1_irn"}
+	{Extension "2c1_irn.mdl"}
+	("missile_aimpoint_tanksize")
+	("CW_turr_speed" deg_per_s(18))
+	("cwts_buksir")
+	("recoil_side_common")
+}

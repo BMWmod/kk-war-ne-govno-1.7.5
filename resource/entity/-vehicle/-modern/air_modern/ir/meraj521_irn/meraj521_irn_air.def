@@ -1,0 +1,36 @@
+{Entity
+ (include "/properties/airborne_M.ext")
+ {PatherID "airborne"}
+ (include "/properties/shadow/airborn.inc" scale(0.5))
+ (include "/properties/selection/airborne.inc" scale(2.5))
+ (include "/properties/car_crew.ext")
+ {props "airborne_M" "fighter" "vision_lev_small_UAV" "small_UAV" "altmax_40m" "-radar_spo" "-IR_spo" "cw_autotakeoff" "ecm_vulnerable_rus"}
+ {Extension "meraj521_irn_air.mdl"}
+ ("missile_aimpoint_custom" height(0) front(0) side(0))
+ {collider "particle.big"}
+ {targetClass "small_UAV_kamikaze"}
+ {targetSelector "cannon_bullet"}
+ {mass 3}
+ {armor ("small_UAV_armor")}
+ {extender "inventory" {box {clear}}}
+ {Volume "engine" {Thickness 1}}
+ {Volume "select" {Thickness 1}}
+ {Volume "wingl1" {tags "body"}}
+ {Volume "wingl2" {tags "body"}}
+ {Volume "wingr1" {tags "body"}}
+ {Volume "wingr2" {tags "body"}}
+ {Weaponry
+  {place "mark" {weapon "meraj521_irn_mark" filling "meraj521_irn fg ammo" 1}
+   {foresight "foresight1"} {charger "driver"} {gunner "driver"} {basic}}
+  
+ }
+ ("Chassis_parameters" Speed(19) TurnRadius(12) Fuel(6) Fuel_remain(6) Fuel_rate(0.06)
+  Acc_hor(8) Maneuvrability_hor(9) Acc_ver(9) Maneuvrability_ver(6))
+ {Chassis "wheel" {locomotion ("locomotion") {MaxSpeed 1} {StartTime 1} {BrakeTime 0.01} {StopTime 0.01}}}
+ {Sensor {Visor "OLS" {vision "uav_optic_optic_IR_1g"} {bone "visor_OLS"}}}
+ {brain {properties {control user} {fire_mode hold}}}
+ {Chassis "airborne" {Altitude 15}}
+ {ChassisManager {Current "airborne"}}
+ {autooperatable 1}
+ {placer {crew 0} {place "driver" remove}}
+}

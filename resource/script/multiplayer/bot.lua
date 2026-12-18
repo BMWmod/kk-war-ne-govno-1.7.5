@@ -68,6 +68,7 @@ function readUnitsRaw(fname, units, army) 								-- Credit for parser goes to t
 				cost = cost:gsub( ".*cost[(]", "")
 				cost = cost:gsub( "[})].*", "")
 				cost = tonumber(cost)
+				if not cost and army:lower() == "irn" then cost = tonumber(line:match(" sc%((%d+)%)")) end
 				
 				local fcost = cost
 				if(cost == nil) then cost = 197 end

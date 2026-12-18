@@ -1,0 +1,26 @@
+{from "pattern gun_air"
+ {filling "M61ammo" 100}
+ {mass 81}
+ {foresight "foresight1"}
+ {range 115 125}
+ {recoveryTime 0.025}
+ {rechargeTime 0.65}
+ {AimingTolerance 8}
+ {Automatic}
+ {burst {min 2} {short 6 1} {long 16 2}}
+ ("speed" s(1010))
+ ("14-20caliber")
+ {SpreadTolerance 0.3}
+ {traceFreq 2}
+ {RelaxationTime 0}
+ {healthDamage 605}
+ {projectileDamage 40}
+ {calibre 20}
+ {fireSound "gun/m134"}
+ {reloadSound "flak38"}
+ {cursor "cannon_on_fg_13"}
+ {cursorReloading "cannon_reload_fg"}
+ ("CW_acc_common" mils(1.65))
+ ("CW_acc_common_90" mils(1.65))
+ ("CW_small_AP_damage" penetr_1000m(12))
+}

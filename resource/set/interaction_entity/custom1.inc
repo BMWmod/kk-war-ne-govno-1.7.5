@@ -666,3 +666,46 @@
 		{impulse up 0.1}
 	}
 }
+
+{"2c1_irn"
+    ("bmp1_sound")
+    {on spawn
+        {add_view "exhaust_dark" "engine_steam1" "FXsmoke1"}
+        {add_view "smoke_zenit" "zenite_smoke" "foresight1"}
+    }
+    {on fire "gun"
+        ("tank_gun")
+        {ani_play "fire"}
+        {spawn "dust_shot_big" "basis"}
+        {spawn "canon_gaub_fire" "Foresight1" x}
+        {blastwave c4 1 r0 1.0 r1 3 bone "Foresight1"}
+    }
+}
+
+{"m109a1b_irn"
+    ("paladin_sound")
+    ("zpu_params" gunner(gunner2) zpu_mgun(mgun) anim(into_hatch_high) pose(seat_gunner_stand))
+    {on spawn
+        {add_view "exhaust_dark" "engine_steam1" "FXsmoke1"}
+        {add_view "smoke_zenit" "zenite_smoke" "foresight1"}
+        {add_view "zenit_gilz" "shell_m1" "fxshell"}
+        {add_view "flash_gun_big" "flashbarrel3" "Foresight4"}
+    }
+    {on fire "gun" overload
+        ("cw_check_shooting" weap_id(gun))
+        ("tank_gun")
+        {ani_play "fire"}
+        {spawn "dust_shot_big" "basis"}
+        {spawn "canon_gaub_fire" "Foresight1" x}
+    }
+    {on fire "mgun"
+        {view start "shell_m1"}
+        {kill_delay "shell_m1"}
+        {delay 0.2 "shell_m1" {view pause "shell_m1"}}
+    }
+}
+(include "raad2_sph_irn.inc")
+(include "heidar41_irn.inc")
+(include "m107_irn.inc")
+(include "m110_irn.inc")
+(include "irn_paint.inc")

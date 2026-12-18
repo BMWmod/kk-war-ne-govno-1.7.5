@@ -9,7 +9,78 @@
 
 		}
                
+		{"ir_proxy_yem_sks" "<c(FFFFFF)>Йеменский стрелок с СКС</c>"}
+		{"ir_proxy_yem_ak" "<c(FFFFFF)>Йеменский автоматчик</c>"}
+		{"ir_proxy_yem_ak_at" "<c(FFFFFF)>Йеменский автоматчик с РКГ-3</c>"}
+		{"ir_proxy_yem_mg" "<c(FFFFFF)>Пулемётчик хуситов</c>"}
+		{"ir_proxy_irq_rpg" "<c(FFFFFF)>Иракский гранатомётчик РПГ-7</c>"}
+		{"ir_proxy_irq_ak" "<c(FFFFFF)>Иракский автоматчик</c>"}
+		{"ir_proxy_lbn_crew" "<c(FFFFFF)>Оператор расчёта «Хезболлы»</c>"}
+		{"ir_proxy_yem_crew" "<c(FFFFFF)>Танкист хуситов</c>"}
+		{"ir_proxy_irq_crew" "<c(FFFFFF)>Иракский танкист</c>"}
+		{"ir_proxy_yem_rpg" "<c(FFFFFF)>Йеменский гранатомётчик</c>"}
+		{"ir_proxy_yem_loader" "<c(FFFFFF)>Помощник гранатомётчика (Йемен)</c>"}
+		{"ir_proxy_irq_mg" "<c(FFFFFF)>Иракский пулемётчик</c>"}
+		{"ir_proxy_irq_loader" "<c(FFFFFF)>Помощник пулемётчика (Ирак)</c>"}
+		{"ir_proxy_irq_gl" "<c(FFFFFF)>Иракский стрелок с ГП-25</c>"}
+		{"ir_proxy_lbn_lead" "<c(FFFFFF)>Командир ливанской разведгруппы</c>"}
+		{"ir_proxy_lbn_scout" "<c(FFFFFF)>Ливанский разведчик</c>"}
+		{"ir_proxy_lbn_mt_com" "<c(FFFFFF)>Командир горной группы «Хезболлы»</c>"}
+		{"ir_proxy_lbn_mt_obs" "<c(FFFFFF)>Горный наблюдатель «Хезболлы»</c>"}
+		{"ir_proxy_lbn_mt_dmr" "<c(FFFFFF)>Снайпер горной группы «Хезболлы»</c>"}
+		{"ir_proxy_lbn_mt_rifle" "<c(FFFFFF)>Стрелок горной группы «Хезболлы»</c>"}
+		{"ir_proxy_lbn_fpv" "<c(FFFFFF)>Оператор FPV «Хезболлы»</c>"}
+		{"ir_proxy_lbn_at" "<c(FFFFFF)>Ливанский гранатомётчик с РПГ-29</c>"}
+		{"ir_proxy_lbn_loader" "<c(FFFFFF)>Помощник гранатомётчика (Ливан)</c>"}
 		{"mp2"
+			{"irn"
+				{"ir_reserve" "<c(FFFFFF)>Стрелок резерва</c>"}
+				{"ir_reserve_mg" "<c(FFFFFF)>Пулемётчик резерва</c>"}
+				{"ir_reserve_rpg" "<c(FFFFFF)>Гранатомётчик резерва</c>"}
+				{"ir_dragon" "<c(FFFFFF)>Оператор ПТРК Dragon</c>"}
+				{"ir_dragon_assist" "<c(FFFFFF)>Помощник оператора ПТРК</c>"}
+				{"ir_leader" "<c(FFFFFF)>Командир отделения Артеша</c>"}
+				{"ir_rifle" "<c(FFFFFF)>Стрелок Артеша</c>"}
+				{"ir_mg" "<c(FFFFFF)>Пулемётчик Артеша</c>"}
+				{"ir_mg_assist" "<c(FFFFFF)>Помощник пулемётчика</c>"}
+				{"ir_rpg" "<c(FFFFFF)>Гранатомётчик Артеша</c>"}
+				{"ir_rpg_assist" "<c(FFFFFF)>Помощник гранатомётчика</c>"}
+				{"ir_marksman" "<c(FFFFFF)>Марксман Артеша</c>"}
+				{"ir_vdv_leader" "<c(FFFFFF)>Командир отделения ВДВ Артеша</c>"}
+				{"ir_vdv_rifle" "<c(FFFFFF)>Стрелок ВДВ Артеша</c>"}
+				{"ir_vdv_mg" "<c(FFFFFF)>Пулемётчик ВДВ Артеша</c>"}
+				{"ir_vdv_mg_assist" "<c(FFFFFF)>Помощник пулемётчика ВДВ Артеша</c>"}
+				{"ir_vdv_rpg" "<c(FFFFFF)>Гранатомётчик ВДВ Артеша</c>"}
+				{"ir_vdv_rpg_assist" "<c(FFFFFF)>Помощник гранатомётчика ВДВ Артеша</c>"}
+				{"ir_vdv_marksman" "<c(FFFFFF)>Марксман ВДВ Артеша</c>"}
+				{"ir_sniper" "<c(FFFFFF)>Снайпер с винтовкой Taher</c>"}
+				{"ir_spotter" "<c(FFFFFF)>Наблюдатель</c>"}
+				{"ir_driver" "<c(FFFFFF)>Водитель</c>"}
+				{"ir_crew" "<c(FFFFFF)>Танкист</c>"}
+				{"ir_pilot" "<c(FFFFFF)>Лётчик</c>"}
+				{"ir_engineer" "<c(FFFFFF)>Техник</c>"}
+				{"ir_sapper" "<c(FFFFFF)>Сапёр</c>"}
+				{"ir_basij" "<c(FFFFFF)>Стрелок «Басидж»</c>"}
+				{"ir_basij_scout" "<c(FFFFFF)>Разведчик «Басидж» с РПГ-26</c>"}
+				{"ir_basij_rpg" "<c(FFFFFF)>Гранатомётчик «Басидж»</c>"}
+				{"ir_basij_at_rider" "<c(FFFFFF)>Мотоциклист «Басидж»</c>"}
+				{"ir_basij_at_rpg29" "<c(FFFFFF)>Гранатомётчик «Басидж» с РПГ-29</c>"}
+				{"ir_guards_leader" "<c(FFFFFF)>Командир отделения КСИР</c>"}
+				{"ir_guards" "<c(FFFFFF)>Стрелок КСИР</c>"}
+				{"ir_guards_mg" "<c(FFFFFF)>Пулемётчик КСИР</c>"}
+				{"ir_guards_assist" "<c(FFFFFF)>Помощник пулемётчика КСИР</c>"}
+{"meraj521_operator" "<c(FFFFFF)>Оператор Meraj-521</c>"}
+                {"meraj521_guard" "<c(FFFFFF)>Стрелок прикрытия КСИР</c>"}
+				{"ir_guards_rpg" "<c(FFFFFF)>Гранатомётчик КСИР</c>"}
+				{"ir_assault" "<c(FFFFFF)>Штурмовик КСИР</c>"}
+				{"ir_assault_at" "<c(FFFFFF)>Гранатомётчик с РПГ-29</c>"}
+				{"ir_quds_leader" "<c(FFFFFF)>Командир «Аль-Кудс»</c>"}
+				{"ir_quds" "<c(FFFFFF)>Стрелок «Аль-Кудс»</c>"}
+				{"ir_quds_at" "<c(FFFFFF)>Оператор ПТРК «Аль-Кудс»</c>"}
+				{"ir_quds_rpg" "<c(FFFFFF)>Гранатомётчик «Аль-Кудс»</c>"}
+				{"ir_quds_mg" "<c(FFFFFF)>Пулемётчик «Аль-Кудс»</c>"}
+				{"ir_quds_support" "<c(FFFFFF)>Стрелок поддержки «Аль-Кудс»</c>"}
+			}
 			{"ukr"
 				{"spotter" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
 			}

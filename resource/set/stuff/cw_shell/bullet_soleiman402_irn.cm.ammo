@@ -1,0 +1,26 @@
+{from "pattern cm"
+	{tag "ammo" "shell" "itemin2hands" "cm" "cm_b" "no_ricochet" "cumulative" "size2" "-low_speed" "-fragmentary" "-antiinf" "fx_90_110" "fx_cm"}
+	{inventory
+		{size 5 1}
+	}
+	{mass 22}
+	{entity "shell_soleiman402_irn_cm"}
+	{view "cm_fly"}
+	{trace
+		{view "/texture/fx/trace" {ScaleY 0.2}}
+		{length 2}
+	}
+	{tag "he_07to2"}
+	{damage add blastwave
+		{energy 1.2}
+		{area 1.9 2.2}
+	}
+	{damage add blastwave
+		{energy 2.5}
+		{area 0.4 0.4}
+	}
+	{damage cumulative
+		{damage 356}
+		{distance 3}
+	}
+}

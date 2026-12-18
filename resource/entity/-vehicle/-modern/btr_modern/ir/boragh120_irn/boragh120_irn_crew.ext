@@ -1,0 +1,30 @@
+{boarder
+	{anm "driver"
+		{forward {begin "board_tank_right"} {base "open_driver"}}
+		{reverse {end "emit_tank_1_hold"} {base "open_driver"}}
+	}
+	{anm "commander"
+		{forward {begin "board_tank_right"} {base "open_com"}}
+		{reverse {end "emit_tank_1_hold"} {base "open_com"}}
+	}
+	{anm "ramp"
+  {forward {begin "board_sd222_driver"} {end "seat_passenger" 1} {base "open_ramp"}}
+  {reverse {end "board_sd222_driver" -1} {base "open_ramp"}}
+ }
+}
+{placer
+ {place "driver" {group "crew"} {visor "driver"}}
+ {place "commander" {group "crew"} {visor "commander"}}
+ {place "gunner" {group "crew"} {linkbone "gunner"} {turnoff {sensor} {shadow}} {openForCrush} {visor "main"}}
+ {place "charger" {group "crew"} {linkbone "charger"} {turnoff {sensor} {shadow}} {openForCrush}}
+}
+{boarder
+ {door "emit5"}
+ {door "emit2"}
+ {door "emit7"}
+ {door "emit8"}
+ {link "emit5" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+ {link "emit2" "commander" {anm "commander"} {forward putoff} {reverse puton}}
+ {link "emit8" "gunner" {anm "ramp"} {forward putoff} {reverse puton}}
+ {link "emit7" "charger" {anm "ramp"} {forward putoff} {reverse puton}}
+}

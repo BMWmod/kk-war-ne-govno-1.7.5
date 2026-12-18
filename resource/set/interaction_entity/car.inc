@@ -5549,3 +5549,36 @@
 {
 	"furgon_swat"("pinzgauer_sound")
 }
+(include "safir_dshk_irn.inc")
+(include "hm20_irn.inc")
+(include "fajr3_irn.inc")
+{
+    "fajr5_irn" ("Kamaz_sound")
+    {on ik begin "turret" {play_sound "rotate_turret" 1}}
+    {on ik end "turret" {stop_sound "rotate_turret"}}
+    (define "fajr5_irn_tube"
+        name "%0"
+        {spawn "startsmoke" "muzzle%0" x}
+        {spawn "startsmoke_big" "tail%0" x}
+    )
+    {on fire "gun" overload
+        ("cw_check_shooting" weap_id(gun))
+        {
+            if ("fajr5_irn_tube" args 00)
+            else ("fajr5_irn_tube" args 01)
+            else ("fajr5_irn_tube" args 02)
+            else ("fajr5_irn_tube" args 03)
+        }
+        {spawn "dust_shot_big_2" "basis"}
+        {ani_play "fire"}
+    }
+}
+(include "safir_m40_irn.inc")
+(include "majid_aras_irn.inc")
+(include "safir_toophan_irn.inc")
+(include "pirooz_irn.inc")
+(include "toofan_mrap_irn.inc")
+(include "zelzal2_irn.inc")
+(include "fateh110_irn.inc")
+(include "kavosh_irn.inc")
+(include "zu23_truck_irn.inc")

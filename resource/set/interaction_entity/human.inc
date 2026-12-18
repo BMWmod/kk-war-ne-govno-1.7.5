@@ -2439,6 +2439,21 @@
             ; MV22 native exit timing v3
             if linked "mv22"
             {delay 1.2 ("paradrop_crew_member_with_alt" args %0)}
+            else effector "bell214a_irn"
+            {
+                if name "emit1" "emit2"
+                {
+                    delay 1.2 ("paradrop_crew_member_with_alt" args %0)
+                }
+                else name "ropel_node5"
+                {
+                    delay 0.28 ("paradrop_crew_member_with_alt_r" args %0 0)
+                }
+                else name "roper_node5"
+                {
+                    delay 0.28 ("paradrop_crew_member_with_alt_r" args %0 1)
+                }
+            }
             else linked "mi17"
 			{
 				if name "emit1" "emit2"
@@ -2609,6 +2624,13 @@
 						{
 							throw_off up 1 forward 2
 						}
+					}
+					else linked "bell214a_irn"
+					{
+					    delay 2.0
+					    {
+					        throw_off up 1 forward 2
+					    }
 					}
 					else linked "apache"
 					{

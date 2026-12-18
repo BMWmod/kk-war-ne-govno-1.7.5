@@ -1,0 +1,37 @@
+{from "pattern gun"
+    {filling "bullet35 ammo" 40}
+    {fireSound "gun/35mm_shot"}
+    {reloadSound "flak38"}
+    {RecoveryTime 0.09}
+    {RechargeTime 2}
+    {spreading {BurstAccuracy 100 97 95 93 90}}
+    {burst {min 1} {short 3 1} {long 5 2}}
+    {Automatic}
+    {traceFreq 1}
+    {range 150 150}
+    {maxRange 150}
+    {aimRange 190}
+    ("speed" s(1100))
+    ("37-57caliber")
+    {RelaxationTime 0}
+    {AimingTolerance 3}
+    {SpreadTolerance 0.3}
+    {calibre 35}
+    ("damage4" a(0) b(0) c(4) d(4) e(4))
+    {projectileDamage 30}
+    ("CW_acc_common" mils(0.54))
+    {cursor "cannon_on_fg_13"}
+    {cursorReloading "cannon_reload_fg"}
+    {parameters "ap"
+        ("CW_small_AP_damage" penetr_1000m(40))
+        ("CW_acc_common" mils(0.54))
+        {cursor "cannon_on_aa_2"}
+        {cursorReloading "cannon_reload_ap"}
+    }
+    {parameters "apcr"
+        ("CW_small_APCR_damage_WC" penetr_1000m(115))
+        ("CW_acc_common" mils(0.44))
+        {cursor "cannon_on_apcr_3"}
+        {cursorReloading "cannon_reload_apcr"}
+    }
+}

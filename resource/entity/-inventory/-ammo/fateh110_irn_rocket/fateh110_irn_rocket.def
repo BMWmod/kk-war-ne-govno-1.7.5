@@ -1,0 +1,15 @@
+{game_entity
+    (include "/properties/stuff_small.ext")
+    {collider "ammo"}
+    {Volume "body"
+        {thickness 4}
+        {able {touch} {bullet} {blast}}
+    }
+    (include "/properties/shadow/round.inc")
+    {props "steel" "explosive_stuff"}
+    {constrain none}
+    {fogable never}
+    {lodclass "stuff_small"}
+    {extender "stuff" {item "ammo fateh110_irn fg"}}
+    {Extension "fateh110_irn_rocket.mdl"}
+}

@@ -1,0 +1,98 @@
+{game_entity
+ (include "/properties/airborne_M.ext")
+ {PatherID "airborne"}
+ (include "/properties/shadow/airborn.inc" scale(1.1))
+ (include "/properties/selection/airborne.inc" scale(3.0))
+ (include "/properties/car_crew.ext")
+ {props "airborne_M" "fighter" "vision_lev_plane" "f14a_irn"}
+ {Extension "f14a_irn.mdl"}
+ ("missile_aimpoint_air")
+ {mass 23900}
+ {Volume "engine1" {thickness 3}}
+ {Volume "engine2" {thickness 3}}
+ {Volume "hydrosystem1" {thickness 3}}
+ {Volume "radarx" {thickness 3}}
+ {Volume "fuel_tank_internal_b" {thickness 3}}
+ {Volume "fuel_tank_internal_a1" {thickness 3}}
+ {Volume "part1" {thickness 3}}
+ {Volume "part2" {thickness 3}}
+ ("plex_glass" args "fonar")
+ ("plex_glass" args "fonar1")
+ {armor
+  ("air_armor" body(3) wing(3) avionics(3) engine(3) hydrosystem(3) electronics(3) fuel(3))
+ }
+ {extender "inventory"
+  {box
+   {clear}
+   {size 6 10}
+   {item "M61ammo vulcan20mm ammo" 500}
+  }
+ }
+ {Weaponry
+  {place "gun"
+   {weapon "VulcanA2" filling "vulcan20mm ammo" 100}
+   {foresight "foresight1"}
+   {charger "driver"}
+   {gunner "driver"}
+  }
+  {place "ptur1"
+   {weapon "f14a_irn_fakour" filled}
+   {foresight "foresight2"}
+   {charger "gunner"}
+   {gunner "gunner"}
+   {barrels 4}
+   {shooter "track_long_"}
+   {basic}
+  }
+  {place "ptur"
+   {weapon "f14a_irn_aim9" filled}
+   {foresight "foresight3"}
+   {charger "driver"}
+   {gunner "driver"}
+   {barrels 2}
+   {shooter "track_short_"}
+   {basic}
+  }
+  {place "flare_dropper"
+   {weapon "flare_dropper_120" filled}
+   {foresight "foresight_flare_1"}
+   {charger "driver"}
+   {gunner "driver"}
+  }
+ }
+ ("Chassis_parameters"
+  Speed(86) TurnRadius(34)
+  Fuel(8000) Fuel_remain(6760) Fuel_rate(4.34)
+  Acc_hor(8.1) Maneuvrability_hor(6.6)
+  Acc_ver(6.3) Maneuvrability_ver(5.1)
+ )
+ {props "cwfs_fuel_8000"}
+ {Sensor
+  {Visor "radarX"
+   {vision "aircraft_radarX_200km"}
+   {bone "visor_radarX"}
+  }
+ }
+ {bone "foresight_flare_1" {speed 1}}
+ {bone "foresight_flare_1a" {speed 1}}
+ (mod "mp"
+  {Chassis "airborne" {Altitude 25}}
+  {ChassisManager {Current "airborne"}}
+ )
+ {boarder
+  {anm "driver"
+   {forward {begin "board_plane_left"} {end "seat_driver_car"} {base "open1"}}
+   {reverse {end "board_plane_left" -1} {base "open1" -1}}
+  }
+  {anm "gunner"
+   {forward {begin "board_big-midcar"} {end "seat_driver_car"} {base "open2"}}
+   {reverse {end "board_big-midcar" -1} {base "open2" -1}}
+  }
+ }
+ ("crew_human" place(driver) bone(driver) door(emit1) animation(driver))
+ ("crew_human" place(gunner) bone(gunner) door(emit2) animation(gunner))
+ {placer
+  {place "driver" {group "crew"} {turnOff {targetable}}}
+  {place "gunner" {group "crew"} {turnOff {targetable}}}
+ }
+}

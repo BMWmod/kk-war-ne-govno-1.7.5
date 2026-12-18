@@ -603,6 +603,8 @@
 {("CWPS_proj" missilename(agm-114n) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.15) range(27) tail(proj_jet_atgm) eng_time(2))("speed_fast" coeff(0.88))}
 {("CWPS_proj" missilename(agm-114r) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.3) range(27) tail(proj_jet_atgm) eng_time(2))("speed_fast" coeff(0.88))}
 {("CWPS_proj" missilename(akd-10) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.1) range(27) tail(proj_jet_atgm) eng_time(2))("speed_fast" coeff(0.88))}
+{("CWPS_proj" missilename(almas_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(40) tail(proj_jet_atgm) eng_time(2)) ("speed_slow" coeff(0.96))}
+{("CWPS_proj" missilename(sadid365) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(40) tail(proj_jet_atgm) eng_time(2)) ("speed_slow" coeff(0.96))}
 {("CWPS_proj_2stage" missilename(ag300m) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.1) range40plus(3) tail(proj_jet_atgm) eng_time(2))("speed_normal" coeff(0.95))}
 {("CWPS_proj" missilename(tow) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.3) range(23) tail(proj_jet_atgm) eng_time(1))("speed_normal" coeff(0.84))("tracer" tracer(tracer_tow) bone(tail))}
 {("CWPS_proj" missilename(tow2d) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.1) range(23) tail(proj_jet_atgm) eng_time(1))("speed_normal" coeff(0.84))("tracer" tracer(tracer_tow) bone(tail))}
@@ -641,6 +643,7 @@
 {("CWPS_proj" missilename(adats) rotation(1) rand_move(1) smoke_vulnerable(1) decoyprob(0.3) range(21) tail(proj_jet_sam) eng_time(3)) ("antislip")}
 {("CWPS_proj" missilename(xmim-115avt1) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.4) range(24) tail(proj_jet_sam) eng_time(3)) ("antislip")}
 {("CWPS_proj" missilename(aim-120c7) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.4) range(38) tail(proj_jet_sam) eng_time(3)) ("antislip")}
+{("CWPS_proj" missilename(fakour90_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.4) range(38) tail(proj_jet_sam) eng_time(3)) ("antislip")}
 {("CWPS_proj" missilename(aim-120c7_nasams) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.4) range(25) tail(proj_jet_sam) eng_time(3)) ("antislip")}
 {("CWPS_proj" missilename(r_27er) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.45) range(31) tail(proj_jet_sam) eng_time(3)) ("antislip")}
 {("CWPS_proj" missilename(rvv-sd) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.4) range(34) tail(proj_jet_sam) eng_time(3)) ("antislip")}
@@ -660,6 +663,7 @@
 {("CWPS_proj" missilename(aim7m_air) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.60) range(32) tail(proj_jet_sam) eng_time(3)) ("antislip")}
 {("CWPS_proj_2stage" missilename(9m38) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.36) range40plus(01) tail(proj_jet_sam) eng_time(3))("speed_fast" coeff(0.94)) ("antislip")}
 {("CWPS_proj_2stage" missilename(9m317) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.36) range40plus(03) tail(proj_jet_sam) eng_time(3))("speed_fast" coeff(0.94)) ("antislip")}
+(include "sayyad3_irn.inc")
 {("CWPS_proj_2stage" missilename(hq16a_missile) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.36) range40plus(01) tail(proj_jet_sam) eng_time(3))("speed_fast" coeff(0.94)) ("antislip")}
 {("CWPS_proj_2stage" missilename(hq16b_missile) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.36) range40plus(03) tail(proj_jet_sam) eng_time(4)) ("antislip")}
 {("CWPS_proj" missilename(osa_missile) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.51) range(22) tail(proj_jet_sam) eng_time(3))}
@@ -735,6 +739,8 @@
 		}
 	}
 };ручное управление, нет запаса топлива на маневр во избежание фаршотов
+(include "shahed136_rail_irn_terminal.inc")
+(include "ababil_t_irn_terminal.inc")
 {("CWPS_proj" missilename(tu141_base) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(35) tail(none) eng_time(1))
 }
 {"tu141_base_impactor"
@@ -1606,3 +1612,4 @@
   }
  }
 }
+{("CWPS_proj" missilename(sam358_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.04) range(26) tail(proj_jet_sam) eng_time(1.5)) ("speed_slow" coeff(1)) ("antislip")}

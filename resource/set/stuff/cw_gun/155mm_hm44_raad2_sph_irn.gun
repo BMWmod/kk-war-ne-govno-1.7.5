@@ -1,0 +1,28 @@
+{from "155mm_M284 gun"
+    {filling "bullet_raad2_irn"}
+    {rechargeTime 12}
+    {range 290 290}
+    {gravity 2.0}
+    {ZeroingAccuracy 0.70 0.60}
+    ("CW_acc_artillery" mils(4.5))
+    {cursor "cannon_on_fg_5"}
+    {cursorReloading "cannon_reload_fg"}
+    {parameters "bullet_raad2_irn erfb"
+        {range 345 345}
+        {gravity 1.8}
+        ("CW_acc_artillery" mils(6))
+        {cursor "cannon_on_fg_5"}
+        {cursorReloading "cannon_reload_fg"}
+    }
+    {parameters "bullet_raad2_irn korr"
+        {range 255 255}
+        {gravity 2.2}
+        ("CW_acc_guided" kvo_meters(2))
+        {cursor "cannon_on_fg_6"}
+        {cursorReloading "cannon_reload_fg"}
+    }
+    {parameters "bullet_raad2_irn sm"
+        {cursor "cannon_on_sm"}
+        {cursorReloading "cannon_reload_sm"}
+    }
+}

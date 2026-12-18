@@ -928,6 +928,8 @@
 		}
 	}
 }
+(include "sam358_irn.inc")
+(include "shahed136_rail_irn.inc")
 {
 	"lancet3m_catapult"
 	{
@@ -3987,3 +3989,7 @@
 		}
 	}
 }
+(include "samavat_irn.inc")
+(include "mersad_irn.inc")
+(include "ababil_t_irn.inc")
+(include "ir_almas_stan.inc")

@@ -1,0 +1,80 @@
+{game_entity
+ (include "/properties/car.ext")
+ (include "/properties/shadow/tank.inc" scale(1.0))
+ (include "/properties/selection/vehicle.inc" scale(1.1))
+ {mass 4800}
+ {props "vehicle" "car" "wheeled" "turn_over" "vision_lev03" "sam" "-tractor" "gml_drive" "gml_v55" "cwfs_fuel_60"}
+ {PatherId "vehicle.small"}
+ ("armor_car_truck")
+ ("wheel" args "wheelleft1")
+ ("wheel" args "wheelright1")
+ ("wheel" args "wheelleft2")
+ ("wheel" args "wheelright2")
+ ("crew_human" place(driver) bone(driver) door(emit1) animation(driver))
+ ("crew_human" place(gunner) bone(gunner) door(emit2) animation(gunner))
+ {boarder
+  {anm "driver"
+   {forward {begin "board_Kubel_driver"} {end "seat_driver_car"}}
+   {reverse {end "board_Kubel_driver" -1}}
+  }
+  {anm "gunner"
+   {forward {begin "board_Kubel_rightpassenger"} {end "seat_passenger"}}
+   {reverse {end "board_Kubel_rightpassenger" -1}}
+  }
+ }
+ {placer
+  {place "driver" {group "crew"} {visor "driver"} {turnoff {targetable 0}}}
+  {place "gunner" {group "crew"} {visor "main"} {turnoff {targetable 0}}}
+ }
+ {targetSelector "sam358_focus"}
+ {brain "vehicle" {state "vehicle"} {properties {control user} {fire_mode open}}}
+ {sensor
+  {visor "driver" {bone "visor1"} {vision "moto_crew"}}
+  {visor "main" {bone "visor2"} {vision "radar_around_skynex"}}
+ }
+ {extender "inventory"
+  {box
+   {Size 8 10}
+   {weight 1200} {item "ammo sam358_irn base" 2}
+   
+  }
+ }
+ {Weaponry
+  {place "gun" {SequentialAim 0}
+   {weapon "sam358_irn_cat" filling "ammo sam358_irn base" 2}
+   {foresight "foresight"}
+   {basic}
+   {charger "gunner"}
+   {gunner "gunner"}
+   {Barrels 2}
+   {shooter "shooter"}
+  }
+ }
+ {Chassis
+  ("CW_wheels" Mass(4.8) Turnradius(8) Power(200) Realspeed(100) Gamespeed(55) Range(500) Fuelvolume(60))
+  ("car_trace" fx("tracewheel04") step(0.08) wheell("wlf") wheelr("wrf") bonel("FXtraceL2") boner("FXtraceR2"))
+  ("car_trace" fx("tracewheel04") step(0.08) wheell("wlr") wheelr("wrr") bonel("FXtraceL3") boner("FXtraceR3"))
+ }
+ ("two_headlights")
+ {props "irn_paint_majid_aras_irn"}
+ {Extension "/entity/-vehicle/-modern/car_other/majid_aras_irn/aras358.mdl"}
+ ("missile_aimpoint_wieselsize")
+ ("glass_volume" args "glass")
+ {Volume "gun" {tags "gun"} {component "gun"} {thickness 3}}
+ ("glass_volume" args "glass1")
+ {Volume "gun1" {tags "gun"} {component "gun"} {thickness 3}}
+ ("glass_volume" args "glass2")
+ {Volume "gun2" {tags "gun"} {component "gun"} {thickness 3}}
+ ("glass_volume" args "glass3")
+ {Volume "gun3" {tags "gun"} {component "gun"} {thickness 3}}
+ {Volume "turret" {component "turret"} {thickness 3}}
+ {Volume "turret1" {component "turret"} {thickness 3}}
+ {Volume "turret2" {component "turret"} {thickness 3}}
+ {Volume "stabilizer" {Thickness 2}}
+ {Volume "gunner_panel" {Thickness 2}}
+ {Volume "cabin3" {Thickness 2}}
+ {Volume "cabin4" {Thickness 2}}
+ {component "gun" {RepairTime 12}}
+}
+
+

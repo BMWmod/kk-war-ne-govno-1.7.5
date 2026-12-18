@@ -1,0 +1,11 @@
+{actor
+	(include "/properties/projectile.ext")
+	{Extension "sam_carrier_offset_far_forward_extproximity.mdl"}
+	{props "need_lockon"}
+	("missile_placer" missile("fakour90_irn_impactor") country(usa) type(active) calibre(380)
+	speed(fast) guidance(propsam))
+	("maneuvrability_SAMs_cwps3" deg_per_s(34))
+	("antimissile_sensors")
+	{props "radioproximity"}	
+	{targetSelector "missile"}
+}

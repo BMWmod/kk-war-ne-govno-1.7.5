@@ -1899,3 +1899,5 @@
 		}
 	}
 }
+(include "m60a1_irn.inc")
+(include "soleiman402_irn.inc")

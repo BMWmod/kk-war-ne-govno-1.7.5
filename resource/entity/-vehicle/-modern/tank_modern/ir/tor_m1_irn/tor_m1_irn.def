@@ -1,0 +1,97 @@
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "light_M" "turret_rotator" "turret" "vision_lev05" "has_apu"}
+	("armor_light" turret(5) body(8 8 8 8))
+	("armor_engine"  t(10 10 10 10))
+	{targetSelector "missile"}
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{boarder
+		{anm "right"
+			{forward	{begin	"board_lowarmor"} {end "seat_gunner_stand"} {base "DoorL"}}
+			{reverse 	{end	"emit_tank_1_hold"} {base "DoorL" -1}}
+		}
+	}
+	{placer
+		{place "driver" {group "crew"} {visor "driver"}}
+		{place "gunner" {group "crew"} {visor "visor_radar"}}
+		{place "commander" {group "crew"} {visor "ols"}}
+		{place "charger" {group "crew"} {visor "passive"}}
+	}
+	{boarder
+		{door "emit0"}
+		{link "emit0" "driver" {anm "right"} {forward putoff} {reverse puton}}
+		{link "emit0" "gunner" {anm "right"} {forward putoff} {reverse puton}}
+		{link "emit0" "commander" {anm "right"} {forward putoff} {reverse puton}}
+		{link "emit0" "charger" {anm "right"} {forward putoff} {reverse puton}}
+	}
+	{mass 34000}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.52) len(0.7))
+		{Locomotion ("CW_track_moveparam"
+			Mass(34)
+			Width(3.40)
+			Power(840)
+			Realspeed(65)
+			Gamespeed(41)
+		)
+		{RearGears			0.12 0.29 0.5 0.68 1}}
+		("CW_fuelbag" Range(500) Fuelvolume(990))
+		("CW_speed_lev" Gamespeed(41))
+	}
+	{props "cwfs_fuel_800"}
+	("two_headlights")
+	{extender "inventory"
+		{box
+			{Size 8 10}
+			{weight 3000}
+                {item "netting_kit" 5}
+                {item "9m330 ammo" 8}
+		}
+	}
+	{Weaponry
+		{place "gun2"
+			{weapon "tor_m1_irn_x8" filling "9m330 ammo" 8}
+			{gunner "gunner"}
+			{charger "charger"}
+			{foresight "foresight1"}
+			{shooter "none"}
+			{basic}
+			{Barrels 8}
+			{SequentialAim 0}
+		}
+	}
+	{Sensor
+		{RecognizeTime 0.01}
+		{Visor "driver"
+			{vision "vehicle_top_mgun"}
+			{bone "visor2"}
+		}
+		{Visor "ols"
+			{vision "tank_gunner_optic_IR_4g"}
+			{bone "visor3"}
+		}
+		{Visor "visor_radar"
+			{vision "radar_around_roland"}
+			{bone "visor1"}
+		}
+		{Visor "passive"
+			{vision "vertical_antimissile"}
+			{bone "turret"}
+		}
+	}
+	("sam_radar" type(rus))
+	{props "irn_paint_tor_m1_irn"}
+	{Extension "tor_m1_irn.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(45))
+}

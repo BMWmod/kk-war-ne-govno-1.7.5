@@ -1,0 +1,27 @@
+{from "pattern gun_air"
+	{filling "bullet23_115 zenite" 100}
+	{fireSound "gun/GSh23"}
+	{reloadSound "flak38"}
+	{RecoveryTime 0.0125}
+	{RechargeTime 1}
+	{AimingTolerance 10}
+	{Automatic}
+	{burst
+		{min 12}
+		{short 18 1}
+		{long 28 2}
+	}
+	{traceFreq 3}
+	{range 120 120}
+	("speed" s(860))
+	{RelaxationTime 0}
+	{cursor "cannon_on_ap_5"}
+	{cursorReloading "cannon_reload_ap"}
+	{calibre 23}
+	{spreading
+		{BurstAccuracy 300 300 300 300 300 200 200 200 150 150 150 150 100}
+	}
+	("CW_acc_common" mils(1.75))
+	("CW_acc_common_100" mils(1.75))
+	("CW_small_AP_damage" penetr_1000m(10))
+}

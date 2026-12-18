@@ -1,0 +1,94 @@
+{game_entity
+ (include "/properties/car.ext")
+ (include "/properties/shadow/tank.inc" scale(1.48))
+ (include "/properties/selection/vehicle.inc" scale(1.4))
+ {collider "truck"}
+ {props "vehicle" "remote_turret" "wheeled" "6_wheels" "windowed" "vision_lev05" "turret_rotator" "has_apu" "-tractor"}
+ {targetSelector "missile"}
+ ("armor_car_truck")
+ {boarder
+  {anm "driver"
+   {forward {begin "board_big-midcar_driver"} {end "seat_driver_car"} {base "doorleft"}}
+   {reverse {end "board_big-midcar_driver" -1} {base "doorleft" -1}}
+  }
+  {anm "right"
+   {forward {begin "board_big-midcar"} {end "seat_passenger"} {base "doorright"}}
+   {reverse {end "board_big-midcar" -1} {base "doorright" -1}}
+  }
+  {door "emit1"} {door "emit2"}
+  {link "emit1" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+  {link "emit2" "gunner" {anm "right"} {forward putoff} {reverse puton}}
+  {link "emit2" "commander" {anm "right"} {forward putoff} {reverse puton}}
+ }
+ {placer
+  {place "driver" {group "crew"} {linkbone "driver"} {visor "driver"}}
+  {place "gunner" {group "crew"} {linkbone "gunner"} {visor "visor_radar"}}
+  {place "commander" {group "crew"} {linkbone "commander"} {visor "main1"}}
+ }
+ ("wheel" args "wheelright1")
+ ("wheel" args "wheelleft1")
+ ("wheel" args "wheelright2")
+ ("wheel" args "wheelleft2")
+ ("wheel" args "wheelright3")
+ ("wheel" args "wheelleft3")
+ {sensor
+  {RecognizeTime 0.01}
+  {visor "driver" {bone "visor2"} {vision "vehicle_top_mgun"}}
+  {visor "main1" {bone "visor3"} {vision "tank_main-l"}}
+  {visor "visor_radar" {bone "visor1"} {vision "radarX_kupol_160km"}}
+  {visor "passive" {bone "turret"} {vision "vertical_antimissile"}}
+ }
+ ("sam_radar" type(rus_large))
+ {extender "inventory"
+  {box {Size 8 7} {weight 1200} {item "sayyad3_irn kh15 ammo" 4}}
+ }
+ {Weaponry
+  {place "radar"
+   {weapon "targeting_radar_bukm2" filled}
+   {foresight "radar_foresight"}
+   {charger "commander"} {gunner "commander"}
+   {SequentialAim 0} {RestoreIKAfterAim}
+  }
+  {place "gun2"
+   {weapon "khordad15_irn_x4" filling "sayyad3_irn kh15 ammo" 4}
+   {gunner "gunner"} {charger "gunner"}
+   {foresight "foresight1"}
+   {shooter "shooter"} {basic}
+   {Barrels 4}
+   {SequentialAim 0} {RestoreIKAfterAim}
+  }
+ }
+ {mass 26500}
+ {props "gml_drive" "gml_v42" "cwfs_fuel_400"}
+ {Chassis
+  ("CW_wheels" Mass(26.5) Turnradius(11) Power(420) Realspeed(75) Gamespeed(42) Range(500) Fuelvolume(400))
+  ("car_trace" fx("tracewheel02") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+  ("car_trace" fx("tracewheel02") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL3") boner("FXtraceR3"))
+  {DisableMoveWhileFiring}
+ }
+ ("two_headlights")
+ {props "irn_paint_khordad15_irn"}
+ {Extension "khordad15_irn.mdl"}
+ ("missile_aimpoint_trucksize")
+ {bone "visor1" {terminator}}
+ ("glass_volume" args "glass")
+ ("glass_volume" args "glass1")
+ ("glass_volume" args "glass2")
+ ("glass_volume" args "glass3")
+ {Volume "turret" {tags "turret"} {component "turret"} {thickness 5}}
+ {Volume "turret1" {tags "turret"} {component "turret"} {thickness 5}}
+ {Volume "turret2" {tags "turret"} {component "turret"} {thickness 5}}
+ {Volume "gun2" {tags "gun"} {component "gun2"} {thickness 3}}
+ {component "radar" {RepairTime 15}}
+ {Volume "ammo_storage_main" {component "ammo_storage_main"} {thickness 3}}
+ {Volume "ammo_storage_main1" {component "ammo_storage_main"} {thickness 3}}
+ {Volume "ammo_storage_main2" {component "ammo_storage_main"} {thickness 3}}
+ {Volume "ammo_storage_main3" {component "ammo_storage_main"} {thickness 3}}
+ {Volume "gunner_panel" {component "gunner_panel"} {thickness 3}}
+ {Volume "commander_triplex" {component "commander_triplex"} {thickness 4}}
+ {Volume "turret_move_engine" {component "turret_move_engine"} {thickness 6}}
+ {Volume "stabilizer" {component "stabilizer"} {thickness 4}}
+ {Volume "cabin3" {component "cabin"} {thickness 2}}
+ {Volume "cabin4" {component "cabin"} {thickness 2}}
+ {props "khordad15_irn_launch"}
+}

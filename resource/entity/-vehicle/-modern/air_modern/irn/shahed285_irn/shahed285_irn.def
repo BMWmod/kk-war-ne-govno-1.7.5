@@ -1,0 +1,82 @@
+{actor
+ (include "/properties/Helicopter_M.ext")
+ {PatherID "airborne"}
+ (include "/properties/shadow/airborn.inc" scale(0.83))
+ (include "/properties/selection/airborne.inc" scale(2.1))
+ (include "/properties/car_crew.ext")
+ {props "Helicopter_M" "irn_heli_rotors" "shahed285_irn" "steel" "vision_lev_heli" "heli_strike"}
+ {Extension "shahed285_irn.mdl"}
+ ("missile_aimpoint_air")
+ {targetClass "Helicopter"}
+ {mass 1620}
+ {volume "body1" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body2" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body3" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body4" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body5" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body6" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body7" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body8" {tags "body"} {component "body"} {thickness 3}}
+ {volume "body9" {tags "body"} {component "body"} {thickness 3}}
+ {volume "cabin1" {tags "glass"} {component "body"} {thickness 3}}
+ {volume "cabin2" {tags "glass"} {component "body"} {thickness 3}}
+ ("air_armor" main_rotor(6) tail_rotor(4) cabin(2) engine(4) mechanics(5) electronics(4) fuel(4))
+ {extender "inventory"
+  {box {Size 6 8} {weight 6000}
+   {item "PKM_ammo ammo" 500}
+  }
+ }
+ {Weaponry
+  {place "gun"
+   {weapon "PKT" filled}
+   {foresight "foresight1"}
+   {charger "driver"} {gunner "driver"}
+   {basic} {sequentialAim 0} {rotate}
+  }
+  {place "nar1"
+   {weapon "70mm_Hydra_UH1-Y" filling "bullet70_Hydra ammo" 7}
+   {foresight "foresight5"} {shooter "shooter_l"} {barrels 7}
+   {charger "driver"} {gunner "driver"}
+   {basic} {rotate}
+  }
+  {place "nar2"
+   {weapon "70mm_Hydra_UH1-Y" filling "bullet70_Hydra ammo" 7}
+   {foresight "foresight6"} {shooter "shooter_r"} {barrels 7}
+   {charger "driver"} {gunner "driver"}
+   {basic} {rotate}
+  }
+ }
+ {Chassis "wheel"
+  {locomotion ("locomotion")
+   {MaxSpeed 1} {StartTime 1} {BrakeTime 0.01} {StopTime 0.01}
+  }
+ }
+ ("CW_heli_skeed_chassis" Maxspeed(40) turnRadius(11) Acc(4.0) Climb(4.8)
+  Fuel(500) Fuel_rate(0.23) Fuel_remain(440))
+ {props "cwfs_fuel_500"}
+ ("part" args "propeller")
+ ("part" args "tail_rotor")
+ ("part" args "wheelleft")
+ ("part" args "wheelright")
+ ("part" args "nar1")
+ ("part" args "nar2")
+ ("part" args "wingl")
+ ("part" args "wingr")
+ {volume "wingl" {component "wingleft"} {thickness 3}}
+ {volume "wingr" {component "wingright"} {thickness 3}}
+ {volume "elevator1" {tags "body"} {component "body_back"} {thickness 2}}
+ {volume "elevator2" {tags "body"} {component "body_back"} {thickness 2}}
+ {volume "gun_rot" {component "gun"} {thickness 3}}
+ {Sensor
+  {Visor "main" {vision "aircraft_optic_IR_2g"} {bone "visor1"}}
+  {Visor "pilot" {vision "mp_soldier"} {bone "visor2"}}
+ }
+ {boarder
+  {anm "driver"
+   {forward {begin "board_plane_left"} {end "seat_driver_car"} {base "driver_open"}}
+   {reverse {end "board_plane_left" -1} {base "driver_open" -1}}
+  }
+ }
+ {Placer {place "driver" {turnOff {targetable}}}}
+ ("crew_human" place(driver) bone(driver) door(emit1) animation(driver))
+}

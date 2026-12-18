@@ -1,0 +1,12 @@
+{game_entity
+ {extension "/properties/piece.ext"}
+ {simulation {able 1} {state 1}}
+ {constrain none}
+ {obstacleID "nothing"}
+ {collider "projectile"}
+ {mass 2}
+ {props "sam358_dash"}
+ {bone "basis" {Orientation 1 0 0 0 -1 0 0 0 1} {VolumeView "air_body.ply"}}
+ {volume "body" {box 290 230 230} {able clear {overlap}} {bone "basis"} {material "dummy"}}
+ {body {proper body} {permit body}}
+}

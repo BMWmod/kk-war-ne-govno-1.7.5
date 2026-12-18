@@ -1,0 +1,65 @@
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc" scale(1.1))
+	(include "/properties/selection/vehicle.inc" scale(1.1))
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "amphibia" "vision_lev04" "with_gun" "boragh120_irn"}
+	{PatherID "amphibia"}
+	{targetClass "light_tank"}
+	{extension "boragh120_irn_crew.ext"}
+	{extender "enumerator"}
+	{volume "body2" {tags "body"} {component "body"}}
+	{volume "body3" {tags "body"} {component "body"}}
+	{volume "body4" {tags "body"} {component "body"}}
+	{volume "body5" {tags "body"} {component "body"}}
+	{volume "body6" {tags "body"} {component "body"}}
+	{volume "body7" {tags "body"} {component "body"}}
+	{volume "body8" {tags "body"} {component "body"}}
+	{volume "body9" {tags "body"} {component "body"}}
+	{volume "body10" {tags "body"} {component "body"}}
+	{volume "body11" {tags "body"} {component "body"}}
+	{volume "body12" {tags "body"} {component "body"}}
+	{volume "body13" {tags "body"} {component "body"}}
+	{volume "body14" {tags "body"} {component "body"}}
+	{volume "body15" {tags "body"} {component "body"}}
+	("armor_IFV" turret(10 10 10 10) body(19 17 16 6))
+	("armor_engine" t(16))
+	{extender "inventory"
+  {box
+   {item "ammo bullet120_rus_mine bullet120_2b11_mine fg" 29}
+   {item "ammo bullet120_rus_mine bullet120_2b11_mine sm" 6}
+  }
+ }
+ {Weaponry
+  {place "gun"
+   {RestoreIKAfterAim}
+   {Barrels 1}
+   {weapon "120mm_2b11" filling "ammo bullet120_rus_mine bullet120_2b11_mine fg" 1}
+   {charger "charger"}
+   {gunner "gunner"}
+   {foresight "foresight1"}
+   {basic}
+   ("CW_stab_no_stabiliser")
+  }
+ }
+ {sensor
+		{visor "main" {bone "visor1"} {vision "tank_main-l"}}
+		{visor "commander" {bone "visor_com"} {vision "tank_main-l"}}
+	}
+	{mass 13200}
+	{props "gml_drive" "gml_v41"}
+	{Chassis
+		{DisableMoveWhileFiring}
+		("tank_trace" fx("tracks_sm") step(0.15) len(0.45))
+		("CW_tracks" Mass(13.2) Width(2.94) Power(300) Realspeed(65) Gamespeed(41) Range(600) Fuelvolume(462))
+	}
+	{props "cwfs_fuel_300" "cwfs_extfuel_400"}
+	("CW_amphibia" Waterline(1.5))
+	("two_headlights")
+	{props "irn_paint_boragh120_irn"}
+	{Extension "boragh120_irn.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(14))
+	("CW_gun_rot_speed" deg_per_s(18))
+}

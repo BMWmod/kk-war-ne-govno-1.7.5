@@ -1,0 +1,44 @@
+{game_entity
+    (include "/properties/airborne_M.ext")
+    {PatherID "airborne"}
+    (include "/properties/shadow/airborn.inc" scale(0.45))
+    (include "/properties/selection/airborne.inc" scale(1.35))
+    (include "/properties/car_crew.ext")
+    {props "airborne_M" "fighter" "vision_lev_UAV" "-radar_spo" "-IR_spo" "-able_paradrop"}
+    {Extension "karrar_aa_irn.mdl"}
+    ("missile_aimpoint_air")
+    {targetClass "airborne"}
+    {mass 620}
+    {armor
+        ("air_armor" body(1.5) wing(1.5) avionics(1) engine(2) hydrosystem(1) electronics(1) fuel(1))
+    }
+    {extender "inventory" {box {clear}}}
+    {Weaponry
+        {place "ptur"
+            {weapon "majid_karrar_aa_irn" filling "ammo r-73" 1}
+            {foresight "foresight3"}
+            {shooter "aam_shooter_"}
+            {gunner "driver"}
+            {charger "driver"}
+            {barrels 1}
+            {basic}
+        }
+    }
+    ("Chassis_parameters"
+        Speed(73) TurnRadius(31)
+        Fuel(600) Fuel_remain(490) Fuel_rate(0.065)
+        Acc_hor(4.2) Maneuvrability_hor(2.55)
+        Acc_ver(4.1) Maneuvrability_ver(4.5)
+    )
+    {props "cwfs_fuel_600"}
+    {Sensor
+        {Visor "driver" {vision "tank_gunner_optic_1g"} {bone "visor_driver"}}
+        {Visor "OLS" {vision "aircraft_optic_IR_3g_wide"} {bone "visor_ols"}}
+    }
+    (mod "mp"
+        {Chassis "airborne" {Altitude 35}}
+        {ChassisManager {Current "airborne"}}
+    )
+    {autooperatable 1}
+    {placer {crew 0} {place "driver" remove}}
+}

@@ -1471,11 +1471,27 @@
 {
 	"bmp1"		("bmp1_sound")	    	("73mm_2a28_grom")		("custom_single_launcher" weapon(gun2) foresight(foresight2) missile(9k14m) tail(none))
 }
+(include "boragh_irn.inc")
+(include "tosan_irn.inc")
+(include "bmp2_sadid_irn.inc")
 {
 	"bmp2d"		("bmp2")
 }
 {
 	"bmp2"		("bmp2")
+}
+{
+    "makran_irn"
+    {on spawn
+        {add_view "flash_gun_big" "flashbarrel3" "Foresight5"}
+        {add_view "BMP2_canon_fire" "flashbarrel1" "Foresight1"}
+    }
+    ("bmp1_sound")
+    {on fire "mgun" overload
+        {view start "flashbarrel3"}
+        ("cw_check_shooting" weap_id(mgun))
+    }
+    ("30mm_2a42")
 }
 {
 	"bmp2m"
@@ -3861,6 +3877,7 @@
 		on "tear_turret" overload
 	}
 }
+(include "tor_m1_irn.inc")
 {
 	"tor_m2"		(define "fire_barrel"
 	{
@@ -5086,3 +5103,8 @@
 		}
 	}
 }
+(include "karrar_irn.inc")
+(include "boragh120_irn.inc")
+(include "khordad3_irn.inc")
+(include "khordad15_irn.inc")
+(include "safir74_irn.inc")
