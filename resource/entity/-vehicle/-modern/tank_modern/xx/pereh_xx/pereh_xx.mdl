@@ -1,0 +1,268 @@
+;Pereh (IDF Tamuz missile carrier): hull of the Magach 5 of UltraHotmod (Gates of Hell), turret, launcher and mast built after photographs; written by stage_pereh.py
+{Skeleton
+	{bone "basis"
+		{parameters "Wheelradius=0.34;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position 0	0	21}
+			{VolumeView "body.ply"}
+			{bone revolute "turret"
+				{parameters "ID=turret;"}
+				{speed 0.005}
+				{Position 10.7004	0	12.6544}
+				{VolumeView "turret.ply"}
+				{bone "launcher"
+					{parameters "ID=gun2;"}
+					{Matrix34
+						0.992862	0	-0.11927
+						0	1	0
+						0.11927	0	0.992862
+						-49.4624	0	23.5456
+					}
+					{VolumeView "launcher.ply"}
+					{bone "launcher_arm"
+						{Position 27.456	0	-15.8674}
+						{VolumeView "launcher_arm.ply"}
+					}
+					{bone "launcher_awning"
+						{Position 37.128	0	0.0416012}
+						{VolumeView "launcher_awning.ply"}
+					}
+				}
+				{bone "mast"
+					{Matrix34
+						0.119097	0	0.992883
+						0	1	0
+						-0.992883	0	0.119097
+						-12.6048	0	15.0176
+					}
+					{VolumeView "mast.ply"}
+					{bone "mast_flap"
+						{Matrix34
+							0	0	-1
+							0	1	0
+							1	0	0
+							3.5984	0	16.848
+						}
+						{VolumeView "mast_flap.ply"}
+					}
+				}
+				{bone "mast_stay"
+					{Matrix34
+						0.119097	0	0.992883
+						0	1	0
+						-0.992883	0	0.119097
+						-7.8624	-15.2464	18.2416
+					}
+					{VolumeView "mast_stay.ply"}
+				}
+			}
+		}
+		{bone "wheelsl"
+			{parameters "ID=trackleft;"}
+			{Position 0	29.3199	12}
+			{bone "trackl"
+				{parameters "ID=trackleft;"}
+				{VolumeView "trackl.ply"}
+			}
+			{bone revolute "wheell1"
+				{parameters "ID=trackleft;Radius=0.34;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					52.7278	0	7.6452
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheell2"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					38.4988	0	-3.2688
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheell3"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					23.1274	0	-3.2688
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheell4"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					7.603	0	-3.2688
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheell5"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-7.5746	0	-3.2688
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheell6"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-23.0174	0	-3.2688
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheell7"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-40.6736	0	-3.2688
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheell8"
+				{parameters "ID=trackleft;Radius=0.356;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-57.83	0	9.012
+				}
+				{VolumeView "wheell8.ply"}
+			}
+		}
+		{bone "wheelsr"
+			{parameters "ID=trackright;"}
+			{Position 0	-29.3199	12}
+			{bone "trackr"
+				{parameters "ID=trackright;"}
+				{VolumeView "trackr.ply"}
+			}
+			{bone revolute "wheelr1"
+				{parameters "ID=trackright;Radius=0.34;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					52.7278	0	7.6452
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "wheelr2"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					37.9378	0	-3.2688
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "wheelr3"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					22.5766	0	-3.2688
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "wheelr4"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					7.0522	0	-3.2688
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "wheelr5"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-8.1356	0	-3.2688
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "wheelr6"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-23.5682	0	-3.2688
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "wheelr7"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-41.2346	0	-3.2688
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "wheelr8"
+				{parameters "ID=trackright;Radius=0.356;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-57.83	0	9.012
+				}
+				{VolumeView "wheelr8.ply"}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Polyhedron "body.vol"}
+	{Bone "body"}
+	{Position 0	0	0}
+}
+{Volume "turret"
+	{Polyhedron "turret.vol"}
+	{Bone "turret"}
+	{Position 0	0	0}
+}
+{Volume "gun2"
+	{Box 38.2 34 17.8}
+	{Bone "launcher"}
+	{Position 18.7	2.55	-7.3}
+}
+{Volume "trackleft"
+	{Polyhedron "trackleft.vol"}
+	{Bone "wheelsl"}
+	{Position 0	0	0}
+}
+{Volume "trackright"
+	{Polyhedron "trackright.vol"}
+	{Bone "wheelsr"}
+	{Position 0	0	0}
+}

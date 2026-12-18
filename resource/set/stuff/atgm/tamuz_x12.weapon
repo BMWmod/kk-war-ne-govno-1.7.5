@@ -1,0 +1,24 @@
+{from "pattern proj_weapon"	;Tamuz (Spike NLOS) launcher of the Pereh: twelve containers; the weapon of the Exactor (spike_nlos_x4) with a bigger load
+	{tag "gun"}
+	{filling "ammo spike_nlos" 12}
+	{fireSound "bazooka/spike_shot"}
+	{reloadSound "chn/Metis_reload"}
+	{mass 7}
+	{recoveryTime 10}	;between two missiles
+	{rechargeTime 360}	;new containers from the store
+	{inventory {noView}}
+	{cursor "cannon_on_heat_2"}
+	{cursorReloading "cannon_reload_heat"}
+
+	("damage" a(1) b(1) c(1) d(1) e(1))
+	{projectileDamage 0}
+	{maxRange 300}
+	{aimRange 300}
+	{gravity 400}
+	{speed 1000}
+	{aimtype curved}
+	{parameters "fg"
+		{cursor "cannon_on_fg_6"}
+		{cursorReloading "cannon_reload_fg"}
+	}
+}

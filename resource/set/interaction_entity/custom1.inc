@@ -156,6 +156,113 @@
 	}
 }
 
+;Pereh: twelve Tamuz (Spike NLOS) missiles. The launcher and the sight mast go up when the machine stands and fold when it drives; no shot while they are down.
+;The probe carries the name of the cell's bone: missile_settings2.inc starts the missile there (it knows shooter00..03, shooter_r00..03, shooter_l00..03).
+{"pereh"
+	("m60_sound")
+	{on spawn
+		{add_view "exhaust_dark" "engine_steam1" "FXsmoke1"}
+		{add_view "exhaust_dark" "engine_steam2" "FXsmoke2"}
+		{add_view "flash_gun_big" "shooter00" "shooter00"}	{add_view "startsmoke_big" "shooter00" "tail00"}
+		{add_view "flash_gun_big" "shooter01" "shooter01"}	{add_view "startsmoke_big" "shooter01" "tail01"}
+		{add_view "flash_gun_big" "shooter02" "shooter02"}	{add_view "startsmoke_big" "shooter02" "tail02"}
+		{add_view "flash_gun_big" "shooter03" "shooter03"}	{add_view "startsmoke_big" "shooter03" "tail03"}
+		{add_view "flash_gun_big" "shooter_r00" "shooter_r00"}	{add_view "startsmoke_big" "shooter_r00" "tail04"}
+		{add_view "flash_gun_big" "shooter_r01" "shooter_r01"}	{add_view "startsmoke_big" "shooter_r01" "tail05"}
+		{add_view "flash_gun_big" "shooter_r02" "shooter_r02"}	{add_view "startsmoke_big" "shooter_r02" "tail06"}
+		{add_view "flash_gun_big" "shooter_r03" "shooter_r03"}	{add_view "startsmoke_big" "shooter_r03" "tail07"}
+		{add_view "flash_gun_big" "shooter_l00" "shooter_l00"}	{add_view "startsmoke_big" "shooter_l00" "tail08"}
+		{add_view "flash_gun_big" "shooter_l01" "shooter_l01"}	{add_view "startsmoke_big" "shooter_l01" "tail09"}
+		{add_view "flash_gun_big" "shooter_l02" "shooter_l02"}	{add_view "startsmoke_big" "shooter_l02" "tail10"}
+		{add_view "flash_gun_big" "shooter_l03" "shooter_l03"}	{add_view "startsmoke_big" "shooter_l03" "tail11"}
+		{set "pereh_mov" 0}
+		{weapon_work "gun2" 0}
+		{delay 2 "pereh_up" {call "pereh_raise"}}
+	}
+	{on move on
+		{set "pereh_mov" 1}
+		{kill_delay "pereh_up"}
+		{kill_delay "pereh_ready"}
+		{weapon_work "gun2" 0}
+		{ani_play "deploy" -1 resume}
+	}
+	{on move off
+		{set "pereh_mov" 0}
+		{delay 1.5 "pereh_up" {call "pereh_raise"}}
+	}
+	{on "pereh_raise"
+		{if not "pereh_mov"
+			{ani_play "deploy" 1 resume}
+			{delay 6.2 "pereh_ready" {weapon_work "gun2" 1}}
+		}
+	}
+	{on fire "gun2"
+		{ani_play "fire"}
+		{if name "00"
+			{spawn "startsmoke" "shooter00" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter00"}}
+			{view start "shooter00"}
+			{delay 0.42 {view pause "shooter00"}}
+		else name "01"
+			{spawn "startsmoke" "shooter01" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter01"}}
+			{view start "shooter01"}
+			{delay 0.42 {view pause "shooter01"}}
+		else name "02"
+			{spawn "startsmoke" "shooter02" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter02"}}
+			{view start "shooter02"}
+			{delay 0.42 {view pause "shooter02"}}
+		else name "03"
+			{spawn "startsmoke" "shooter03" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter03"}}
+			{view start "shooter03"}
+			{delay 0.42 {view pause "shooter03"}}
+		else name "04"
+			{spawn "startsmoke" "shooter_r00" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter_r00"}}
+			{view start "shooter_r00"}
+			{delay 0.42 {view pause "shooter_r00"}}
+		else name "05"
+			{spawn "startsmoke" "shooter_r01" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter_r01"}}
+			{view start "shooter_r01"}
+			{delay 0.42 {view pause "shooter_r01"}}
+		else name "06"
+			{spawn "startsmoke" "shooter_r02" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter_r02"}}
+			{view start "shooter_r02"}
+			{delay 0.42 {view pause "shooter_r02"}}
+		else name "07"
+			{spawn "startsmoke" "shooter_r03" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter_r03"}}
+			{view start "shooter_r03"}
+			{delay 0.42 {view pause "shooter_r03"}}
+		else name "08"
+			{spawn "startsmoke" "shooter_l00" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter_l00"}}
+			{view start "shooter_l00"}
+			{delay 0.42 {view pause "shooter_l00"}}
+		else name "09"
+			{spawn "startsmoke" "shooter_l01" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter_l01"}}
+			{view start "shooter_l01"}
+			{delay 0.42 {view pause "shooter_l01"}}
+		else name "10"
+			{spawn "startsmoke" "shooter_l02" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter_l02"}}
+			{view start "shooter_l02"}
+			{delay 0.42 {view pause "shooter_l02"}}
+		else name "11"
+			{spawn "startsmoke" "shooter_l03" x}
+			{spawn "proj_probe" "foresight1" x {tags add "shooter_l03"}}
+			{view start "shooter_l03"}
+			{delay 0.42 {view pause "shooter_l03"}}
+		}
+		("cw_check_shooting" weap_id(gun2))
+	}
+}
+
 ;MAR-290 "Eshel ha-Yarden": four 290 mm tubes on the Centurion hull, two exhausts, smoke in front of and behind the tube that fires
 {"mar290_idf"
 	("m60_sound")

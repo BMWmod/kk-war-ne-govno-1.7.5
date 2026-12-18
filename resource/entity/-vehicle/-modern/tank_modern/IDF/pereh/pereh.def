@@ -1,0 +1,87 @@
+{Entity
+	;Pereh: twelve Tamuz (Spike NLOS) missiles in a lifting launcher in the turret of the Magach 5, a dummy gun, a lifting sight mast. IDF
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.3))
+	(include "/properties/selection/vehicle.inc"  scale(1.25))
+	{props "medium_M" "turret_rotator" "vision_lev05" "pereh"}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{volume "gun2"	;the launcher box
+		{tags "gun2"}
+		{component "gun2"}
+		{able {select}}
+	}
+	;hull of the M48A5; the turret is a new light shell with reactive armour blocks in front
+	("armor_heavy" turret(60 40 30 25) body(110 60 35 30))
+	("armor_engine"  t(40))
+	{armor
+		{setting "gun2"		;launcher box: stops bullets and splinters
+			{thickness 20}
+			{durability {blast {value 40}} {pierce {value 20}}}
+			{threshold {blast {value 12}} {pierce {value 14}}}
+		}
+	}
+
+	("crew_4_human")
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_2g"}
+			{bone "visor1"}
+		}
+		{visor "driver"
+			{vision "tank_driver"}
+			{bone "visor2"}
+		}
+		{visor "mast"	;the sight on the mast: sees far when the mast stands
+			{vision "tank_gunner_optic_IR_3g"}
+			{bone "visor3"}
+		}
+	}
+	{extender "inventory"
+		{box
+			{Size 8 10}
+			{weight 10000}
+			{item "spike_nlos cm ammo" 4}	;spare rounds; the supply truck refills up to this number
+		}
+	}
+	{Weaponry
+		{place "gun2"
+			{weapon "tamuz_x12" filled}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{shooter "none"}
+			{basic}
+			{Barrels 12}
+			{SequentialAim 0}
+		}
+	}
+	{mass 49000}
+	{props "gml_drive" "gml_v32"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.52) len(-0.7078))
+		("CW_tracks"
+			Mass(49)
+			Width(3.63)
+			Power(750)
+			Realspeed(48)
+			Gamespeed(32)
+			Range(480)
+			Fuelvolume(1420)
+		)
+	}
+	{props "cwfs_fuel_1000"}
+
+	("two_headlights")
+	{Extension "pereh.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(20))
+}

@@ -1551,6 +1551,7 @@
 (define "mp_cwr_idf_artpvo"
 	{extender "supply_zone"
 		{resupply
+			("autocannons_usa")	;M61 Vulcan of the M163 / Machbet
 			("155mm_USA")
 			("203mm")
 			("105mm_usa")

@@ -136,6 +136,7 @@
 		{"hero120_mark"		"<c(FFAF00)>Hero-120<c(FFFFFF)> атака цели"}
 		{"harpy_prr_mark"		"Пассивное противорадиолокационное наведение"}
 		{"203mm_m201a1 gun"		"<c(FFFFFF)>203мм<c(FFAF00)> M201A1<c(FFFFFF)>\n дальность - <c(FFAF00)>320<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,5<c(FFFFFF)> т.д. "}
+		{"tamuz_x12"		"<c(FFFFFF)>ПТРК<c(00FF00)> «Тамуз»<c(FFFFFF)> (Spike NLOS), 12 ракет\n дальность - <c(FFAF00)>300<c(FFFFFF)> м."}
 		{"mar290_launcher"		"<c(FFFFFF)>290мм РСЗО<c(FFAF00)> MAR-290<c(FFFFFF)>\n дальность - <c(FFAF00)>330<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 4,0<c(FFFFFF)> т.д. "}
 		{"m113_robot_charge"		"Заряд взрывчатки\n подрыв по приказу атаковать не дальше <c(FFAF00)>7<c(FFFFFF)> м. от цели"}
 		{"switchblade600_cat"		"<c(FFAF00)>Switchblade 600<c(FFFFFF)>"}
