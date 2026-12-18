@@ -1,0 +1,194 @@
+{Skeleton
+ {animation
+  {sequence "close" {speed 0.68}}
+  {sequence "fire00" {speed 1.3}}
+  {sequence "fire01" {speed 1.3}}
+ }
+	{bone "basis"
+		{parameters "Wheelradius=0.48;SteerMax=30;"}
+		{Orientation 1 0 0 0 -1 0 0 0 1}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}
+			{VolumeView "body.ply"}
+			{bone "link1"
+				{Matrix34 1 0 0 0 1 0 0 0 1 -59 0 7}
+			}
+			{bone "pivot_front"
+				{Matrix34 1 0 0 0 1 0 0 0 1 36 0 9.6}
+			}
+			{bone "pivot_back"
+				{Matrix34 1 0 0 0 1 0 0 0 1 -36 0 9.6}
+			}
+			{bone "travel"
+				{parameters "ID=body;"}
+				{Matrix34 1 0 0 0 1 0 0 0 1 41 0 10}
+				{VolumeView "travel.ply"}
+			}
+			{bone "fxtracel"
+				{Matrix34 1 0 0 0 1 0 0 0 1 36 18 0}
+			}
+			{bone "standl"
+				{parameters "ID=body;"}
+				{Matrix34 1 0 0 0 1 0 0 0 1 0 13 8}
+				{VolumeView "standl.ply"}
+				{bone "sidel"
+					{parameters "ID=body;"}
+					{Matrix34 1 0 0 0 1 0 0 0 1 0 22 -8}
+					{VolumeView "sidel.ply"}
+				}
+			}
+			{bone "endl"
+				{parameters "ID=body;"}
+				{Matrix34 1 0 0 0 1 0 0 0 1 37 0 0}
+				{VolumeView "endl.ply"}
+			}
+			{bone "swingl"
+				{parameters "ID=body;"}
+				{Matrix34 1 0 0 0 0.8829476 -0.4694716 0 0.4694716 0.8829476 36 21.5 9.1}
+				{VolumeView "swingl.ply"}
+				{bone revolute "wheell"
+					{parameters "ID=wheelleft;Support=1;Radius=0.48;"}
+					{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}
+					{VolumeView "wheell.ply"}
+				}
+			}
+			{bone "swinglb"
+				{parameters "ID=body;"}
+				{Matrix34 1 0 0 0 0.8829476 -0.4694716 0 0.4694716 0.8829476 -36 21.5 9.1}
+				{VolumeView "swinglb.ply"}
+				{bone revolute "wheellb"
+					{parameters "ID=wheelleft1;Support=1;Radius=0.48;"}
+					{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}
+					{VolumeView "wheell.ply"}
+				}
+			}
+			{bone "fxtracer"
+				{Matrix34 1 0 0 0 1 0 0 0 1 36 -18 0}
+			}
+			{bone "standr"
+				{parameters "ID=body;"}
+				{Matrix34 1 0 0 0 1 0 0 0 1 0 -13 8}
+				{VolumeView "standr.ply"}
+				{bone "sider"
+					{parameters "ID=body;"}
+					{Matrix34 1 0 0 0 1 0 0 0 1 0 -22 -8}
+					{VolumeView "sider.ply"}
+				}
+			}
+			{bone "endr"
+				{parameters "ID=body;"}
+				{Matrix34 1 0 0 0 1 0 0 0 1 -37 0 0}
+				{VolumeView "endr.ply"}
+			}
+			{bone "swingr"
+				{parameters "ID=body;"}
+				{Matrix34 1 0 0 0 0.8829476 0.4694716 0 -0.4694716 0.8829476 36 -21.5 9.1}
+				{VolumeView "swingr.ply"}
+				{bone revolute "wheelr"
+					{parameters "ID=wheelright;Support=1;Radius=0.48;"}
+					{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}
+					{VolumeView "wheell.ply"}
+				}
+			}
+			{bone "swingrb"
+				{parameters "ID=body;"}
+				{Matrix34 1 0 0 0 0.8829476 0.4694716 0 -0.4694716 0.8829476 -36 -21.5 9.1}
+				{VolumeView "swingrb.ply"}
+				{bone revolute "wheelrb"
+					{parameters "ID=wheelright1;Support=1;Radius=0.48;"}
+					{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}
+					{VolumeView "wheell.ply"}
+				}
+			}
+			{bone revolute "turret"
+				{parameters "ID=turret;"}
+				{speed 0.015}
+				{Matrix34 1 0 0 0 1 0 0 0 1 0 0 13.4}
+				{animation {sequence "repair" {file "turret_r.anm"}}}
+				{VolumeView "turret.ply"}
+				{bone "gunner"
+					{Matrix34 1 0 0 0 1 0 0 0 1 -21.8 7.2 12.85}
+				}
+				{bone "seat1"
+					{Matrix34 1 0 0 0 1 0 0 0 1 -21.8 7.2 12.85}
+				}
+				{bone "commander"
+					{Matrix34 1 0 0 0 1 0 0 0 1 -21.8 -7.2 12.85}
+				}
+				{bone "seat2"
+					{Matrix34 1 0 0 0 1 0 0 0 1 -21.8 -7.2 12.85}
+				}
+				{bone revolute "gun"
+					{parameters "ID=gun;"}
+					{limits 0 85} {speed 0.009}
+					{Matrix34 1 0 0 0 0 1 0 -1 0 0 0 20.6}
+					{animation {sequence "repair" {file "gun_r.anm"}}}
+					{VolumeView "gun.ply"}
+					{bone "tube00"
+						{parameters "ID=gun;"}
+						{Matrix34 1 0 0 0 1 0 0 0 1 0 0 4.52}
+						{VolumeView "tube00.ply"}
+					}
+					{bone "shooter00"
+						{Matrix34 1 0 0 0 0 -1 0 1 0 78 0 4.52}
+					}
+					{bone "fxshell00"
+						{Matrix34 0 0 1 1 0 0 0 1 0 2 -3.6 7}
+					}
+					{bone "tube01"
+						{parameters "ID=gun;"}
+						{Matrix34 1 0 0 0 1 0 0 0 1 0 0 -4.52}
+						{VolumeView "tube01.ply"}
+					}
+					{bone "shooter01"
+						{Matrix34 1 0 0 0 0 -1 0 1 0 78 0 -4.52}
+					}
+					{bone "fxshell01"
+						{Matrix34 0 0 -1 -1 0 0 0 1 0 2 -3.6 -7}
+					}
+					{bone "foresight1"
+						{Matrix34 1 0 0 0 0 -1 0 1 0 78 0 0}
+					}
+					{bone "visor1"
+						{Matrix34 1 0 0 0 1 0 0 0 1 7 4 0}
+					}
+				}
+				{bone "visor"
+					{Matrix34 1 0 0 0 1 0 0 0 1 -10 0 27}
+				}
+			}
+		}
+		{bone "emit1"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 -24 34 0}
+		}
+		{bone "driver1"
+			{Matrix34 1 0 0 0 1 0 0 0 1 -48 13 0}
+		}
+		{bone "emit2"
+			{Matrix34 0 1 0 -1 0 0 0 0 1 -24 -34 0}
+		}
+		{bone "driver2"
+			{Matrix34 1 0 0 0 1 0 0 0 1 -48 -13 0}
+		}
+	}
+}
+{Obstacle "obstacle" {Obb2 {Center 0 0} {Extent 42 13} {Axis 1 0}} {Rotate}}
+{Obstacle "close" {Obb2 {Center -6 0} {Extent 51 21} {Axis 1 0}} {Tags "close"} {Rotate}}
+{Obstacle "open" {Obb2 {Center 0 0} {Extent 45 26} {Axis 1 0}} {Tags "open"} {Rotate}}
+{Obstacle "legs" {Obb2 {Center 0 0} {Extent 4 38} {Axis 1 0}} {Tags "open"} {Rotate}}
+{Volume "body" {Box 80 26 6} {Bone "body"} {Position 0 0 8}}
+{Volume "standl" {Box 5.6 25 5} {Bone "standl"} {Position 0 11 0}}
+{Volume "wheelleft" {Cylinder 9.65 5.3} {Bone "wheell"} {Position 0 0 0}}
+{Volume "wheelleft1" {Cylinder 9.65 5.3} {Bone "wheellb"} {Position 0 0 0}}
+{Volume "standr" {Box 5.6 25 5} {Bone "standr"} {Position 0 -11 0}}
+{Volume "wheelright" {Cylinder 9.65 5.3} {Bone "wheelr"} {Position 0 0 0}}
+{Volume "wheelright1" {Cylinder 9.65 5.3} {Bone "wheelrb"} {Position 0 0 0}}
+{Volume "turret" {Box 32 30 10} {Bone "turret"} {Position -2 0 7.6}}
+{Volume "gun" {Box 24 9 17} {Bone "gun"} {Position 5 0 0}}
+{Volume "feed0" {Box 14 12 9} {Bone "gun"} {Position 2 0 13}}
+{Volume "cabinet0" {Box 11 6 15} {Bone "turret"} {Position -17 -15 10.6}}
+{Volume "barrel0" {Box 46 2 2} {Bone "tube00"} {Position 40 0 0}}
+{Volume "feed1" {Box 14 12 9} {Bone "gun"} {Position 2 0 -13}}
+{Volume "cabinet1" {Box 11 6 15} {Bone "turret"} {Position -17 15 10.6}}
+{Volume "barrel1" {Box 46 2 2} {Bone "tube01"} {Position 40 0 0}}

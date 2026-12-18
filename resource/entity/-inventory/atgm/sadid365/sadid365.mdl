@@ -1,0 +1,8 @@
+{Skeleton
+    {bone "body" {Orientation 1 0 0 0 -1 0 0 0 1}
+        {VolumeView "sd_round.ply"}
+        {bone "tail" {parameters "Voxels=0;"} {Matrix34 -1 0 0 0 0 -1 0 -1 0 -13 0 0}}
+    }
+}
+{Volume "body" {Box 26 3 3} {Bone "body"} {Position 0 0 0}}
+{Volume "select" {Box 26 4 4} {Bone "body"} {Position 0 0 0}}

@@ -1,0 +1,39 @@
+{Skeleton
+ {bone "basis"
+  {parameters "WheelRadius=0.34;SteerMax=32;"}
+  {Orientation 1 0 0 0 -1 0 0 0 1}
+  {bone "pivot_front" {Position 14.2 0 6.9}}
+  {bone "pivot_back" {Position -14.2 0 6.55}}
+  {bone "body" {parameters "ID=body;"} {VolumeView "frame.ply"}
+   {bone "engine" {parameters "ID=engine;"} {VolumeView "engine.ply"}}
+   {bone "fuel" {parameters "ID=fuel;"} {VolumeView "tank.ply"}}
+   {bone "seat" {VolumeView "seat.ply"}}
+   {bone "pipe" {VolumeView "pipe.ply"}}
+   {bone "driver" {Matrix34 0.985 0 -0.174 0 1 0 0.174 0 0.985 -4.0 0 0.75}}
+   {bone "commander" {Position -11.35 0 9.3}}
+   {bone "visor" {Position 2 0 30}}
+   {bone "lookout" {Position -9 0 33.5}}
+   {bone "fxstop1" {Position -19 0 18.6}}
+   {bone "fxsteam" {Position 3 0 11}}
+   {bone "fxfire1" {Position 1 -1 10}}
+   {bone "fxsmoke1" {Matrix34 -1 0 0 0 1 0 0 0 -1 -18 2.65 16}}
+   {bone revolute "steer" {parameters "ID=steer;"} {Position 8 0 20} {VolumeView "fork.ply"}
+    {bone "headlightl" {Position 3.2 0 1}}
+    {bone "fxlight" {Position 3.2 0 1}}
+    {bone revolute "wheel1" {parameters "ID=wheel1;Radius=0.345;"} {Matrix34 1 0 0 0 0 -1 0 1 0 6.2 0 -13.1} {VolumeView "front.ply"}}
+   }
+   {bone revolute "wheel2" {parameters "ID=wheel2;Radius=0.3275;"} {Matrix34 1 0 0 0 0 -1 0 1 0 -14.2 0 6.55} {VolumeView "rear.ply"}}
+  }
+  {bone "fxtrace1" {Position 14.2 0 0}}
+  {bone "fxtrace2" {Position -14.2 -0.35 0}}
+  {bone "fxtrace3" {Position -14.2 0.35 0}}
+  {bone "emit1" {Matrix34 0 -1 0 1 0 0 0 0 1 -2 12 0}}
+  {bone "emit2" {Matrix34 0 1 0 -1 0 0 0 0 1 -11 -12 0}}
+ }
+}
+{volume "body" {box 23 4.1 4.5} {bone "body"} {position -5.2 0 15.1}}
+{volume "fuel" {box 7 4.6 4} {bone "fuel"} {position 4 0 17.4}}
+{volume "engine" {box 7.6 5.2 8.3} {bone "engine"} {position 1.1 0 9.5}}
+{volume "steer" {box 1.8 4 15} {bone "steer"} {Matrix34 0.912 0 0.41 0 1 0 -0.41 0 0.912 2.8 0 -5.9}}
+{volume "wheel1" {Cylinder 6.9 1.82} {bone "wheel1"}}
+{volume "wheel2" {Cylinder 6.55 2.4} {bone "wheel2"}}

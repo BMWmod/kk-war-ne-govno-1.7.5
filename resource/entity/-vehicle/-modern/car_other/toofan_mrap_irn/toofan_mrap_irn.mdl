@@ -1,0 +1,165 @@
+{Skeleton
+ {Animation {Sequence "start"} {Sequence "stop"} {Sequence "rdoor"} {Sequence "doorl"} {Sequence "doorr"}}
+ {Bone revolute "basis"
+  {Limits 0 0}
+  {Parameters "Wheelradius=0.61;SteerMax=26;"}
+  {Orientation 1 0 0  0 -1 0  0 0 1}
+  {Bone "emit1" {Matrix34 0 -1 0  1 0 0  0 0 1  -2 35 0}}
+  {Bone "emit2" {Matrix34 0 1 0  -1 0 0  0 0 1  -2 -35 0}}
+  {Bone "emit3" {Matrix34 0.78801075 0.61566148 0 -0.61566148 0.78801075 0 0 0 1 -69 -15.8 0}}
+  {Bone "body"
+   {Parameters "ID=body;"}
+   {Position 0 0 15}
+   {VolumeView "body.ply"}
+   {Bone "frame" {VolumeView "frame.ply"}}
+   {Bone "cabin" {VolumeView "cabin.ply"}}
+   {Bone "nose" {VolumeView "nose.ply"}}
+   {Bone "rear" {VolumeView "rear.ply"}}
+   {Bone "doorl" {Parameters "ID=body;"} {Position 19.4 24.55 19} {VolumeView "doorl.ply"}
+    {Bone "glassl" {Parameters "ID=glass;"} {VolumeView "glassl.ply"}}}
+   {Bone "doorr" {Parameters "ID=body;"} {Position 19.4 -24.55 19} {VolumeView "doorr.ply"}
+    {Bone "glassr" {Parameters "ID=glass;"} {VolumeView "glassr.ply"}}}
+   {Bone "rdoor" {Parameters "ID=body;"} {Position -59.85 11 11} {VolumeView "rdoor.ply"}}
+   {Bone "glass" {Parameters "ID=glass;"} {VolumeView "glass.ply"}}
+   {Bone "engine" {Parameters "ID=engine;"} {Position 36 0 16}}
+   {Bone "driver" {Position 9 10 11.6}}
+   {Bone "seat7" {Position 9 -10 11.6}}
+   {Bone "visor1" {Position 20 9 32}}
+   {Bone "visor" {Position 20 0 32}}
+   {Bone "fxfire1" {Position 36 0 23}}
+   {Bone "fxfire2" {Position -3 -12 3}}
+   {Bone "fxsteam" {Position 49 0 22}}
+   {Bone "fxlight" {Position 54 0 15}}
+   {Bone "headlightl" {Position 53 18 15}}
+   {Bone "headlightr" {Position 53 -18 15}}
+   {Bone "fxstop1" {Matrix34 -1 0 0  0 -1 0  0 0 1  -59.7 -17 8.7}}
+   {Bone "fxstop2" {Matrix34 -1 0 0  0 -1 0  0 0 1  -59.7 17 8.7}}
+   {Bone "fxsmoke1" {Matrix34 -1 0 0  0 -1 0  0 0 1  -56 -10 0}}
+   {Bone "seat1" {Matrix34 0 -1 0  1 0 0  0 0 1  -23.2 12 11.6}}
+   {Bone "seat2" {Matrix34 0 1 0  -1 0 0  0 0 1  -23.2 -12 11.6}}
+   {Bone "seat3" {Matrix34 0 -1 0  1 0 0  0 0 1  -36.15 12 11.6}}
+   {Bone "seat4" {Matrix34 0 1 0  -1 0 0  0 0 1  -36.15 -12 11.6}}
+   {Bone "seat5" {Matrix34 0 -1 0  1 0 0  0 0 1  -49.099999999999994 12 11.6}}
+   {Bone "seat6" {Matrix34 0 1 0  -1 0 0  0 0 1  -49.099999999999994 -12 11.6}}
+   {Bone revolute "turret"
+    {Parameters "ID=turret;"}
+    {Position -9 0 41.85}
+    {Speed 0.02}
+    {VolumeView "turret.ply"}
+    {Bone "gunner" {Position -4.1 -0.9 -18}}
+    {Bone revolute "gun"
+     {Parameters "ID=gun;"}
+     {Speed 0.02}
+     {Limits -5 36}
+     {Matrix34 1 0 0  0 0 1  0 -1 0  8 0 7.5}
+     {VolumeView "gun.ply"}
+     {Bone "foresight1" {Matrix34 1 0 0  0 0 -1  0 1 0  25.8 0 0}}
+     {Bone "fxshell" {Matrix34 1 0 0  0 0 -1  0 1 0  -2 0 1.75}}
+     {Bone "visor-mgun" {Matrix34 1 0 0  0 0 -1  0 1 0  -4 3 0}}
+    }
+   }
+  }
+  {Bone revolute "steer_l1"
+   {Matrix34 1 0 0  0 -1 0  0 0 -1  34 20 12.2}
+   {Bone revolute "wheell1"
+    {Parameters "ID=wheelleft1;"}
+    {Orientation 1 0 0  0 0 1  0 -1 0}
+    {VolumeView "wheel_l.ply"}
+   }
+  }
+  {Bone revolute "wheell2"
+   {Parameters "ID=wheelleft2;"}
+   {Matrix34 1 0 0  0 0 -1  0 1 0  -35 20 12.2}
+   {VolumeView "wheel_l.ply"}
+  }
+  {Bone "fxtracel1" {Matrix34 1 0 0  0 -1 0  0 0 -1  -35 20 0.02}}
+  {Bone "fxtracel2" {Matrix34 1 0 0  0 -1 0  0 0 -1  34 20 0.02}}
+  {Bone "fxtracel3" {Matrix34 1 0 0  0 -1 0  0 0 -1  -35 20 0.02}}
+  {Bone revolute "steer_r1"
+   {Matrix34 1 0 0  0 -1 0  0 0 -1  34 -20 12.2}
+   {Bone revolute "wheelr1"
+    {Parameters "ID=wheelright1;"}
+    {Orientation 1 0 0  0 0 1  0 -1 0}
+    {VolumeView "wheel_r.ply"}
+   }
+  }
+  {Bone revolute "wheelr2"
+   {Parameters "ID=wheelright2;"}
+   {Matrix34 1 0 0  0 0 -1  0 1 0  -35 -20 12.2}
+   {VolumeView "wheel_r.ply"}
+  }
+  {Bone "fxtracer1" {Matrix34 1 0 0  0 -1 0  0 0 -1  -35 -20 0.02}}
+  {Bone "fxtracer2" {Matrix34 1 0 0  0 -1 0  0 0 -1  34 -20 0.02}}
+  {Bone "fxtracer3" {Matrix34 1 0 0  0 -1 0  0 0 -1  -35 -20 0.02}}
+ }
+}
+{Volume "body" {Box 112 22 6} {Bone "body"} {Position -1 0 3}}
+{Volume "body1" {Box 75 37 2} {Bone "body"} {Position -19 0 10.5}}
+{Volume "body2" {Box 34 46 9} {Bone "body"} {Position -1 0 4}}
+{Volume "body4" {Box 26 21 6} {Bone "body"} {Position 34 0 7}}
+{Volume "body3" {Box 8 40 7} {Bone "body"} {Position 54 0 9}}
+{Volume "fuel" {Box 23 8 6} {Bone "body"} {Position -3 -16 3}}
+{Volume "engine" {Box 30 27 15} {Bone "engine"} {Position 0 0 0}}
+{Volume "mrap" {Box 76 19 3} {Bone "body"} {Position -19 0 0.7}}
+{Volume "cabin" {Box 2 41 15} {Bone "body"} {Position 21 0 18}}
+{Volume "cabin1" {Box 39 36 1.3} {Bone "body"} {Position -38.5 0 39.4}}
+{Volume "cabin2" {Box 15 36 1.3} {Bone "body"} {Position 8.5 0 39.4}}
+{Volume "cabin3" {Box 21.8 1.85 27.5} {Bone "rdoor"} {Matrix34 0 1 0 -1 0 0 0 0 1 1 -11 14}}
+{Volume "glass" {Box 0.98 34 13} {Bone "glass"} {Matrix34 0.90796 0 0.41906 0 1 0 -0.41906 0 0.90796 19 0 32.5}}
+{Volume "cabin4" {Box 59 2 14} {Bone "body"} {Position -28.5 20.7 19}}
+{Volume "cabin26" {Box 17.65 2.4 13} {Bone "doorl"} {Position -9.57 -3.47 0.5}}
+{Volume "cabin28" {Box 2 2 11} {Bone "body"} {Position 19.6 20.8 20}}
+{Volume "cabin30" {Box 13.8 2 1.9} {Bone "doorl"} {Position -10.95 -6.11 18.3}}
+{Volume "cabin32" {Box 16.9 2 2.2} {Bone "doorl"} {Position -9.61 -3.25 8.05}}
+{Volume "cabin6" {Box 2 9 27} {Bone "body"} {Position -57 15.5 25}}
+{Volume "cabin8" {Box 20 9 1.3} {Bone "body"} {Position -9 13.6 39.4}}
+{Volume "cabin10" {Box 59 2 2} {Bone "body"} {Position -28.5 20 27}}
+{Volume "cabin12" {Box 59 2 2.35} {Bone "body"} {Position -28.5 17.6 37.85}}
+{Volume "glass1" {Box 9 1.5 9} {Bone "glass"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -47 19.5 32.5}}
+{Volume "glass2" {Box 9 1.5 9} {Bone "glass"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -35 19.5 32.5}}
+{Volume "glass3" {Box 9 1.5 9} {Bone "glass"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -23 19.5 32.5}}
+{Volume "glass4" {Box 9 1.5 9} {Bone "glass"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -11 19.5 32.5}}
+{Volume "glass5" {Box 12.45 1.5 9} {Bone "glassl"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -10.6 -4.32 13.4}}
+{Volume "cabin14" {Box 6 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -55 19.2 32.5}}
+{Volume "cabin15" {Box 3 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -41 19.2 32.5}}
+{Volume "cabin16" {Box 3 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -29 19.2 32.5}}
+{Volume "cabin17" {Box 3 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -17 19.2 32.5}}
+{Volume "cabin18" {Box 7 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -2.5 19.2 32.5}}
+{Volume "cabin19" {Box 2.7 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 18 19.2 32.5}}
+{Volume "cabin34" {Box 2.14 2 9} {Bone "doorl"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -17.4 -4.58 13.4}}
+{Volume "cabin36" {Box 1.83 2 9} {Bone "doorl"} {Matrix34 1 0 0 0 0.95578 0.29409 0 -0.29409 0.95578 -3.9 -4.58 13.4}}
+{Volume "turret5" {Box 8.56 1.52 9.43} {Bone "turret"} {Matrix34 0.682 0.73136 0 -0.73136 0.682 0 0 0 1 -9.86 9.54 4.87}}
+{Volume "turret1" {Box 1.2 10.5 11.8} {Bone "turret"} {Position 10.7 7.7 6.22}}
+{Volume "turret3" {Box 17 1.5 9} {Bone "turret"} {Position 0 13.2 5}}
+{Volume "cabin5" {Box 59 2 14} {Bone "body"} {Position -28.5 -20.7 19}}
+{Volume "cabin27" {Box 17.65 2.4 13} {Bone "doorr"} {Position -9.57 3.47 0.5}}
+{Volume "cabin29" {Box 2 2 11} {Bone "body"} {Position 19.6 -20.8 20}}
+{Volume "cabin31" {Box 13.8 2 1.9} {Bone "doorr"} {Position -10.95 6.11 18.3}}
+{Volume "cabin33" {Box 16.9 2 2.2} {Bone "doorr"} {Position -9.61 3.25 8.05}}
+{Volume "cabin7" {Box 2 9 27} {Bone "body"} {Position -57 -15.5 25}}
+{Volume "cabin9" {Box 20 9 1.3} {Bone "body"} {Position -9 -13.6 39.4}}
+{Volume "cabin11" {Box 59 2 2} {Bone "body"} {Position -28.5 -20 27}}
+{Volume "cabin13" {Box 59 2 2.35} {Bone "body"} {Position -28.5 -17.6 37.85}}
+{Volume "glass6" {Box 9 1.5 9} {Bone "glass"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -47 -19.5 32.5}}
+{Volume "glass7" {Box 9 1.5 9} {Bone "glass"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -35 -19.5 32.5}}
+{Volume "glass8" {Box 9 1.5 9} {Bone "glass"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -23 -19.5 32.5}}
+{Volume "glass9" {Box 9 1.5 9} {Bone "glass"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -11 -19.5 32.5}}
+{Volume "glass10" {Box 12.45 1.5 9} {Bone "glassr"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -10.6 4.32 13.4}}
+{Volume "cabin20" {Box 6 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -55 -19.2 32.5}}
+{Volume "cabin21" {Box 3 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -41 -19.2 32.5}}
+{Volume "cabin22" {Box 3 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -29 -19.2 32.5}}
+{Volume "cabin23" {Box 3 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -17 -19.2 32.5}}
+{Volume "cabin24" {Box 7 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -2.5 -19.2 32.5}}
+{Volume "cabin25" {Box 2.7 2 10} {Bone "body"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 18 -19.2 32.5}}
+{Volume "cabin35" {Box 2.14 2 9} {Bone "doorr"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -17.4 4.58 13.4}}
+{Volume "cabin37" {Box 1.83 2 9} {Bone "doorr"} {Matrix34 1 0 0 0 0.95578 -0.29409 0 0.29409 0.95578 -3.9 4.58 13.4}}
+{Volume "turret6" {Box 8.56 1.52 9.43} {Bone "turret"} {Matrix34 0.682 -0.73136 0 0.73136 0.682 0 0 0 1 -9.86 -9.54 4.87}}
+{Volume "turret2" {Box 1.2 10.5 11.8} {Bone "turret"} {Position 10.7 -7.7 6.22}}
+{Volume "turret4" {Box 17 1.5 9} {Bone "turret"} {Position 0 -13.2 5}}
+{Volume "turret" {Box 1.4 15 9} {Bone "turret"} {Position -11.8 0 5}}
+{Volume "gun" {Box 11 3 2.7} {Bone "gun"} {Position -1 0 0}}
+{Volume "gun1" {Box 19.5 1.3 1.3} {Bone "gun"} {Position 14 0 0}}
+{Volume "wheelleft1" {Cylinder 12.2 7.7} {Bone "wheell1"} {Position 0 0 0}}
+{Volume "wheelleft2" {Cylinder 12.2 7.7} {Bone "wheell2"} {Position 0 0 0}}
+{Volume "wheelright1" {Cylinder 12.2 7.7} {Bone "wheelr1"} {Position 0 0 0}}
+{Volume "wheelright2" {Cylinder 12.2 7.7} {Bone "wheelr2"} {Position 0 0 0}}

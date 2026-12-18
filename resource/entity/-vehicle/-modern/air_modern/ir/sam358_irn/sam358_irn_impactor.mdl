@@ -1,0 +1,11 @@
+{Skeleton
+ {bone "root"
+  {Orientation 1 0 0 0 -1 0 0 0 1}
+  {bone "body"
+   {VolumeView "air_body.ply"}
+   {bone "tail" {Position -30 0 0}}
+   {bone "nozzle" {Position -30 0 0} {VolumeView "glow.ply"}}
+  }
+ }
+}
+{Volume "body" {Box 62 4 4} {Bone "body"} {Position 0 0 0}}

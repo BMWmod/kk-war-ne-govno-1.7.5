@@ -1,0 +1,22 @@
+{Skeleton
+    {bone "body"
+        {Orientation 1 0 0  0 -1 0  0 0 1}
+        {VolumeView "body.ply"}
+        {bone "tail1" {Matrix34 -1 0 0 0 0 1 0 1 0 -33 0 0}}
+        {bone "tail"
+            {parameters "Voxels=0;"}
+            {Matrix34 -1 0 0  0 0 1  0 1 0  -33 0 0}
+        }
+    }
+}
+{Volume "body" {Box 66 6 6} {Bone "body"} {Position -0.06 0 0}}
+{Volume "select" {Box 66 12 12} {Bone "body"} {Position -0.06 0 0}}
+{Extender "preview"
+    {"Stuff"
+        {camera {origin 18 -38 16} {lookat 0 0 0} {fov 38} {horizon 0}}
+        {lights
+            {"0" {type point} {position 14 -14 22}}
+            {"1" {type directional} {direction 0.1 0.3 -0.5}}
+        }
+    }
+}

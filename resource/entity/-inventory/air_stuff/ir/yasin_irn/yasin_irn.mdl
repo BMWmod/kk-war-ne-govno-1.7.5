@@ -1,0 +1,24 @@
+{Skeleton
+ {animation {sequence "open_wing" {speed 1}}}
+    {bone "body"
+        {Orientation 1 0 0  0 -1 0  0 0 1}
+        {VolumeView "body.ply"}
+        {bone "glide0" {Matrix34 0.190809 0.9816272 0 -0.9816272 0.190809 -0 -0 0 1 13.98 3.18 2.52} {VolumeView "glide0.ply"}}
+{bone "glide1" {Matrix34 0.190809 -0.9816272 0 0.9816272 0.190809 0 0 0 1 13.98 -3.18 2.52} {VolumeView "glide1.ply"}}
+{bone "tail"
+            {parameters "Voxels=0;"}
+            {Matrix34 -1 0 0  0 0 1  0 1 0  -30 0 0}
+        }
+    }
+}
+{Volume "body" {Box 61 6 6} {Bone "body"} {Position -0.06 0 0}}
+{Volume "select" {Box 66 12 12} {Bone "body"} {Position -0.06 0 0}}
+{Extender "preview"
+    {"Stuff"
+        {camera {origin 18 -38 16} {lookat 0 0 0} {fov 38} {horizon 0}}
+        {lights
+            {"0" {type point} {position 14 -14 22}}
+            {"1" {type directional} {direction 0.1 0.3 -0.5}}
+        }
+    }
+}

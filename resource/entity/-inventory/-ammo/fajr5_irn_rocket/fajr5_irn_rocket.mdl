@@ -1,0 +1,21 @@
+{Skeleton
+	{bone "rocket"
+		{Matrix34 1 0 0 0 -1 0 0 0 1 0 0 0}
+		{VolumeView "rocket.ply"}
+		{bone "tail"
+			{Matrix34 -1 0 0 0 0 1 0 1 0 -63 0 0}
+		}
+	}
+}
+{Volume "body" {Box 125 6 6} {Bone "rocket"} {Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}}
+{Volume "select" {Box 125 6 6} {Bone "rocket"} {Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}}
+{Extender "preview"
+    {"Stuff"
+        {camera {origin 20 -270 -10} {lookat 0 0 0} {fov 31} {horizon -180}}
+        {lights
+            {"0" {type point} {position 4 -14 15}}
+            {"1" {type directional} {direction -0.07 0.38 -0.32}}
+            {"2" {type point} {position -8 -13 10}}
+        }
+    }
+}

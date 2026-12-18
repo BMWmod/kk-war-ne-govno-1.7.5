@@ -1,0 +1,115 @@
+{Skeleton
+	{animation
+		{sequence "basis" {speed 0.1}}
+		{sequence "engine_start" {speed 0.6}}
+		{sequence "engine_work" {speed 0.6}}
+		{sequence "engine_stop" {speed 0.6}}
+		{sequence "fly" {speed 0.3}}
+		{sequence "damage_fly" {speed 0.3}}
+	}
+	{bone "basis"
+		{parameters "SteerMax=20;Wheelradius=0.15;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone revolute "rudder_proj"
+			{limits -20 20}
+			{speed 0.04}
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-0.940851	0	1.02293
+			}
+			{bone revolute "elevator_proj"
+				{limits -20 20}
+				{speed 0.04}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					2.77382	0	0
+				}
+			}
+		}
+		{bone "pivot_front"
+			{Position 23.527	0	0}
+			{bone "supportfront"
+				{parameters "support;"}
+				{Position 1.03631	0	0}
+			}
+		}
+		{bone "pivot_back"
+			{Position -22.8551	0	0}
+			{bone "supportleft"
+				{parameters "support;"}
+				{Position -0.73724	24.4453	0}
+			}
+			{bone "supportright"
+				{parameters "support;"}
+				{Position 0.520365	-24.0468	0}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position -0.0355206	0	0}
+			{VolumeView "air_body.ply"}
+			{bone "body_systems"
+				{Position 3.02628	0	-0.9133}
+			}
+			{bone "ir_2gen_emitter"
+				{Position -7.39455	-0.885384	6.56151}
+			}
+			{bone "ir_1gen_emitter"
+				{Position -8.66167	-0.885384	6.56151}
+			}
+			{bone "visor_ols"
+				{Position 31.7498	0.0639801	-0.0193244}
+			}
+			{bone "aiming_mark"
+				{Position 31.7498	0.0639801	-0.0193244}
+			}
+			{bone revolute "foresight1_rot"
+				
+				{speed 1}
+				{Position 31.0286	0.0639801	-0.239013}
+				{bone revolute "foresight1"
+					{limits -85 85}
+					{speed 1}
+					{Matrix34
+						1	0	0
+						0	0	-1
+						0	1	0
+						0.243561	0	0
+					}
+				}
+			}
+			{bone "foresight_spawn"
+				{Position 12.8131	-0.0394897	-0.0849448}
+			}
+			{bone "part1" {parameters "ID=engine;"} {Position -24 0 0}}
+   {bone "visor_ols1" {Position 27 0 0}}
+   {bone "tail" {Position -30 0 0}}
+   {bone "engine_exhaust" {Position -30 0 0}}
+   {bone "part4" {Position -25 0 0}}
+   {bone "nozzle" {Position -30 0 0} {VolumeView "glow.ply"}}
+   
+   {bone revolute "aileron1" {limits -15 15} {speed 0.27} {Position -23 3 0}}
+   {bone revolute "aileron2" {limits -15 15} {speed 0.27} {Position -23 -3 0}}
+   {bone revolute "elevator1" {limits -15 15} {speed 0.27} {Position -22 2 0}}
+   {bone revolute "elevator2" {limits -15 15} {speed 0.27} {Position -22 -2 0}}
+   {bone "tail1"}
+   {bone "tail2"}
+  }
+ }
+}
+{Obstacle "rectangle1" {Obb2 {Center 0 0} {Extent 4 3} {Axis -1 0}} {Rotate}}
+{Volume "body" {Box 44 3.8 3.8} {Bone "body"} {Position 0 0 0}}
+{Volume "engine" {Box 7 3.5 3.5} {Bone "part1"} {Position -1 0 0}}
+{Volume "ols" {Box 6 3.6 3.6} {Bone "body"} {Position 26.8 0 0}}
+{Volume "fuel_tank_internal_a" {Box 9 2.9 2.9} {Bone "body"} {Position -10 0 0}}
+{Volume "electronics" {Box 5 2.9 2.9} {Bone "body"} {Position 20 0 0}}
+{Volume "body1" {Box 5 24 0.22} {Bone "body"} {Matrix34 1 0 0  0 0.707107 0.707107  0 -0.707107 0.707107  -17 0 0}}
+{Volume "body2" {Box 5 24 0.22} {Bone "body"} {Matrix34 1 0 0  0 0.707107 -0.707107  0 0.707107 0.707107  -17 0 0}}

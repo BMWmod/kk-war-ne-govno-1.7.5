@@ -1,0 +1,117 @@
+{Skeleton
+ {Animation {Sequence "start"} {Sequence "stop"} {Sequence "travel"} {Sequence "radar_loop" {speed 0.5}} {Sequence "visor1"}}
+ {Bone "basis"
+  {Parameters "Wheelradius=0.5335;SteerMax=28;"}
+  {Orientation 1 0 0  0 -1 0  0 0 1}
+  {Bone "emit1" {Matrix34 0 -1 0  1 0 0  0 0 1  75 34 0.75}}
+  {Bone "emit2" {Matrix34 0 1 0  -1 0 0  0 0 1  75 -34 0.75}}
+  {Bone "jacks" {Position 0 0 11} {VolumeView "jacks.ply"}}
+  {Bone "body"
+   {Parameters "ID=body;"} {Position 0 0 18} {VolumeView "body.ply"}
+   {Bone "bodyback" {Parameters "ID=bodyback;"} {VolumeView "deck.ply"}}
+   {Bone "shelter" {VolumeView "shelter.ply"}}
+   {Bone "generator" {VolumeView "generator.ply"}}
+   {Bone "cabin" {Parameters "ID=cabin;"} {VolumeView "cabin.ply"}}
+   {Bone "glass" {Parameters "ID=glass;"} {VolumeView "glass.ply"}}
+   {Bone "engine" {Parameters "ID=engine;"} {Position 71 0 4}}
+   {Bone "driver" {Position 67 10 11}}
+   {Bone "commander" {Position 67 -10 11}}
+   {Bone "visor1" {Matrix34 0 0 -1  0 1 0  1 0 0  -32 0 79}}
+   {Bone "visor2" {Position 89 10 31}}
+   {Bone "fxfire1" {Position 71 0 8}}
+   {Bone "fxfire2" {Position 5 16 1}}
+   {Bone "fxsteam" {Position 82 0 12}}
+   {Bone "fxlight" {Position 91 0 3}}
+   {Bone "headlightl" {Position 91 17 4}}
+   {Bone "headlightr" {Position 91 -17 4}}
+   {Bone "fxstop1" {Matrix34 -1 0 0  0 -1 0  0 0 1  -95 -14 -1}}
+   {Bone "fxstop2" {Matrix34 -1 0 0  0 -1 0  0 0 1  -95 14 -1}}
+   {Bone "fxsmoke1" {Matrix34 0 -1 0  1 0 0  0 0 1  31 -24 -10}}
+   {Bone "radar" {Position -32 0 45} {VolumeView "radar.ply"}
+    {Bone "feed" {VolumeView "feed.ply"}}
+    {Bone "wingl" {Matrix34 -0.309016994 0.951056516 0  -0.951056516 -0.309016994 0  0 0 1  -15 22 30} {VolumeView "wingl.ply"}}
+    {Bone "wingr" {Matrix34 -0.309016994 -0.951056516 0  0.951056516 -0.309016994 0  0 0 1  -15 -22 30} {VolumeView "wingr.ply"}}
+   }
+  }
+  {Bone "pivot_front" {Parameters "ID=body;"} {Position 68 0 10.67}
+   {Bone revolute "steer_l" {Matrix34 1 0 0  0 -1 0  0 0 -1  0 19 0}
+    {Bone prizmatic "suspension_l1" {Parameters "speed2=2;"} {Limits -0.05 0.1} {Orientation 1 0 0  0 -1 0  0 0 -1}
+     {Bone revolute "wheell1" {Parameters "ID=wheelleft1;"} {Orientation 1 0 0  0 0 -1  0 1 0} {VolumeView "wheel_l.ply"}
+     }
+    }
+   }
+   {Bone "fxtracel1" {Matrix34 -1 0 0  0 -1 0  0 0 1  0 19 -10.65}}
+   {Bone revolute "steer_r" {Matrix34 1 0 0  0 -1 0  0 0 -1  0 -19 0}
+    {Bone prizmatic "suspension_r1" {Parameters "speed2=2;"} {Limits -0.05 0.1} {Orientation 1 0 0  0 -1 0  0 0 -1}
+     {Bone revolute "wheelr1" {Parameters "ID=wheelright1;"} {Orientation 1 0 0  0 0 -1  0 1 0} {VolumeView "wheel_r.ply"}
+     }
+    }
+   }
+   {Bone "fxtracer1" {Matrix34 -1 0 0  0 -1 0  0 0 1  0 -19 -10.65}}
+  }
+  {Bone "pivot_back" {Parameters "ID=body;"} {Position -50.5 0 10.67}
+    {Bone prizmatic "suspension_l2" {Parameters "speed2=2;"} {Limits -0.05 0.1} {Position 12.5 19 0}
+     {Bone revolute "wheell2" {Parameters "ID=wheelleft2;"} {Orientation 1 0 0  0 0 -1  0 1 0} {VolumeView "wheel_l.ply"}
+      {Bone "duall2" {Position 0 0 -7} {VolumeView "wheel_pair.ply"}}
+     }
+    }
+   {Bone "fxtracel2" {Matrix34 -1 0 0  0 -1 0  0 0 1  12.5 19 -10.65}}
+    {Bone prizmatic "suspension_l3" {Parameters "speed2=2;"} {Limits -0.05 0.1} {Position -12.5 19 0}
+     {Bone revolute "wheell3" {Parameters "ID=wheelleft3;"} {Orientation 1 0 0  0 0 -1  0 1 0} {VolumeView "wheel_l.ply"}
+      {Bone "duall3" {Position 0 0 -7} {VolumeView "wheel_pair.ply"}}
+     }
+    }
+   {Bone "fxtracel3" {Matrix34 -1 0 0  0 -1 0  0 0 1  -12.5 19 -10.65}}
+    {Bone prizmatic "suspension_r2" {Parameters "speed2=2;"} {Limits -0.05 0.1} {Position 12.5 -19 0}
+     {Bone revolute "wheelr2" {Parameters "ID=wheelright2;"} {Orientation 1 0 0  0 0 -1  0 1 0} {VolumeView "wheel_r.ply"}
+      {Bone "dualr2" {Position 0 0 7} {VolumeView "wheel_pair.ply"}}
+     }
+    }
+   {Bone "fxtracer2" {Matrix34 -1 0 0  0 -1 0  0 0 1  12.5 -19 -10.65}}
+    {Bone prizmatic "suspension_r3" {Parameters "speed2=2;"} {Limits -0.05 0.1} {Position -12.5 -19 0}
+     {Bone revolute "wheelr3" {Parameters "ID=wheelright3;"} {Orientation 1 0 0  0 0 -1  0 1 0} {VolumeView "wheel_r.ply"}
+      {Bone "dualr3" {Position 0 0 7} {VolumeView "wheel_pair.ply"}}
+     }
+    }
+   {Bone "fxtracer3" {Matrix34 -1 0 0  0 -1 0  0 0 1  -12.5 -19 -10.65}}
+  }
+ }
+}
+{Obstacle "rectangle02" {Obb2 {Center -1.65 0} {Extent 93 23.5} {Axis 1 0}} {Rotate}}
+{Volume "wheelleft1" {Cylinder 10.67 7} {Bone "wheell1"} {Position 0 0 0}}
+{Volume "wheelright1" {Cylinder 10.67 7} {Bone "wheelr1"} {Position 0 0 0}}
+{Volume "wheelleft2" {Cylinder 10.67 13.7} {Bone "wheell2"} {Position 0 0 -3.5}}
+{Volume "wheelleft3" {Cylinder 10.67 13.7} {Bone "wheell3"} {Position 0 0 -3.5}}
+{Volume "wheelright2" {Cylinder 10.67 13.7} {Bone "wheelr2"} {Position 0 0 3.5}}
+{Volume "wheelright3" {Cylinder 10.67 13.7} {Bone "wheelr3"} {Position 0 0 3.5}}
+{Volume "legl" {Box 5 5 14} {Bone "body"} {Position 51 26 7}}
+{Volume "rearlegl" {Box 5 5 14} {Bone "body"} {Position -84 26 7}}
+{Volume "frontlegl" {Box 3 3 18} {Bone "jacks"} {Position 51 26 10}}
+{Volume "backlegl" {Box 3 3 18} {Bone "jacks"} {Position -84 26 10}}
+{Volume "glass1" {Box 24 0.52 16} {Bone "glass"} {Position 71 21 28}}
+{Volume "cabinl" {Box 31 1.1 10} {Bone "body"} {Position 72 21 13}}
+{Volume "commander_triplexl" {Box 9 41 23} {Bone "wingl"} {Position 10 21 -1}}
+{Volume "legr" {Box 5 5 14} {Bone "body"} {Position 51 -26 7}}
+{Volume "rearlegr" {Box 5 5 14} {Bone "body"} {Position -84 -26 7}}
+{Volume "frontlegr" {Box 3 3 18} {Bone "jacks"} {Position 51 -26 10}}
+{Volume "backlegr" {Box 3 3 18} {Bone "jacks"} {Position -84 -26 10}}
+{Volume "glass2" {Box 24 0.52 16} {Bone "glass"} {Position 71 -21 28}}
+{Volume "cabinr" {Box 31 1.1 10} {Bone "body"} {Position 72 -21 13}}
+{Volume "commander_triplexr" {Box 9 41 23} {Bone "wingr"} {Position 10 -21 -1}}
+{Volume "body" {Box 175 21 6} {Bone "body"} {Position -3 0 -1}}
+{Volume "bodyback" {Box 148 46 3} {Bone "bodyback"} {Position -19 0 7}}
+{Volume "shelter" {Box 66 43 36} {Bone "body"} {Position 17 0 27}}
+{Volume "generator" {Box 37 37 25} {Bone "body"} {Position -68 0 22}}
+{Volume "mast" {Box 17 17 36} {Bone "body"} {Position -32 0 27}}
+{Volume "engine" {Box 26 23 14} {Bone "engine"} {Position 0 0 0}}
+{Volume "fuel_tank_internal_a" {Box 45 11 13} {Bone "body"} {Position 5 16 -3}}
+{Volume "cabin" {Box 34 43 2} {Bone "body"} {Position 71 0 10}}
+{Volume "cabin1" {Box 32 43 3} {Bone "body"} {Position 71 0 40}}
+{Volume "cabin2" {Box 2 43 28} {Bone "body"} {Position 56 0 25}}
+{Volume "cabin3" {Box 6 43 12} {Bone "body"} {Position 85 0 15}}
+{Volume "bumper" {Box 6 45 12} {Bone "body"} {Position 87 0 2}}
+{Volume "driver_panel" {Box 4 12 4} {Bone "body"} {Position 80 10 20}}
+{Volume "gunner_panel" {Box 3 11 6} {Bone "body"} {Position 79 -10 22}}
+{Volume "commander_triplex" {Box 9 44 31} {Bone "radar"} {Position -6 0 30}}
+{Volume "horn" {Box 8 7 15} {Bone "radar"} {Position 36 0 29}}
+{Volume "glass" {Box 0.62 41 17} {Bone "glass"} {Matrix34 0.98418 0 0.17715  0 1 0  -0.17715 0 0.98418  86.87 0 29.5}}

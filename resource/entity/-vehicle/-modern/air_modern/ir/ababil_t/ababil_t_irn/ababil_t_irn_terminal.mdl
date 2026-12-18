@@ -1,0 +1,25 @@
+{Skeleton
+ {animation {sequence "move" {speed 0.6}}}
+ {bone "root" {Orientation 1 0 0 0 -1 0 0 0 1}
+  {bone "body" {Orientation 1 0 0 0 0 1 0 -1 0}
+   {VolumeView "hull.ply"}
+   {bone "foresight_spawn" {Position 29 0 0}}
+{bone "part1" {parameters "ID=engine;"} {Position -19 0 0} {VolumeView "motor.ply"}
+    {bone "kolpak" {Position -3.92 0 0} {VolumeView "hub.ply"}
+       {bone "propeller" {VolumeView "blades.ply"}}
+    }
+}
+{bone "tail1" {parameters "ID=body;"} {VolumeView "fin1.ply"}}
+{bone "tail2" {parameters "ID=body;"} {VolumeView "fin2.ply"}}
+  }
+ }
+}
+{Volume "body" {Box 41 5.63 5.62} {Bone "body"} {Position 1.5 0 0}}
+{Volume "engine" {Box 4.1 7.7 3.8} {Bone "part1"} {Position -1.98 0 0}}
+{Volume "body1" {Box 8.4 25.8 0.78} {Bone "body"} {Position -14.18 -15 -1.84}}
+{Volume "body3" {Box 5.2 12 0.64} {Bone "body"} {Position 13.58 -7.35 2.42}}
+{Volume "tail1" {Box 5.8 0.64 10.6} {Bone "tail1"} {Position -16.74 -15.4 3.54}}
+{Volume "body2" {Box 8.4 25.8 0.78} {Bone "body"} {Position -14.18 15 -1.84}}
+{Volume "body4" {Box 5.2 12 0.64} {Bone "body"} {Position 13.58 7.35 2.42}}
+{Volume "tail2" {Box 5.8 0.64 10.6} {Bone "tail2"} {Position -16.74 15.4 3.54}}
+{Volume "select" {Box 48 56 14} {Bone "body"} {Position 0 0 3}}
