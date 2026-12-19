@@ -135,6 +135,13 @@
     ("radius" r(107))
     ("vision_radar_shipSAM")
 }
+{"radarX_around_elm2084"	;Iron Dome EL/M-2084: as radarX_around_sampt, drones to 470 m
+    ("uncover" u(1))
+    ("h_fov" h(360))
+    ("v_fov" v(90))
+    ("radius" r(107))
+    ("vision_radar_elm2084")
+}
 {"radarX_patriot_130km"
     ("uncover" u(1))
     ("h_fov" h(90))

@@ -355,6 +355,25 @@
     {mods {stand 1}}
 )
 
+(define "vision_radar_elm2084"	; Iron Dome EL/M-2084: as vision_radar_shipSAM, but drones are seen out to the Tamir's aim range (470 m at r 107)
+    {rules
+        ("human_invisible")
+        ("ground_veh_invisible")
+        ("stealth_plane_in_rad_spectre" radar(1) stand_radar(1))
+        {small_UAV  4.4            {still 1.4}}
+        {UAV  4.4            {still 1.4}}
+        {plane  5.2 {still 1.8}}
+        {helicopter  3.5 {still 2}}
+        ("marine_in_rad_spectre" radar(1) stand_radar(1))
+		{missile 0.001} {targetable_missile 8}
+		{impactor 0.001} {targetable_impactor 6.2} {glide_bomb 6.2}
+        {proj_point 10}
+		{antirad_point 9}
+		{large_antirad_point 15}
+    }
+    {mods {stand 1}}
+)
+
 (define "vision_radar_X_band_small"
     {rules
         ("human_invisible")
