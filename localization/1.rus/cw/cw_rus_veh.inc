@@ -1487,6 +1487,9 @@
 {"spike_lr_stan"						"<c(FFFFFF)e(shadow)>Spike-LR</c>"}
 {"almas_stan_irg"						"<c(FFFFFF)e(shadow)>Almas</c>"}
 {"almas_lbn_irn" "<c(FFFFFF)e(shadow)>ПТРК Almas</c>"}
+{"ir_proxy_shilka" "<c(FFFFFF)e(shadow)>ЗСУ-23-4 «Шилка»</c>"}
+{"ir_proxy_t80bv" "<c(FFFFFF)e(shadow)>Т-80БВ хуситов</c>"}
+{"ir_proxy_btr80" "<c(FFFFFF)e(shadow)>БТР-80 хуситов</c>"}
 
 ;Названия, которых не было (2026-12-15)
 ;ООН

@@ -39,6 +39,9 @@
 (define "ir_proxy_soldier"
     {"%id" {tags "irn proxy_irn inf man"} {score 10} {cp 5} {order 5} {basic} {breed} {cw 1} {cost 10}}
 )
+(define "ir_proxy_crew"
+    {"%id" {tags "irn proxy_irn inf man"} {score 10} {cp 0} {order 5} {basic} {breed} {cw 1} {cost 10}}
+)
 ("ir_proxy_soldier" id(ir_proxy_yem_sks))
 ("ir_proxy_soldier" id(ir_proxy_yem_ak))
 ("ir_proxy_soldier" id(ir_proxy_yem_rpg))
@@ -55,9 +58,9 @@
 ("ir_proxy_soldier" id(ir_proxy_lbn_fpv))
 ("ir_proxy_soldier" id(ir_proxy_lbn_at))
 ("ir_proxy_soldier" id(ir_proxy_lbn_loader))
-("ir_proxy_soldier" id(ir_proxy_irq_crew))
-("ir_proxy_soldier" id(ir_proxy_yem_crew))
-("ir_proxy_soldier" id(ir_proxy_lbn_crew))
+("ir_proxy_crew" id(ir_proxy_irq_crew))
+("ir_proxy_crew" id(ir_proxy_yem_crew))
+("ir_proxy_crew" id(ir_proxy_lbn_crew))
 ("ir_proxy_soldier" id(ir_proxy_irq_ak))
 ("ir_proxy_soldier" id(ir_proxy_irq_rpg))
 ("ir_proxy_soldier" id(ir_proxy_yem_mg))
