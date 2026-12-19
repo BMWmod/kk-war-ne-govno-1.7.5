@@ -240,6 +240,7 @@
 ("qaem_irn_selector" x(00) a(01))
 ("qaem_irn_selector" x(01) a(00))
 (include "yasin_irn_missile.inc")
+(include "bina_irn_missile.inc")
 (include "nasr_irn_missile.inc")
 (include "sadid_irn_missile.inc")
 

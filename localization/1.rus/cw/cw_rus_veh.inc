@@ -1623,8 +1623,8 @@
 {"qaem_irn" "<c(FFFFFF)e(shadow)>Qaem</c>"}
 {"qaem_irn_guided_00" "<c(FFFFFF)e(shadow)>Qaem</c>"}
 {"qaem_irn_guided_01" "<c(FFFFFF)e(shadow)>Qaem</c>"}
-{"su22m4_irn" "<c(FFFFFF)e(shadow)>Су-22М4 КАБ</c>"}
-{"su22m4_nasr_irn" "<c(FFFFFF)e(shadow)>Су-22М4 Крылатые ракеты</c>"}
+{"su22m4_irn" "<c(FFFFFF)e(shadow)>Су-22М4 Штурмовой</c>"}
+{"su22m4_nasr_irn" "<c(FFFFFF)e(shadow)>Су-22М4 Ударный (КР + КАБ)</c>"}
 {"su24mk_irn" "<c(FFFFFF)e(shadow)>Су-24МК Бомбардировщик</c>"}
 {"soleiman402_irn" "<c(FFFFFF)e(shadow)>Soleiman-402</c>"}
 {"safir_m40_irn" "<c(FFFFFF)e(shadow)>Safir с M40</c>"}

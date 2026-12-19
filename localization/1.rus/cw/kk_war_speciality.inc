@@ -1741,8 +1741,8 @@
 {"majid_aras_irn" "<c(FFFF00)e(shadow)>ЗРК ближнего действия</c>"}
 {"tor_m1_irn" "<c(FFFF00)e(shadow)>Зенитный ракетный комплекс</c>"}
 {"ababil3_aa_irn" "<c(FFFF00)e(shadow)>Разведчик с круговым обзором и бомбами Qaem</c>"}
-{"su22m4_irn" "<c(FFFF00)e(shadow)>Истребитель-бомбардировщик</c>"}
-{"su22m4_nasr_irn" "<c(FFFF00)e(shadow)>Носитель крылатых ракет</c>"}
+{"su22m4_irn" "<c(FFFF00)e(shadow)>Штурмовик</c>"}
+{"su22m4_nasr_irn" "<c(FFFF00)e(shadow)>2 КР «Наср» и 2 КАБ «Ясин»</c>"}
 {"su24mk_irn" "<c(FFFF00)e(shadow)>Фронтовой бомбардировщик</c>"}
 {"soleiman402_irn" "<c(FFFF00)e(shadow)>Модернизированный M60A1</c>"}
 {"safir_m40_irn" "<c(FFFF00)e(shadow)>106-мм безоткатное орудие</c>"}

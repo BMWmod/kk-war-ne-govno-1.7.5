@@ -638,10 +638,10 @@
 			{VolumeView "door_front.ply"}
 			}
 			{bone revolute "gun_rot1"
-			{limits -3 3} {speed 0.06}
+			{limits -5 5} {speed 0.03}
 			{Matrix34 1 0 0 0 1 0 0 0 1 117.8 0 6.16}
 				{bone revolute "gun_rot"
-				{limits -6 4} {speed 0.06}
+				{limits -5 5} {speed 0.03}
 				{Matrix34 1 0 0 0 0 -1 0 1 0 0 0 0}
 					{bone "foresight1"
 					{Matrix34 1 0 0 0 0 1 0 -1 0 0.56 0 0}
@@ -657,8 +657,16 @@
 					}
 				}
 			}
-			{bone "foresight3"
-			{Matrix34 1 0 0 0 1 0 0 0 1 13.6 0 -15.76}
+			{bone revolute "ffar_yaw"
+			{limits -10 10} {speed 0.06}
+			{Matrix34 1 0 0 0 1 0 0 0 1 13.04 0 -15.76}
+				{bone revolute "ffar_pitch"
+				{limits -10 10} {speed 0.06}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 0 0 0}
+					{bone "foresight3"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 0.56 0 0}
+					}
+				}
 			}
 			{bone revolute "foresight_flare_1a"
 			{limits -180 180} {speed 0.06}

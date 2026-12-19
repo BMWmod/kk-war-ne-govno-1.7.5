@@ -12,6 +12,8 @@
 {"bullet358" "Боевой участок полёта 358"}
 		{"yasin_irn" "Корректируемая бомба «Ясин»"}
 		{"nasr_irn" "Крылатая ракета «Наср»"}
+		{"bina_irn" "Управляемая ракета «Бина»"}
+		{"simorgh_irn" "Кассетная бомба «Симург»"}
 		{"ababil3_aa_irn_qaem" "Qaem, 22 кг (ОФ, 5 кг ВВ)"}
 		{"majid_ad08_irn" "ЗУР AD-08 Маджид"}
 		{"qaem_irn_impactor" "Qaem, 22 кг (ОФ, 5 кг ВВ)"}
@@ -165,6 +167,8 @@
 		{"su22m4_irn_nr30" "<c(FFAF00)>30-мм пушки НР-30<c(FFFFFF)> ×2"}
 		{"yasin_irn_x2" "<c(FFAF00)>Планирующие бомбы «Ясин»<c(FFFFFF)> ×2"}
 		{"nasr_irn_x2" "<c(FFAF00)>Крылатые ракеты «Наср»<c(FFFFFF)> ×2"}
+		{"bina_irn_x2" "<c(FFAF00)>Управляемые ракеты «Бина»<c(FFFFFF)> ×2"}
+		{"simorgh_irn_x2" "<c(FFAF00)>Кассетные бомбы «Симург»<c(FFFFFF)> ×2"}
 		{"missilets_yasin_irn" "Корректируемая бомба «Ясин»"}
 		{"missilets_yasin_irn_aj" "Корректируемая бомба «Ясин»"}
 		{"ababil_t_irn_mark" "Атака Ababil-T до 110 м"}

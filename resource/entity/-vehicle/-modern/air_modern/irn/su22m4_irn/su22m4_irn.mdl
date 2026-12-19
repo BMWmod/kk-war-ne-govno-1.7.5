@@ -71,10 +71,10 @@
 				}
 			}
 			{bone revolute "gun_rot1"
-			{limits -2 2} {speed 0.06}
+			{limits -2 2} {speed 0.03}
 			{Matrix34 1 0 0 0 1 0 0 0 1 85.86 0 0.86}
 				{bone revolute "gun_rot"
-				{limits -4 3} {speed 0.06}
+				{limits -5 5} {speed 0.03}
 				{Matrix34 1 0 0 0 0 -1 0 1 0 0 0 0}
 				{VolumeView "gun_rot.ply"}
 					{bone "foresight1"
@@ -102,13 +102,47 @@
 					}
 				}
 			}
-			{bone revolute "bomb_yaw"
+			{bone revolute "nar_yaw"
+				{limits -10 10} {speed 0.06}
+				{Position 18.7 0 -12.28}
+				{bone revolute "nar_pitch"
+					{limits -10 10} {speed 0.06}
+					{Matrix34 1 0 0 0 0 -1 0 1 0 0 0 0}
+					{bone "foresight3"
+						{Matrix34 1 0 0 0 0 1 0 -1 0 28.7 0 0}
+					}
+				}
+			}
+			{bone revolute "bina_yaw"
 			{limits -22 22} {speed 1}
 			{Matrix34 1 0 0 0 1 0 0 0 1 0 0 -13.4}
-				{bone revolute "bomb_pitch"
-				{limits -8 70} {speed 1}
+				{bone revolute "bina_pitch"
+				{limits -5 25} {speed 1}
 				{Matrix34 1 0 0 0 0 -1 0 1 0 0 0 0}
 					{bone "foresight8"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 6 0 0}
+					}
+					{bone "bina_mark_00"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 6 0 0}
+					}
+					{bone "bina_mark_01"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 6 0 0}
+					}
+					{bone "bina_out_01"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 2.6 20.3 -50.42}
+					}
+					{bone "bina_out_00"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 2.6 20.3 50.42}
+					}
+				}
+			}
+			{bone revolute "bomb_yaw"
+			{limits -10 10} {speed 1}
+			{Matrix34 1 0 0 0 1 0 0 0 1 0 0 -13.4}
+				{bone revolute "bomb_pitch"
+				{limits 0 25} {speed 1}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 0 0 0}
+					{bone "simorgh_sight"
 					{Matrix34 1 0 0 0 0 1 0 -1 0 6 0 0}
 					}
 					{bone "bombmark_00"
@@ -118,10 +152,10 @@
 					{Matrix34 1 0 0 0 0 1 0 -1 0 6 0 0}
 					}
 					{bone "release_01"
-					{Matrix34 1 0 0 0 0 1 0 -1 0 2.6 20.3 -50.42}
+					{Matrix34 0.996917 -0.078459 0 0 0 1 -0.078459 -0.996917 0 44.6 22 -9.58}
 					}
 					{bone "release_00"
-					{Matrix34 1 0 0 0 0 1 0 -1 0 2.6 20.3 50.42}
+					{Matrix34 0.996917 -0.078459 0 0 0 1 -0.078459 -0.996917 0 44.6 22 9.58}
 					}
 				}
 			}
@@ -160,13 +194,57 @@
 				{bone "part1"
 				{Matrix34 1 0 0 0 1 0 0 0 1 -46.2 33.62 -2.74}
 				{VolumeView "part1.ply"}
-					{bone "bomba_00"
+					{bone "bina_00"
 					{Matrix34 1 0 0 0 1 0 0 0 1 0 0 -12.28}
-					{VolumeView "bomba_00.ply"}
+					{VolumeView "/entity/-inventory/air_stuff/ir/bina_irn/bina_irn.ply"}
 					}
 					{bone "bomber_00"
 					{Matrix34 1 0 0 0 1 0 0 0 1 0 0 -31.38}
 					}
+				}
+				{bone "b8_0"
+				 {Position -30.1 23.65 -13.1}
+				 {VolumeView "b8_irn.ply"}
+				 {bone "B8shooter_00" {Position 28.7 3.4371 0.8472}}
+				 {bone "flashbarrel00" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 3.4371 0.8472}}
+				 {bone "B8shooter_02" {Position 28.7 2.6497 2.3475}}
+				 {bone "flashbarrel02" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 2.6497 2.3475}}
+				 {bone "B8shooter_04" {Position 28.7 1.2553 3.3100}}
+				 {bone "flashbarrel04" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 1.2553 3.3100}}
+				 {bone "B8shooter_06" {Position 28.7 -0.4267 3.5142}}
+				 {bone "flashbarrel06" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -0.4267 3.5142}}
+				 {bone "B8shooter_08" {Position 28.7 -2.0109 2.9134}}
+				 {bone "flashbarrel08" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -2.0109 2.9134}}
+				 {bone "B8shooter_10" {Position 28.7 -3.1345 1.6451}}
+				 {bone "flashbarrel10" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -3.1345 1.6451}}
+				 {bone "B8shooter_12" {Position 28.7 -3.5400 0.0000}}
+				 {bone "flashbarrel12" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -3.5400 0.0000}}
+				 {bone "B8shooter_14" {Position 28.7 -3.1345 -1.6451}}
+				 {bone "flashbarrel14" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -3.1345 -1.6451}}
+				 {bone "B8shooter_16" {Position 28.7 -2.0109 -2.9134}}
+				 {bone "flashbarrel16" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -2.0109 -2.9134}}
+				 {bone "B8shooter_18" {Position 28.7 -0.4267 -3.5142}}
+				 {bone "flashbarrel18" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -0.4267 -3.5142}}
+				 {bone "B8shooter_20" {Position 28.7 1.2553 -3.3100}}
+				 {bone "flashbarrel20" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 1.2553 -3.3100}}
+				 {bone "B8shooter_22" {Position 28.7 2.6497 -2.3475}}
+				 {bone "flashbarrel22" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 2.6497 -2.3475}}
+				 {bone "B8shooter_24" {Position 28.7 3.4371 -0.8472}}
+				 {bone "flashbarrel24" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 3.4371 -0.8472}}
+				 {bone "B8shooter_26" {Position 28.7 1.6217 0.7810}}
+				 {bone "flashbarrel26" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 1.6217 0.7810}}
+				 {bone "B8shooter_28" {Position 28.7 0.4005 1.7549}}
+				 {bone "flashbarrel28" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 0.4005 1.7549}}
+				 {bone "B8shooter_30" {Position 28.7 -1.1223 1.4073}}
+				 {bone "flashbarrel30" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -1.1223 1.4073}}
+				 {bone "B8shooter_32" {Position 28.7 -1.8000 0.0000}}
+				 {bone "flashbarrel32" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -1.8000 0.0000}}
+				 {bone "B8shooter_34" {Position 28.7 -1.1223 -1.4073}}
+				 {bone "flashbarrel34" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -1.1223 -1.4073}}
+				 {bone "B8shooter_36" {Position 28.7 0.4005 -1.7549}}
+				 {bone "flashbarrel36" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 0.4005 -1.7549}}
+				 {bone "B8shooter_38" {Position 28.7 1.6217 -0.7810}}
+				 {bone "flashbarrel38" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 1.6217 -0.7810}}
 				}
 				{bone "r60_00"
 				{Matrix34 1 0 0 0 1 0 0 0 1 -20.06 15.2 -11.36}
@@ -184,6 +262,10 @@
 			{bone "part3"
 			{Matrix34 1 0 0 0 1 0 0 0 1 44.6 9.58 -10.66}
 			{VolumeView "part3.ply"}
+				{bone "simorgh_00"
+				 {Position 0 0 -13.1}
+				 {VolumeView "/entity/-inventory/air_stuff/ir/simorgh_irn/simorgh_irn.ply"}
+				}
 			}
 			{bone "air_brake1"
 			{Matrix34 1 0 0 0 1 0 0 0 1 -70.66 16.54 -1.52}
@@ -230,13 +312,57 @@
 				{bone "part2"
 				{Matrix34 1 0 0 0 1 0 0 0 1 -46.2 -33.62 -2.74}
 				{VolumeView "part2.ply"}
-					{bone "bomba_01"
+					{bone "bina_01"
 					{Matrix34 1 0 0 0 1 0 0 0 1 0 0 -12.28}
-					{VolumeView "bomba_01.ply"}
+					{VolumeView "/entity/-inventory/air_stuff/ir/bina_irn/bina_irn.ply"}
 					}
 					{bone "bomber_01"
 					{Matrix34 1 0 0 0 1 0 0 0 1 0 0 -31.38}
 					}
+				}
+				{bone "b8_1"
+				 {Position -30.1 -23.65 -13.1}
+				 {VolumeView "b8_irn.ply"}
+				 {bone "B8shooter_01" {Position 28.7 -3.4371 0.8472}}
+				 {bone "flashbarrel01" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -3.4371 0.8472}}
+				 {bone "B8shooter_03" {Position 28.7 -2.6497 2.3475}}
+				 {bone "flashbarrel03" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -2.6497 2.3475}}
+				 {bone "B8shooter_05" {Position 28.7 -1.2553 3.3100}}
+				 {bone "flashbarrel05" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -1.2553 3.3100}}
+				 {bone "B8shooter_07" {Position 28.7 0.4267 3.5142}}
+				 {bone "flashbarrel07" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 0.4267 3.5142}}
+				 {bone "B8shooter_09" {Position 28.7 2.0109 2.9134}}
+				 {bone "flashbarrel09" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 2.0109 2.9134}}
+				 {bone "B8shooter_11" {Position 28.7 3.1345 1.6451}}
+				 {bone "flashbarrel11" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 3.1345 1.6451}}
+				 {bone "B8shooter_13" {Position 28.7 3.5400 0.0000}}
+				 {bone "flashbarrel13" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 3.5400 0.0000}}
+				 {bone "B8shooter_15" {Position 28.7 3.1345 -1.6451}}
+				 {bone "flashbarrel15" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 3.1345 -1.6451}}
+				 {bone "B8shooter_17" {Position 28.7 2.0109 -2.9134}}
+				 {bone "flashbarrel17" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 2.0109 -2.9134}}
+				 {bone "B8shooter_19" {Position 28.7 0.4267 -3.5142}}
+				 {bone "flashbarrel19" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 0.4267 -3.5142}}
+				 {bone "B8shooter_21" {Position 28.7 -1.2553 -3.3100}}
+				 {bone "flashbarrel21" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -1.2553 -3.3100}}
+				 {bone "B8shooter_23" {Position 28.7 -2.6497 -2.3475}}
+				 {bone "flashbarrel23" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -2.6497 -2.3475}}
+				 {bone "B8shooter_25" {Position 28.7 -3.4371 -0.8472}}
+				 {bone "flashbarrel25" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -3.4371 -0.8472}}
+				 {bone "B8shooter_27" {Position 28.7 -1.6217 0.7810}}
+				 {bone "flashbarrel27" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -1.6217 0.7810}}
+				 {bone "B8shooter_29" {Position 28.7 -0.4005 1.7549}}
+				 {bone "flashbarrel29" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -0.4005 1.7549}}
+				 {bone "B8shooter_31" {Position 28.7 1.1223 1.4073}}
+				 {bone "flashbarrel31" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 1.1223 1.4073}}
+				 {bone "B8shooter_33" {Position 28.7 1.8000 0.0000}}
+				 {bone "flashbarrel33" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 1.8000 0.0000}}
+				 {bone "B8shooter_35" {Position 28.7 1.1223 -1.4073}}
+				 {bone "flashbarrel35" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 1.1223 -1.4073}}
+				 {bone "B8shooter_37" {Position 28.7 -0.4005 -1.7549}}
+				 {bone "flashbarrel37" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -0.4005 -1.7549}}
+				 {bone "B8shooter_39" {Position 28.7 -1.6217 -0.7810}}
+				 {bone "flashbarrel39" {Matrix34 -1 0 0 0 -1 0 0 0 1 -28.4 -1.6217 -0.7810}}
 				}
 				{bone "r60_01"
 				{Matrix34 1 0 0 0 1 0 0 0 1 -20.06 -15.2 -11.36}
@@ -254,6 +380,10 @@
 			{bone "part4"
 			{Matrix34 1 0 0 0 1 0 0 0 1 44.6 -9.58 -10.66}
 			{VolumeView "part4.ply"}
+				{bone "simorgh_01"
+				 {Position 0 0 -13.1}
+				 {VolumeView "/entity/-inventory/air_stuff/ir/simorgh_irn/simorgh_irn.ply"}
+				}
 			}
 			{bone "air_brake2"
 			{Matrix34 1 0 0 0 1 0 0 0 1 -70.66 -16.54 -1.52}

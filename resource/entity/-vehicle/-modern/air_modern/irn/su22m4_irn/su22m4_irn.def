@@ -5,7 +5,7 @@
  (include "/properties/selection/airborne.inc" scale(2.8))
  (include "/properties/car_crew.ext")
  {props "airborne_M" "assault" "vision_lev_plane" "su22m4_irn"}
- {props "yasin_irn_release"}
+ {props "bina_irn_release"}
  {Extension "su22m4_irn.mdl"}
  ("missile_aimpoint_air")
  {armor
@@ -27,14 +27,30 @@
    {charger "driver"}
    {gunner "driver"}
   }
-  {place "bomber"
-   {weapon "yasin_irn_x2 weapon" filled}
+  {place "ptur1"
+   {weapon "bina_irn_x2" filled}
    {barrels 2}
    {foresight "foresight8"}
-   {shooter "bombmark_"}
+   {shooter "bina_mark_"}
    {charger "driver"}
    {gunner "driver"}
    {basic}
+  }
+  {place "bomber"
+   {weapon "simorgh_irn_x2" filled}
+   {barrels 2}
+   {foresight "simorgh_sight"}
+   {shooter "bombmark_"}
+   {charger "driver"}
+   {gunner "driver"}
+  }
+  {place "nar1"
+   {weapon "80mm_b8_x2" filling "bullet80_DM cm ammo" 40}
+   {foresight "foresight3"}
+   {shooter "B8shooter_"}
+   {barrels 40}
+   {charger "driver"}
+   {gunner "driver"}
   }
   {place "ptur2"
    {weapon "r60_su25x2" filled}

@@ -71,10 +71,10 @@
 				}
 			}
 			{bone revolute "gun_rot1"
-			{limits -2 2} {speed 0.06}
+			{limits -2 2} {speed 0.03}
 			{Matrix34 1 0 0 0 1 0 0 0 1 85.86 0 0.86}
 				{bone revolute "gun_rot"
-				{limits -4 3} {speed 0.06}
+				{limits -5 5} {speed 0.03}
 				{Matrix34 1 0 0 0 0 -1 0 1 0 0 0 0}
 				{VolumeView "gun_rot.ply"}
 					{bone "foresight1"
@@ -100,8 +100,45 @@
 					{bone "foresight7"
 					{Matrix34 1 0 0 0 0 1 0 -1 0 50 -5.1 0}
 					}
+				}
+			}
+			{bone revolute "nasr_yaw"
+			{limits -10 10} {speed 1}
+			{Matrix34 1 0 0 0 1 0 0 0 1 0 0 -13.4}
+				{bone revolute "nasr_pitch"
+				{limits -5 25} {speed 1}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 0 0 0}
 					{bone "foresight8"
 					{Matrix34 1 0 0 0 0 1 0 -1 0 6 0 0}
+					}
+					{bone "nasr_mark_00"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 6 0 20}
+					}
+					{bone "nasr_mark_01"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 6 0 -20}
+					}
+					}
+			}
+			{bone revolute "bomb_yaw"
+			{limits -10 10} {speed 1}
+			{Matrix34 1 0 0 0 1 0 0 0 1 0 0 -13.4}
+				{bone revolute "bomb_pitch"
+				{limits 0 25} {speed 1}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 0 0 0}
+					{bone "yasin_sight"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 6 0 0}
+					}
+					{bone "bombmark_00"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 6 0 0}
+					}
+					{bone "bombmark_01"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 6 0 0}
+					}
+					{bone "release_01"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 44.6 22 -9.58}
+					}
+					{bone "release_00"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 44.6 22 9.58}
 					}
 				}
 			}
@@ -164,6 +201,10 @@
 			{bone "part3"
 			{Matrix34 1 0 0 0 1 0 0 0 1 44.6 9.58 -10.66}
 			{VolumeView "part3.ply"}
+				{bone "bomba_00"
+				 {Position 0 0 -12.4}
+				 {VolumeView "/entity/-vehicle/-modern/air_modern/irn/su22m4_irn/bomba_00.ply"}
+				}
 			}
 			{bone "air_brake1"
 			{Matrix34 1 0 0 0 1 0 0 0 1 -70.66 16.54 -1.52}
@@ -234,6 +275,10 @@
 			{bone "part4"
 			{Matrix34 1 0 0 0 1 0 0 0 1 44.6 -9.58 -10.66}
 			{VolumeView "part4.ply"}
+				{bone "bomba_01"
+				 {Position 0 0 -12.4}
+				 {VolumeView "/entity/-vehicle/-modern/air_modern/irn/su22m4_irn/bomba_01.ply"}
+				}
 			}
 			{bone "air_brake2"
 			{Matrix34 1 0 0 0 1 0 0 0 1 -70.66 -16.54 -1.52}

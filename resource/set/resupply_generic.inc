@@ -1205,6 +1205,9 @@
             {item "bullet23_115 ofzt zenite" 10 {max 300} {value 3}}
             {item "fab_500 ammo" 1 {max 6} {value 12}}
             {item "yasin_irn ammo" 1 {max 2} {value 30}}
+            {item "bina_irn ammo" 1 {max 2} {value 80}}
+            {item "bullet80_DM cm ammo" 10 {max 40} {value 10}}
+            {item "simorgh_irn ammo" 1 {max 2} {value 12}}
             {item "nasr_irn ammo" 1 {max 2} {value 90}}
             {item "r60_su25 ammo" 1 {max 2} {value 5}}
             {item "M61ammo vulcan20mm ammo" 20 {max 500} {value 2}}

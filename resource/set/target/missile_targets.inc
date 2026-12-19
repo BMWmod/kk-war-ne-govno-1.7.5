@@ -457,6 +457,7 @@
 ("qaem_irn_selector" n(00))
 ("qaem_irn_selector" n(01))
 (include "yasin_irn_missile_targets.inc")
+(include "bina_irn_missile_targets.inc")
 (include "nasr_irn_missile_targets.inc")
 (include "sadid_irn_missile_targets.inc")
 

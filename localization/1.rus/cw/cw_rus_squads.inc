@@ -601,8 +601,8 @@
 {"majid_aras_irn" "<c(FFFFFF)e(shadow)>Маджид на Aras-2</c>"}
 {"tor_m1_irn" "<c(FFFFFF)e(shadow)>Тор-М1</c>"}
 {"ababil3_aa_irn" "<c(FFFFFF)e(shadow)>Ababil-3 Разведчик</c>"}
-{"su22m4_irn" "<c(FFFFFF)e(shadow)>Су-22М4 КАБ</c>"}
-{"su22m4_nasr_irn" "<c(FFFFFF)e(shadow)>Су-22М4 Крылатые ракеты</c>"}
+{"su22m4_irn" "<c(FFFFFF)e(shadow)>Су-22М4 Штурмовой</c>"}
+{"su22m4_nasr_irn" "<c(FFFFFF)e(shadow)>Су-22М4 Ударный (КР + КАБ)</c>"}
 {"su24mk_irn" "<c(FFFFFF)e(shadow)>Су-24МК Бомбардировщик</c>"}
 {"soleiman402_irn" "<c(FFFFFF)e(shadow)>Soleiman-402</c>"}
 {"safir_m40_irn" "<c(FFFFFF)e(shadow)>Safir с M40</c>"}
