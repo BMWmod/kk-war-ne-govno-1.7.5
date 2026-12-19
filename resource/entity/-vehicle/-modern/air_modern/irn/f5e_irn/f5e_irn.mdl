@@ -18,6 +18,13 @@
 		{parameters "ID=body;"}
 		{Matrix34 1 0 0 0 1 0 0 0 1 0 0 33.4}
 		{VolumeView "body.ply"}
+{bone revolute "aa_yaw" {limits -30 30} {speed 0.06}
+ {Position 0 0 -4}
+ {bone revolute "aa_pitch" {limits -30 30} {speed 0.06}
+  {Matrix34 1 0 0 0 0 -1 0 1 0 0 0 0}
+  {bone "aa_sight" {Matrix34 1 0 0 0 0 1 0 -1 0 50 0 0}}
+ }
+}
 			{bone "engine1"
 			{Matrix34 1 0 0 0 1 0 0 0 1 -77 7.32 -1.02}
 			{VolumeView "engine1.ply"}
@@ -83,6 +90,8 @@
 				{bone "wingl2"
 				{Matrix34 1 0 0 0 1 0 0 0 1 -18.4 35 0}
 				{VolumeView "wingl2.ply"}
+{bone "aim9_00" {Position 5 33 0.34} {VolumeView "aim9_00.ply"}}
+{bone "aa_out_00" {Position 37 33 0.34}}
 					{bone revolute "aileron1"
 					{limits -16 16} {speed 0.06}
 					{Matrix34 1 0 0 0 1 0 0 0 1 -7.06 12.8 0.2}
@@ -329,6 +338,8 @@
 				{bone "wingr2"
 				{Matrix34 1 0 0 0 1 0 0 0 1 -18.4 -35 0}
 				{VolumeView "wingr2.ply"}
+{bone "aim9_01" {Position 5 -33 0.34} {VolumeView "aim9_01.ply"}}
+{bone "aa_out_01" {Position 37 -33 0.34}}
 					{bone revolute "aileron2"
 					{limits -16 16} {speed 0.06}
 					{Matrix34 1 0 0 0 1 0 0 0 1 -7.06 -12.8 0.2}

@@ -1071,6 +1071,7 @@
 	("supply_decal")
 )
 (define "irn_infantry_supply"
+    {item "igla_s ammo" 1 {max 2} {value 2}}
     ("smallarms_rus")
     ("rpg_rus")
     {item "556nato ammo" 30 {max 180} {value 1}}

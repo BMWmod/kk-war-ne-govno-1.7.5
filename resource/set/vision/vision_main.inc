@@ -988,3 +988,69 @@
 	{uncover 10}
     ("sensor_ship_sonar")
 }
+
+; Iranian UAVs
+{"irn_uav_crew"
+    {radius 30} {uncover 5} {h_fov 70} {v_fov 150}
+    {rules
+        ("vision_new_optic_human_cannon")
+        ("vision_new_optic_vehicle")
+    }
+    {mods {stand 1}}
+}
+{"irn_uav_near"
+    {radius 38} {uncover 5} {h_fov 360} {v_fov 180}
+    {rules
+        ("vision_new_optic_human_cannon")
+        ("vision_new_optic_vehicle")
+    }
+    {mods {stand 1}}
+}
+{"irn_uav_ababil"
+    {radius 55} {uncover 5} {h_fov 180} {v_fov 180}
+    {rules
+        ("vision_new_optic_IR_human_cannon")
+        ("vision_new_optic_IR_vehicle")
+    }
+    {mods {stand 1}}
+}
+{"irn_uav_karrar"
+    {radius 35} {uncover 5} {h_fov 120} {v_fov 180}
+    {rules
+        ("vision_new_optic_IR_human_cannon")
+        ("vision_new_optic_IR_vehicle")
+    }
+    {mods {stand 1}}
+}
+{"irn_uav_mohajer"
+    {radius 98} {uncover 5} {h_fov 180} {v_fov 180}
+    {rules
+        ("vision_new_optic_IR_human_cannon")
+        ("vision_new_optic_IR_vehicle")
+    }
+    {mods {stand 1}}
+}
+{"irn_uav_shahed"
+    {radius 80} {uncover 5} {h_fov 180} {v_fov 180}
+    {rules
+        ("vision_new_optic_IR_human_cannon")
+        ("vision_new_optic_IR_vehicle")
+    }
+    {mods {stand 1}}
+}
+{"irn_uav_ababil_t"
+    {radius 45} {uncover 5} {h_fov 120} {v_fov 180}
+    {rules
+        ("vision_new_optic_IR_human_cannon")
+        ("vision_new_optic_IR_vehicle")
+    }
+    {mods {stand 1}}
+}
+{"irn_uav_meraj"
+    {radius 35} {uncover 5} {h_fov 1} {v_fov 45}
+    {rules
+        ("vision_new_optic_IR_human_cannon")
+        ("vision_new_optic_IR_vehicle")
+    }
+    {mods {stand 1}}
+}

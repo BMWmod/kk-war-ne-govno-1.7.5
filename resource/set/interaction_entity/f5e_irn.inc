@@ -1,7 +1,10 @@
 {
  "f5e_irn"
+ ("air_multibarrel_launcher" weapon(ptur) shooter(aa_out_) missile(aim-9l) flashbarrel(aa_out_))
  {
   on spawn
+  {add_view "flash_cannon_big" "aa_out_00" "aa_out_00"}
+  {add_view "flash_cannon_big" "aa_out_01" "aa_out_01"}
   {add_view "flash_gun_big" "flashbarrel1" "m39_00"}
   {add_view "flash_gun_big" "flashbarrel1" "m39_01"}
   {add_view "rok_tail" "ffar_fx_00" "flashbarrel00"}
@@ -47,6 +50,7 @@
  {
   on "u_w_electronics_damaged"
   {weapon_work "nar1" 0}
+  {weapon_work "ptur" 0}
  }
  {
   on "u_w_hydrosystem_damaged"
