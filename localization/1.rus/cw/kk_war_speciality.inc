@@ -1715,6 +1715,12 @@
 {"f14a_irn" "<c(FFFF00)e(shadow)>Дальний перехватчик ПВО</c>"}
 {"mohajer6_irn" "<c(FFFF00)e(shadow)>Противотанковый БПЛА</c>"}
 {"ah1j_irn" "<c(FFFF00)e(shadow)>Противотанковый вертолёт</c>"}
+{"lahatut_tow_isr" "<c(FFFF00)e(shadow)>Противотанковый вертолёт</c>"}
+{"lahatut_tow_idf" "<c(FFFF00)e(shadow)>Противотанковый вертолёт</c>"}
+{"lahatut_nar_isr" "<c(FFFF00)e(shadow)>Лёгкий вертолёт огневой поддержки</c>"}
+{"lahatut_nar_idf" "<c(FFFF00)e(shadow)>Лёгкий вертолёт огневой поддержки</c>"}
+{"lahatut_desant_isr" "<c(FFFF00)e(shadow)>Лёгкий десантный вертолёт</c>"}
+{"lahatut_desant_idf" "<c(FFFF00)e(shadow)>Лёгкий десантный вертолёт</c>"}
 {"toofan_mrap_irn" "<c(FFFF00)e(shadow)>Транспортный бронеавтомобиль КСИР</c>"}
 {"haidar_irn" "<c(FFFF00)e(shadow)>Бронетранспортёр с динамической защитой</c>"}
 {"toofan_assault_irn" "<c(FFFF00)e(shadow)>Бронеавтомобиль со штурмовой группой КСИР</c>"}

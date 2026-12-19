@@ -1596,6 +1596,12 @@
 {"f14a_irn" "<c(FFFFFF)e(shadow)>F-14A УРВВ</c>"}
 {"mohajer6_irn" "<c(FFFFFF)e(shadow)>Mohajer-6 ПТУР</c>"}
 {"ah1j_irn" "<c(FFFFFF)e(shadow)>AH-1J ПТУР</c>"}
+{"lahatut_tow_isr" "<c(FFFFFF)e(shadow)>Lahatut ПТУР</c>"}
+{"lahatut_tow_idf" "<c(FFFFFF)e(shadow)>Lahatut ПТУР</c>"}
+{"lahatut_nar_isr" "<c(FFFFFF)e(shadow)>Lahatut НАР</c>"}
+{"lahatut_nar_idf" "<c(FFFFFF)e(shadow)>Lahatut НАР</c>"}
+{"lahatut_desant_isr" "<c(FFFFFF)e(shadow)>Lahatut с десантом</c>"}
+{"lahatut_desant_idf" "<c(FFFFFF)e(shadow)>Lahatut с десантом</c>"}
 {"toofan_mrap_irn" "<c(FFFFFF)e(shadow)>Toofan MRAP</c>"}
 {"haidar_irn" "<c(FFFFFF)e(shadow)>Haidar</c>"}
 {"safir_toophan_irn" "<c(FFFFFF)e(shadow)>Safir с ПТРК Toophan</c>"}

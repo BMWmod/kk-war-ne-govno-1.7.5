@@ -1,0 +1,62 @@
+;Lahatut (Hughes 500MD Defender, IAF) - benches, 7 troops; on the Cold War MH-6
+{actor
+ (include "/properties/Helicopter_M.ext")
+ {PatherID "airborne"}
+ (include "/properties/shadow/airborn.inc" scale(1.1))
+ (include "/properties/selection/airborne.inc" scale(3.0))
+ (include "/properties/car_crew.ext")
+ {props "Helicopter_M" "steel" "vision_lev_heli" "radar_spo"}
+ {Extension "lahatut_desant_idf.mdl"}
+ ("missile_aimpoint_air")
+ {targetClass "Helicopter"}
+ {volume "body1" {tags "body"} {component "body"} {thickness 2}}
+ {volume "body2" {tags "body"} {component "body"} {thickness 2}}
+ {volume "body3" {tags "body"} {component "body"} {thickness 2}}
+ {volume "body4" {tags "body"} {component "body"} {thickness 2}}
+ {volume "body5" {tags "body"} {component "body"} {thickness 2}}
+ {volume "body6" {tags "body"} {component "body"} {thickness 2}}
+ {volume "body7" {tags "body"} {component "body"} {thickness 2}}
+ ("air_armor" main_rotor(5) tail_rotor(3) cabin(3) engine(4) mechanics(2) electronics(2) fuel(2))
+ ("crew_2_human")
+ ("board_animation" place(commander) board_begin(board_willis_driver) board_end(seat_driver_car))
+ ("board_animation" place(driver) board_begin(board_willis) board_end(seat_driver_car))
+ ("board_animation" place(passenger) board_begin(board_dodge_bodyback) board_end(seat_passenger))
+ ("board_animation" place(passenger1) board_begin(board_dodge_bodyback) board_end(pose_flak38-1_charger))
+ {placer
+  {place "driver" {group "crew"} {visor "driver"}}
+  {place "commander" {group "crew"} {visor "driver"}}
+ }
+ ("crew_human" place(seat1) bone(seat1) door(emit3) animation(passenger))
+ ("crew_human" place(seat2) bone(seat2) door(emit4) animation(passenger1))
+ ("crew_human" place(seat3) bone(seat3) door(emit5) animation(passenger))
+ ("crew_human" place(seat4) bone(seat4) door(emit8) animation(passenger))
+ ("crew_human" place(seat5) bone(seat5) door(emit7) animation(passenger1))
+ ("crew_human" place(seat6) bone(seat6) door(emit6) animation(passenger))
+ ("crew_human" place(seat9) bone(seat9) door(emit4) animation(passenger1))
+ {extender "inventory"
+  {box
+   {item "bandage" 35}
+  }
+ }
+ {mass 1300}
+ {sensor
+  {visor "driver" {bone "visor1"} {vision "mp_soldier"}}
+ }
+ {Chassis "wheel"
+  {locomotion ("locomotion")
+   {MaxSpeed 1} {StartTime 1} {BrakeTime 0.01} {StopTime 0.01}
+  }
+ }
+ ("CW_heli_skeed_chassis" Maxspeed(45) turnRadius(13) Acc(10.27) Climb(5.75)
+  Fuel(182) Fuel_rate(0.44) Fuel_remain(136))
+ {props "cwfs_fuel_150"}
+ ("part" args "propeller")
+ ("part" args "propeller1")
+ ("part" args "Elevator1")
+ ("part" args "Elevator2")
+ ("part" args "part5")
+ ("part" args "part6")
+ ("part" args "wheelleft")
+ ("part" args "wheelright")
+ ("two_headlights")
+}

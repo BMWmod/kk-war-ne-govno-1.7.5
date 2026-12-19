@@ -7260,6 +7260,7 @@
 (include "shahed285_irn.inc")
 (include "bell214a_irn.inc")
 (include "ah1j_irn.inc")
+(include "lahatut_idf.inc")
 {
  "mv22_transport"
  {on spawn
