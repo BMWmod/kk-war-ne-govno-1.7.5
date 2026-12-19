@@ -1643,6 +1643,23 @@
 	("supply_decal")
 )
 
+(define "mp_cwr_idf_avia"	;Israel's aviation truck (2026-12-19): the US list plus TOW for the Lahatut (ah1j_tow_*_irn, filling "ammo tow_rock")
+	{extender "supply_zone"
+		{resupply
+			("autocannons_usa")
+			("hydra")
+			("air_stuff_usa")
+			("sam_usa")
+			{item "tow_missile tow_rock ammo" 1 {max 4} {value 8}}
+		}
+		{radius 			20}
+		{resupplyPeriod 	5}
+		{regenerationPeriod 2.4}
+		{limit 				900}
+	}
+	("supply_decal")
+)
+
 ;===========Israel (2026-12-17): the US lists plus Spike LR, 120 mm of the Merkava, 203 mm of the M110 and the Soviet types
 (define "atgm_idf"
 	{item "spike-lr ammo" 1 {max 4}{value 30}}	;2 in the launcher + 2 stowed
