@@ -57,6 +57,17 @@
 				{ignore_captured_by_user 0}
 				{group
 					{select {tag {tag gml_speed_pending}}}
+					{include {prop {prop gml_v15}}}
+				}
+			}
+			{movement {speed_kph 30} {max_speed_kph 30}}
+		}
+		{"actor_state"
+			{selector
+				{source advanced}
+				{ignore_captured_by_user 0}
+				{group
+					{select {tag {tag gml_speed_pending}}}
 					{include {prop {prop gml_v32}}}
 				}
 			}

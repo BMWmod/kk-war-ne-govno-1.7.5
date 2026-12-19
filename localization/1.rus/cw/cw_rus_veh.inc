@@ -1525,6 +1525,8 @@
 {"m110_idf"						"<c(FFFFFF)e(shadow)>M110A2 «Кардом»</c>"}
 {"pereh_isr"						"<c(FFFFFF)e(shadow)>Pereh</c>"}
 {"pereh"						"<c(FFFFFF)e(shadow)>Pereh</c>"}
+{"d9r_isr"						"<c(FFFFFF)e(shadow)>D9R «Дуби»</c>"}
+{"d9r"						"<c(FFFFFF)e(shadow)>D9R «Дуби»</c>"}
 {"mar290_isr"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
 {"mar290_idf"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
 ; Iran

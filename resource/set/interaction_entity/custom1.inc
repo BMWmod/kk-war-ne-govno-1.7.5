@@ -262,6 +262,19 @@
 		("cw_check_shooting" weap_id(gun2))
 	}
 }
+;D9R armoured bulldozer: engine and track sounds, the exhaust. What it does to buildings: d9r_dozer.inc (prop "dozer").
+{"dozer"}
+{"d9r"
+	{on "add_movement_sound" overload
+		{link_sound "move" "vehicle/tracks/T55_Tracks"}
+		{link_sound "engine" "vehicle/engine/m60_work"}
+		{link_sound "exhaust" "vehicle/engine/m60_start"}
+		{link_sound "engine_end" "vehicle/engine/m60_end"}
+	}
+	{on spawn
+		{add_view "exhaust_dark" "engine_steam1" "FXsmoke1"}
+	}
+}
 
 ;MAR-290 "Eshel ha-Yarden": four 290 mm tubes on the Centurion hull, two exhausts, smoke in front of and behind the tube that fires
 {"mar290_idf"
@@ -485,6 +498,7 @@
 
 ; Passive chassis speed classes. Only the Gomel mission reads them.
 {"gml_drive"}
+{"gml_v15"}
 {"gml_v24"}
 {"gml_v32"}
 {"gml_v33"}
@@ -709,3 +723,4 @@
 (include "m107_irn.inc")
 (include "m110_irn.inc")
 (include "irn_paint.inc")
+(include "d9r_dozer.inc")

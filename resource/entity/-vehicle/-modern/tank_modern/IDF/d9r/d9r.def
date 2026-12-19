@@ -1,0 +1,121 @@
+{Entity
+	;D9R "Doobi" (IDF armoured bulldozer): Caterpillar D9R with the IMI armour kit (about 15 t), armoured cab with thick glass,
+	;slat cage round the cab, FN MAG on the roof. Real data: 62 t, Cat 3408 410 hp, 12 km/h forward, 15 km/h back, crew 2.
+	;Ramming: the prop "dozer" lets set/interaction_entity/d9r_dozer.inc push down the building walls that stop tanks.
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.5))
+	(include "/properties/selection/vehicle.inc"  scale(1.4))
+	{props "heavy_M" "vision_lev05" "DUM" "dozer" "d9r"}
+	{targetSelector "tank"}
+	{targetClass "tank_DUM"}
+	{collider "tank.heavy"}	;pushes cars, trucks, APCs and light tanks; wrecks of tanks too
+	{volume "body1"	;the cab
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"	;the deck over the tracks
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body3"	;lamp tower, left
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body4"	;lamp tower, right
+		{tags "body"}
+		{component "body"}
+	}
+;armour, front side rear top: plates against heavy machine guns and shell splinters; the blade and its arms stand in front as thick steel
+	("armor_heavy" turret(10 10 10 10) body(60 45 35 25))
+	("armor_engine"  t(35))
+	{volume "blade"		{thickness 80}}
+	{volume "blade_arm1"	{thickness 60}}
+	{volume "blade_arm2"	{thickness 60}}
+	{volume "ripper"		{thickness 50}}
+	{volume "mgun_rot"	{thickness 20}}
+	{armor
+		{setting "blade"
+			{thickness 80}
+			{durability {blast {value 300}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 80}}}
+			{volumes "blade*" "ripper"}
+		}
+	}
+;====================================
+;crew of 2, inside the cab: the driver and the commander, who works the roof gun
+	("crew_inside")
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+	}
+	{placer
+		{place "driver" {group "crew"} {visor "driver"}}
+		{place "gunner" {group "crew"} {visor "mg"}}
+	}
+	{boarder
+		{door "emit1"}
+		{door "emit2"}
+		{link "emit1" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+		{link "emit2" "gunner" {anm "gunner"} {forward putoff} {reverse puton}}
+	}
+	{sensor
+		{visor "main"			;high cab with windows all round
+			{vision "vehicle_main_180"}
+			{bone "visor1"}
+		}
+		{visor "driver"
+			{vision "tank_driver"}
+			{bone "visor2"}
+		}
+		{visor "mg"
+			{vision "vehicle_top_mgun"}
+			{bone "visor4"}
+		}
+	}
+;=================================================
+	{extender "inventory"
+		{box
+			{item "ammo 762Nato" 2000}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "mgun"			;7.62 mm FN MAG on the roof pintle
+			{type "mgun_aa"}
+			{weapon "FN_MAG" filled}
+			{foresight "foresight3"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("abm_mgun")
+		}
+	}
+	{mass 62000}
+	{props "gml_drive" "gml_v15"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.5) len(0.9487))
+		{Locomotion ("CW_track_moveparam"
+			Mass(62)
+			Width(3.7)
+			Power(410)
+			Realspeed(12)
+			Gamespeed(15)
+		)
+		{TurnTime 14}				;the macro gives 45 s at this speed; a dozer turns on the spot
+		{RearGears 0.5 0.8 1.0}}	;backs up as fast as it goes forward (15 km/h for real)
+		("CW_fuelbag" Range(300) Fuelvolume(900))
+		("CW_speed_lev" Gamespeed(15))
+	}
+	{props "cwfs_fuel_500"}
+	("two_headlights")
+	{Extension "d9r.mdl"}
+	("missile_aimpoint_tanksize")
+	{props "cwps3_fixmarker3"}
+	("cwts_buksir")
+}
