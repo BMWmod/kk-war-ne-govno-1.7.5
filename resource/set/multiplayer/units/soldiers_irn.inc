@@ -3,6 +3,8 @@
 ("soldier" breed(ir_reserve_rpg) side(irn) brig(common) sc(10) cp(5) cw(1) c(5) tags())
 ("soldier" breed(ir_dragon) side(irn) brig(common) sc(10) cp(5) cw(1) c(5) tags())
 ("soldier" breed(ir_dragon_assist) side(irn) brig(common) sc(10) cp(5) cw(1) c(5) tags())
+("soldier" breed(ir_pzrk) side(irn) brig(common) sc(10) cp(5) cw(1) c(5) tags())
+("soldier" breed(ir_pzrk_assist) side(irn) brig(common) sc(10) cp(5) cw(1) c(5) tags())
 ("soldier" breed(ir_leader) side(irn) brig(artesh_irn) sc(10) cp(5) cw(1) c(5) tags())
 ("soldier" breed(ir_rifle) side(irn) brig(artesh_irn) sc(10) cp(5) cw(1) c(5) tags())
 ("soldier" breed(ir_mg) side(irn) brig(artesh_irn) sc(10) cp(5) cw(1) c(5) tags())

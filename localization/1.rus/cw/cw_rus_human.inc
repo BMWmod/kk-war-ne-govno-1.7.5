@@ -39,6 +39,8 @@
 				{"ir_reserve_rpg" "<c(FFFFFF)>Гранатомётчик резерва</c>"}
 				{"ir_dragon" "<c(FFFFFF)>Оператор ПТРК Dragon</c>"}
 				{"ir_dragon_assist" "<c(FFFFFF)>Помощник оператора ПТРК</c>"}
+{"ir_pzrk" "<c(FFFFFF)>Стрелок-зенитчик Артеша</c>"}
+{"ir_pzrk_assist" "<c(FFFFFF)>Помощник стрелка-зенитчика</c>"}
 				{"ir_leader" "<c(FFFFFF)>Командир отделения Артеша</c>"}
 				{"ir_rifle" "<c(FFFFFF)>Стрелок Артеша</c>"}
 				{"ir_mg" "<c(FFFFFF)>Пулемётчик Артеша</c>"}

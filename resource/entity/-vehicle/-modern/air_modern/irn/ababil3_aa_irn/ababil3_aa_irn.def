@@ -49,9 +49,10 @@
     )
     {props "cwfs_fuel_600" "irn_uav_flight"}
     {Sensor
-        {Visor "driver" {vision "tank_gunner_optic_1g"} {bone "visor_driver"}}
-        {Visor "panorama" {vision "aircraft_optic_3g_360"} {bone "visor_ols"}}
-        {Visor "OLS" {vision "aircraft_optic_IR_4g"} {bone "visor_ols"}}
+        {Visor "pilot" {vision "irn_uav_crew"}}
+        {Visor "driver" {vision "irn_uav_crew"} {bone "visor_driver"}}
+        {Visor "panorama" {vision "irn_uav_near"} {bone "visor_ols"}}
+        {Visor "OLS" {vision "irn_uav_ababil"} {bone "visor_ols"}}
     }
     (mod "mp"
         {Chassis "airborne" {Altitude 25}}

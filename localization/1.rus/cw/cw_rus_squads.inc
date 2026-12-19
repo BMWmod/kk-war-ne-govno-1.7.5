@@ -503,6 +503,7 @@
 {"ir_reserves(irn)" "<c(FFFFFF)e(shadow)>Резерв</c>"}
 {"ir_bazookers(irn)" "<c(FFFFFF)e(shadow)>Расчёт РПГ-7</c>"}
 {"ir_dragon_team(irn)" "<c(FFFFFF)e(shadow)>ПТРК Dragon</c>"}
+{"pzrk(irn)" "<c(FFFFFF)e(shadow)>Расчёт ПЗРК «Игла»</c>"}
 {"ural375_irn" "<c(FFFFFF)e(shadow)>Урал-375</c>"}
 {"ural_art_irn" "<c(FFFFFF)e(shadow)>Урал-4320 с боеприпасами</c>"}
 {"ural_art_pvo_irn" "<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы Урал-4320</c>"}
