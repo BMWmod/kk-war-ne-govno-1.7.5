@@ -609,6 +609,19 @@
 {"su22m4_irn" "<c(FFFFFF)e(shadow)>Су-22М4 Штурмовой</c>"}
 {"su22m4_nasr_irn" "<c(FFFFFF)e(shadow)>Су-22М4 Ударный (КР + КАБ)</c>"}
 {"su24mk_irn" "<c(FFFFFF)e(shadow)>Су-24МК Бомбардировщик</c>"}
+{"ir_2b14" "<c(FFFFFF)e(shadow)>2Б14 «Поднос»</c>"}
+{"ir_boragh_aa" "<c(FFFFFF)e(shadow)>Boragh с ПЗРК</c>"}
+{"ir_bmp1" "<c(FFFFFF)e(shadow)>БМП-1</c>"}
+{"ir_btr60" "<c(FFFFFF)e(shadow)>БТР-60ПБ</c>"}
+{"miragef1_irn" "<c(FFFFFF)e(shadow)>Mirage F1C Ударный</c>"}
+{"kowsar_irn" "<c(FFFFFF)e(shadow)>HESA Kowsar Штурмовой</c>"}
+{"shahed181_irn" "<c(FFFFFF)e(shadow)>Shahed-181 Ударный</c>"}
+{"su30_irn" "<c(FFFFFF)e(shadow)>Су-30МК ПРР</c>"}
+{"arash2_irn" "<c(FFFFFF)e(shadow)>ПУ Arash-2 на DAF</c>"}
+{"dezful_irn" "<c(FFFFFF)e(shadow)>Dezful Кассетный</c>"}
+{"falaq2_irn" "<c(FFFFFF)e(shadow)>Falaq-2</c>"}
+{"qader_irn" "<c(FFFFFF)e(shadow)>Qader</c>"}
+{"ir_nohed(irn)" "<c(FFFFFF)e(shadow)>Коммандос NOHED</c>"}
 {"soleiman402_irn" "<c(FFFFFF)e(shadow)>Soleiman-402</c>"}
 {"safir_m40_irn" "<c(FFFFFF)e(shadow)>Safir с M40</c>"}
 {"karrar_aa_irn" "<c(FFFFFF)e(shadow)>Karrar УРВВ</c>"}

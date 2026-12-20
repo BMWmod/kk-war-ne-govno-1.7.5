@@ -1,0 +1,95 @@
+{game_entity
+ (include "/properties/airborne_M.ext")
+ {PatherID "airborne"}
+ (include "/properties/shadow/airborn.inc" scale(0.9))
+ (include "/properties/selection/airborne.inc" scale(2.4))
+ (include "/properties/car_crew.ext")
+ {props "airborne_M" "assault" "vision_lev_plane" "kowsar_irn"}
+ {props "fajr4_irn_release"}
+ {Extension "kowsar_irn.mdl"}
+ ("missile_aimpoint_air")
+ {armor
+  ("air_armor" body(3) wing(3) avionics(3) engine(3) hydrosystem(3) electronics(3) fuel(3))
+ }
+ {extender "inventory"
+  {box
+   {clear}
+   {size 6 10}
+   {item "M61ammo vulcan20mm ammo" 460}
+  }
+ }
+ {Weaponry
+  {place "gun"
+   {weapon "f5e_irn_m39" filling "vulcan20mm ammo" 100}
+   {foresight "foresight1"}
+   {shooter "m39_"}
+   {barrels 2}
+   {charger "driver"}
+   {gunner "driver"}
+   {basic}
+  }
+  {place "nar1"
+   {weapon "kowsar_irn_fajr" filling "fajr4_irn ammo" 2}
+   {foresight "foresight3"}
+   {shooter "fajr_mark_"}
+   {barrels 2}
+   {charger "driver"}
+   {gunner "driver"}
+   {basic}
+  }
+  {place "ptur"
+   {weapon "f14a_irn_aim9" filled}
+   {foresight "aa_sight"}
+   {shooter "aa_out_"}
+   {barrels 2}
+   {charger "driver"}
+   {gunner "driver"}
+   {basic}
+  }
+  {place "flare_dropper"
+   {weapon "flare_dropper_30" filled}
+   {foresight "foresight_flare_1"}
+   {charger "driver"}
+   {gunner "driver"}
+  }
+ }
+ {mass 8420}
+ ("Chassis_parameters"
+  Speed(77) TurnRadius(30)
+  Fuel(2700) Fuel_remain(2310) Fuel_rate(3.22)
+  Acc_hor(7.23) Maneuvrability_hor(7.15)
+  Acc_ver(6.6) Maneuvrability_ver(5.18)
+ )
+ {props "cwfs_fuel_2000"}
+ ("part_thin" args "part1")
+ ("part_thin" args "part2")
+ ("part_thin" args "part3")
+ ("part_thin" args "part4")
+ {Sensor
+  {Visor "radarX"
+   {vision "aircraft_radarX_60km"}
+   {bone "visor_radarx"}
+  }
+ }
+ {boarder
+  {anm "driver"
+   {forward {begin "board_plane_left"} {end "seat_driver_car"} {base "driver_open"}}
+   {reverse {end "board_plane_left" -1} {base "driver_open" -1}}
+  }
+ }
+ ("crew_human" place(driver) bone(driver) door(emit1) animation(driver))
+ ("crew_human" place(gunner) bone(gunner) door(emit2) animation(driver))
+ {Placer
+  {place "driver" {group "crew"} {turnOff {targetable}}}
+  {place "gunner" {group "crew"} {turnOff {targetable}}}
+ }
+ (mod "mp"
+  {Chassis "airborne" {Altitude 25}}
+  {ChassisManager {Current "airborne"}}
+ )
+ ("two_headlights")
+ ("cw_headlightt")
+ {bone "foresight_flare_1" {speed 1}}
+ {bone "foresight_flare_1a" {speed 1}}
+ {props "irn_air_collision"}
+}

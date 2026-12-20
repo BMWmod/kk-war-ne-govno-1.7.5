@@ -241,6 +241,7 @@
 ("qaem_irn_selector" x(01) a(00))
 (include "yasin_irn_missile.inc")
 (include "bina_irn_missile.inc")
+(include "fajr4_irn_missile.inc")
 (include "nasr_irn_missile.inc")
 (include "sadid_irn_missile.inc")
 
@@ -273,6 +274,18 @@
 )
 ("storm_shadow_selector" x(00) a(01))
 ("storm_shadow_selector" x(01) a(00))
+{selector
+    {type "qader_irn"}
+    {group
+        {sort {in_range 5000} {class proj_qader_irn_gps} distance}
+    }
+}
+{selector
+    {type "qader_irn_01"}
+    {group
+        {sort {in_range 5000} {class proj_qader_irn_01_gps} distance}
+    }
+}
 {selector
     {type "s2_sopka"}
     {group

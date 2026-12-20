@@ -183,6 +183,8 @@
 	else stuff "geran5_base_ammo ammo"	("spawn_proj_5" country(rus) type(other) weapon_tag(geran5_ammo_target) decoytype(optic) decoyprob(0) min_alt(-100))
 
 ;air-to-ground
+	else stuff "kh29l_irn ammo"
+	("spawn_proj_9" country(rus) type(laser) weapon_tag(kh29l_irn_target) decoytype(optic) decoyprob(0.15) min_alt(-100))
 	else stuff "x_25ml_su25_ammo ammo"	
 	("spawn_proj_9" country(rus) type(laser) weapon_tag(x_25ml_su25_ammo_target) decoytype(optic) decoyprob(0.15) min_alt(-100))
 	else stuff "jsm ammo"			

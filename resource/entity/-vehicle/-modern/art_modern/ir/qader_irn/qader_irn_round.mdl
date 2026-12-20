@@ -1,0 +1,18 @@
+{Skeleton
+ {animation {sequence "on_start" {speed 0.33}}}
+ {bone "body"
+  {Orientation 1 0 0 0 -1 0 0 0 1}
+  {bone "airframe"
+   {VolumeView "qader.ply"}
+   {bone "tail" {Matrix34 -1 0 0 0 0 1 0 1 0 -62 0 0}}
+  }
+ }
+}
+{Volume "body" {Box 124 8 8} {Bone "body"} {Position 2 0 0}}
+{Volume "select" {Box 124 10 10} {Bone "body"}}
+{Extender "preview"
+ {"Stuff"
+  {camera {origin 20 325 68} {lookat 0 0 0} {fov 31} {horizon 0}}
+  {lights {"0" {type point} {position -60 -65 60}} {"1" {type directional} {direction -0.15 0.5 -0.5}}}
+ }
+}

@@ -779,6 +779,7 @@
 	{item "RBK_500 ammo" 1 {max 2}{value 12}}
     {item "kmgu2 ammo" 4 {max 8}{value 5}}		
 	{item "s25ld ammo" 1 {max 6}{value 20}}				
+	{item "kh29l_irn ammo" 1 {max 2}{value 80}}
 	{item "x_25ml_su25_ammo ammo" 1 {max 4}{value 80}}				
 	{item "x31p ammo" 2 {max 6}{value 90}}				
 	{item "x-38mte ammo" 1 {max 2}{value 75}}			
@@ -1165,17 +1166,20 @@
             {item "bullet_raad2_irn sm ammo" 1 {max 4} {value 4}}
             {item "sam358_irn base ammo" 1 {max 2} {value 50}}
             {item "shahed136_rail_irn base ammo" 1 {max 2} {value 70}}
+            {item "arash2_irn base ammo" 1 {max 5} {value 90}}
             {item "ababil_t_irn base ammo" 1 {max 2} {value 45}}
             {item "bullet23 ofzt zenite" 10 {max 400} {value 2}}
             {item "bullet23 bzt zenite" 10 {max 200} {value 2}}
             {item "bullet_m110_irn fg ammo" 1 {max 5} {value 15}}
             {item "bullet_m107_irn fg ammo" 1 {max 7} {value 20}}
+            {item "dezful_irn cl ammo" 1 {max 1} {value 150}}
             {item "fateh110_irn fg ammo" 1 {max 1} {value 150}}
             {item "zelzal2_irn fg ammo" 1 {max 1} {value 110}}
             {item "9m38 buk ammo" 1 {max 3} {value 50}}
             {item "Hcb_ammo ammo" 50 {max 450} {value 1}}
             {item "bullet120_rus_mine bullet120_2b11_mine sm ammo" 1 {max 6} {value 3}}
             {item "bullet120_rus_mine bullet120_2b11_mine fg ammo" 2 {max 30} {value 5}}
+            {item "falaq2_irn fg ammo" 1 {max 4} {value 50}}
             {item "fajr5_irn rok ammo" 1 {max 4} {value 50}}
             {item "9m330 ammo" 2 {max 8} {value 20}}
             {item "bullet35 fg ammo" 10 {max 200} {value 2}}
@@ -2121,6 +2125,7 @@
 		{resupply
 			("irg_heavy_items")
 			(mod "mp"
+				{item "ammo qader_irn_round" 1 {max 1} {value 200}}
 				{item "ammo s2_sopka_round" 1 {max 1} {value 200}}
 				{item "ammo luna_m_he" 1 {max 1} {value 225}}
 				{item "ammo r17mp 8f44" 1 {max 2} {value 300}}

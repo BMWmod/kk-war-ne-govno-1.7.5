@@ -458,6 +458,7 @@
 ("qaem_irn_selector" n(01))
 (include "yasin_irn_missile_targets.inc")
 (include "bina_irn_missile_targets.inc")
+(include "fajr4_irn_missile_targets.inc")
 (include "nasr_irn_missile_targets.inc")
 (include "sadid_irn_missile_targets.inc")
 
@@ -481,6 +482,14 @@
 )
 ("storm_shadow_selector" n(00))
 ("storm_shadow_selector" n(01))
+{proj_qader_irn_gps
+    {"usa_gps cwps2" {volume "target"}}
+    {"usa_gps cwps2" {ground}}
+}
+{proj_qader_irn_01_gps
+    {"usa_gps cwps2" {volume "target"}}
+    {"usa_gps cwps2" {ground}}
+}
 {proj_s2_sopka_gps
     {"usa_gps cwps2" {volume "target"}}
     {"usa_gps cwps2" {ground}}

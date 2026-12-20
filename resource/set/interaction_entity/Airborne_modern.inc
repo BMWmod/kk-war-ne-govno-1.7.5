@@ -8238,6 +8238,9 @@
 (include "mohajer6_irn.inc")
 (include "f4e_aa_irn.inc")
 (include "f14a_irn.inc")
+(include "su30_irn.inc")
+(include "arash2_irn_air.inc")
+(include "shahed181_irn.inc")
 (include "shahed129_irn.inc")
 
 (include "irn_guided_release.inc")

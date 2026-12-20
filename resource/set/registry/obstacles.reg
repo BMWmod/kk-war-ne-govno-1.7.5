@@ -1,0 +1,294 @@
+;SDL
+(define "vehicles"
+	{"cannon.small"		%cost }
+	{"cannon.large"		%cost }
+	{"cannon.carried"	%cost }
+	{"cannon.micro"		%cost }
+	{"vehicle.small"	%cost }
+	{"vehicle.large"	%cost }
+	{"armored"			%cost }
+	{"moto"				%cost }
+	{"basij_moto"				%cost }
+	{"tank"				%cost }
+	{"tank.light"		%cost }
+	{"plane"		%cost }
+	{"amphibia"			%cost }
+	{"railway"			%cost }
+	{"9k72_for_single" %cost}
+)
+(define "marines"
+	{"water"			%cost }
+	{"shallow_water"	%cost }
+	{"shallow_water_0"	%cost }
+	{"deep_water"		%cost }
+	{"deep_water_0"		%cost }
+)
+
+{obstacles
+	{nothing
+		{"human"			0	}
+		{"human_tpc"		0	}
+		{"human_flying"		0	}
+		{"animal"			0	}
+		("vehicles"	   cost(0)	)
+		("marines"	   cost(0)	)
+		{"airborne"			0	}
+		{"helicopter"		0	}
+    }
+	{fire
+		{flag_damage}
+		{"human"			-1	}
+		{"human_tpc"		-1	}
+		{"human_flying"		 0	}
+		{"animal"			-1	}
+		("vehicles"	  cost(200)	)
+		("marines"	  cost(200) )
+		{"airborne"			 0	}
+		{"helicopter"		0	}
+    }
+	{human
+		{flag_human}
+		{flag_skip_impregnable}
+		{"human"			0	}
+		{"human_tpc"		0	}
+		{"human_flying"		0	}
+		{"animal"			-1	}
+		("vehicles"	   cost(0)	)
+		("marines"	   cost(0)	)
+		{"airborne"			0	}
+		{"helicopter"		0	}
+    }
+	{human_impassable
+		{flag_human}
+		{flag_skip_impregnable}
+		{"human"			-1	}
+		{"human_tpc"		-1	}
+		{"human_flying"		0	}
+		{"animal"			-1	}
+		("vehicles"	   cost(5)	)
+		("marines"	   cost(5)	)
+		{"airborne"			0	}
+		{"helicopter"		0	}
+	}
+	{tank
+		{"human"			-1	}
+		{"human_tpc"		-1	}
+		{"human_flying"		-1	}
+		{"animal"			-1	}
+		("vehicles"	   cost(-1)	)
+		{"9k72_for_single" 0}
+		("marines"	   cost(0)	)
+		{"airborne"			0	}
+		{"helicopter"		0	}
+    }
+	{plane
+		{"human"			25	}
+		{"human_tpc"		-1	}
+		{"human_flying"		0	}
+		{"animal"			25	}
+		("vehicles"	   cost(-1)	)
+		{"9k72_for_single" 0}
+		("marines"	   cost(0)	)
+		{"airborne"			0	}
+		{"helicopter"		0	}
+    }
+	{marine
+		{"human"			-1	}
+		{"human_tpc"		-1	}
+		{"human_flying"		-1	}
+		{"animal"			-1	}
+		("vehicles"	   cost(-1)	)
+		("marines"	   cost(-1)	)
+		{"airborne"			0	}
+ 		{"helicopter"		0	}
+   }
+	{trench_wall
+		{"human"			25	}
+		{"human_tpc"		25	}
+		{"human_flying"		-1	}
+		{"animal"			-1	}
+		{"moto"				-1	}
+		{"basij_moto"				-1	}
+		{"vehicle.small"	-1	}
+		{"vehicle.large"	-1	}
+		{"armored"			10	}
+		{"cannon.micro"		5	}
+		{"cannon.carried"	5	}
+		{"cannon.small"		10	}
+		{"cannon.large"		10	}
+		{"tank.light"		0   }
+		{"tank"				0   }
+		{"amphibia"			0   }
+		{"railway"			0   }
+		{"9k72_for_single" 0}
+
+		{"airborne"			0	}
+ 		{"helicopter"		0	}
+   }
+	{tree
+		{"human"			-1	}
+		{"human_tpc"		-1	}
+		{"human_flying"		-1	}
+		{"animal"			-1	}
+
+		{"moto"				-1	}
+		{"basij_moto"				-1	}
+		{"vehicle.small"	-1	}
+		{"vehicle.large"	-1	}
+		{"armored"			0	}
+		{"cannon.micro"		-1	}
+		{"cannon.carried"	-1	}
+		{"cannon.small"		-1	}
+		{"cannon.large"		-1	}
+		{"tank.light"		0   }
+		{"tank"				0   }
+		{"amphibia"			0   }
+		{"railway"			0   }
+		{"9k72_for_single" 0}
+
+		{"airborne"			0	}
+ 		{"helicopter"		0	}
+   }
+   {tree_mp
+		{"human"			0	}
+		{"human_tpc"		0	}
+		{"human_flying"		0	}
+		{"animal"			0	}
+
+		{"moto"				-1	}
+		{"basij_moto"				-1	}
+		{"vehicle.small"	-1	}
+		{"vehicle.large"	-1	}
+		{"armored"			0	}
+		{"cannon.micro"		0	}
+		{"cannon.carried"	0	}
+		{"cannon.small"		0	}
+		{"cannon.large"		0	}
+		{"tank.light"		0   }
+		{"tank"				0   }
+		{"amphibia"			0   }
+		{"railway"			0   }
+		{"9k72_for_single" 0}
+
+		{"airborne"			0	}
+ 		{"helicopter"		0	}
+   }
+	{unbreakable
+		{"human"			-1	}
+		{"human_tpc"		-1	}
+		{"human_flying"		-1	}
+		{"animal"			-1	}
+		("vehicles"	   cost(-1)	)
+		("marines"	   cost(-1)	)
+		{"airborne"			0	}
+  		{"helicopter"		0	}
+   }
+	{unbreakable_high
+		{"human"			-1	}
+		{"human_tpc"		-1	}
+		{"human_flying"		-1	}
+		{"animal"			-1	}
+		("vehicles"	   cost(-1)	)
+		("marines"	   cost(-1)	)
+		{"airborne"			-1	}
+		{"helicopter"		-1	}
+	}
+	{no_vehicles
+		{"human"			0	}
+		{"human_tpc"		0	}
+		{"human_flying"		0	}
+		{"animal"			0	}
+		("vehicles"	   cost(-1)	)
+		("marines"	   cost(-1)	)
+		{"airborne"			0	}
+		{"helicopter"		0	}
+    }
+	{building
+		{flag_crush_in_battle}
+		{"human"			-1	}
+		{"human_tpc"		-1	}
+		{"human_flying"		-1	}
+		{"animal"			-1	}
+		("vehicles"	   cost(-1)	)
+		{"9k72_for_single" 0}
+		("marines"	   cost(0)	)
+		{"airborne"			0	}
+ 		{"helicopter"		0	}
+   }
+	{small_building
+		{"human"			-1	}
+		{"human_tpc"		-1	}
+		{"human_flying"		-1	}
+		{"animal"			-1	}
+
+		{"moto"				-1	}
+		{"basij_moto"				-1	}
+		{"vehicle.small"	-1	}
+		{"vehicle.large"	-1	}
+		{"armored"			0	}
+		{"cannon.micro"		-1	}
+		{"cannon.carried"	-1	}
+		{"cannon.small"		-1	}
+		{"cannon.large"		-1	}
+		{"tank.light"		0   }
+		{"tank"				0   }
+		{"amphibia"			0   }
+		{"railway"			0   }
+		{"9k72_for_single" 0}
+
+		{"airborne"			0	}
+		("marines"	   cost(0)	)
+ 		{"helicopter"		0	}
+   }
+	{construction
+		{"human"			-1	}
+		{"human_tpc"		-1	}
+		{"human_flying"		-1	}
+		{"animal"			-1	}
+
+		{"moto"				-1	}
+		{"basij_moto"				-1	}
+		{"vehicle.small"	0	}
+		{"vehicle.large"	0	}
+		{"armored"			0	}
+		{"cannon.micro"		-1	}
+		{"cannon.carried"	-1	}
+		{"cannon.small"		0	}
+		{"cannon.large"		0	}
+		{"tank.light"		0   }
+		{"tank"				0   }
+		{"amphibia"			0   }
+		{"railway"			0   }
+		{"9k72_for_single" 0}
+
+		{"airborne"			0	}
+		("marines"	   cost(0)	)
+ 		{"helicopter"		0	}
+   }
+	{stuff
+		{flag_skip_impregnable}
+		{"human"			-1	}
+		{"human_tpc"		-1	}
+		{"human_flying"		0	}
+		{"animal"			-1	}
+
+		{"moto"				-1	}
+		{"basij_moto"				-1	}
+		{"vehicle.small"	0	}
+		{"vehicle.large"	0	}
+		{"armored"			0	}
+		{"cannon.micro"		-1	}
+		{"cannon.carried"	-1	}
+		{"cannon.small"		0	}
+		{"cannon.large"		0	}
+		{"tank.light"		0   }
+		{"tank"				0   }
+		{"amphibia"			0   }
+		{"railway"			0   }
+		{"9k72_for_single" 0}
+
+		{"airborne"			0	}
+		("marines"	   cost(0)	)
+  		{"helicopter"		0	}
+  }
+}

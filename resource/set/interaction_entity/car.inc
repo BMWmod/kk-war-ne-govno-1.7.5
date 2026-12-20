@@ -5579,6 +5579,10 @@
 (include "pirooz_irn.inc")
 (include "toofan_mrap_irn.inc")
 (include "zelzal2_irn.inc")
+(include "arash2_irn.inc")
+(include "dezful_irn.inc")
 (include "fateh110_irn.inc")
 (include "kavosh_irn.inc")
 (include "zu23_truck_irn.inc")
+
+(include "falaq2_irn.inc")

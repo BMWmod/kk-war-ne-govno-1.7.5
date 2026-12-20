@@ -1,0 +1,15 @@
+{bullet
+    {tag "big" "shell" "fg" "size2" "no_ricochet" "fragmentary" "antiinf" "fx_45_89"}
+    {tag "cluster_shell"}
+    {inventory {size 9 2} {weight 3000}}
+    {mass 5000}
+    {entity "dezful_irn_rocket"}
+    {view "dezful_irn_view"
+        {tail "rocket_smokebig_short" "tail"}
+    }
+    {detonationThickness 1}
+    {applyProjectile}
+    {damage blastwave {energy 0.7} {area 4 5}}
+    {damage add blastwave {energy 1.2} {area 2 3}}
+    {damage add blastwave {energy 2.5} {area 0.1 0.1}}
+}

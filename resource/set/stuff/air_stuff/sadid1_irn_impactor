@@ -1,0 +1,11 @@
+{from "pattern proj_impactor"
+    {entity "sadid1_irn_impactor"}
+    {inventory {weight 100} {size 6 1}}
+    {tag "no_ricochet" "cm" "big" "size4" "88to105" "pierce" "ptrk" "fx_111_145" "fx_cm"}
+    {tag "he_2to4_5"}
+    {damage blastwave {energy 1.2} {area 3.4 4.1}}
+    {damage add blastwave {energy 2.5} {area 2.2 2.9}}
+    {damage add blastwave {energy 6.5} {area 1.3 1.7}}
+    {damage add blastwave {energy 11} {area 0.6 0.8}}
+    {damage cumulative {damage 550} {distance 3}}
+}

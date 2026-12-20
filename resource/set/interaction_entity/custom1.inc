@@ -436,6 +436,7 @@
 }
 
 ;Storm Shadow GPS markers live 45 s instead of the generic 25 s
+(include "qader_irn.inc")
 {"s2_sopka"
     {on fire "gun" overload
         ("low_speed_bullet")

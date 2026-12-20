@@ -604,6 +604,7 @@
 {("CWPS_proj" missilename(agm-114r) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.3) range(27) tail(proj_jet_atgm) eng_time(2))("speed_fast" coeff(0.88))}
 {("CWPS_proj" missilename(akd-10) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.1) range(27) tail(proj_jet_atgm) eng_time(2))("speed_fast" coeff(0.88))}
 {("CWPS_proj" missilename(almas_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(40) tail(proj_jet_atgm) eng_time(2)) ("speed_slow" coeff(0.96))}
+{("CWPS_proj" missilename(sadid1_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(40) tail(proj_jet_atgm) eng_time(2)) ("speed_slow" coeff(1.04))}
 {("CWPS_proj" missilename(sadid365) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(40) tail(proj_jet_atgm) eng_time(2)) ("speed_slow" coeff(0.96))}
 {("CWPS_proj_2stage" missilename(ag300m) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.1) range40plus(3) tail(proj_jet_atgm) eng_time(2))("speed_normal" coeff(0.95))}
 {("CWPS_proj" missilename(tow) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.3) range(23) tail(proj_jet_atgm) eng_time(1))("speed_normal" coeff(0.84))("tracer" tracer(tracer_tow) bone(tail))}
@@ -740,6 +741,8 @@
 	}
 };ручное управление, нет запаса топлива на маневр во избежание фаршотов
 (include "shahed136_rail_irn_terminal.inc")
+(include "arash2_irn_terminal.inc")
+(include "qader_irn_flight.inc")
 (include "ababil_t_irn_terminal.inc")
 {("CWPS_proj" missilename(tu141_base) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(35) tail(none) eng_time(1))
 }
@@ -830,6 +833,11 @@
 {("CWPS_proj" missilename(trigat) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.10) range(26) tail(proj_jet_atgm) eng_time(2))("speed_normal" coeff(0.93))}
 {("CWPS_proj_2stage" missilename(agm-84d) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range40plus(10) tail(proj_jet_sam) eng_time(3))}
 
+{("CWPS_proj" missilename(kh29l_irn) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.15) range(40) tail(proj_jet_atgm) eng_time(2))("speed_fast" coeff(0.94))
+("antislip")
+{on "top_attack"
+		;{delay 0.5 {call "detonate"}}
+	}}
 {("CWPS_proj" missilename(x_25ml_su25_ammo) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.15) range(36) tail(proj_jet_atgm) eng_time(2))("speed_fast" coeff(0.94))
 ("antislip") 
 {on "top_attack"

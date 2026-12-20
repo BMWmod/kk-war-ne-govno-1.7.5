@@ -6,6 +6,25 @@
 	
 ;foldername
 	{"ammo"
+		{"ababil_t_irn base" "БПЛА Ababil-T"}
+		{"ababil_t_irn_impactor" "Боевая часть Ababil-T"}
+		{"ababil_t_irn_impactor_direct_hit fg" "Осколочно-фугасный заряд Ababil-T"}
+		{"arash2_irn_impactor" "Боевая часть Arash-2"}
+		{"arash2_irn_impactor_direct_hit fg" "Осколочно-фугасный заряд Arash-2"}
+		{"bina_irn_impactor" "Боевая часть ракеты «Бина»"}
+		{"bullet_heidar41_irn fg" "122-мм осколочно-фугасный снаряд для Heidar-41"}
+		{"bullet_heidar41_irn sm" "122-мм дымовой снаряд для Heidar-41"}
+		{"fakour90_irn" "Ракета «воздух — воздух» Fakour-90"}
+		{"fakour90_irn_impactor" "Боевая часть Fakour-90"}
+		{"irn_gps cwps2" "Спутниковое наведение"}
+		{"meraj521_irn fg" "Осколочный заряд Meraj-521"}
+		{"nasr_irn_impactor" "Боевая часть ракеты «Наср»"}
+		{"sam358_irn_impactor" "Боевая часть перехватчика 358"}
+		{"sayyad3_irn kh15" "Зенитная ракета «Сайяд-3»"}
+		{"sayyad3_irn_impactor" "Боевая часть ракеты «Сайяд-3»"}
+		{"shahed136_rail_irn base" "БПЛА Shahed-136"}
+		{"simorgh_irn_impactor" "Боевая часть кассетной бомбы «Симург»"}
+		{"yasin_irn_impactor" "Боевая часть бомбы «Ясин»"}
         {"meraj521_irn" "Meraj-521 • Осколочный заряд"}
 {"sam358_irn" "Перехватчик 358"}
 {"sam358_irn base" "Перехватчик 358 с ускорителем"}
@@ -22,7 +41,26 @@
 		{"fajr3_irn cl" "240-мм кассетная ракета Fajr-3"}
 		{"round_safir_m40_irn cm" "106-мм кумулятивный выстрел для M40"}
 		{"round_safir_m40_irn fg" "106-мм осколочно-фугасный выстрел для M40"}
-		{"fajr5_irn rok" "333-мм неуправляемая ОФ ракета Fajr-5"}
+		{"miragef1_irn_defa" "30-мм пушки DEFA 553 ×2"}
+{"kh29l_irn" "Х-29Л"}
+{"kh29l_irn_x2" "Х-29Л ×2"}
+{"kh29l_irn_impactor" "Х-29Л"}
+{"kowsar_irn_fajr" "Фаджр-4 ×2"}
+{"fajr4_irn" "Фаджр-4"}
+{"sadid342_irn_x2" "Sadid-342 ОФ ×2"}
+{"sadid1_irn_x2" "ПТУР Sadid-1 ×2"}
+{"sadid1_irn_impactor" "Sadid-1"}
+{"arash2_irn_mark" "Атака Arash-2 до 135 м"}
+{"arash2_irn_cat" "Пусковая установка Arash-2 ×5"}
+{"dezful_irn" "Кассетная ракета Dezful"}
+{"qader_irn_launcher" "Крылатая ракета Qader"}
+{"qader_irn_round" "Ракета Qader"}
+{"qader_irn_impactor" "Qader"}
+{"falaq2_irn" "РСЗО Falaq-2"}
+{"dezful_irn cl" "Кассетная ракета Dezful"}
+{"falaq2_irn fg" "Осколочно-фугасная ракета Falaq-2"}
+{"arash2_irn base" "БПЛА Arash-2"}
+{"fajr5_irn rok" "333-мм неуправляемая ОФ ракета Fajr-5"}
 		{"fajr5_irn fg" "333-мм корректируемая ОФ ракета Fajr-5C"}
 		{"fajr5_irn cl" "333-мм кассетная ракета Fajr-5"}
 		{"fajr5_irn tb" "333-мм термобарическая ракета Fajr-5"}
@@ -154,6 +192,21 @@
 		{"targeting_radar_kub"		"Радар наведения"}
 	}
 	{"weapon"
+		{"ababil_t_irn_cat" "Катапульта Ababil-T"}
+		{"arash2_irn_cat" "Пусковая установка Arash-2 ×5"}
+		{"arash2_irn_mark" "Атака Arash-2 до 135 м"}
+		{"dezful_irn" "Пусковая установка Dezful"}
+		{"f5e_irn_m39 gun" "20-мм пушки M39 ×2"}
+		{"falaq2_irn" "333-мм РСЗО Falaq-2 ×2"}
+		{"haseb_irn" "107-мм РСЗО Haseb"}
+		{"kh29l_irn_x2" "Управляемые ракеты Х-29Л ×2"}
+		{"kowsar_irn_fajr" "Ракеты «Фаджр-4» ×2"}
+		{"loiter_irn_mark" "Атака барражирующим боеприпасом"}
+		{"miragef1_irn_defa gun" "30-мм пушки DEFA 553 ×2"}
+		{"qader_irn_launcher" "Пусковая установка Qader"}
+		{"sadid1_irn_x2" "ПТУР Sadid-1 ×2"}
+		{"sadid342_irn_x2" "Осколочно-фугасные авиабомбы Sadid-342 ×2"}
+		{"shahed136_rail_irn_cat" "Катапульта Shahed-136"}
 		{"majid_karrar_aa_irn" "<c(FFAF00)>Маджид<c(FFFFFF)> ×1"}
 		{"fajr3_irn" "Fajr-3, 240 мм\nДвенадцать направляющих. Дальность до 395 м."}
 		{"155mm_hm44_raad2_sph_irn gun" "155-мм гаубица HM44\nОФ и дым до 290 м. ERFB-BB до 345 м. Basir до 255 м. Перезарядка 12 с."}

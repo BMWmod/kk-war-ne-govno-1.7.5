@@ -594,6 +594,30 @@
     ("vision_missile")
 }
 ; Only the last part of the flight tracks the dispersed ground point.
+{"arash2_terminal"
+    ("radius" r(250))
+    ("uncover" u(350))
+    ("h_fov" h(180))
+    ("v_fov" v(180))
+    {rules
+        ("human_invisible")
+        ("ground_veh_invisible")
+        ("aviation_invisible")
+        {missile 0.001} {targetable_missile 0.001}
+        {impactor 0.001} {targetable_impactor 0.001}
+        {bigship 0.001} {submarine 0.001}
+        {proj_point 5}
+        {antirad_point 0.001} {large_antirad_point 0.001}
+    }
+    {mods {stand 1}}
+}
+{"qader_terminal"
+    ("radius" r(225))
+    ("uncover" u(225))
+    ("h_fov" h(360))
+    ("v_fov" v(180))
+    ("vision_missile")
+}
 {"s2_sopka_terminal"
     ("radius" r(175))
     ("uncover" u(175))

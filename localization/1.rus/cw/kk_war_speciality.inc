@@ -1749,6 +1749,23 @@
 {"su22m4_irn" "<c(FFFF00)e(shadow)>Штурмовик</c>"}
 {"su22m4_nasr_irn" "<c(FFFF00)e(shadow)>2 КР «Наср» и 2 КАБ «Ясин»</c>"}
 {"su24mk_irn" "<c(FFFF00)e(shadow)>Фронтовой бомбардировщик</c>"}
+{"ir_2b14" "<c(FFFF00)e(shadow)>Лёгкий 82-мм миномёт</c>"}
+{"ir_boragh_aa" "<c(FFFF00)e(shadow)>Бронетранспортёр с двумя расчётами «Иглы»</c>"}
+{"ir_bmp1" "<c(FFFF00)e(shadow)>Боевая машина пехоты Артеша</c>"}
+{"ir_btr60" "<c(FFFF00)e(shadow)>Колёсный бронетранспортёр Артеша</c>"}
+{"miragef1_irn" "<c(FFFF00)e(shadow)>Ударный истребитель</c>"}
+{"kowsar_irn" "<c(FFFF00)e(shadow)>Лёгкий двухместный штурмовик</c>"}
+{"shahed181_irn" "<c(FFFF00)e(shadow)>Ударный БПЛА с тепловизором</c>"}
+{"su30_irn" "<c(FFFF00)e(shadow)>Истребитель подавления ПВО</c>"}
+{"arash2_irn" "<c(FFFF00)e(shadow)>Мобильная пусковая установка пяти БПЛА</c>"}
+{"dezful_irn" "<c(FFFF00)e(shadow)>Тактический ракетный комплекс</c>"}
+{"falaq2_irn" "<c(FFFF00)e(shadow)>Реактивная система ближней поддержки</c>"}
+{"qader_irn" "<c(FFFF00)e(shadow)>Наземная пусковая установка крылатых ракет</c>"}
+{"arash2_irn_air" "<c(FFFF00)e(shadow)>Arash-2</c>"}
+{"arash2_irn_carrier" "<c(FFFF00)e(shadow)>Arash-2</c>"}
+{"arash2_irn_loaded" "<c(FFFF00)e(shadow)>Arash-2 на направляющей</c>"}
+{"qader_irn_carrier" "<c(FFFF00)e(shadow)>Крылатая ракета Qader</c>"}
+{"sadid1_irn_carrier" "<c(FFFF00)e(shadow)>Sadid-1</c>"}
 {"soleiman402_irn" "<c(FFFF00)e(shadow)>Модернизированный M60A1</c>"}
 {"safir_m40_irn" "<c(FFFF00)e(shadow)>106-мм безоткатное орудие</c>"}
 {"karrar_aa_irn" "<c(FFFF00)e(shadow)>Реактивный БПЛА-перехватчик</c>"}

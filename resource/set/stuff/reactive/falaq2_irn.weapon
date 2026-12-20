@@ -1,0 +1,21 @@
+{weapon_bullet
+    {AimingTolerance 0.25}
+    {tag "gun" "weapon" "skill_tankgun" "bullet"}
+    ("heavy_artillery")
+    {fireSound "reactive/bm30_sound_fire"}
+    {gravity 1.1} {aimtype adaptive}
+    ("speed_mrls")
+    {filling "ammo falaq2_irn" 2}
+    {fillingVisible "rocket"}
+    {burst {min 0} {short 1} {long 1} {noaiming}}
+    {recoveryTime 1.6}
+    {range 240 240}
+    {aimRange 240}
+    {maxRange 240}
+    {rechargeTime 150}
+    ("relaxationtime" rt(1.0))
+    {parameters "falaq2_irn fg" {range 240 240}}
+    {Spreading {SpreadRadius 10} {SpreadPower 1.7} {SpreadXYRatio 1.5}}
+    {cursor "cannon_on_fg_14"}
+    {cursorReloading "cannon_reload_fg_timer_150"}
+}

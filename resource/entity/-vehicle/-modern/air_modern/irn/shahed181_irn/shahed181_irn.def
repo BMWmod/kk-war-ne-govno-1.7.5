@@ -1,0 +1,76 @@
+{game_entity
+    (include "/properties/airborne_M.ext")
+    {PatherID "airborne"}
+    (include "/properties/shadow/airborn.inc" scale(0.51))
+    (include "/properties/selection/airborne.inc" scale(1.37))
+    (include "/properties/car_crew.ext")
+    {props "airborne_M" "fighter" "shahed181_irn" "vision_lev_UAV" "-radar_spo" "-IR_spo" "-able_paradrop"}
+    {Extension "shahed181_irn.mdl"}
+    ("missile_aimpoint_air")
+    {extender "vision_mode"
+        {timer_object
+            {tag "thermal"}
+            {active_time 36000}
+            {recharge_rate 0.5}
+            {type "recharge"}
+        }
+    }
+    {targetClass "airborne"}
+    {mass 410}
+    {Volume "engine" {thickness 2}}
+    {Volume "ols" {thickness 1}}
+    {Volume "ols1" {thickness 1}}
+    {Volume "fuel_tank_internal_a" {thickness 1}}
+    {armor
+        ("air_armor" body(1.5) wing(1.5) avionics(1) engine(2) hydrosystem(1) electronics(1) fuel(1))
+    }
+    {extender "inventory" {box {clear}}}
+    {Weaponry
+        {place "gun"
+            {weapon "spot" filled}
+            {foresight "visor_ols"}
+            {gunner "driver"}
+            {charger "driver"}
+            {barrels 4}
+            {basic}
+        }
+        {place "ptur"
+            {weapon "sadid1_irn_x2" filled}
+            {foresight "foresight3"} {shooter "sadid_out_"}
+            {gunner "driver"}
+            {charger "driver"}
+            {barrels 2}
+            {basic}
+        }
+        {place "bomber"
+            {weapon "sadid342_irn_x2 weapon" filled}
+            {foresight "foresight2"}
+            {shooter "bombmark_"}
+            {gunner "driver"}
+            {charger "driver"}
+            {barrels 2}
+            {basic}
+        }
+    }
+    ("Chassis_parameters"
+        Speed(65) TurnRadius(21)
+        Fuel(600) Fuel_remain(510) Fuel_rate(0.35)
+        Acc_hor(2.40) Maneuvrability_hor(1.30)
+        Acc_ver(2.80) Maneuvrability_ver(3.23)
+    )
+    {props "cwfs_fuel_600" "irn_uav_flight"}
+    {Sensor
+        {Visor "pilot" {vision "irn_uav_crew"}}
+        {Visor "driver" {vision "irn_uav_crew"} {bone "visor_driver"}}
+        {Visor "OLS" {vision "irn_uav_shahed"} {bone "visor_ols"}}
+    }
+    (mod "mp"
+        {Chassis "airborne" {Altitude 25}}
+        {ChassisManager {Current "airborne"}}
+    )
+    {autooperatable 1}
+    {placer {crew 0} {place "driver" remove}}
+ {props "irn_air_collision"}
+}
+
+

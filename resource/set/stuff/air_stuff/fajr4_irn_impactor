@@ -1,0 +1,14 @@
+{from "pattern proj_impactor"
+ {tag "no_ricochet" "fg" "fragmentary" "big" "size4" "ammo" "itemin2hands" "fx_upto50kg"}
+ {tag "he_8to30"}
+ {detonationThickness 2}
+ {mass 400}
+ {inventory {size 6 2} {weight 1000} {fsm "stuff"}}
+ {entity "fajr4_irn"}
+ {view "fajr4_irn" {tail ""}}
+ {damage blastwave {energy 0.7} {area 17 20}}
+ {damage add blastwave {energy 1.2} {area 14 16.5}}
+ {damage add blastwave {energy 2.5} {area 10 12}}
+ {damage add blastwave {energy 6.5} {area 7 9}}
+ {damage add blastwave {energy 22} {area 3 3.5}}
+}

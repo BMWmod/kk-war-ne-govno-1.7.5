@@ -1,0 +1,11 @@
+{Skeleton
+	{bone "rocket"
+		{Matrix34 1 0 0 0 -1 0 0 0 1 0 0 0}
+		{VolumeView "rocket.ply"}
+		{bone "tail"
+			{Matrix34 -1 0 0 0 0 1 0 1 0 -92 0 0}
+		}
+	}
+}
+{Volume "body" {Box 184 14 14} {Bone "rocket"} {Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}}
+{Volume "select" {Box 184 14 14} {Bone "rocket"} {Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}}

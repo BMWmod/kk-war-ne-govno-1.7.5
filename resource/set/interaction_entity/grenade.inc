@@ -1195,6 +1195,9 @@
 				spawn "ex_air_big"
 			}
 			("cluster_shell_40" subm("9n235_submunition") spread(10))
+			else stuff "dezful_irn cl"
+			{spawn "ex_air_big"}
+			("cluster_shell_150" subm("9n235_submunition") spread(13))
 			else stuff "fajr5_irn cl"
 			{
 				spawn "ex_air_big"

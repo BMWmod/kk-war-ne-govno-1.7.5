@@ -2,7 +2,7 @@
  (include "/properties/moto.ext")
  (include "/properties/selection/vehicle.inc" scale(0.52))
  {props "explosion_throw_crew" "turn_over" "windowed" "vision_lev02" "-tractor" "no_hatch_sound" "gml_drive" "gml_v70" "cwfs_fuel_10" "irn_paint_basij_moto_irn"}
- {patherId "moto"}
+ {patherId "basij_moto"}
  {sensor
   {visor "driver" {vision "moto_crew"} {bone "visor"}}
   {visor "main" {vision "mp_officer"} {bone "lookout"}}
@@ -27,7 +27,7 @@
  {extender "inventory" {box {Size 5 3} {weight 40}}}
  {mass 135}
  {chassis
-  ("CW_wheels" Mass(0.135) Turnradius(3.2) Power(14) Realspeed(105) Gamespeed(70) Range(260) Fuelvolume(8))
+  ("CW_wheels" Mass(0.135) Turnradius(3.2) Power(14) Realspeed(105) Gamespeed(160) Range(260) Fuelvolume(8))
  }
  {Extension "basij_moto_irn.mdl"}
  ("missile_aimpoint_wieselsize")

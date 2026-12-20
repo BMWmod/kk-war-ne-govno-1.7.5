@@ -1,0 +1,22 @@
+{from "pattern proj_weapon_air"
+ {tag "gun"}
+ {filling "ammo qader_irn_round" 2}
+ {fillingVisible "rocket"}
+ {foresight "foresight"}
+ {fireSound "reactive/missile_large/"}
+ {inventory {noView}}
+ {mass 25}
+ {recoveryTime 5}
+ {rechargeTime 240}
+ {aimtype direct}
+ {maxRange 650}
+ {aimRange 650}
+ ; Scatter the coordinate marker, never the guidance on the carrier.
+ {spreading 0.1
+  {SpreadRadius 0.1}
+  {radiusTable {0 0.1} {200 0.15} {350 0.2} {650 0.3}}
+  {SpreadXYRatio 1}
+ }
+ {cursor "cannon_on_fg_9"}
+ {cursorReloading "cannon_reload_fg_timer_240"}
+}

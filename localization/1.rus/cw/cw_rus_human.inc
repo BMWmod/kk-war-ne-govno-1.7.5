@@ -76,7 +76,13 @@
 				{"ir_guards_rpg" "<c(FFFFFF)>Гранатомётчик КСИР</c>"}
 				{"ir_assault" "<c(FFFFFF)>Штурмовик КСИР</c>"}
 				{"ir_assault_at" "<c(FFFFFF)>Гранатомётчик с РПГ-29</c>"}
-				{"ir_quds_leader" "<c(FFFFFF)>Командир «Аль-Кудс»</c>"}
+				{"ir_nohed_leader" "<c(FFFFFF)>Командир NOHED</c>"}
+{"ir_nohed_rifle" "<c(FFFFFF)>Стрелок NOHED</c>"}
+{"ir_nohed_mg" "<c(FFFFFF)>Пулемётчик NOHED</c>"}
+{"ir_nohed_marksman" "<c(FFFFFF)>Марксман NOHED</c>"}
+{"ir_nohed_rpg" "<c(FFFFFF)>Гранатомётчик NOHED</c>"}
+{"ir_nohed_sapper" "<c(FFFFFF)>Сапёр NOHED</c>"}
+{"ir_quds_leader" "<c(FFFFFF)>Командир «Аль-Кудс»</c>"}
 				{"ir_quds" "<c(FFFFFF)>Стрелок «Аль-Кудс»</c>"}
 				{"ir_quds_at" "<c(FFFFFF)>Оператор ПТРК «Аль-Кудс»</c>"}
 				{"ir_quds_rpg" "<c(FFFFFF)>Гранатомётчик «Аль-Кудс»</c>"}

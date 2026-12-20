@@ -1,0 +1,12 @@
+{Skeleton
+    {bone "body"
+        {Orientation 1 0 0 0 -1 0 0 0 1}
+        {VolumeView "sadid1.ply"}
+        {bone "tail"
+            {parameters "Voxels=0;"}
+            {Matrix34 -1 0 0 0 0 -1 0 -1 0 -14 0 0}
+        }
+    }
+}
+{Volume "body" {Box 28 2.9 2.9} {Bone "body"} {Position 0 0 0}}
+{Volume "select" {Box 28 4 4} {Bone "body"} {Position 0 0 0}}
