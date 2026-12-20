@@ -1733,6 +1733,11 @@
 {"chieftain5p_irn" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
 {"avia_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
 {"fajr3_irn" "<c(FFFF00)e(shadow)>240-мм РСЗО</c>"}
+{"box_weapon_irn_fajr3_korr" "<c(FFFF00)>Ящик с боеприпасами</c>"}
+{"box_weapon_irn_fajr5_korr" "<c(FFFF00)>Ящик с боеприпасами</c>"}
+{"box_weapon_irn_fajr3_cl" "<c(FFFF00)>Ящик с боеприпасами</c>"}
+{"box_weapon_irn_fajr5_cl" "<c(FFFF00)>Ящик с боеприпасами</c>"}
+{"box_weapon_irn_fajr5_tb" "<c(FFFF00)>Ящик с боеприпасами</c>"}
 {"raad2_sph_irn" "<c(FFFF00)e(shadow)>155-мм самоходная гаубица</c>"}
 {"f5e_irn" "<c(FFFF00)e(shadow)>Штурмовик</c>"}
 {"karrar_irn" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}

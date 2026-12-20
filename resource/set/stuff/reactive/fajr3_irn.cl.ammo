@@ -1,0 +1,15 @@
+{bullet
+    {tag "big" "shell" "fg" "size2" "no_ricochet" "fragmentary" "antiinf" "fx_45_89"}
+    {tag "cluster_shell"}
+    {inventory {size 7 1} {weight 100}}
+    {mass 407}
+    {entity "fajr3_irn_rocket_cl"}
+    {view "mlrs_cl_ammo"
+        {tail "rocket_smokebig_short" "tail"}
+    }
+    {detonationThickness 1}
+    {applyProjectile}
+    {damage blastwave {energy 0.7} {area 4 5}}
+    {damage add blastwave {energy 1.2} {area 2 3}}
+    {damage add blastwave {energy 2.5} {area 0.1 0.1}}
+}

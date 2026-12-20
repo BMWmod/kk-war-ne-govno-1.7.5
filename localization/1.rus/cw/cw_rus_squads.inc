@@ -593,6 +593,11 @@
 {"boragh120_irn" "<c(FFFFFF)e(shadow)>Boragh 120 мм</c>"}
 {"chieftain5p_irn" "<c(FFFFFF)e(shadow)>Chieftain Mk.5P</c>"}
 {"fajr3_irn" "<c(FFFFFF)e(shadow)>Fajr-3</c>"}
+{"box_weapon_irn_fajr3_korr" "Fajr-3 <c(FFAF00)>корректируемые ОФ ×12</c>"}
+{"box_weapon_irn_fajr5_korr" "Fajr-5C <c(FFAF00)>корректируемые ОФ ×4</c>"}
+{"box_weapon_irn_fajr3_cl" "Fajr-3 <c(FFAF00)>кассетные ×12</c>"}
+{"box_weapon_irn_fajr5_cl" "Fajr-5 <c(FFAF00)>кассетные ×4</c>"}
+{"box_weapon_irn_fajr5_tb" "Fajr-5 <c(FFAF00)>термобарические ×4</c>"}
 {"raad2_sph_irn" "<c(FFFFFF)e(shadow)>Raad-2</c>"}
 {"f5e_irn" "<c(FFFFFF)e(shadow)>F-5E Штурмовик</c>"}
 {"karrar_irn" "<c(FFFFFF)e(shadow)>Танк Karrar</c>"}

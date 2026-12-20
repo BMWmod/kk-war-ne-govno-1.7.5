@@ -1174,12 +1174,12 @@
             {item "9m38 buk ammo" 1 {max 3} {value 50}}
             {item "bullet120_rus_mine bullet120_2b11_mine sm ammo" 1 {max 6} {value 3}}
             {item "bullet120_rus_mine bullet120_2b11_mine fg ammo" 2 {max 30} {value 5}}
-            {item "fajr5_irn fg ammo" 1 {max 4} {value 50}}
+            {item "fajr5_irn rok ammo" 1 {max 4} {value 50}}
             {item "9m330 ammo" 2 {max 8} {value 20}}
             {item "bullet35 fg ammo" 10 {max 200} {value 2}}
             {item "bullet35 ap ammo" 10 {max 80} {value 2}}
             {item "majid_ad08_irn ammo" 1 {max 4} {value 2}}
-            {item "fajr3_irn fg ammo" 2 {max 12} {value 30}}
+            {item "fajr3_irn rok ammo" 2 {max 12} {value 30}}
             {item "bullet_heidar41_irn fg ammo" 1 {max 17} {value 10}}
             {item "bullet_heidar41_irn sm ammo" 1 {max 6} {value 3}}
             {item "sayyad3_irn kh15 ammo" 1 {max 4} {value 50}}

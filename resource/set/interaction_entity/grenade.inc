@@ -1190,7 +1190,17 @@
 			{
 				spawn "ex_air_big"
 			}
-			("cluster_shell_70" subm("9m22s_submunition") spread(7))			else stuff "9m525 cl"
+			("cluster_shell_70" subm("9m22s_submunition") spread(7))			else stuff "fajr3_irn cl"
+			{
+				spawn "ex_air_big"
+			}
+			("cluster_shell_40" subm("9n235_submunition") spread(10))
+			else stuff "fajr5_irn cl"
+			{
+				spawn "ex_air_big"
+			}
+			("cluster_shell_70" subm("9n235_submunition") spread(10))
+			else stuff "9m525 cl"
 			{
 				spawn "ex_air_big"
 			}

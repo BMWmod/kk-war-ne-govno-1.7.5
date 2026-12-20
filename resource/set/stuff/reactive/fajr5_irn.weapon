@@ -13,6 +13,7 @@
     {maxRange 450}
     {rechargeTime 300}
     ("relaxationtime" rt(1.0))
+    ; Original spread for the boxed precision HE round (fg).
     {Spreading
         {SpreadRadius 40}
         {SpreadPower 1.70}
@@ -20,4 +21,22 @@
     }
     {cursor "cannon_on_fg_14"}
     {cursorReloading "cannon_reload_fg_timer_300"}
+    {parameters "fajr5_irn rok"
+        ("CW_acc_artillery" mils(8))
+        {Spreading {SpreadXYRatio 1.7}}
+        {cursor "cannon_on_fg_14"}
+        {cursorReloading "cannon_reload_fg_timer_300"}
+    }
+    {parameters "fajr5_irn cl"
+        ("CW_acc_artillery" mils(8))
+        {Spreading {SpreadXYRatio 1.7} {SpreadYadjust 3.0}}
+        {cursor "cannon_on_fg_3"}
+        {cursorReloading "cannon_reload_fg_timer_300"}
+    }
+    {parameters "fajr5_irn tb"
+        ("CW_acc_artillery" mils(8))
+        {Spreading {SpreadXYRatio 1.7}}
+        {cursor "burn"}
+        {cursorReloading "cannon_reload_fg_timer_300"}
+    }
 }
