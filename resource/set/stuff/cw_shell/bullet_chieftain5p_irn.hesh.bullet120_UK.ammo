@@ -1,0 +1,17 @@
+{from "pattern hesh"
+	{tag "ammo shell itemin2hands hesh hesh_type_dmg no_ricochet size2 -low_speed -fragmentary -antiinf fx_90_110"}
+	{tag "fg_120_shell" "bullet120_UK" "he_2to4_5"}
+	{mass 22}
+	{inventory {size 6 1}}
+	{entity "shell_chieftain5p_irn_hesh"}
+	{view "fg_fly"}
+	{trace
+		{view "/texture/fx/trace" {ScaleY 0.2}}
+		{length 2}
+	}
+	{damage blastwave {energy 0.7} {area 8.5 9.8}}
+	{damage add blastwave {energy 1.2} {area 6.6 7.6}}
+	{damage add blastwave {energy 2.5} {area 3.4 3.9}}
+	{damage add blastwave {energy 6.5} {area 1.7 2}}
+	{damage add blastwave {energy 8.5} {area 0.8 1}}
+}

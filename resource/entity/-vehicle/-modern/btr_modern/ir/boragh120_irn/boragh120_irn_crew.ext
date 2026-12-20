@@ -4,8 +4,8 @@
 		{reverse {end "emit_tank_1_hold"} {base "open_driver"}}
 	}
 	{anm "commander"
-		{forward {begin "board_tank_right"} {base "open_com"}}
-		{reverse {end "emit_tank_1_hold"} {base "open_com"}}
+		{forward {begin "board_tank_right"} {end "seat_gunner_stand"}}
+		{reverse {end "board_tank_right" -1}}
 	}
 	{anm "ramp"
   {forward {begin "board_sd222_driver"} {end "seat_passenger" 1} {base "open_ramp"}}
@@ -14,7 +14,7 @@
 }
 {placer
  {place "driver" {group "crew"} {visor "driver"}}
- {place "commander" {group "crew"} {visor "commander"}}
+ {place "commander" {group "crew"} {visor "commander"} {linkbone "gunner2"} {turnoff {targetable 0}} {openForCrush}}
  {place "gunner" {group "crew"} {linkbone "gunner"} {turnoff {sensor} {shadow}} {openForCrush} {visor "main"}}
  {place "charger" {group "crew"} {linkbone "charger"} {turnoff {sensor} {shadow}} {openForCrush}}
 }

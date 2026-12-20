@@ -1,0 +1,16 @@
+{from "pattern fg"
+	{tag "big" "size2" "88to105" "bullet90_nato" "fx_90_110"}
+	{tag "fg_100_shell" "he_07to2"}
+	{mass 8.9}
+	{inventory {size 5 1}}
+	{entity "shell_tosan_irn_fg"}
+	{view "fg_fly"}
+	{trace
+		{view "/texture/fx/trace" {ScaleY 0.2}}
+		{length 2}
+	}
+	{damage blastwave {energy 0.7} {area 7 8}}
+	{damage add blastwave {energy 1.2} {area 5.2 6}}
+	{damage add blastwave {energy 2.5} {area 1.4 1.6}}
+	{damage add blastwave {energy 4.5} {area 0.2 0.3}}
+}

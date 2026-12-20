@@ -37,7 +37,25 @@
     {Matrix34 0 -1 0  1 0 0  0 0 1  0.27145 3.51246 -21.2632}
     {VolumeView "casemate.ply"}
     {bone "ramp" {Position -60 0 12} {VolumeView "ramp.ply"}}
-    {bone "parade_mount" {Matrix34 1 0 0  0 0 1  0 -1 0  -7.15 13.8 45.7} {VolumeView "boragh120_irn_dshk.ply"}}
+    {bone revolute "turret_mgun"
+     {parameters "ID=turret;"}
+     {Position -8.15 13.8 45.7}
+     {limits -80 80}
+     {speed 0.012}
+     {bone "gunner2" {Position -12.8 1.65 -21.86}}
+     {bone revolute "mgun_rot"
+      {limits -8 42}
+      {speed 0.012}
+      {Matrix34 1 0 0  0 0 1  0 -1 0  1 0 0}
+      {bone "mgun"
+       {Position 0 0 0}
+       {VolumeView "boragh120_irn_dshk.ply"}
+       {bone "foresight2" {Matrix34 1 0 0  0 0 -1  0 1 0  22.8 2.6706 -0.4478}}
+       {bone "visor_mgun" {Matrix34 1 0 0  0 0 -1  0 1 0  -7.258 5.76 -0.4478}}
+       {bone "fxshell" {Matrix34 1 0 0  0 0 -1  0 1 0  -2.82 3.29 0.56}}
+      }
+     }
+    }
     {bone "gunner" {Position -24.6 7.55 19.65}}
     {bone "charger" {Position -24.6 -7.55 19.65}}
     {bone revolute "turret"
@@ -696,14 +714,14 @@
 }
 {Volume "body" {Polyhedron "body.vol"} {Bone "casemate"} {Position 32.6080034 -0.735649383 28.007478}}
 {Volume "commander_place"
-	{Polyhedron "commander_place.vol"}
-	{Bone "ass_volume"}
-	{Matrix34
-		0	1	0
-		-1	0	0
-		0	0	1
-		41.2592	13.9962	-11.0718
-	}
+	{Polyhedron "gunner_place.vol"}
+	{Bone "turret_mgun"}
+	{Position -12.4 1.21 -10.95}
+}
+{Volume "mgun"
+	{Polyhedron "gun.vol"}
+	{Bone "mgun"}
+	{Position 5.3 2.67 -0.45}
 }
 {Volume "driver_panel"
 	{Polyhedron "driver_panel.vol"}

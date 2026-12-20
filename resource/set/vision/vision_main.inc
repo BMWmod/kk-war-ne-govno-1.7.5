@@ -1006,7 +1006,7 @@
     {mods {stand 1}}
 }
 {"irn_uav_near"
-    {radius 38} {uncover 5} {h_fov 360} {v_fov 180}
+    {radius 50} {uncover 5} {h_fov 360} {v_fov 180}
     {rules
         ("vision_new_optic_human_cannon")
         ("vision_new_optic_vehicle")
@@ -1014,7 +1014,7 @@
     {mods {stand 1}}
 }
 {"irn_uav_ababil"
-    {radius 55} {uncover 5} {h_fov 180} {v_fov 180}
+    {radius 72} {uncover 5} {h_fov 180} {v_fov 180}
     {rules
         ("vision_new_optic_IR_human_cannon")
         ("vision_new_optic_IR_vehicle")

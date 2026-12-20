@@ -1118,6 +1118,7 @@
             {item "50Nato ammo" 50 {max 1000} {value 1}}
             {item "bullet90_fr cm bullet90_nato ammo" 1 {max 19} {value 4}}
             {item "bullet90_fr fg bullet90_nato ammo" 1 {max 24} {value 4}}
+            {item "bullet_tosan_irn fg bullet90_nato ammo" 1 {max 24} {value 4}}
             {item "bullet_soleiman402_irn apcr ammo" 1 {max 32} {value 2}}
             {item "bullet_soleiman402_irn cm ammo" 1 {max 13} {value 2}}
             {item "bullet_soleiman402_irn fg ammo" 1 {max 17} {value 2}}
@@ -1130,7 +1131,7 @@
             {item "pkm_ammo ammo" 100 {max 600} {value 4}}
             {item "tow_missile tow_rock ammo" 1 {max 4} {value 8}}
             {item "bullet120_UK sm ammo" 1 {max 8} {value 2}}
-            {item "bullet120_UK hesh ammo" 1 {max 24} {value 2}}
+            {item "bullet_chieftain5p_irn hesh bullet120_UK ammo" 1 {max 24} {value 2}}
             {item "bullet120_UK apcr ammo" 1 {max 31} {value 2}}
             {item "round_safir_m40_irn cm ammo" 1 {max 7} {value 4}}
             {item "round_safir_m40_irn fg ammo" 1 {max 4} {value 4}}
@@ -1172,6 +1173,7 @@
             {item "fateh110_irn fg ammo" 1 {max 1} {value 150}}
             {item "zelzal2_irn fg ammo" 1 {max 1} {value 110}}
             {item "9m38 buk ammo" 1 {max 3} {value 50}}
+            {item "Hcb_ammo ammo" 50 {max 450} {value 1}}
             {item "bullet120_rus_mine bullet120_2b11_mine sm ammo" 1 {max 6} {value 3}}
             {item "bullet120_rus_mine bullet120_2b11_mine fg ammo" 2 {max 30} {value 5}}
             {item "fajr5_irn rok ammo" 1 {max 4} {value 50}}
@@ -1686,7 +1688,7 @@
 			("120mm_USA")
 			("120mm_NATO_mine")
 			("155mm_USA")
-			("203mm")
+			{item "bullet_m110_irn fg ammo" 1 {max 8} {value 15}}
 			("rpg_usa")
 			("atgm_idf")
 			("atgm_usa")
@@ -1729,7 +1731,7 @@
 		{resupply
 			("autocannons_usa")	;M61 Vulcan of the M163 / Machbet
 			("155mm_USA")
-			("203mm")
+			{item "bullet_m110_irn fg ammo" 1 {max 8} {value 15}}
 			("105mm_usa")
 			("atacms")
 			("m270")

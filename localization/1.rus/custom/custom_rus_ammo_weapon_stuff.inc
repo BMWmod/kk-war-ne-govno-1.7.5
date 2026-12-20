@@ -35,6 +35,8 @@
 		{"sadid365" "Противотанковая ракета Sadid-365"}
 		{"sadid365_impactor" "ПТУР Sadid-365"}
 		{"bullet_m110_irn fg" "203-мм осколочно-фугасный снаряд для M110"}
+		{"bullet_tosan_irn fg bullet90_nato" "90-мм осколочно-фугасный снаряд NR 501A1 для Tosan"}
+		{"bullet_chieftain5p_irn hesh bullet120_UK" "120-мм бронебойно-фугасный снаряд L31 HESH для Chieftain Mk.5P"}
 		{"bullet_m107_irn fg" "175-мм осколочно-фугасный снаряд"}
 		{"fateh110_irn fg" "Осколочно-фугасная ракета Fateh-110"}
 		{"zelzal2_irn fg" "Осколочно-фугасная ракета Zelzal-2"}

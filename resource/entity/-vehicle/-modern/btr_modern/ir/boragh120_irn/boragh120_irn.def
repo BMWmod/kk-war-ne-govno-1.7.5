@@ -3,7 +3,7 @@
 	(include "/properties/shadow/tank.inc" scale(1.1))
 	(include "/properties/selection/vehicle.inc" scale(1.1))
 	{collider "tank.light"}
-	{props "light_M" "turret_rotator" "amphibia" "vision_lev04" "with_gun" "boragh120_irn"}
+	{props "light_M" "turret_rotator" "amphibia" "vision_lev04" "with_gun" "with_open_zpu" "boragh120_irn"}
 	{PatherID "amphibia"}
 	{targetClass "light_tank"}
 	{extension "boragh120_irn_crew.ext"}
@@ -28,6 +28,7 @@
   {box
    {item "ammo bullet120_rus_mine bullet120_2b11_mine fg" 29}
    {item "ammo bullet120_rus_mine bullet120_2b11_mine sm" 6}
+   {item "ammo Hcb_ammo" 450}
   }
  }
  {Weaponry
@@ -41,10 +42,20 @@
    {basic}
    ("CW_stab_no_stabiliser")
   }
+  {place "mgun"
+   {type "mgun_aa"}
+   {weapon "Dshk_m" filling "ammo Hcb_ammo" 50}
+   {foresight "foresight2"}
+   {gunner "commander"}
+   {charger "commander"}
+   {LinkAnimation "off"}
+   {basic}
+   ("CW_stab_no_stabiliser")
+  }
  }
  {sensor
 		{visor "main" {bone "visor1"} {vision "tank_main-l"}}
-		{visor "commander" {bone "visor_com"} {vision "tank_main-l"}}
+		{visor "commander" {bone "visor_mgun"} {vision "vehicle_top_mgun"}}
 	}
 	{mass 13200}
 	{props "gml_drive" "gml_v41"}
