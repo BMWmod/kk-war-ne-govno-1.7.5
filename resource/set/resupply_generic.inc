@@ -1670,8 +1670,12 @@
 (define "atgm_idf"
 	{item "spike-lr ammo" 1 {max 4}{value 30}}	;2 in the launcher + 2 stowed
 )
+(define "m270_idf"	;Israel's M270: no "m270 cl" here: a truck out of points for the fg rockets went on giving the cheap short-range cluster ones instead
+	{item "m270 fg ammo" 6 {max 12}{value 240}}	;12 rockets = 480
+	{item "gmrlser ammo" 6 {max 6}{value 480}}
+)
 (define "mar290"
-	{item "mar290_he ammo" 4 {max 4}{value 480}}	;290 mm rockets of the MAR-290: a whole salvo at once, else it loads what is there and fires it alone
+	{item "mar290_he ammo" 4 {max 4}{value 120}}	;290 mm rockets of the MAR-290: a whole salvo at once, else it loads what is there and fires it alone
 )
 (define "mp_cwr_idf_common"
 	{extender "supply_zone"
@@ -1738,7 +1742,7 @@
 			{item "bullet_m110_irn fg ammo" 1 {max 8} {value 15}}
 			("105mm_usa")
 			("atacms")
-			("m270")
+			("m270_idf")
 			("mar290")
 			("UAV_kamikadze_usa")
 			("kaz")
