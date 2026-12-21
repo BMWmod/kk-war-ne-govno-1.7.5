@@ -45,7 +45,6 @@
 		}
 	}
 	
-	("crew_human" place(gunner)	bone(gunner)	door(emit4)		animation(gunner))
 	("crew_human" place(seat_p03)	bone(seat_p03)	door(emit1)	animation(armor1))
 	("crew_human" place(seat_p04)	bone(seat_p04)	door(emit2)	animation(armor2))
 	("crew_human" place(gunner)	bone(seat_guner)	door(emit4)	animation(gunner))
@@ -54,12 +53,12 @@
 	{placer
 		{place "driver"		{group "crew"} {visor "driver"}}
 		{place "commander"	{group "crew"} {visor "main"}}
-		{place "gunner"	{group "crew"} {visor "Visor1"}}
+		{place "gunner"	{group "crew"} {visor "mgun"}}
 	}
 	
 	{sensor
 		{visor "driver"
-			{bone "visor1"}
+			{bone "visor"}
 			{vision "moto_crew"}
 		}		
 		{visor "mgun"
@@ -69,17 +68,18 @@
 	}
 
 	{extender "inventory"
+		{weapon "mgun" {mask "weapon mgun"}}
 		{box
 			{Size 7 7}
 			{weight 500}
+			{item "Dshk_m" filled {user "mgun"}}
 			{item "ammo Hcb_ammo" 400}
-			)
 		}	
 	}
 	{Weaponry
-		{place "gun"
-			{weapon "Dshk_m" filling "ammo Hcb_ammo" 50}
-			{foresight "foresight1"}
+		{place "mgun"
+			{LinkBone "dshkm"}
+			{LinkAnimation "off"}
 			{basic}
 			{charger "gunner"}
 			{gunner "gunner"}

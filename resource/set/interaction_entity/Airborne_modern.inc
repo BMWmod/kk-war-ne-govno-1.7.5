@@ -6274,7 +6274,7 @@
 			play_sound "engine_work" 1
 		}
 	}
-	("loitering_munition" missilename(switchblade300))
+	("loitering_aimed" missilename(switchblade300))
 }
 {
 	"switchblade600"
@@ -6317,7 +6317,7 @@
 			play_sound "engine_work" 1
 		}
 	}
-	("loitering_munition" missilename(switchblade600))
+	("loitering_aimed" missilename(switchblade600))
 }
 {
 	"hero120"
@@ -6360,7 +6360,7 @@
 			play_sound "engine_work" 1
 		}
 	}
-	("loitering_munition" missilename(hero120))
+	("loitering_aimed" missilename(hero120))
 }
 {
 	"shahed136"

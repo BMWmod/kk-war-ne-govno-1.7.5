@@ -11192,7 +11192,31 @@
 		delete
 	}
 }
-)	(include "Airborne_modern_defines.inc")	(include "Airborne_modern.inc")
+)
+; A fire event stores the muzzle position and the reverse of the barrel axis.
+; Keep both while the pointer travels (160 m at 3500 m/s, plus one tick).
+; Only a CWPS hit on a unit requests tracking. Ground and building markers
+; are shared by all players, so fly along this shot's axis and allow steering.
+(define "loitering_aimed"
+{
+	on fire "mark" overload
+	{volumes disable all}
+	{tags add "loiter_mark_pending"}
+	{delay_ex 0.1
+		{if tagged "loiter_track"
+			{spawn "%missilename_carrier" "foresight_spawn" x}
+		 else
+			{spawn "%missilename_carrier" inv_normal
+				{weapon_work "targeting_sys_anti_jamming" 0}
+				{if able "select" {weapon_work "targeting_sys" 1}}
+			}
+		}
+		{bone hide "basis"}
+		{delete}
+	}
+}
+)
+(include "Airborne_modern_defines.inc")	(include "Airborne_modern.inc")
 (include "miragef1_irn.inc")
 (include "f5e_irn.inc")
 (include "irn_air_collision.inc")

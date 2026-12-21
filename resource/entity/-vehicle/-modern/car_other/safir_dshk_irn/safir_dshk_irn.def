@@ -31,16 +31,18 @@
   {visor "main" {bone "visor-mgun"} {vision "vehicle_top_mgun"}}
  }
  {extender "inventory"
+  {weapon "mgun" {mask "weapon mgun"}}
   {box
    {Size 7 7}
    {weight 500}
+   {item "Dshk_m" filled {user "mgun"}}
    {item "ammo Hcb_ammo" 400}
   }
  }
  {Weaponry
-  {place "gun"
-   {weapon "Dshk_m" filling "ammo Hcb_ammo" 50}
-   {foresight "foresight1"}
+  {place "mgun"
+   {LinkBone "dshkm"}
+   {LinkAnimation "off"}
    {basic}
    {charger "gunner"}
    {gunner "gunner"}
@@ -56,7 +58,7 @@
 	{props "irn_paint_safir_dshk_irn"}
  {Extension "safir_dshk_irn.mdl"}
  ("missile_aimpoint_wieselsize")
- {Volume "gun" {tags "gun"} {component "gun"} {thickness 3}}
- {Volume "gun1" {tags "gun"} {component "gun"} {thickness 3}}
- {component "gun" {RepairTime 10}}
+ {Volume "gun" {tags "gun"} {component "mgun"} {thickness 3}}
+ {Volume "gun1" {tags "gun"} {component "mgun"} {thickness 3}}
+ {component "mgun" {RepairTime 10}}
 }

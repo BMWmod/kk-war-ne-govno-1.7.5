@@ -3,8 +3,6 @@
  ("bmp1_sound")
  ("commonzpu_params" gunner(commander) zpu_mgun(mgun) anim(into_hatch_high) pose(seat_gunner_stand))
  {on spawn
-  {add_view "boragh_irn_flash" "boragh_flash" "foresight2"}
-  {add_view "zenit_gilz" "boragh_shell" "fxshell"}
   {set "amv_settling" 0}
   {delay 0.1 {call "amv_check"}}
  }
@@ -47,16 +45,6 @@
    else tagged "no_power" {weapon_work "gun" 0}
    else tagged "contusion" {weapon_work "gun" 0}
    else {weapon_work "gun" 1}}
- }
- {on fire "mgun" overload
-  ("cw_check_shooting" weap_id(mgun))
-  {view start "boragh_flash"}
-  {view start "boragh_shell"}
-  {kill_delay "boragh_flash"}
-  {delay 0.08 "boragh_flash"
-   {view pause "boragh_flash"}
-   {view pause "boragh_shell"}
-  }
  }
  {on fire "gun" overload
   ("cw_check_shooting" weap_id(gun))

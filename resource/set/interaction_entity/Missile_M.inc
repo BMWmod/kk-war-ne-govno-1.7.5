@@ -6581,6 +6581,14 @@
 	}
 	{
 		on fire "targeting_sys_anti_jamming"
+		{call "switchblade_detonate"}
+	}
+	{
+		on fire "targeting_sys"
+		{call "switchblade_detonate"}
+	}
+	{
+		on "switchblade_detonate"
 		{
 			with_linked_entity "missile"
 			{

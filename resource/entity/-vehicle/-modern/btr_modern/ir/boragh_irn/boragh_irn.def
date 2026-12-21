@@ -27,15 +27,15 @@
 	{component "shieldl6" {tags "shield"}}
 	{component "shieldl7" {tags "shield"}}
 	{extender "inventory"
+		{weapon "mgun" {mask "weapon mgun"}}
 		{box
+			{item "Dshk_m" filled {user "mgun"}}
 			{item "ammo Hcb_ammo" 950}
 		}
 	}
 	{Weaponry
 		{place "mgun"
-			; Built-in DShK on gun_rot > gun. Use only its muzzle, without a second weapon model.
-			{weapon "Dshk_m" filling "ammo Hcb_ammo" 50}
-			{foresight "foresight1"}
+			{LinkBone "dshkm"}
 			{LinkAnimation "off"}
 			{basic}
 			{gunner "gunner"}

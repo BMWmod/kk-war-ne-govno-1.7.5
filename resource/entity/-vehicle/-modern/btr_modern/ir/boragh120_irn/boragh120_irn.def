@@ -25,9 +25,11 @@
 	("armor_IFV" turret(10 10 10 10) body(19 17 16 6))
 	("armor_engine" t(16))
 	{extender "inventory"
+  {weapon "mgun" {mask "weapon mgun"}}
   {box
    {item "ammo bullet120_rus_mine bullet120_2b11_mine fg" 29}
    {item "ammo bullet120_rus_mine bullet120_2b11_mine sm" 6}
+   {item "Dshk_m" filled {user "mgun"}}
    {item "ammo Hcb_ammo" 450}
   }
  }
@@ -44,8 +46,7 @@
   }
   {place "mgun"
    {type "mgun_aa"}
-   {weapon "Dshk_m" filling "ammo Hcb_ammo" 50}
-   {foresight "foresight2"}
+   {LinkBone "dshkm"}
    {gunner "commander"}
    {charger "commander"}
    {LinkAnimation "off"}

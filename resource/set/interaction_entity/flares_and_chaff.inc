@@ -1170,7 +1170,15 @@
 	}
 }
 {
-	on "check_proj_type"			(define "point_move"
+	on "check_proj_type"
+	; Notify only the firing drone, then restore the hit entity for CWPS.
+	{if effector "loitering_uav"
+		{with_effector
+			{if tagged "loiter_mark_pending" {tags add "loiter_track"}}
+			{with_effector}
+		}
+	}
+	(define "point_move"
 	{
 		if not velocity 15
 		{
