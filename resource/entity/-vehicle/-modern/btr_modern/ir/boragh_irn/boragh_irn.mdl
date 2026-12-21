@@ -59,8 +59,9 @@
 					{bone "gun"
 						{parameters "ID=gun;"}
 						{Position 0 0 0}
-						{Bone "dshkm" {Position 0.76 2.7738 0.4706}}
-						{bone "visor1" {Matrix34 1 0 0  0 0 -1  0 1 0  -7.258 5.76 -0.4478}}
+						{Bone "dshk_cradle" {Position 0 0 -0.45} {VolumeView "dshk_cradle.ply"}}
+						{Bone "dshkm" {Position -8.35 3.7 -3.08}}
+						{bone "visor1" {Matrix34 1 0 0  0 0 -1  0 1 0  -7.258 6.34 -0.4478}}
 					}
 				}
 			}
@@ -805,7 +806,7 @@
 {Volume "gun"
 	{Polyhedron "gun.vol"}
 	{Bone "gun_rot"}
-	{Matrix34 1 0 0 -0 1 0 0 0 1 -3.4 2.53 -0.42}
+	{Matrix34 1 0 0 -0 1 0 0 0 1 -3.4 3.11 -0.42}
 }
 {Volume "gunner_place"
 	{Polyhedron "gunner_place.vol"}

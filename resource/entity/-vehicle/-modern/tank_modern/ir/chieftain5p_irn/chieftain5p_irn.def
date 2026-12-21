@@ -49,7 +49,9 @@
 		}
 	}
 	{extender "inventory"
+		{weapon "mgun" {mask "weapon link_mmg"}}
 		{box
+			{item "l37a2_chieftain5p_irn" filled {user "mgun"}}
 			{item "ammo 762Nato" 5800}
    {item "ammo bullet120_UK apcr" 31}
    {item "ammo bullet_chieftain5p_irn hesh bullet120_UK" 24}
@@ -68,8 +70,8 @@
 		}
 		{place "mgun"
 			{type "mgun_aa"}
-			{weapon "l37a2_chieftain5p_irn" filled}
-			{foresight "foresight2"}
+			{LinkBone "l37a2"}
+			{LinkAnimation "off"}
 			{gunner "commander"}
 			{charger "commander"}
 			{basic}
@@ -78,7 +80,7 @@
 		{place "mgun1"
 			{type "mgun_coaxial"}
 			{weapon "l8a2_chieftain5p_irn" filled}
-			{foresight "foresight3"}
+			{foresight "foresight4"}
 			{gunner "gunner"}
 			{charger "charger"}
 			("CW_stab_abm" abm(0.41))

@@ -220,7 +220,7 @@
 							{Matrix34 1 0 0 0 1 0 0 0 1 56 0 0}
 						}
 					}
-					{bone "foresight3"
+					{bone "foresight4"
 						{Matrix34 1 0 0 0 0 1 0 -1 0 18 0 7.5}
 					}
 				}
@@ -258,14 +258,13 @@
 					}
 					{bone revolute "mgun_rot"
 						{parameters "ID=turret;"}
-						{limits -55 0} {speed 0.01}
+						{limits -55 12} {speed 0.01}
 						{Matrix34 1 0 0 0 0 -1 0 1 0 5 3 9}
 						{VolumeView "mgun_rot.ply"}
 						{bone "gun2"
 							{Matrix34 1 0 0 0 0 1 0 -1 0 0 0 0}
-							{VolumeView "gun2.ply"}
-							{bone "foresight2"
-								{Matrix34 1 0 0 0 1 0 0 0 1 21.68 0 0}
+							{bone "l37a2"
+								{Matrix34 1 0 0 0 0 1 0 -1 0 0 0.11 -1.65}
 							}
 						}
 					}
@@ -335,7 +334,7 @@
 {Volume "turret_ring" {Cylinder 21 3} {Bone "box02"} {Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}}
 {Volume "mantlet" {Box 12 12 10} {Bone "gun_rot"} {Matrix34 1 0 0 0 0 1 0 -1 0 4 0 0}}
 {Volume "gun" {Cylinder 2.65 95} {Bone "gun"} {Matrix34 0 0 -1 0 1 0 1 0 0 5 0 0}}
-{Volume "mgun" {Box 25 1.52 1.54} {Bone "gun2"} {Matrix34 1 0 0 0 1 0 0 0 1 4 0 0}}
+{Volume "mgun" {Box 22 1.52 1.54} {Bone "gun2"} {Matrix34 1 0 0 0 1 0 0 0 1 5.2 0 0.54}}
 {Volume "mgun1" {Box 11 1 1} {Bone "gun_rot"} {Matrix34 1 0 0 0 0 1 0 -1 0 10 0 7.5}}
 {Volume "trackleft" {Box 136 13.7 24.8} {Bone "wheelsl"} {Matrix34 1 0 0 0 1 0 0 0 1 0 29 0.5}}
 {Volume "trackright" {Box 136 13.7 24.8} {Bone "wheelsr"} {Matrix34 1 0 0 0 1 0 0 0 1 0 -29 0.5}}

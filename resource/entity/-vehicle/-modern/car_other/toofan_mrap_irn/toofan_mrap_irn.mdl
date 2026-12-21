@@ -46,14 +46,15 @@
     {Position -9 0 41.85}
     {Speed 0.02}
     {VolumeView "turret.ply"}
-    {Bone "gunner" {Position -4.1 -0.9 -18}}
+    {Bone "gunner" {Position -7.45 0.65 -16.3}}
     {Bone revolute "gun"
      {Parameters "ID=gun;"}
      {Speed 0.02}
      {Limits -11 36}
      {Matrix34 1 0 0  0 0 1  0 -1 0  8 0 7.5}
-     {Bone "dshkm" {Position 2 0.1032 0.9184}}
-     {Bone "visor-mgun" {Matrix34 1 0 0  0 0 -1  0 1 0  -4 3 0}}
+     {Bone "dshk_cradle" {Position 0 0 0} {VolumeView "dshk_cradle.ply"}}
+     {Bone "dshkm" {Position -8.35 3.7 -2.63}}
+     {Bone "visor-mgun" {Matrix34 1 0 0  0 0 -1  0 1 0  -7.25 6.35 0}}
     }
    }
   }
@@ -155,8 +156,8 @@
 {Volume "turret2" {Box 1.2 10.5 11.8} {Bone "turret"} {Position 10.7 -7.7 6.22}}
 {Volume "turret4" {Box 17 1.5 9} {Bone "turret"} {Position 0 -13.2 5}}
 {Volume "turret" {Box 1.4 15 9} {Bone "turret"} {Position -11.8 0 5}}
-{Volume "gun" {Box 16 3 2.7} {Bone "gun"} {Position -2.5 0 0}}
-{Volume "gun1" {Box 18.5 1.3 1.3} {Bone "gun"} {Position 14.75 0 0}}
+{Volume "gun" {Box 16 3 2.7} {Bone "gun"} {Position -3.85 3.2 0}}
+{Volume "gun1" {Box 18.5 1.3 1.3} {Bone "gun"} {Position 13.4 3.26 0}}
 {Volume "wheelleft1" {Cylinder 12.2 7.7} {Bone "wheell1"} {Position 0 0 0}}
 {Volume "wheelleft2" {Cylinder 12.2 7.7} {Bone "wheell2"} {Position 0 0 0}}
 {Volume "wheelright1" {Cylinder 12.2 7.7} {Bone "wheelr1"} {Position 0 0 0}}

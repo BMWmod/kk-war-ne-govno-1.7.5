@@ -2,16 +2,10 @@
  "chieftain5p_irn tank"
  ("challenger_2_sound")
  {on spawn
-  {add_view "flash_gun_small" "flashbarrel3" "Foresight2"}
-  {add_view "flash_gun_small" "flashbarrel4" "Foresight3"}
- }
- {on fire "mgun" overload
-  {view start "flashbarrel3"}
-  {ani_play "fire_mgun"}
-  ("cw_check_shooting" weap_id(mgun))
+  {add_view "flash_gun_small" "flash_coax" "Foresight4"}
  }
  {on fire "mgun1" overload
-  {view start "flashbarrel4"}
+  {view start "flash_coax"}
   ("cw_check_shooting" weap_id(mgun1))
  }
 
