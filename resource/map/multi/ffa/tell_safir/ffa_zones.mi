@@ -6,12 +6,12 @@
         {Player 0} {MID 1}
     }
     {Entity "map_point" 0xf002
-        {Position 6240 -6240} {xform zl 135}
+        {Position 6240 6240} {xform zl -135}
         {Extender "map_point" {name b1} {team b} {phase 0} {order 1} {visor SpawnPoint}}
         {Player 0} {MID 2}
     }
     {Entity "map_point" 0xf003
-        {Position 6240 6240} {xform zl -135}
+        {Position 6240 -6240} {xform zl 135}
         {Extender "map_point" {name c1} {team c} {phase 0} {order 1} {visor SpawnPoint}}
         {Player 0} {MID 3}
     }
@@ -31,7 +31,7 @@
         {Player 0} {MID 5}
     }
     {Entity "flag_point_2" 0xf006
-        {Position 4680 -4680}
+        {Position 4680 4680}
         {Extender "map_point"
             {name f2} {zoneA 23} {zoneB 23} {phase 0} {order 2}
             {show All} {visor MapPoint}
@@ -41,7 +41,7 @@
         {Player 0} {MID 6}
     }
     {Entity "flag_point_3" 0xf007
-        {Position 4680 4680}
+        {Position 4680 -4680}
         {Extender "map_point"
             {name f3} {zoneA 23} {zoneB 23} {phase 0} {order 3}
             {show All} {visor MapPoint}
