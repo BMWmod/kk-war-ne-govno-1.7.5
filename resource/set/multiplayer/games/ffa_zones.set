@@ -1,0 +1,39 @@
+{game
+    {class battle_zones}
+    {order 31}
+    {minPlayers 4}
+    {maxPlayers 4}
+    {parameters "flag_count=5:4;points_per_flag=1;flag_capture_time=8;flag_release_time=5;flag_capture_factor=0.9"}
+    {settings
+        {options gameDuration scoreFinal friendlyFire showPiercing showDamageReports enableSpectators fogOfWar preparationTime}
+        {optionsAdvanced floraRespawn}
+        {optionsRanked}
+        {fogOfWar fog_realistic}
+        {difficulty multiplayer}
+        {gameDuration "45 min"}
+        {scoreMin 300}
+        {scoreMax 15000}
+        {scoreFinal 3000}
+        {impregnableTimeout 4}
+        {floraRespawn 0}
+        {friendlyFire}
+        {showPiercing 0}
+        {showDamageReports 1}
+        {preparationTimeMin 0}
+        {preparationTimeMax 60}
+        {preparationTime 0}
+        {useUnitLevelRestrictions}
+        {enableBots}
+    }
+    {teamSettings
+        {teamsMode normal}
+        {armySelectionMode player}
+        {teams
+            {"a" {title "mp/team/safir_a"} {minTeamSlots 1} {maxTeamSlots 1}}
+            {"b" {title "mp/team/safir_b"} {minTeamSlots 1} {maxTeamSlots 1}}
+            {"c" {title "mp/team/safir_c"} {minTeamSlots 1} {maxTeamSlots 1}}
+            {"d" {title "mp/team/safir_d"} {minTeamSlots 1} {maxTeamSlots 1}}
+        }
+    }
+    (include "presets_nz.inc")
+}
