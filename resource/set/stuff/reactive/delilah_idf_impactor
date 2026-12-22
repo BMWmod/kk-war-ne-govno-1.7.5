@@ -1,0 +1,13 @@
+;Warhead of the Delilah: 30 kg, blast and fragments. The rings are those of this mod's ATACMS (227 kg) with the radii x 0.364, the square root of 30 / 227; the innermost one is the direct hit
+{from "pattern proj_impactor"
+	{entity "delilah_idf_impactor"}
+	{inventory {weight 800} {size 6 2}}
+	{tag "no_ricochet" "fg" "big" "size4" "88to105" "fx_upto50kg" "he_over30"}
+	{damage blastwave {energy 0.7} {area 8.8 10.2}}
+	{damage add blastwave {energy 1.2} {area 7.6 8.7}}
+	{damage add blastwave {energy 2.5} {area 5.6 6.5}}
+	{damage add blastwave {energy 6.5} {area 3.5 4}}
+	{damage add blastwave {energy 11} {area 1.8 2.2}}
+	{damage add blastwave {energy 22} {area 1 1.5}}
+	{damage add blastwave {energy 40} {area 0.5 0.9}}
+}

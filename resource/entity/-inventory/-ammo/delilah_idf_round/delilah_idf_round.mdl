@@ -1,0 +1,69 @@
+;Delilah GL (IMI Systems, now Elbit): 2.71 m without the booster, 3.2 m with it; nose along x, y to the left, z up. on_start: the wings unfold
+{Skeleton
+	{animation
+		{sequence "on_start"}
+	}
+	{bone "body"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "airframe"
+			{VolumeView "delilah_body.ply"}
+			{bone "wingl"
+				{Position 1.84	2.8	0.24}
+				{VolumeView "delilah_wing_l.ply"}
+			}
+			{bone "wingr"
+				{Position 1.84	-2.8	0.24}
+				{VolumeView "delilah_wing_r.ply"}
+			}
+			{bone "starter"
+				{Position -29	0	0}
+				{VolumeView "delilah_booster.ply"}
+				{bone "tail_start"
+					{Matrix34
+						-1	0	0
+						0	-1	0
+						0	0	1
+						-5.4	0	0
+					}
+				}
+			}
+			{bone "tail"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-24.4	0	0
+				}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 54.2 7 7}
+	{Bone "body"}
+	{Position 2.9	0	0}
+}
+{Volume "select"
+	{Box 54.2 10 10}
+	{Bone "body"}
+	{Position 2.9	0	0}
+}
+{Volume "starter"
+	{Box 10 7.2 7.2}
+	{Bone "starter"}
+	{Position 0	0	0}
+}
+{Extender "preview"
+	{Stuff
+		{camera {origin 52 -112 44} {lookat -2 0 0} {fov 31} {horizon 0}}
+		{lights
+			{"0" {type point} {diffuse 0x404040} {position 30 -60 60}}
+			{"1" {type directional} {diffuse 0x707070} {direction -0.35 0.55 -0.6}}
+			{"2" {type point} {diffuse 0x404040} {position -60 -50 -20}}
+		}
+	}
+}

@@ -1677,6 +1677,10 @@
 (define "mar290"
 	{item "mar290_he ammo" 4 {max 4}{value 120}}	;290 mm rockets of the MAR-290: a whole salvo at once, else it loads what is there and fires it alone
 )
+(define "delilah_idf"	;two equal lines: the pair at once for an empty launcher, a single missile at its own price; a full truck (500) holds two pairs
+	{item "delilah_idf_round ammo" 1 {max 2}{value 120}}
+	{item "delilah_idf_round ammo" 1 {max 2}{value 120}}
+)
 (define "mp_cwr_idf_common"
 	{extender "supply_zone"
 		{resupply
@@ -1744,6 +1748,7 @@
 			("atacms")
 			("m270_idf")
 			("mar290")
+			("delilah_idf")
 			("UAV_kamikadze_usa")
 			("kaz")
 			("mines")

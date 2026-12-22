@@ -1,0 +1,9 @@
+{game_entity
+	(include "/properties/projectile_impactor.ext")
+	{Extension "delilah_idf_round.mdl"}
+	{bone "starter" {Visibility 0}}	;burnt out and dropped long before
+	{Volume "body" {thickness 1}}
+	{Volume "starter" {able clear {select 0} {touch 0}}}
+	{props "projectile_impactor" "delilah_idf_contact"}
+	{extender "stuff" {item "delilah_idf_impactor"}}
+}

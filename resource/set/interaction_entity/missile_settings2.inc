@@ -743,6 +743,7 @@
 (include "shahed136_rail_irn_terminal.inc")
 (include "arash2_irn_terminal.inc")
 (include "qader_irn_flight.inc")
+(include "delilah_idf_flight.inc")
 (include "ababil_t_irn_terminal.inc")
 {("CWPS_proj" missilename(tu141_base) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(35) tail(none) eng_time(1))
 }

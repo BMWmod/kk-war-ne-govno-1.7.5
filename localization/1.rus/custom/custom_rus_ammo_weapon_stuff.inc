@@ -122,6 +122,7 @@
 		{"jdam_er"		"КАБ<c(FFAF00)> JDAM-ER<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>428<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>465<c(FFFFFF)> м."}
 		{"bullet203_rus fg"		"203мм ОФ снаряд\n масса ВВ - <c(FF1F00)>17,8<c(FFFFFF)> кг."}
 		{"mar290_he"		"290мм неуправляемая ракета<c(FFAF00)> MAR-290<c(FFFFFF)>\n фугасная БЧ - <c(FF1F00)>320<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>330<c(FFFFFF)> м."}
+		{"delilah_idf_round"		"Крылатая ракета<c(FFAF00)> Delilah GL"}
 		{"m113_robot_trigger"		"Подрыв заряда"}
 		{"usa_laser1 cwps2"		"Система наведения"}
 		{"switchblade600"		"БПЛА <c(00FF00)>Switchblade 600<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>2,67<c(FFFFFF)> кг.\n бронебойность - <c(FF1F00)>750<c(FFFFFF)> мм\n тип наведения -<c(FF1F00)> оптический<c(FFFFFF)>"}
@@ -311,6 +312,7 @@
 		{"203mm_m201a1 gun"		"<c(FFFFFF)>203мм<c(FFAF00)> M201A1<c(FFFFFF)>\n дальность - <c(FFAF00)>320<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,5<c(FFFFFF)> т.д. "}
 		{"tamuz_x12"		"<c(FFFFFF)>ПТРК<c(00FF00)> «Тамуз»<c(FFFFFF)> (Spike NLOS), 12 ракет\n дальность - <c(FFAF00)>300<c(FFFFFF)> м."}
 		{"mar290_launcher"		"<c(FFFFFF)>290мм РСЗО<c(FFAF00)> MAR-290<c(FFFFFF)>\n дальность - <c(FFAF00)>330<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 4,0<c(FFFFFF)> т.д. "}
+		{"delilah_idf_launcher"		"ПУ <c(00FF00)>M270<c(FFFFFF)> с 2 ракетами<c(FFAF00)> Delilah"}
 		{"m113_robot_charge"		"Заряд взрывчатки\n подрыв по приказу атаковать не дальше <c(FFAF00)>7<c(FFFFFF)> м. от цели"}
 		{"switchblade600_cat"		"<c(FFAF00)>Switchblade 600<c(FFFFFF)>"}
 		{"switchblade600_mark"		"<c(FFAF00)>Switchblade 600<c(FFFFFF)> атака цели"}
