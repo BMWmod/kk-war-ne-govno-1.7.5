@@ -1,0 +1,54 @@
+;crew of btr70_v2: places as in btr70/crew.ext; driver through his lid, gunner and troops through the low side doors, the last two through the roof hatches
+{boarder
+	{anm "driver"
+		{forward	{begin	"board_hetzer"} {base "open_driver"}}
+		{reverse 	{end	"emit_tank_2_hold"} {base "open_driver" -1}}
+	}
+	{anm "gunner"
+		{forward	{begin	"board_sd222_driver"} {base "doorleft"}}
+		{reverse 	{end	"emit_sd222_driver"} {base "doorleft" -1}}
+	}
+	{anm "passengers_l"
+		{forward	{begin	"board_sd222_driver"} {end "pose_seat_armor_1"} {base "doorleft"}}
+		{reverse 	{end	"emit_sd222_driver"} {base "doorleft" -1}}
+	}
+	{anm "passengers_r"
+		{forward	{begin	"board_sd222_driver"} {end "pose_seat_armor_1"} {base "doorright"}}
+		{reverse 	{end	"emit_sd222_driver"} {base "doorright" -1}}
+	}
+	{anm "passengers_1"
+		{forward	{begin	"board_hetzer"} {end "pose_seat_armor_1"} {base "open_hatch1"}}
+		{reverse 	{end	"emit_tank_2_hold"} {base "open_hatch1" -1}}
+	}
+	{anm "passengers_2"
+		{forward	{begin	"board_hetzer"} {end "pose_seat_armor_1"} {base "open_hatch2"}}
+		{reverse 	{end	"emit_tank_2_hold"} {base "open_hatch2" -1}}
+	}
+}
+{boarder
+	{door "emit2"}
+	{link "emit2" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+}
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+("crew_human" place(driver)		door(emit2) group(crew)		animation(driver))
+("crew_human" place(gunner)		door(emit4) group(crew)	    animation(gunner))
+ 	{placer
+		{place "driver"	{visor "driver"}}
+		{place "gunner"	{visor "main"}}
+	}
+("crew_human" place(seat1)	door(emit3) bone(seat01) animation(passengers_r) 	group(passengers))
+("crew_human" place(seat2)	door(emit4) bone(seat02) animation(passengers_l)	group(passengers))
+("crew_human" place(seat3)	door(emit3) bone(seat03) animation(passengers_r)	group(passengers))
+("crew_human" place(seat4)	door(emit4) bone(seat04) animation(passengers_l)	group(passengers))
+("crew_human" place(seat5)	door(emit3) bone(seat05) animation(passengers_r)	group(passengers))
+("crew_human" place(seat6)	door(emit4) bone(seat06) animation(passengers_l)	group(passengers))
+("crew_human" place(seat7)	door(emit5) bone(seat07) animation(passengers_1)	group(passengers))
+("crew_human" place(seat8)	door(emit6) bone(seat08) animation(passengers_2)	group(passengers))

@@ -1031,7 +1031,13 @@
 	"m163"		("m113_sound")		("gatling_gun" FXshell(FXshell))		("radar_params" triplex(additional_triplex) visor(visor3) anim_rotate(none) marker(antirad_generator_usa))
 }
 {
+	"m163_v2"		("m113_sound")		("gatling_gun" FXshell(FXshell))		("radar_params" triplex(additional_triplex) visor(visor3) anim_rotate(none) marker(antirad_generator_usa))
+}
+{
 	"m163machbet"		("m113_sound")		("gatling_gun" FXshell(FXshell))		("custom_multi_launcher"	weapon(gun2) tail(tail) shooter(shooter) missile(fim-92a))
+}
+{
+	"m163machbet_v2"		("m113_sound")		("gatling_gun" FXshell(FXshell))		("custom_multi_launcher"	weapon(gun2) tail(tail) shooter(shooter) missile(fim-92a))
 }
 {
 	"mrls"		("mlrs_m270")		("m270_sound")

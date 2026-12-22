@@ -1,0 +1,31 @@
+;crew of the unit m163; the lid over the driver opens for the driver and the commander
+{boarder
+	{anm "driver"
+		{forward	{begin	"board_tank_left"} {base "open_driver"}}
+		{reverse 	{end	"board_tank_left" -1} {base "open_driver" -1}}
+	}
+	{anm "gunner"
+		{forward	{begin	"board_tank_right"} {end "pose_stand_2hand"} }
+		{reverse 	{end	"board_tank_right" -1} }
+	}
+	{anm "passengers1"
+			{forward	{begin	"board_sd222_driver"}}
+			{reverse 	{end	"board_sd222_driver"  -1}}
+	}
+}
+{boarder
+	{door "emit0"}
+	{link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+}
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"} {visor "%visor"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+("crew_human" place(driver)		door(emit0) group(crew)	    animation(driver)	    visor(main))
+("crew_human" place(commander)		door(emit0) group(crew)	    animation(driver)	    visor(main))
+("crew_human" place(gunner)		 door(emit1) group(crew)	    animation(gunner)	    visor(main))

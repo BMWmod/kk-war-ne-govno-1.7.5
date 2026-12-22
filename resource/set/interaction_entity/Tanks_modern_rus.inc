@@ -2167,6 +2167,12 @@
 	"btr70"		("btr60_sound")			("14_7mm_kpvt")
 }
 {
+	"btr70_v2"		("btr60_sound")			("14_7mm_kpvt")
+}
+{
+	"btr70_un_v2"		("btr60_sound")			("14_7mm_kpvt")
+}
+{
 	"btr80"		("btr80_sound")			("14_7mm_kpvt")		("smokegun_nospread" smokegun(mgun17))
 }
 {

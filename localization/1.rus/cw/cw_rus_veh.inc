@@ -694,6 +694,7 @@
 				{"btr60"								"<c(FFFFFF)e(shadow)>БТР-60ПБ</c>"}
 				{"btr60_v2"								"<c(FFFFFF)e(shadow)>БТР-60ПБ v2</c>"}
 				{"btr70"								"<c(FFFFFF)e(shadow)>БТР-70 Обр.1972</c>"}
+				{"btr70_v2"								"<c(FFFFFF)e(shadow)>БТР-70 v2</c>"}
 				{"btr90"								"<c(FFFFFF)e(shadow)>БТР-90 Росток</c>"}
 				{"bumerang_k-16"						"<c(FFFFFF)e(shadow)>K-16 Бумеранг</c>"}
 				{"bumerang_k-17"						"<c(FFFFFF)e(shadow)>K-17 Бумеранг</c>"}
@@ -733,7 +734,9 @@
 				{"m1296"								"<c(FFFFFF)e(shadow)>M1296 Stryker Dragoon</c>"}
 				{"m1134"								"<c(FFFFFF)e(shadow)>M1134 Stryker ATGM</c>"}
 				{"M163"									"<c(FFFFFF)e(shadow)>M163 VADS</c>"}
+				{"m163_v2"									"<c(FFFFFF)e(shadow)>M163 VADS v2</c>"}
 				{"m163machbet"							"<c(FFFFFF)e(shadow)>Machbet</c>"}
+				{"m163machbet_v2"							"<c(FFFFFF)e(shadow)>Machbet v2</c>"}
 				{"m2_adats"								"<c(FFFFFF)e(shadow)>ADATS</c>"}
 				{"nasams_ii_launcher"					"<c(FFFFFF)e(shadow)>NASAMS 2</c>"}
 				{"shorad"								"<c(FFFFFF)e(shadow)>M-SHORAD</c>"}
@@ -1518,6 +1521,7 @@
 {"btr60_un"						"<c(FFFFFF)e(shadow)>БТР-60 ООН</c>"}
 {"btr60_un_v2"						"<c(FFFFFF)e(shadow)>БТР-60 ООН v2</c>"}
 {"btr70_un"						"<c(FFFFFF)e(shadow)>БТР-70 ООН</c>"}
+{"btr70_un_v2"						"<c(FFFFFF)e(shadow)>БТР-70 ООН v2</c>"}
 {"bmp1_un"						"<c(FFFFFF)e(shadow)>БМП-1 ООН</c>"}
 {"bmp2_un"						"<c(FFFFFF)e(shadow)>БМП-2 ООН</c>"}
 {"f-15e_support"						"<c(FFFFFF)e(shadow)>F-15E поддержки</c>"}
