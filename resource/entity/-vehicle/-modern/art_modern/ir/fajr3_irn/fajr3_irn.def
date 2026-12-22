@@ -31,6 +31,8 @@
         {box {Size 7 12} {weight 3000}}
     }
     {Weaponry
+        ; Keep spot first so the launcher can resupply with an empty inventory.
+        {place "gun1" {weapon "spot" filled}}
         {place "gun"
             {weapon "weapon fajr3_irn" filling "ammo fajr3_irn rok" 12}
             {foresight "foresight"}
@@ -44,7 +46,6 @@
             ("CW_stab_no_stabiliser_grad")
             {basic}
         }
-        {place "gun1" {weapon "spot" filled}}
     }
     {mass 19884}
     {Chassis

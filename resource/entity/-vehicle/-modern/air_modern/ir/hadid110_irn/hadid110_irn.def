@@ -33,6 +33,8 @@
         }
     }
     {Weaponry
+        ; Keep spot first so the launcher can resupply with an empty inventory.
+        {place "spot" {weapon "spot" filled}}
         {place "gun"
             {weapon "weapon hadid110_irn_cat" filling "ammo hadid110_irn base" 1}
             {Barrels 1}

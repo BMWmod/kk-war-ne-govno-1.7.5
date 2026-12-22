@@ -68,6 +68,8 @@
         {box {size 9 5} {weight 3000}}
     }
     {Weaponry
+        ; Keep spot first so the launcher can resupply with an empty inventory.
+        {place "gun1" {weapon "spot" filled}}
         {place "gun"
             {weapon "weapon fateh110_irn" filling "ammo fateh110_irn fg" 1}
             {foresight "foresight"}
@@ -79,7 +81,6 @@
             {StationaryFiring}
             {basic}
         }
-        {place "gun1" {weapon "spot" filled}}
     }
     {extender "cannon"
         {animation {move "" ""} {reload "" ""} {aim "" ""}}

@@ -49,6 +49,8 @@
   }
  }
  {Weaponry
+  ; Keep spot first so the launcher can resupply with an empty inventory.
+  {place "spot" {weapon "spot" filled}}
   {place "gun" {SequentialAim 0}
    {weapon "aras3_rezvan_irn_air_cat" filling "ammo aras3_rezvan_irn_air" 5}
    {foresight "foresight1"}
