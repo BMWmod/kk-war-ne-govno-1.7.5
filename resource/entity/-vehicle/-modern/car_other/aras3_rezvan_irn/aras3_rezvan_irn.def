@@ -11,8 +11,12 @@
  ("wheel" args "wheelleft2")
  ("wheel" args "wheelright2")
  ("crew_human" place(driver) bone(driver) door(emit1) animation(driver))
+ ("crew_human" place(gunner_travel) bone(gunner) door(emit2) animation(gunner))
+ ("crew_human" place(driver_attack) bone(driver) door(emit1) animation(driver))
  ("crew_human" place(gunner) bone(gunner) door(emit2) animation(gunner))
  {boarder
+  {link "driver" "driver_attack"}
+  {link "gunner_travel" "gunner"}
   {anm "driver"
    {forward {begin "board_Kubel_driver"} {end "seat_driver_car"}}
    {reverse {end "board_Kubel_driver" -1}}
@@ -24,7 +28,15 @@
  }
  {placer
   {place "driver" {group "crew"} {visor "driver"} {turnoff {targetable 0}}}
+  {place "gunner_travel" {group "crew"} {visor "main"} {turnoff {targetable 0}}}
+  {place "driver_attack" {group "crew"} {visor "driver"} {turnoff {targetable 0}}}
   {place "gunner" {group "crew"} {visor "main"} {turnoff {targetable 0}}}
+ }
+ {extender "cannon"
+  {animation {move "" ""} {reload "" ""} {aim "" ""} {switch "close"}}
+  {move {workers "driver" "gunner_travel"}}
+  {attack {workers "driver_attack" "gunner"}}
+  {rotate_ik_Limit 0}
  }
  {sensor
   {visor "driver" {bone "visor1"} {vision "moto_crew"}}
@@ -44,6 +56,7 @@
    {charger "gunner"}
    {gunner "gunner"}
    {Barrels 5}
+   {StationaryFiring}
    {shooter "shooter"}
   }
  }

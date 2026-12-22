@@ -1,5 +1,5 @@
 {Skeleton
- {Animation {Sequence "start"} {Sequence "stop"} {Sequence "fire"}}
+ {Animation {Sequence "start"} {Sequence "stop"} {Sequence "fire"} {Sequence "close"}}
  {Bone revolute "basis"
   {Limits 0 0}
   {Parameters "Wheelradius=0.4625;SteerMax=28;"}
@@ -33,7 +33,12 @@
    {Bone revolute "foresight1_rot" {Speed 1} {Position -18 0 49}
     {Bone revolute "foresight1" {Speed 1} {Limits -85 85} {Orientation 1 0 0  0 0 -1  0 1 0}}
    }
-   {Bone "turret" {Parameters "ID=turret;"} {Position -56 0 18}
+   {Bone "lift_cylinders"
+    {Matrix34 0.6849468 0 0.7285931  0 1 0  -0.7285931 0 0.6849468  -47 0 13.62}
+    {VolumeView "lift_cylinders.ply"}
+    {Bone "lift_rods" {Position 23.584467 0 0} {VolumeView "lift_rods.ply"}}
+   }
+   {Bone "turret" {Parameters "ID=turret;"} {Position -56 0 20.6}
     {Bone "gun" {Parameters "ID=gun;"} {Orientation 0.8829476 0 0.4694716 0 1 0 -0.4694716 0 0.8829476}
      {Bone "cradle" {VolumeView "shield.ply"}
       {Bone "drone00" {Position 38.8 -13.35 8.5} {VolumeView "seal.ply"}}
@@ -54,11 +59,11 @@
      }
     }
    }
-   {Bone "launch00" {Position 0.06188139 -13.35 57.43548}}
-   {Bone "launch01" {Position 0.06188139 -4.45 57.43548}}
-   {Bone "launch02" {Position 0.06188139 4.45 57.43548}}
-   {Bone "launch03" {Position 0.06188139 13.35 57.43548}}
-   {Bone "launch04" {Position 4.05239 0 49.93042}}
+   {Bone "launch00" {Position 0.06188139 -13.35 60.03548}}
+   {Bone "launch01" {Position 0.06188139 -4.45 60.03548}}
+   {Bone "launch02" {Position 0.06188139 4.45 60.03548}}
+   {Bone "launch03" {Position 0.06188139 13.35 60.03548}}
+   {Bone "launch04" {Position 4.05239 0 52.53042}}
   }
   {Bone revolute "steer_l1"
    {Matrix34 1 0 0  0 -1 0  0 0 -1  33.5 16 9.25}
