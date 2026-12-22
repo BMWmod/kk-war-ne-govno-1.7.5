@@ -1,0 +1,128 @@
+;Plasan SandCat "Tigris": armoured car of the IDF on the Ford F-550 chassis, driver, commander and 6 troops, no weapon as on the photographs. Own model (2026-12-22).
+;Data: 8.8 t, 330 hp diesel, 110 km/h, about 550 km; armour against rifle fire and splinters (STANAG 4569 level 2).
+{Entity
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc"  scale(0.9))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{props "vehicle" "wheeled" "4_wheels" "car" "sandcat_tigris" "armored_glass" "vision_lev03"}
+	{targetClass "armoredcar"}
+	{PatherId "vehicle.small"}
+	("armor_car_STANAG2b")
+	{Volume "body"
+		{tags "body"}
+		{component "body"}
+		{thickness 12}
+	}
+	{Volume "body2"
+		{tags "body"}
+		{component "body"}
+		{thickness 10}
+	}
+	{Volume "engine"
+		{tags "engine"}
+		{component "engine"}
+		{thickness 10}
+	}
+	{Volume "glass_front"
+		{tags "body"}
+		{component "body"}
+		{thickness 12}
+		{able {NoWoundDecal}}
+	}
+	{Volume "glass_doorl1"
+		{tags "body"}
+		{component "body"}
+		{thickness 12}
+		{able {NoWoundDecal}}
+	}
+	{Volume "glass_doorr1"
+		{tags "body"}
+		{component "body"}
+		{thickness 12}
+		{able {NoWoundDecal}}
+	}
+	{Volume "glass_doorl2"
+		{tags "body"}
+		{component "body"}
+		{thickness 12}
+		{able {NoWoundDecal}}
+	}
+	{Volume "glass_doorr2"
+		{tags "body"}
+		{component "body"}
+		{thickness 12}
+		{able {NoWoundDecal}}
+	}
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("crew_2_human")
+	("crew_human" place(seat1) bone(seat1) door(emit3) animation(left2))
+	("crew_human" place(seat2) bone(seat2) door(emit4) animation(right2))
+	("crew_human" place(seat3) bone(seat3) door(emit5) animation(back))
+	("crew_human" place(seat4) bone(seat4) door(emit5) animation(back))
+	("crew_human" place(seat5) bone(seat5) door(emit5) animation(back))
+	("crew_human" place(seat6) bone(seat6) door(emit5) animation(back))
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_big-midcar_driver"} {end "seat_driver_car"} {base "doorleft"}}
+			{reverse 	{end	"board_big-midcar_driver" -1} {base "doorleft" -1}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_big-midcar"} {end "seat_passenger"} {base "doorright"}}
+			{reverse 	{end	"board_big-midcar" -1} {base "doorright" -1}}
+		}
+		{anm "left2"
+			{forward	{begin	"board_big-midcar_driver"} {end "seat_passenger"} {base "doorleft2"}}
+			{reverse 	{end	"board_big-midcar_driver" -1} {base "doorleft2" -1}}
+		}
+		{anm "right2"
+			{forward	{begin	"board_big-midcar"} {end "seat_passenger"} {base "doorright2"}}
+			{reverse 	{end	"board_big-midcar" -1} {base "doorright2" -1}}
+		}
+		{anm "back"
+			{forward	{begin	"board_lowArmor"} {end "seat_passenger"} {base "open_back"}}
+			{reverse 	{end	"board_lowArmor" -1} {base "open_back" -1}}
+		}
+	}
+	{placer
+		{place "driver"		{group "crew"} {visor "driver"}}
+		{place "commander"	{group "crew"} {visor "commander"}}
+	}
+	{sensor
+		{visor "driver"
+			{bone "visor2"}
+			{vision "moto_crew"}
+		}
+		{visor "commander"
+			{bone "visor1"}
+			{vision "moto_crew"}
+		}
+	}
+	{extender "inventory"
+		{Box
+			{Size 6 10}
+			{weight 1500}
+		}
+	}
+	{mass 8800}
+	{props "gml_drive" "gml_v59"}
+	{Chassis
+		("CW_wheels"
+			Mass(8.8)
+			Turnradius(8.5)
+			Power(330)
+			Realspeed(110)
+			Gamespeed(59)
+			Range(550)
+			Fuelvolume(150)
+		)
+		("car_trace" fx("tracewheel04") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel04") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+	}
+	{props "cwfs_fuel_100"}
+	("two_headlights")
+	{Extension "sandcat_tigris.mdl"}
+	("missile_aimpoint_trucksize")
+}

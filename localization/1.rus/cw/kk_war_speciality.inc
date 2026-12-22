@@ -1346,6 +1346,9 @@
 {"m113_robot_idf"						"<c(FFFF00)>Робот со взрывчаткой</c>"}
 {"hmmwv_rcws_idf"						"<c(FFFF00)>Бронеавтомобиль</c>"}
 {"ram_idf"						"<c(FFFF00)>Лёгкий бронеавтомобиль</c>"}
+{"sandcat_givati"						"<c(FFFF00)>Бронеавтомобиль с пехотой</c>"}
+{"sandcat_tigris"						"<c(FFFF00)>Бронеавтомобиль</c>"}
+{"sandcat_tigris_mag"						"<c(FFFF00)>Бронеавтомобиль</c>"}
 {"desert_raider_sayeret"						"<c(FFFF00)>Багги со спецназом</c>"}
 {"hero120_catapult"						"<c(FFFF00)>Катапульта</c>"}
 {"hero120"						"<c(FFFF00)>Барражирующий боеприпас</c>"}

@@ -5462,6 +5462,12 @@
 	"desert_raider_idf"		("uaz_sound")
 }
 {
+	"sandcat_tigris"		("hmmwv_sound")
+}
+{
+	"sandcat_tigris_mag"		("hmmwv_sound")
+}
+{
 	"shahed136_truck"		("man_kat_sound")
 	{
 		on fire "gun2"			(define "fire_barrel"				name "%0"

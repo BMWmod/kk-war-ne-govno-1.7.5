@@ -1205,6 +1205,8 @@
 				{"hmmwv_rcws_idf"						"<c(FFFFFF)e(shadow)>HMMWV (M2HB)</c>"}
 				{"ram_idf"						"<c(FFFFFF)e(shadow)>RAM (M2HB)</c>"}
 				{"desert_raider_idf"						"<c(FFFFFF)e(shadow)>Дезерт Рейдер</c>"}
+				{"sandcat_tigris"						"<c(FFFFFF)e(shadow)>SandCat Tigris</c>"}
+				{"sandcat_tigris_mag"						"<c(FFFFFF)e(shadow)>SandCat Tigris (FN MAG)</c>"}
 				{"hero120_catapult"						"<c(FFFFFF)e(shadow)>Hero-120</c>"}
 				{"hero120"						"<c(FFFFFF)e(shadow)>Hero-120</c>"}
 				{"hero120_carrier"						"<c(FFFFFF)e(shadow)>Hero-120</c>"}

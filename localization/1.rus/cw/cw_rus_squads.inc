@@ -85,6 +85,9 @@
 			{"m113_robot_idf"						"<c(FFFFFF)e(shadow)>M113-камикадзе</c>"}
 			{"hmmwv_rcws_idf"						"<c(FFFFFF)e(shadow)>HMMWV (M2HB, дистанционный)</c>"}
 			{"ram_idf"						"<c(FFFFFF)e(shadow)>RAM (M2HB)</c>"}
+			{"sandcat_givati"						"<c(FFFFFF)e(shadow)>Гивати на SandCat Tigris</c>"}
+			{"sandcat_tigris"						"<c(FFFFFF)e(shadow)>SandCat Tigris</c>"}
+			{"sandcat_tigris_mag"						"<c(FFFFFF)e(shadow)>SandCat Tigris (FN MAG, дистанционный)</c>"}
 			{"desert_raider_sayeret"						"<c(FFFFFF)e(shadow)>Sayeret Matkal на «Дезерт Рейдер»</c>"}
 			{"hero120_catapult"						"<c(FFFFFF)e(shadow)>Hero-120</c>"}
 			{"yahalom(isr)"						"<c(FFFFFF)e(shadow)>Сапёры «Яхалом»</c>"}

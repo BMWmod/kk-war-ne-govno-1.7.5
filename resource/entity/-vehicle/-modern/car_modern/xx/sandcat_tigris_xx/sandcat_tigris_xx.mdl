@@ -1,0 +1,230 @@
+;Plasan SandCat "Tigris", armoured car of the IDF: own model after photographs of the IDF Spokesperson (2023), written by stage.py (2026-12-22)
+{Skeleton
+	{bone "basis"
+		{parameters "Wheelradius=0.447;SteerMax=32;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "xpivot_back"
+			{Position -36.83	0	7.1}
+			{bone revolute "wheelleft2"
+				{parameters "ID=wheelleft2;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					0	18.55	0
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheelright2"
+				{parameters "ID=wheelright2;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					0	-18.55	0
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+		}
+		{bone "xpivot_front"
+			{Position 36.83	0	7.1}
+			{bone revolute "xsteer_l1"
+				{Matrix34
+					-0.965926	-0.258819	0
+					-0.258819	0.965926	0
+					0	0	-1
+					0	16	0
+				}
+				{bone revolute "wheelleft1"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						-1	0	0
+						0	0	1
+						0	1	0
+						0	2.55	0
+					}
+					{VolumeView "wheell1.ply"}
+				}
+			}
+			{bone revolute "xsteer_r1"
+				{Matrix34
+					-0.981627	-0.190809	0
+					-0.190809	0.981627	0
+					0	0	-1
+					0	-16	0
+				}
+				{bone revolute "wheelright1"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						-1	0	0
+						0	0	1
+						0	1	0
+						0	-2.55	0
+					}
+					{VolumeView "wheelr1.ply"}
+				}
+			}
+		}
+		{bone "xbody"
+			{parameters "ID=body;"}
+			{Matrix34
+				0.999657	0.00118746	-0.02615
+				0	0.998971	0.045363
+				0.0261769	-0.0453474	0.998628
+				0.157062	-0.135996	12.9949
+			}
+			{VolumeView "body.ply"}
+			{bone "xchassis"
+				{parameters "ID=body;"}
+				{VolumeView "chassis.ply"}
+			}
+			{bone "xinterior"
+				{parameters "ID=body;"}
+				{VolumeView "interior.ply"}
+			}
+			{bone "part4"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.438371	-0.898794	0
+					0.895374	0.436703	0.0871557
+					-0.0783351	-0.0382066	0.996195
+					21.84	18.3	10.6
+				}
+				{VolumeView "door_l1.ply"}
+			}
+			{bone "xdoor_r1"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.93358	0.358368	0
+					-0.358368	0.93358	0
+					0	0	1
+					21.84	-18.3	10.6
+				}
+				{VolumeView "door_r1.ply"}
+			}
+			{bone "xdoor_l2"
+				{parameters "ID=body;"}
+				{Position -0.9	18.3	13.8}
+				{VolumeView "door_l2.ply"}
+			}
+			{bone "part1"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.838671	0.544639	0
+					-0.543312	0.836628	-0.0697565
+					-0.0379921	0.0585027	0.997564
+					-0.9	-18.3	13.8
+				}
+				{VolumeView "door_r2.ply"}
+			}
+			{bone "xdoor_back"
+				{parameters "ID=body;"}
+				{Matrix34
+					-0.121702	0.991186	-0.052336
+					-0.992546	-0.121869	0
+					-0.00637815	0.0519459	0.99863
+					-60.3	-9.3	17.2
+				}
+				{VolumeView "door_back.ply"}
+			}
+			{bone "part2"
+				{parameters "ID=body;"}
+				{Matrix34
+					-0.559193	0	0.829038
+					0	1	0
+					-0.829038	0	-0.559193
+					-18.4	0	31.96
+				}
+				{VolumeView "hatch.ply"}
+			}
+			{bone revolute "xsteer_w"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.406737	0	0.913545
+					0	-1	0
+					0.913545	0	-0.406737
+					14	8.2	13.4
+				}
+				{VolumeView "steer_w.ply"}
+			}
+			{bone "headlightl"
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					52.4	16.4	6.6
+				}
+			}
+			{bone "headlightr"
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					52.4	-16.4	6.6
+				}
+			}
+			{bone "fxlight"
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					56	0	6.6
+				}
+			}
+			{bone "fxstop1"
+				{Matrix34
+					-1	0	0
+					0	0	1
+					0	1	0
+					-63.6	14	-0.2
+				}
+			}
+			{bone "fxstop2"
+				{Matrix34
+					-1	0	0
+					0	0	1
+					0	1	0
+					-63.6	-14	-0.2
+				}
+			}
+			{bone "fxfire1"
+				{Matrix34
+					0	0	1
+					0	1	0
+					-1	0	0
+					39	0	13
+				}
+			}
+			{bone "fxsmoke1"
+				{Matrix34
+					-0.45	-0.893	0
+					0	0	-1
+					0.893	-0.45	0
+					-22.8	-18.6	-6.4
+				}
+			}
+			{bone "fxsmoke2"
+				{Matrix34
+					-0.45	-0.893	0
+					0	0	-1
+					0.893	-0.45	0
+					-22.8	-18.6	-6.3
+				}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 82 36.8 32}
+	{Bone "xbody"}
+	{Position -19	0	11.2}
+}
+{Volume "body2"
+	{Box 32.4 34.4 18.4}
+	{Bone "xbody"}
+	{Position 38.4	0	5.2}
+}
