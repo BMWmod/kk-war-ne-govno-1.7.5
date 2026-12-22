@@ -1034,7 +1034,7 @@
 	{
 		on animation_end "fire"
 		{
-			spawn "hero120" "foresight1" x
+			spawn "hero120" "launch00" x
 		}
 	}
 }
