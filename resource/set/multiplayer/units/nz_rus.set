@@ -3,9 +3,9 @@
 {"brdm2" {fore 1} ("vs" c(420) sc(25) g(reco) b(common) brig(common) s(rus)  i(1) cw(10) cp(10) t(all_nz recon   ) n(4)               ) }      
 {"btr82a"		("v_explicit" c(480) c1(btr82a)brig(common) t(all_nz inf_rus infantry) s(rus) n(2) n1(tankman:2) g(bmp_common2)  sc(30) b(common) i(3) cw(20) cp(15)) {content "btr82a ( mp2/rus/tankman:2 )"}  {fore 1}}
 
-{"ural375i"		("v_explicit" c(94) c1(ural375)brig(common) t(all_nz inf_rus infantry ) s(rus) n(1)
+{"ural375i"		("v_explicit" c(94) c1(ural375_v2)brig(common) t(all_nz inf_rus infantry ) s(rus) n(1)
   n1(vehicle_supporter:1) n2(mso_com:1) n3(mso_mgun:1) n4(mso_mgunhelp:1) n5(mso_rpg:1) n6(mso_rpghelp:1) n7(mso_smg2:2) 
-  g(inf)  sc(50) b(common) i(4) cw(0) cp(2)) {content "ural375 ( mp2/rus/vehicle_supporter:1 mp2/rus/mso_com:1 mp2/rus/mso_mgun:1 mp2/rus/mso_mgunhelp:1 mp2/rus/mso_rpg:1 mp2/rus/mso_rpghelp:1 mp2/rus/mso_smg2:2 )"}  {fore 1}
+  g(inf)  sc(50) b(common) i(4) cw(0) cp(2)) {content "ural375_v2 ( mp2/rus/vehicle_supporter:1 mp2/rus/mso_com:1 mp2/rus/mso_mgun:1 mp2/rus/mso_mgunhelp:1 mp2/rus/mso_rpg:1 mp2/rus/mso_rpghelp:1 mp2/rus/mso_smg2:2 )"}  {fore 1}
 }
 {"btr80_newi"		("v_explicit" c(240) c1(btr80_new)brig(common) t(all_nz inf_rus infantry) s(rus) n(2) n1(tankman:2) n2(mso_com:1) n3(mso_mgun:1) n4(mso_mgunhelp:1) n5(mso_rpg:1) n6(mso_rpghelp:1) n7(mso_smg2:2) g(inf_80)  sc(70) b(common) i(5) cw(0) cp(5)) {content "btr80_new ( mp2/rus/tankman:2 mp2/rus/mso_com:1 mp2/rus/mso_mgun:1 mp2/rus/mso_mgunhelp:1 mp2/rus/mso_rpg:1 mp2/rus/mso_rpghelp:1 mp2/rus/mso_smg2:2 )"}  {fore 1}}
 {"btr82ai"		("v_explicit" c(480) c1(btr82a)brig(common) t(all_nz inf_rus infantry) s(rus) n(2) n1(tankman:2) n2(mso_com:1) n3(mso_mgun:1) n4(mso_mgunhelp:1) n5(mso_rpg:1) n6(mso_rpghelp:1) n7(mso_smg2:2) g(inf_btr)  sc(100) b(common) i(6) cw(0) cp(5)) {content "btr82a ( mp2/rus/tankman:2 mp2/rus/mso_com:1 mp2/rus/mso_mgun:1 mp2/rus/mso_mgunhelp:1 mp2/rus/mso_rpg:1 mp2/rus/mso_rpghelp:1 mp2/rus/mso_smg2:2 )"}  {fore 1}}
@@ -33,10 +33,10 @@
  {"9k35_strela-10mn" {fore 1} ("v" c(240) sc(90) g(pvo_st) b(common) brig(common) s(rus)  i(17) cw(0) cp(15) t(all_nz art aat  ) n(3)               ) }
 	   
 ;===============================Вспомогательные войска===========================================                                   
- {"ural_art" {fore 1} ("vs" c(600) sc(50) g(supply6) b(supl) brig(common) s(rus)  i(1) cw(0) cp(-2) t(all_nz supply   ) n(2)               ) }
- {"ural_eng" {fore 1} ("ve" c(240) sc(25) g(supply7) b(supl) brig(common) s(rus)  i(2) cw(0) cp(-2) t(all_nz supply   ) n(2)               ) }
- {"ural-4320_fuel" {fore 1} ("ve" c(240) sc(25) g(fuel) b(supl) brig(common) s(rus)  i(3) cw(0) cp(-2) t(all_nz supply   ) n(2)               ) }
- {"ural375" {fore 1} ("vs" c(120) sc(10) g(truck) b(supl) brig(common) s(rus)  i(4) cw(0) cp(1) t(all_nz    ) n(1)               ) }
+ {"ural_art" {fore 1} ("v_explicit" c(600) sc(50) g(supply6) b(supl) brig(common) s(rus)  i(1) cw(0) cp(-2) t(all_nz supply   ) n(2)               ) {content "ural_art_v2 ( mp2/rus/vehicle_supporter:2 )"} }
+ {"ural_eng" {fore 1} ("v_explicit" c(240) sc(25) g(supply7) b(supl) brig(common) s(rus)  i(2) cw(0) cp(-2) t(all_nz supply   ) n(2)               ) {content "ural_eng_v2 ( mp2/rus/engineer:2 )"} }
+ {"ural-4320_fuel" {fore 1} ("v_explicit" c(240) sc(25) g(fuel) b(supl) brig(common) s(rus)  i(3) cw(0) cp(-2) t(all_nz supply   ) n(2)               ) {content "ural-4320_fuel_v2 ( mp2/rus/engineer:2 )"} }
+ {"ural375" {fore 1} ("v_explicit" c(120) sc(10) g(truck) b(supl) brig(common) s(rus)  i(4) cw(0) cp(1) t(all_nz    ) n(1)               ) {content "ural375_v2 ( mp2/rus/vehicle_supporter:1 )"} }
  {"mtlb" {fore 1} ("vs" c(250) sc(20) g(btr1) b(supl) brig(common) s(rus)  i(5) cw(0) cp(5) t(all_nz    ) n(2)               ) }
                                    
 ("squad_with2types" name(tankman) f(1)  c(30) cost(25) g(eng23234) b(supl) brig(common) side(rus)     t(all_nz   ) info(tankman) c1(tankman:3)              ) 
@@ -76,7 +76,7 @@
 
 
  
- {"ural_avia" {fore 1} ("vs" c(28) sc(35) g(123) b(vvs_hqcar) brig(vvs) s(rus)  i(18) cw(0) cp(-2) t(all_nz supply   ) n(2)               ) }
+ {"ural_avia" {fore 1} ("v_explicit" c(28) sc(35) g(123) b(vvs_hqcar) brig(vvs) s(rus)  i(18) cw(0) cp(-2) t(all_nz supply   ) n(2)               ) {content "ural_avia_v2 ( mp2/rus/vehicle_supporter:2 )"} }
  
   ;{"su-25sm_strike" {fore 0} ("p" c(840) sc(400) g(air) b(vvs_hqcar) brig(vvs) s(rus)  i(6) cw(0) cp(40) t(all_nz aircraft   ) n(1)               ) }
                                    
@@ -87,7 +87,7 @@
  {"d30" {fore 0} ("vart" c(400) sc(100) g(art_extra223) b(artbr_hqcar) brig(artbr) s(rus)  i(334) cw(5)  cp(20) t(all_nz art support_frontline  ) n(2) c1(mtlb_new) c2(d30) n1(vehicle_supporter:2)            ) }	
  {"2a65_msta_b" {fore 0} ("vart" c(700) sc(170) g(art_extra22) b(artbr_hqcar) brig(artbr) s(rus)  i(123) cw(5)  cp(30) t(all_nz art support_frontline  ) n(2) c1(mtlb_new) c2(2a65_msta_b) n1(vehicle_supporter:2)            ) }
  {"mstasm2" {fore 0} ("v" c(800) sc(400) g(art1) b(artbr_hqcar) brig(artbr) s(rus)  i(6) cw(0) cp(60) t(all_nz art support_frontline  ) n(4)               ) } 
- {"ural-4320_tornado_g" {fore 0} ("vs" c(800) sc(450) g(rszo) b(artbr_hqcar) brig(artbr) s(rus)  i(8) cw(0) cp(60) t(all_nz art support_frontline  ) n(2)               ) }
+ {"ural-4320_tornado_g" {fore 0} ("v_explicit" c(800) sc(450) g(rszo) b(artbr_hqcar) brig(artbr) s(rus)  i(8) cw(0) cp(60) t(all_nz art support_frontline  ) n(2)               ) {content "ural-4320_tornado_g_v2 ( mp2/rus/vehicle_supporter:2 )"} }
  {"2s7m_malka" {fore 0.13} ("v" c(1000) sc(350) g(art2extra) b(artbr_hqcar) brig(artbr) s(rus)  i(777) cw(0) m(13) cp(100) t(all_nz art no_frontline support_frontline   ) n(5)               ) }
  {"bm-30_tornado_s" {fore 0.0} ("vs" c(1200) sc(500) g(rszo1) b(artbr_hqcar) brig(artbr) s(rus)  i(10) cw(0) cp(70) t(all_nz art support_frontline  ) n(4)               ) }
  {"iskander" {fore 0} ("vs" c(1460) sc(600) g(otrk) b(artbr_hqcar) brig(artbr) s(rus)  i(12) cw(0) cp(100) t(all_nz art support_frontline  ) n(3)               ) }
@@ -114,7 +114,7 @@
  {"9s18_kupol" {fore 0.07} ("v" c(1000) sc(270) g(pvor) b(pvo_hqcar) brig(pvo) s(rus)  i(6) cw(0) cp(35) t(all_nz art support_frontline  ) n(4)               ) }
  {"p-37" {fore 1} ("vs" c(300) sc(90) g(radar) b(pvo_hqcar) brig(pvo) s(rus)  i(7) cw(0) cp(5) t(all_nz antiair support_frontline  ) n(4)               ) }
                         
- {"ural_art_pvo" {fore 1} ("vs" c(300) sc(110) g(supplyart) b(pvo_hqcar) brig(pvo) s(rus)  i(8) cw(0) cp(-2) t(all_nz supply support_frontline  ) n(2)               ) }
+ {"ural_art_pvo" {fore 1} ("v_explicit" c(300) sc(110) g(supplyart) b(pvo_hqcar) brig(pvo) s(rus)  i(8) cw(0) cp(-2) t(all_nz supply support_frontline  ) n(2)               ) {content "ural_art_pvo_v2 ( mp2/rus/vehicle_supporter:2 )"} }
  
 ;===============================ВДВ===========================================                                   
 ("squad_with9types" side(rus) name(stormtroopers2) c(120) g(advinf3) c1(vdv_com:1) c2(vdv_mgun:1) c3(vdv_smg:1) c4(vdv_rpg:1) c5(vdv_rpghelp:1) c6(vdv_smg2:1) c7(vdv_smg:1) c8(vdv_sniper:1) c9(vdv_zamcom:1) b(vdv_hqcar) brig(vdv) t(all_nz specnaz infantry nobot) cost(75) f(1) info(stormtroopers2))
@@ -153,9 +153,9 @@
 
 
 
-{"ural375i_mot"		("v_explicit" c(120) c1(ural375)brig(mot) t(all_nz inf_rus infantry) s(rus) n(2)
+{"ural375i_mot"		("v_explicit" c(120) c1(ural375_v2)brig(mot) t(all_nz inf_rus infantry) s(rus) n(2)
   n1(vehicle_supporter:1) n2(spec_com:1) n3(spec_mgun:1) n4(spec_mgunhelp:1) n5(spec_rpg:1) n6(spec_rpghelp:1) n7(spec_zamcom:1) n8(spec_smg2:1) n9(spec_sniper:1) 
-  g(first_inf1)  sc(80) b(mot_hqcar) i(1) cw(0) cp(15)) {content "ural375 ( mp2/rus/vehicle_supporter:1 mp2/rus/spec_com:1 mp2/rus/spec_mgun:1 mp2/rus/spec_mgunhelp:1 mp2/rus/spec_rpg:1 mp2/rus/spec_rpghelp:1 mp2/rus/spec_zamcom:1 mp2/rus/spec_smg2:1 mp2/rus/spec_sniper:1 )"}  {fore 1}
+  g(first_inf1)  sc(80) b(mot_hqcar) i(1) cw(0) cp(15)) {content "ural375_v2 ( mp2/rus/vehicle_supporter:1 mp2/rus/spec_com:1 mp2/rus/spec_mgun:1 mp2/rus/spec_mgunhelp:1 mp2/rus/spec_rpg:1 mp2/rus/spec_rpghelp:1 mp2/rus/spec_zamcom:1 mp2/rus/spec_smg2:1 mp2/rus/spec_sniper:1 )"}  {fore 1}
 }
 {"bmp2_newi"		("v_explicit" c(300) c1(bmp2_new)brig(mot) t(all_nz inf_rus infantry) s(rus) n(2) n1(tankman:3) n2(spec_com:1) n3(spec_mgun:1) n4(spec_mgunhelp:1) n5(spec_rpg:1) n6(spec_rpghelp:1) n7(spec_zamcom:1) n8(spec_smg2:1) g(bmp1)  sc(110) b(mot_hqcar) i(12) cw(0) cp(15)) {content "bmp2_new ( mp2/rus/tankman:3 mp2/rus/spec_com:1 mp2/rus/spec_mgun:1 mp2/rus/spec_mgunhelp:1 mp2/rus/spec_rpg:1 mp2/rus/spec_rpghelp:1 mp2/rus/spec_zamcom:1 mp2/rus/spec_smg2:1 )"}  {fore 1}}
 {"bmp3_2i"		("v_explicit" c(200) c1(bmp3_2)brig(mot) t(all_nz inf_rus infantry) s(rus) n(3) n1(tankman:3) n2(spec_com:1) n3(spec_mgun:1) n4(spec_mgunhelp:1) n5(spec_rpg:1) n6(spec_rpghelp:1) n7(spec_zamcom:1) g(bmp2)  sc(125) b(mot_hqcar) i(13) cw(0) cp(15)) {content "bmp3_2 ( mp2/rus/tankman:3 mp2/rus/spec_com:1 mp2/rus/spec_mgun:1 mp2/rus/spec_mgunhelp:1 mp2/rus/spec_rpg:1 mp2/rus/spec_rpghelp:1 mp2/rus/spec_zamcom:1 )"}  {fore 0.0}}
@@ -188,9 +188,9 @@
 )
 {"bmp2_new2"		("v_explicit" c(180) c1(bmp2_new2)brig(specbr) t(all_nz inf_rus infantry) s(rus) n(2) n1(tankman:3) g(advinf1111)  sc(85) b(specbr_hqcar) i(3) cw(20) cp(20)) {content "bmp2_new2 ( mp2/rus/tankman:3 )"}  {fore 1}}
 
-{"ural375i_mor"		("v_explicit" c(120) c1(ural375)brig(specbr) t(all_nz inf_rus infantry) s(rus) n(2)
+{"ural375i_mor"		("v_explicit" c(120) c1(ural375_v2)brig(specbr) t(all_nz inf_rus infantry) s(rus) n(2)
   n1(vehicle_supporter:1) n2(mor_com:1) n3(mor_mgun:1) n4(mor_mgunhelp:1) n5(mor_rpg:1) n6(mor_rpghelp:1) n7(mor_zamcom:1) n8(mor_smg2:1) n9(morspec_sniper1:1) 
-  g(first_inf2)  sc(80) b(specbr_hqcar) i(1) cw(0) cp(15)) {content "ural375 ( mp2/rus/vehicle_supporter:1 mp2/rus/mor_com:1 mp2/rus/mor_mgun:1 mp2/rus/mor_mgunhelp:1 mp2/rus/mor_rpg:1 mp2/rus/mor_rpghelp:1 mp2/rus/mor_zamcom:1 mp2/rus/mor_smg2:1 mp2/rus/morspec_sniper1:1 )"}  {fore 1}
+  g(first_inf2)  sc(80) b(specbr_hqcar) i(1) cw(0) cp(15)) {content "ural375_v2 ( mp2/rus/vehicle_supporter:1 mp2/rus/mor_com:1 mp2/rus/mor_mgun:1 mp2/rus/mor_mgunhelp:1 mp2/rus/mor_rpg:1 mp2/rus/mor_rpghelp:1 mp2/rus/mor_zamcom:1 mp2/rus/mor_smg2:1 mp2/rus/morspec_sniper1:1 )"}  {fore 1}
 }
 {"bmp2_newi2"		("v_explicit" c(300) c1(bmp2_new2)brig(specbr) t(all_nz inf_rus infantry) s(rus) n(2) n1(tankman:3) n2(mor_com:1) n3(mor_mgun:1) n4(mor_mgunhelp:1) n5(mor_rpg:1) n6(mor_rpghelp:1) n7(mor_zamcom:1) n8(mor_smg2:1) g(advinf1111)  sc(160) b(specbr_hqcar) i(12) cw(0) cp(15)) {content "bmp2_new2 ( mp2/rus/tankman:3 mp2/rus/mor_com:1 mp2/rus/mor_mgun:1 mp2/rus/mor_mgunhelp:1 mp2/rus/mor_rpg:1 mp2/rus/mor_rpghelp:1 mp2/rus/mor_zamcom:1 mp2/rus/mor_smg2:1 )"}  {fore 1}}
 {"bmp3i"		("v_explicit" c(180) c1(bmp3_2)brig(specbr) t(all_nz inf_rus infantry) s(rus) n(2) n1(tankman:3) n2(mor_com:1) n3(mor_mgun:1) n4(mor_mgunhelp:1) n5(mor_rpg:1) n6(mor_rpghelp:1) n7(mor_zamcom:1) g(advinf1112)  sc(185) b(specbr_hqcar) i(13) cw(0) cp(15)) {content "bmp3_2 ( mp2/rus/tankman:3 mp2/rus/mor_com:1 mp2/rus/mor_mgun:1 mp2/rus/mor_mgunhelp:1 mp2/rus/mor_rpg:1 mp2/rus/mor_rpghelp:1 mp2/rus/mor_zamcom:1 )"}  {fore 0.0}}

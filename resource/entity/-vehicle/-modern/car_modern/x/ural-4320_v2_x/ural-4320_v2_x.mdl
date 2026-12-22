@@ -1,0 +1,260 @@
+;Ural-4320 family, second model (2026-12-22): own meshes and pictures after a 1:76 drawing and photographs, cab after a donor; skeleton, volumes and clips of the first one; written by stage.py
+{Skeleton
+	{bone "basis"
+		{parameters "Wheelradius=0.6;SteerMax=30;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "pivot_front"
+			{Position 39.3582	0	12.0153}
+			{bone prizmatic "suspension_l1"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-0.0296936	-11.6723	-0.0156403
+				}
+				{bone revolute "steerr"
+					{Matrix34
+						0	1	0
+						1	0	0
+						0	0	-1
+						4.27257	0.0297279	0.0156441
+					}
+					{VolumeView "steerr.ply"}
+					{bone revolute "wheelright1"
+						{parameters "ID=wheelright1;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							0.00386047	3.63638	0.000728607
+						}
+						{VolumeView "wheel_r.ply"}
+						{bone "diskr1"
+							{parameters "ID=body;"}
+							{Matrix34
+								1	0	0
+								0	0	1
+								0	-1	0
+								-0.0329285	0.0113249	-4.15579
+							}
+						}
+					}
+				}
+			}
+			{bone prizmatic "suspension_r1"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-0.0296936	11.3058	-0.0156403
+				}
+				{bone revolute "steerl"
+					{Matrix34
+						0	1	0
+						1	0	0
+						0	0	-1
+						-4.63908	0.0297012	0.0156403
+					}
+					{VolumeView "steerl.ply"}
+					{bone revolute "wheelleft1"
+						{parameters "ID=wheelleft1;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							0.00294495	-3.63639	0.000699043
+						}
+						{VolumeView "wheel_l.ply"}
+						{bone "diskl1"
+							{parameters "ID=body;"}
+							{Matrix34
+								1	0	0
+								0	0	1
+								0	-1	0
+								-0.0320969	0.011343	4.15597
+							}
+						}
+					}
+				}
+			}
+			{bone prizmatic "suspension_r2"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-69.0317	11.3058	-0.0156403
+				}
+				{bone revolute "wheelleft2"
+					{parameters "ID=wheelleft2;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						-8.48204	-0.165998	0.0149021
+					}
+					{VolumeView "wheel_l.ply"}
+					{bone "diskl3"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							-0.0121231	0.0320301	3.94934
+						}
+					}
+				}
+			}
+			{bone prizmatic "suspension_l2"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-69.0317	-11.6723	-0.0156403
+				}
+				{bone revolute "wheelright2"
+					{parameters "ID=wheelright2;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						8.11563	-0.165321	0.0149345
+					}
+					{VolumeView "wheel_r.ply"}
+					{bone "diskr3"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							-0.0125923	0.0326233	-3.94918
+						}
+					}
+				}
+			}
+			{bone prizmatic "suspension_r3"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-97.2297	11.3058	-0.0156403
+				}
+				{bone revolute "wheelleft3"
+					{parameters "ID=wheelleft3;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						-8.48203	0.229366	0.0149002
+					}
+					{VolumeView "wheel_l.ply"}
+					{bone "diskl5"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							-0.0294876	-0.0175648	3.94938
+						}
+					}
+				}
+			}
+			{bone prizmatic "suspension_l3"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-97.2297	-11.6723	-0.0156403
+				}
+				{bone revolute "wheelright3"
+					{parameters "ID=wheelright3;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						8.11561	0.23008	0.0149231
+					}
+					{VolumeView "wheel_r.ply"}
+					{bone "diskr5"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							-0.0298996	-0.0180225	-3.94923
+						}
+					}
+				}
+			}
+		}
+		{bone "pivot_back"
+			{Position -43.7402	0	12.0153}
+			{bone "spring_r"
+				{Position 0	-10.8268	0}
+			}
+			{bone "spring_l"
+				{Position 0	10.8268	0}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position -8.88843	0	30.8007}
+			{VolumeView "body.ply"}
+			{bone "door_r1"
+				{parameters "ID=body;"}
+				{Position 35.7388	-18.8289	5.97568}
+				{VolumeView "door_r1.ply"}
+				{bone "glass_r1"
+					{parameters "ID=glass_R1;"}
+					{Position -8.37027	0.628916	8.11537}
+				}
+			}
+			{bone "door_l1"
+				{parameters "ID=body;"}
+				{Position 35.8372	18.8511	5.9485}
+				{VolumeView "door_l1.ply"}
+				{bone "glass_l1"
+					{parameters "ID=glass_R2;"}
+					{Position -8.46882	-0.628918	8.11538}
+				}
+			}
+			{bone "glass_f1"
+				{parameters "ID=glass_F1;"}
+				{Position 36.6782	-8.85487	14.5408}
+			}
+			{bone "glass_f3"
+				{parameters "ID=glass_F3;"}
+				{Position 16.8932	0.00619125	13.7643}
+			}
+			{bone "glass_f2"
+				{parameters "ID=glass_F2;"}
+				{Position 36.6935	8.87287	14.5619}
+			}
+			{bone "engine"
+				{Matrix34
+					-1	0	0
+					0	0	1
+					0	1	0
+					57.8443	0	-2.01057
+				}
+				{bone "kapot"
+					{parameters "ID=body;"}
+					{Matrix34
+						-1	0	0
+						0	0	1
+						0	1	0
+						14.0346	11.6823	0.00618172
+					}
+				}
+			}
+		}
+		{bone "chassis"
+			{parameters "ID=body;"}
+			{Position -3.02286	-1.14441e-05	14.0648}
+			{VolumeView "chassis.ply"}
+		}
+	}
+}

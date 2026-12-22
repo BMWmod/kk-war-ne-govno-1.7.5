@@ -901,6 +901,7 @@
 					{"pantsir_s1"						"<c(FFFFFF)e(shadow)>Панцирь-С1</c>"}
 				;ural-4320_all
 					{"ural-4320_fuel"					"<c(FFFFFF)e(shadow)>Топливозаправщик Урал-4320</c>"}
+					{"ural-4320_fuel_v2"					"<c(FFFFFF)e(shadow)>Топливозаправщик Урал-4320</c>"}
 					{"ural-4320_kamaz_tent"				"<c(FFFFFF)e(shadow)>Урал-4320</c>"}
 					{"ural-4320_kung"					"<c(FFFFFF)e(shadow)>Урал-4320 кунг</c>"}
 					{"ural-4320_long_tent"				"<c(FFFFFF)e(shadow)>Урал-4320-31</c>"}
@@ -908,15 +909,22 @@
 					{"ural-4320_long_zu23-2"			"<c(FFFFFF)e(shadow)>Урал-4320-31 Зу-23-2</c>"}
 					{"ural-4320_tent2"					"<c(FFFFFF)e(shadow)>Урал-4320</c>"}
 					{"ural-4320_tornado_g"				"<c(FFFFFF)e(shadow)>9К51М «Торнадо-Г»</c>"}
+					{"ural-4320_tornado_g_v2"				"<c(FFFFFF)e(shadow)>9К51М «Торнадо-Г»</c>"}
 					{"ural-4320_tractor"				"<c(FFFFFF)e(shadow)>Урал-44202</c>"}
 					{"ural375"							"<c(FFFFFF)e(shadow)>Урал-4320</c>"}
+					{"ural375_v2"							"<c(FFFFFF)e(shadow)>Урал-4320</c>"}
 					{"ural375_inf"						"<c(FFFFFF)e(shadow)>Урал-4320</c>"}
 					{"ural375_zu"						"<c(FFFFFF)e(shadow)>Урал-4320 Зу-23-2</c>"}
 					{"ural_art"							"<c(FFFFFF)e(shadow)>Боеприпасы общ. Урал-4320</c>"}
+					{"ural_art_v2"							"<c(FFFFFF)e(shadow)>Боеприпасы общ. Урал-4320</c>"}
 					{"ural_art_pvo"						"<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы Урал-4320</c>"}
+					{"ural_art_pvo_v2"						"<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы Урал-4320</c>"}
 					{"ural_avia"						"<c(FFFFFF)e(shadow)>Авиабоеприпасы Урал-4320</c>"}
+					{"ural_avia_v2"						"<c(FFFFFF)e(shadow)>Авиабоеприпасы Урал-4320</c>"}
 					{"ural_eng"							"<c(FFFFFF)e(shadow)>Инженерный Урал-4320</c>"}
+					{"ural_eng_v2"							"<c(FFFFFF)e(shadow)>Инженерный Урал-4320</c>"}
 					{"ural_grad"						"<c(FFFFFF)e(shadow)>9К51 «Град»</c>"}
+					{"ural_grad_v2"						"<c(FFFFFF)e(shadow)>9К51 «Град»</c>"}
 					{"ural_umz"							"<c(FFFFFF)e(shadow)>Урал-4320 УМЗ</c>"}
 				{"gaz66_zu"								"<c(FFFFFF)e(shadow)>ГАЗ-66 Зу-23-2</c>"}
 				{"kamaz"								"<c(FFFFFF)e(shadow)>КамАЗ-43114</c>"}
@@ -1567,11 +1575,17 @@
 {"puls_hawk_idf"						"<c(FFFFFF)e(shadow)>PULS «Лахав» с Predator Hawk</c>"}
 ; Iran
 {"ural375_irn" "<c(FFFFFF)e(shadow)>Урал-375</c>"}
+{"ural375_irn_v2" "<c(FFFFFF)e(shadow)>Урал-375</c>"}
 {"ural_art_irn" "<c(FFFFFF)e(shadow)>Урал-4320 с боеприпасами</c>"}
+{"ural_art_irn_v2" "<c(FFFFFF)e(shadow)>Урал-4320 с боеприпасами</c>"}
 {"ural_art_pvo_irn" "<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы Урал-4320</c>"}
+{"ural_art_pvo_irn_v2" "<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы Урал-4320</c>"}
 {"ural_avia_irn" "<c(FFFFFF)e(shadow)>Авиабоеприпасы Урал-4320</c>"}
+{"ural_avia_irn_v2" "<c(FFFFFF)e(shadow)>Авиабоеприпасы Урал-4320</c>"}
 {"ural_eng_irn" "<c(FFFFFF)e(shadow)>Урал-4320 ремонтный</c>"}
+{"ural_eng_irn_v2" "<c(FFFFFF)e(shadow)>Урал-4320 ремонтный</c>"}
 {"ural-4320_fuel_irn" "<c(FFFFFF)e(shadow)>Урал-4320, топливозаправщик</c>"}
+{"ural-4320_fuel_irn_v2" "<c(FFFFFF)e(shadow)>Урал-4320, топливозаправщик</c>"}
 {"bmp2_iran" "<c(FFFFFF)e(shadow)>БМП-2</c>"}
 {"bmp2_sadid_irn" "<c(FFFFFF)e(shadow)>БМП-2 с Sadid-365</c>"}
 {"mi17_iran" "<c(FFFFFF)e(shadow)>Ми-17 Десантный</c>"}
