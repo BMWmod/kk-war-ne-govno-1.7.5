@@ -1691,15 +1691,15 @@
 (define "mar290"
 	{item "mar290_he ammo" 4 {max 4}{value 120}}	;290 mm rockets of the MAR-290: a whole salvo at once, else it loads what is there and fires it alone
 )
+(define "delilah_idf"	;two equal lines: the pair at once for an empty launcher, a single missile at its own price; a full truck (500) holds two pairs
+	{item "delilah_idf_round ammo" 1 {max 2}{value 120}}
+	{item "delilah_idf_round ammo" 1 {max 2}{value 120}}
+)
 (define "puls_idf"	;four equal lines: an empty launcher gets the whole salvo at once, a single missile costs one missile (one line "4 for 240" took the full price for each one); a full truck (500) holds two salvos
 	{item "predator_hawk ammo" 1 {max 4}{value 60}}
 	{item "predator_hawk ammo" 1 {max 4}{value 60}}
 	{item "predator_hawk ammo" 1 {max 4}{value 60}}
 	{item "predator_hawk ammo" 1 {max 4}{value 60}}
-)
-(define "delilah_idf"	;two equal lines: the pair at once for an empty launcher, a single missile at its own price; a full truck (500) holds two pairs
-	{item "delilah_idf_round ammo" 1 {max 2}{value 120}}
-	{item "delilah_idf_round ammo" 1 {max 2}{value 120}}
 )
 (define "mp_cwr_idf_common"
 	{extender "supply_zone"
@@ -1770,9 +1770,9 @@
 			("atacms")
 			("m270_idf")
 			("mar290")
-			("puls_idf")
 			("delilah_idf")
 			{item "agm45_shrike ammo" 1 {max 2} {value 60}}	;Kilshon
+			("puls_idf")
 			("UAV_kamikadze_usa")
 			("kaz")
 			("mines")

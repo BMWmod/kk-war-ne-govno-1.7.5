@@ -13,11 +13,11 @@
 {"achzarit_rcws30i" ("v_explicit" c(1200) c1(achzarit_rcws30) brig(arm_il) t(all_nz inf_usa infantry) s(isr) crew_nation(idf) n(3) n1(tankman:3) n2(idf_com:1) n3(idf_matador:4) n4(idf_hmgun:1) n5(idf_smg2:1) g(extra_achz30) sc(100) b(extra) i(14) cw(0) cp(35)) {content "achzarit_rcws30 ( mp2/idf/tankman:3 mp2/idf/idf_com:1 mp2/idf/idf_matador:4 mp2/idf/idf_hmgun:1 mp2/idf/idf_smg2:1 )"} {fore 0.0}}
 {"mar290_isr" {fore 0} ("v_explicit" c(900) sc(150) g(extra_mar290) b(extra) brig(art_il) s(isr) i(15) cw(0) cp(90) t(all_nz art support_frontline) c1(mar290_idf)) {content "mar290_idf ( mp2/idf/tankman:4 )"}}
 {"pereh_isr" {fore 0} ("v_explicit" c(900) sc(200) g(extra_pereh) b(extra) brig(art_il) s(isr) i(16) cw(0) cp(90) t(all_nz art support_frontline) c1(pereh)) {content "pereh ( mp2/idf/tankman:4 )"}}
-;PULS «Лахав» на HEMTT 8x8 с 4 баллистическими ракетами Predator Hawk (2026-12-22): 300 км, БЧ 140 кг; цена - предложение
-{"puls_hawk_isr" {fore 0} ("v_explicit" c(1460) sc(250) g(extra_puls) b(extra) brig(art_il) s(isr) i(18) cw(0) cp(90) t(all_nz art support_frontline) c1(puls_hawk_idf)) {content "puls_hawk_idf ( mp2/idf/tankman:2 )"}}
 ;M270 с двумя крылатыми ракетами «Далила» (Delilah GL) (2026-12-22): 250 км, БЧ 30 кг, каждая со своей точкой; цена и место - предложение
 {"m270_delilah_isr" {fore 0} ("v_explicit" c(1200) sc(150) g(extra_delilah) b(extra) brig(art_il) s(isr) i(20) cw(0) cp(90) t(all_nz art support_frontline) c1(m270_delilah_idf)) {content "m270_delilah_idf ( mp2/idf/tankman:2 )"}}
 {"kilshon_isr" {fore 0} ("v_explicit" c(900) sc(150) g(extra_kilshon) b(extra) brig(art_il) s(isr) i(19) cw(0) cp(90) t(all_nz art support_frontline) c1(kilshon_idf)) {content "kilshon_idf ( mp2/idf/tankman:4 )"}}
+;PULS «Лахав» на HEMTT 8x8 с 4 баллистическими ракетами Predator Hawk (2026-12-22): 300 км, БЧ 140 кг; цена - предложение
+{"puls_hawk_isr" {fore 0} ("v_explicit" c(1460) sc(250) g(extra_puls) b(extra) brig(art_il) s(isr) i(18) cw(0) cp(90) t(all_nz art support_frontline) c1(puls_hawk_idf)) {content "puls_hawk_idf ( mp2/idf/tankman:2 )"}}
 ;Lahatut со скамьями MH-6 и 7 бойцами Sayeret Matkal, за 50 спецочков (2026-12-19)
 {"lahatut_desant_isr" {fore 0} ("v_explicit" c(480) sc(50) g(extra_lahatut) b(extra) brig(spec_il) s(isr) i(17) cw(0) cp(5) t(all_nz nobot) c1(lahatut_desant_idf)) {content "lahatut_desant_idf ( mp2/idf/vertpilot:2 mp2/idf/sayeret_matkal_com:1 mp2/idf/sayeret_matkal_smg:2 mp2/idf/sayeret_matkal_smg2:1 mp2/idf/sayeret_matkal_mgun:1 mp2/idf/sayeret_matkal_bazooker:1 mp2/idf/sayeret_matkal_marksman:1 )"}}
 
@@ -157,8 +157,8 @@
 ("squad_with11types_custom" side(isr) crew_nation(idf) name(idf_fpv) c(240) g(fpv) c1(fpv_operator:1) b(spec_il_hqcar) brig(spec_il) t(all_nz infantry) cost(120) f(1) info(idf_fpv))
 {"hmmwv_sayeret" {fore 0.5} ("v_explicit" c(300) sc(90) g(car_sayeret) b(spec_il_hqcar) brig(spec_il) s(isr) i(1) cw(10) cp(15) t(all_nz inf_usa infantry) c1(hmmwv_turret_idf)) {content "hmmwv_turret_idf ( mp2/idf/vehicle_supporter:1 mp2/idf/sayeret_matkal_com:1 mp2/idf/sayeret_matkal_smg:2 mp2/idf/sayeret_matkal_mgun:1 )"}}
 {"uh60_sayeret" {fore 0} ("v_explicit" c(600) sc(200) g(heli_sayeret) b(spec_il_hqcar) brig(spec_il) s(isr) i(2) cw(0) cp(5) t(all_nz nobot) c1(uh60_idf)) {content "uh60_idf ( mp2/idf/vertpilot:4 mp2/idf/sayeret_matkal_com:1 mp2/idf/sayeret_matkal_smg:2 mp2/idf/sayeret_matkal_smg2:1 mp2/idf/sayeret_matkal_mgun:1 mp2/idf/sayeret_matkal_heavy_mgun:1 mp2/idf/sayeret_matkal_bazooker:1 mp2/idf/sayeret_matkal_marksman:1 )"}}
-;Lahatut с 14 НАР Hydra и 4 десантниками в кабине (2026-12-19)
-{"lahatut_nar_isr" {fore 0} ("v_explicit" c(420) sc(50) g(heli_lahatut_nar) b(spec_il_hqcar) brig(spec_il) s(isr) i(5) cw(0) cp(5) t(all_nz nobot) c1(lahatut_nar_idf)) {content "lahatut_nar_idf ( mp2/idf/vertpilot:2 mp2/idf/idf_com:1 mp2/idf/idf_smg2:1 mp2/idf/idf_mgun:1 mp2/idf/idf_bazooker:1 )"}}
+;Lahatut с 14 НАР Hydra, только экипаж (2026-12-19, без десанта с 2026-12-22)
+{"lahatut_nar_isr" {fore 0} ("v_explicit" c(420) sc(50) g(heli_lahatut_nar) b(spec_il_hqcar) brig(spec_il) s(isr) i(5) cw(0) cp(5) t(all_nz nobot) c1(lahatut_nar_idf)) {content "lahatut_nar_idf ( mp2/idf/vertpilot:2 )"}}
 ;Багги, сапёры «Яхалом» и Hero-120 (2026-12-15); в багги два гранатомётчика с Shipon вместо автоматчиков, цена 55 (было 60)
 {"desert_raider_sayeret" {fore 1} ("v_explicit" c(240) sc(55) g(car_raider) b(spec_il_hqcar) brig(spec_il) s(isr) i(3) cw(10) cp(5) t(all_nz inf_usa infantry) c1(desert_raider_idf)) {content "desert_raider_idf ( mp2/idf/sayeret_matkal_bazooker2:1 mp2/idf/sayeret_matkal_com:1 mp2/idf/sayeret_matkal_bazooker2:1 mp2/idf/sayeret_matkal_mgun:1 )"}}
 ("squad_with11types_custom" side(isr) crew_nation(idf) name(yahalom) c(300) g(eng_yahalom) c1(yahalom:3) c2(sayeret_matkal_smg:1) b(spec_il_hqcar) brig(spec_il) t(all_nz infantry) cost(70) f(1) info(yahalom))

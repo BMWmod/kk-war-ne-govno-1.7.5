@@ -1195,11 +1195,11 @@
 					{"merkava_mk3d"						"<c(FFFFFF)e(shadow)>Merkava Mk.3D</c>"}
 				{"magach7"								"<c(FFFFFF)e(shadow)>Magach 7C</c>"}
 				{"namer"								"<c(FFFFFF)e(shadow)>Namer</c>"}
-				{"namer_30mm"							"<c(FFFFFF)e(shadow)>Namer (30 мм)</c>"}
-				{"achzarit_mk2"							"<c(FFFFFF)e(shadow)>Achzarit Mk.2</c>"}
 				{"namer_v2"								"<c(FFFFFF)e(shadow)>Namer v2</c>"}
-				{"achzarit_mk1"							"<c(FFFFFF)e(shadow)>Achzarit Mk.1</c>"}
+				{"namer_30mm"							"<c(FFFFFF)e(shadow)>Namer (30 мм)</c>"}
 				{"namer_30mm_v2"							"<c(FFFFFF)e(shadow)>Namer v2 (30 мм)</c>"}
+				{"achzarit_mk2"							"<c(FFFFFF)e(shadow)>Achzarit Mk.2</c>"}
+				{"achzarit_mk1"							"<c(FFFFFF)e(shadow)>Achzarit Mk.1</c>"}
 				{"achzarit_rcws30"						"<c(FFFFFF)e(shadow)>Achzarit (30 мм)</c>"}
 				{"nagmachon"						"<c(FFFFFF)e(shadow)>Нагмахон</c>"}
 				{"zelda_idf"						"<c(FFFFFF)e(shadow)>M113 «Зельда»</c>"}
@@ -1516,11 +1516,11 @@
 {"leclerc_un"						"<c(FFFFFF)e(shadow)>Leclerc ООН</c>"}
 {"mi17_un"						"<c(FFFFFF)e(shadow)>Миротворцы на Ми-17</c>"}
 {"btr60_un"						"<c(FFFFFF)e(shadow)>БТР-60 ООН</c>"}
+{"btr60_un_v2"						"<c(FFFFFF)e(shadow)>БТР-60 ООН v2</c>"}
 {"btr70_un"						"<c(FFFFFF)e(shadow)>БТР-70 ООН</c>"}
 {"bmp1_un"						"<c(FFFFFF)e(shadow)>БМП-1 ООН</c>"}
 {"bmp2_un"						"<c(FFFFFF)e(shadow)>БМП-2 ООН</c>"}
 {"f-15e_support"						"<c(FFFFFF)e(shadow)>F-15E поддержки</c>"}
-{"btr60_un_v2"						"<c(FFFFFF)e(shadow)>БТР-60 ООН v2</c>"}
 ;ОДКБ
 {"metis_m_odkb"						"<c(FFFFFF)e(shadow)>9К115-1 Метис-М</c>"}
 {"ptur_konkurs_3"						"<c(FFFFFF)e(shadow)>9К111-1 Конкурс</c>"}
@@ -1546,12 +1546,12 @@
 {"d9r"						"<c(FFFFFF)e(shadow)>D9R «Дуби»</c>"}
 {"mar290_isr"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
 {"mar290_idf"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
-{"puls_hawk_isr"						"<c(FFFFFF)e(shadow)>PULS «Лахав» с Predator Hawk</c>"}
-{"puls_hawk_idf"						"<c(FFFFFF)e(shadow)>PULS «Лахав» с Predator Hawk</c>"}
 {"m270_delilah_isr"						"<c(FFFFFF)e(shadow)>M270 с ракетами «Далила»</c>"}
 {"m270_delilah_idf"						"<c(FFFFFF)e(shadow)>M270 с ракетами «Далила»</c>"}
 {"kilshon_isr"						"<c(FFFFFF)e(shadow)>Килшон</c>"}
 {"kilshon_idf"						"<c(FFFFFF)e(shadow)>Килшон</c>"}
+{"puls_hawk_isr"						"<c(FFFFFF)e(shadow)>PULS «Лахав» с Predator Hawk</c>"}
+{"puls_hawk_idf"						"<c(FFFFFF)e(shadow)>PULS «Лахав» с Predator Hawk</c>"}
 ; Iran
 {"ural375_irn" "<c(FFFFFF)e(shadow)>Урал-375</c>"}
 {"ural_art_irn" "<c(FFFFFF)e(shadow)>Урал-4320 с боеприпасами</c>"}
