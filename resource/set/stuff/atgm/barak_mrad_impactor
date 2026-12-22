@@ -1,0 +1,14 @@
+{from "pattern proj_impactor"
+	{entity "barak_mrad_impactor"}
+	{inventory
+		{weight 100}
+		{size 7 1}
+	}
+	{tag "big" "size4" "88to105" "AA_missile" "-ap" "-rocketlauncher" "-low_speed" "fx_upto50kg"}
+	; BARAK MR: blast rings between the Aster 30 and the Tamir tables of this mod
+	{damage blastwave {energy 0.7} {area 16.2 18.7}}
+	{damage add blastwave {energy 1.2} {area 14.4 16.5}}
+	{damage add blastwave {energy 2.5} {area 8.8 10.1}}
+	{damage add blastwave {energy 6.5} {area 6.4 7.4}}
+	{damage add blastwave {energy 11} {area 3 3.4}}
+}

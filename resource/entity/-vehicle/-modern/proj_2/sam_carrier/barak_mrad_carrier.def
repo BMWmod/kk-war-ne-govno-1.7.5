@@ -1,0 +1,12 @@
+; BARAK MR in flight (Barak MX): guidance as the Tamir, vertical start by our clip "barak_vls"
+{actor
+	(include "/properties/projectile.ext")
+	{Extension "sam_carrier_barak.mdl"}
+	{props "need_lockon"}
+	("missile_placer" missile("barak_mrad_impactor") country(usa) type(active_asm) calibre(230)
+	speed(fast) guidance(3pointsam))
+	("maneuvrability_SAMs_cwps3" deg_per_s(80))
+	("antimissile_sensors")
+	{props "radioproximity"}
+	{collider "projectile_nopush"}		; the wide fuse disc reports what it touches, buildings and trees do not push the missile aside
+}

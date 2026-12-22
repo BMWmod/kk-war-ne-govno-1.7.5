@@ -872,6 +872,10 @@
 	;pop-up after launch (2026-12-15): the first stage climbs over the trees, then turns onto the target; the second stage does not repeat it
 	{on "launch_procedures" {if not tagged "cwps_not_first_stage" {ani_play "popup" 1}}}
 }
+{("CWPS_proj_2stage" missilename(barak_mrad) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.01) range40plus(07) tail(proj_jet_sam) eng_time(4)) ("antislip") ("speed_fast" coeff(0.85))
+	;vertical start of the Barak MX (2026-12-21): the first stage appears high over the launcher, the missile goes on up and leans over onto the course; the second stage does not repeat it
+	{on "launch_procedures" {if not tagged "cwps_not_first_stage" {ani_play "barak_vls" 1}}}
+}
 {("CWPS_proj_2stage" missilename(brimstone) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.1) range40plus(07) tail(proj_jet_atgm) eng_time(2))("speed_fast" coeff(0.91))}
 
 {("CWPS_proj_2stage" missilename(spike_nlos) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range40plus(16) tail(proj_jet_atgm) eng_time(2))("speed_slow" coeff(0.96))

@@ -813,6 +813,8 @@
 				{"hawk_rls_idf"								"<c(FFFFFF)e(shadow)>MIM-23 Hawk AN/MPQ-50</c>"}
 				{"iron_dome"									"<c(FFFFFF)e(shadow)>Iron Dome «Кипат Барзель»</c>"}
 				{"iron_elm"									"<c(FFFFFF)e(shadow)>Iron Dome EL/M-2084</c>"}
+				{"barakmx_launcher"						"<c(FFFFFF)e(shadow)>Barak MX, пусковая</c>"}
+				{"barakmx_radar"						"<c(FFFFFF)e(shadow)>Barak MX, радар ELM-2084</c>"}
 				{"hawk_cwar"							"<c(FFFFFF)e(shadow)>MIM-23 Hawk AN/MPQ-55 ICWAR</c>"}
 				{"m119"									"<c(FFFFFF)e(shadow)>M119A1</c>"}
 				{"m120"									"<c(FFFFFF)e(shadow)>M120</c>"}

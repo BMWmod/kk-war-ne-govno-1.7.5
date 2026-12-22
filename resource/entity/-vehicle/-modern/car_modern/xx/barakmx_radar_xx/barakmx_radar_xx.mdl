@@ -1,0 +1,376 @@
+;IAI ELTA ELM-2084 MMR, radar of the Barak MX system, on the MAN KAT1 8x8 of Cold War: after photographs and IAI brochures, written by stage.py (2026-12-21)
+{Skeleton
+	{bone "basis"
+		{parameters "Wheelradius=0.60;SteerMax=35;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone revolute "pivot_front"
+			{Matrix34
+				0.999816	0.000736948	-0.0191833
+				0	-0.999263	-0.0383878
+				-0.0191974	0.0383807	-0.999079
+				78.4088	0.0608586	8.41581
+			}
+			{bone revolute "steer_r"
+				{Matrix34
+					0.999816	0	-0.0191974
+					-0.000736948	0.999263	-0.0383807
+					0.0191833	0.0383878	0.999079
+					-0.0858204	16.8257	-4.75253
+				}
+				{bone revolute "wheelright1"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						0.970296	-0.241922	0
+						0	0	1
+						-0.241922	-0.970296	0
+						-0.460617	4.6348	0.270235
+					}
+					{VolumeView "wheelright1.ply"}
+				}
+			}
+			{bone revolute "steer_l"
+				{Matrix34
+					0.999816	0	-0.0191974
+					-0.000736948	0.999263	-0.0383807
+					0.0191833	0.0383878	0.999079
+					-0.0610061	-17.334	-3.46018
+				}
+				{bone revolute "wheelleft1"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						0.970296	-0.241922	0
+						0	0	1
+						-0.241922	-0.970296	0
+						0.00257136	-4.48983	0.104537
+					}
+					{VolumeView "wheelleft1.ply"}
+				}
+			}
+			{bone revolute "steer_l2"
+				{Matrix34
+					0.999816	0	-0.0191974
+					-0.000736948	0.999263	-0.0383807
+					0.0191833	0.0383878	0.999079
+					-38.6458	-17.334	-2.71932
+				}
+				{bone revolute "wheelleft2"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						0.987688	-0.156434	0
+						0	0	1
+						-0.156434	-0.987688	0
+						0.0341913	-4.48983	0.104537
+					}
+					{VolumeView "wheelleft2.ply"}
+				}
+			}
+			{bone revolute "steer_r2"
+				{Matrix34
+					0.999816	0	-0.0191974
+					-0.000736948	0.999263	-0.0383807
+					0.0191833	0.0383878	0.999079
+					-38.5649	16.8927	-4.01627
+				}
+				{bone revolute "wheelright2"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						0.987688	-0.156434	0
+						0	0	1
+						-0.156434	-0.987688	0
+						0.364014	4.56772	0.270235
+					}
+					{VolumeView "wheelright2.ply"}
+				}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Matrix34
+				0.999816	0.000736948	-0.0191833
+				0	0.999263	0.0383878
+				0.0191974	-0.0383807	0.999079
+				5.99227	-0.468519	18.699
+			}
+			{VolumeView "body.ply"}
+			{bone "cabin"
+				{parameters "ID=cabin;"}
+				{Matrix34
+					0.998971	0	-0.045363
+					0.00142489	0.999507	0.0313784
+					0.0453406	-0.0314108	0.998478
+					73.9707	-0.403226	11.7218
+				}
+				{VolumeView "cabin.ply"}
+				{bone "glass2"
+					{parameters "ID=glass2;"}
+					{Position 24.6164	-11.3173	11.2345}
+				}
+				{bone "glass1"
+					{parameters "ID=glass1;"}
+					{Position 24.32	11.3196	11.296}
+				}
+				{bone "doorl"
+					{parameters "ID=cabin;"}
+					{Matrix34
+						0.469472	-0.882948	0
+						0.882948	0.469472	0
+						0	0	1
+						23.0403	23.6525	2.77076
+					}
+					{VolumeView "doorl.ply"}
+					{bone "glass3"
+						{parameters "ID=glass3;"}
+						{Position -9.79177	-0.485718	6.78165}
+					}
+				}
+				{bone "doorr"
+					{parameters "ID=cabin;"}
+					{Position 23.8609	-24.0403	2.37651}
+					{VolumeView "doorr.ply"}
+					{bone "glass4"
+						{parameters "ID=glass4;"}
+						{Position -9.82717	0.535103	7.0555}
+					}
+				}
+				{bone "salon"
+					{parameters "ID=cabin;"}
+					{Position 12.8203	0.0017395	4.71786}
+					{VolumeView "salon.ply"}
+				}
+				{bone "engine"
+					{parameters "ID=engine;"}
+					{Position -11.723	23.4766	12.5581}
+					{VolumeView "engine.ply"}
+				}
+				{bone revolute "spare_wheel"
+					{parameters "ID=cabin;"}
+					{Matrix34
+						1	0	0
+						0	0	-1
+						0	1	0
+						-13.0794	-17.6954	9.56822
+					}
+					{VolumeView "spare_wheel.ply"}
+				}
+				{bone "part1"
+					{Position 13.2058	-2.20328	20.2921}
+					{VolumeView "part1.ply"}
+				}
+				{bone "rear_front"
+					{Position -84.0241	-5.34422	-34.1367}
+				}
+				{bone "wipers3"
+					{Position 24.8022	9.75803	3.51501}
+					{bone "wipers4"
+						{Position -0.0504379	-6.37211	6.94753}
+					}
+				}
+				{bone "wipers1"
+					{Position 25.0603	-9.94729	3.44936}
+					{bone "wipers2"
+						{Position -0.221115	6.26448	6.97443}
+					}
+				}
+				{bone "wipers1a"
+					{Position 25.0603	-11.2744	3.44936}
+				}
+				{bone "wipers3a"
+					{Position 24.8022	11.0485	3.51501}
+				}
+				{bone "cab_kit"
+					{parameters "ID=cabin;"}
+					{VolumeView "cab_kit.ply"}
+				}
+			}
+			{bone "fuel"
+				{parameters "ID=body;"}
+				{Position 57.7447	-17.2654	3.34466}
+				{VolumeView "fuel.ply"}
+			}
+			{bone "platform"
+				{parameters "ID=body;"}
+				{Position -5.77403	0.134239	-21.4235}
+				{VolumeView "platform.ply"}
+			}
+			{bone "jack_fl"
+				{parameters "ID=body;"}
+				{Position 12.226	20.7342	4.5765}
+				{VolumeView "jack_fl.ply"}
+				{bone "foot_fl"
+					{parameters "ID=body;"}
+					{Position 0	0	-4}
+					{VolumeView "foot_fl.ply"}
+				}
+			}
+			{bone "jack_fr"
+				{parameters "ID=body;"}
+				{Position 12.226	-20.4658	4.5765}
+				{VolumeView "jack_fr.ply"}
+				{bone "foot_fr"
+					{parameters "ID=body;"}
+					{Position 0	0	-4}
+					{VolumeView "foot_fr.ply"}
+				}
+			}
+			{bone "jack_rl"
+				{parameters "ID=body;"}
+				{Position -84.174	20.7342	4.5765}
+				{VolumeView "jack_rl.ply"}
+				{bone "foot_rl"
+					{parameters "ID=body;"}
+					{Position 0	0	-4}
+					{VolumeView "foot_rl.ply"}
+				}
+			}
+			{bone "jack_rr"
+				{parameters "ID=body;"}
+				{Position -84.174	-20.4658	4.5765}
+				{VolumeView "jack_rr.ply"}
+				{bone "foot_rr"
+					{parameters "ID=body;"}
+					{Position 0	0	-4}
+					{VolumeView "foot_rr.ply"}
+				}
+			}
+			{bone "turntable"
+				{parameters "ID=turret;"}
+				{Matrix34
+					0.987688	0.156434	0
+					-0.156434	0.987688	0
+					0	0	1
+					-48.774	0.134239	11.3765
+				}
+				{VolumeView "turntable.ply"}
+				{bone "aerial"
+					{parameters "ID=turret;"}
+					{Matrix34
+						0.292372	0.0999611	-0.951066
+						0	0.994522	0.104528
+						0.956305	-0.0305612	0.29077
+						-13	0	15.6
+					}
+					{VolumeView "aerial.ply"}
+				}
+				{bone "strut_l"
+					{parameters "ID=turret;"}
+					{Matrix34
+						0.97669	0	0.214657
+						0	1	0
+						-0.214657	0	0.97669
+						8.59999	18	5.6
+					}
+					{VolumeView "strut_l.ply"}
+				}
+				{bone "strut_r"
+					{parameters "ID=turret;"}
+					{Matrix34
+						0.97669	0	0.214657
+						0	1	0
+						-0.214657	0	0.97669
+						8.59999	-18	5.6
+					}
+					{VolumeView "strut_r.ply"}
+				}
+				{bone "strut_rod_l"
+					{parameters "ID=turret;"}
+					{Matrix34
+						0.97669	0	0.214657
+						0	1	0
+						-0.214657	0	0.97669
+						45	18	13.6
+					}
+					{VolumeView "strut_rod_l.ply"}
+				}
+				{bone "strut_rod_r"
+					{parameters "ID=turret;"}
+					{Matrix34
+						0.97669	0	0.214657
+						0	1	0
+						-0.214657	0	0.97669
+						45	-18	13.6
+					}
+					{VolumeView "strut_rod_r.ply"}
+				}
+			}
+		}
+		{bone revolute "pivot_back"
+			{Matrix34
+				0.999816	0.000736948	-0.0191833
+				0	-0.999263	-0.0383878
+				-0.0191974	0.0383807	-0.999079
+				-45.9218	-0.0307835	10.8013
+			}
+			{bone revolute "spring_r"
+				{Position 13.598	19.7617	0}
+				{bone revolute "wheelright3"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						0.999816	0	-0.0191974
+						0.0191833	0.0383878	0.999079
+						0.000736948	-0.999263	0.0383807
+						0.155534	1.70577	-2.53841
+					}
+					{VolumeView "wheelright3.ply"}
+				}
+			}
+			{bone revolute "spring_l"
+				{Position 13.598	-19.4249	-0.0196829}
+				{bone revolute "wheelleft3"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						0.999816	0	-0.0191974
+						0.0191833	0.0383878	0.999079
+						0.000736948	-0.999263	0.0383807
+						0.0644701	-2.39151	-1.03943
+					}
+					{VolumeView "wheelleft3.ply"}
+				}
+			}
+			{bone revolute "spring_r2"
+				{Position -13.6123	21.0463	0}
+				{bone revolute "wheelright4"
+					{parameters "ID=wheelright2;"}
+					{Matrix34
+						0.999816	0	-0.0191974
+						0.0191833	0.0383878	0.999079
+						0.000736948	-0.999263	0.0383807
+						-0.170197	0.83045	-2.1899
+					}
+					{VolumeView "wheelright4.ply"}
+				}
+			}
+			{bone revolute "spring_l2"
+				{Position -14.2703	-20.3425	-0.0196829}
+				{bone revolute "wheelleft4"
+					{parameters "ID=wheelleft2;"}
+					{Matrix34
+						0.999816	0	-0.0191974
+						0.0191833	0.0383878	0.999079
+						0.000736948	-0.999263	0.0383807
+						0.373852	-1.87963	-0.287898
+					}
+					{VolumeView "wheelleft4.ply"}
+				}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 138 50 32}
+	{Bone "body"}
+	{Position -25.774	0.134239	9.5765}
+}
+{Volume "cabin"
+	{Box 56.8 50 40}
+	{Bone "body"}
+	{Position 71.826	0.134239	13.5765}
+}
+{Volume "turret"
+	{Box 16.2 47.36 71.2}
+	{Bone "aerial"}
+	{Position -4.7	0	34.6}
+}

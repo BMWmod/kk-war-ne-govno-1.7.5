@@ -731,5 +731,6 @@
 (include "puls_idf.inc")
 (include "t84u_ukr.inc")
 (include "delilah_idf.inc")
+(include "barakmx_idf.inc")
 (include "kilshon_idf.inc")
 (include "roem_idf.inc")

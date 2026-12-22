@@ -82,11 +82,14 @@
 {"f-35c_stealthaa_isr" {fore 0} ("v_explicit" c(720) sc(290) g(antiair) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(3) cw(0) cp(50) t(all_nz aircraft support_frontline) c1(f-35c_stealthaa_idf)) {content "f-35c_stealthaa_idf ( mp2/idf/pilot:1 )"}}
 ; M163 Vulcan (2026-12-18): обычная ЗСУ за 80, Machbet со Stinger остаётся в спецюнитах
 {"m163_isr" {fore 1} ("v_explicit" c(300) sc(80) g(pvo_m163) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(4) cw(0) cp(10) t(all_nz antiair aat support_frontline) c1(m163)) {content "m163 ( mp2/idf/tankman:3 )"}}
+; Barak MX (2026-12-22): своя подвижная система на MAN 8x8 - пусковая с 8 ЗУР Barak MR и радар ELM-2084 MMR
+{"barakmx_launcher" {fore 0} ("v_explicit" c(1000) sc(250) g(pvo_barak) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(5) cw(0) cp(50) t(all_nz art support_frontline) c1(barakmx_launcher)) {content "barakmx_launcher ( mp2/idf/vehicle_supporter:2 )"}}
+{"barakmx_radar" {fore 0.07} ("v_explicit" c(1000) sc(200) g(pvo_barak_radar) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(6) cw(0) cp(50) t(all_nz art support_frontline) c1(barakmx_radar)) {content "barakmx_radar ( mp2/idf/vehicle_supporter:2 )"}}
 ; Iron Dome вместо Patriot (2026-12-15): пусковая 20 Tamir и ещё 40 в запасе, РЛС EL/M-2084 по цене РЛС Patriot
-{"iron_dome" {fore 0} ("v_explicit" c(1000) sc(400) g(pvo45) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(5) cw(0) cp(55) t(all_nz art support_frontline) c1(patriot_truck_idf) c2(iron_dome)) {content "patriot_truck_idf ( mp2/idf/vehicle_supporter:2) iron_dome ()"}}
-{"iron_elm" {fore 0.07} ("v_explicit" c(1000) sc(450) g(pvo46) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(6) cw(0) cp(55) t(all_nz art cannon heavy_art fixed support_frontline) c1(patriot_truck_idf) c2(iron_elm)) {content "patriot_truck_idf ( mp2/idf/vehicle_supporter:2) iron_elm ()"}}
-{"hawk_rls_isr" {fore 0.9} ("v_explicit" c(300) sc(90) g(radar1) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(7) cw(0) cp(5) t(all_nz art cannon heavy_art fixed support_frontline) c1(hmmwv_m998_idf) c2(hawk_rls_idf)) {content "hmmwv_m998_idf ( mp2/idf/vehicle_supporter:2 ) hawk_rls_idf ( )"}}
-{"m939_art_pvo_isr" {fore 1} ("v_explicit" c(900) sc(100) g(supply4) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(8) cw(0) cp(2) t(all_nz supply support_frontline) c1(m939_art_pvo_idf)) {content "m939_art_pvo_idf ( mp2/idf/vehicle_supporter:2 )"}}
+{"iron_dome" {fore 0} ("v_explicit" c(1000) sc(400) g(pvo45) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(7) cw(0) cp(55) t(all_nz art support_frontline) c1(patriot_truck_idf) c2(iron_dome)) {content "patriot_truck_idf ( mp2/idf/vehicle_supporter:2) iron_dome ()"}}
+{"iron_elm" {fore 0.07} ("v_explicit" c(1000) sc(450) g(pvo46) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(8) cw(0) cp(55) t(all_nz art cannon heavy_art fixed support_frontline) c1(patriot_truck_idf) c2(iron_elm)) {content "patriot_truck_idf ( mp2/idf/vehicle_supporter:2) iron_elm ()"}}
+{"hawk_rls_isr" {fore 0.9} ("v_explicit" c(300) sc(90) g(radar1) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(9) cw(0) cp(5) t(all_nz art cannon heavy_art fixed support_frontline) c1(hmmwv_m998_idf) c2(hawk_rls_idf)) {content "hmmwv_m998_idf ( mp2/idf/vehicle_supporter:2 ) hawk_rls_idf ( )"}}
+{"m939_art_pvo_isr" {fore 1} ("v_explicit" c(900) sc(100) g(supply4) b(pvo_il_hqcar) brig(pvo_il) s(isr) i(10) cw(0) cp(2) t(all_nz supply support_frontline) c1(m939_art_pvo_idf)) {content "m939_art_pvo_idf ( mp2/idf/vehicle_supporter:2 )"}}
 
 ;===============================Артиллерия ЦАХАЛ===========================================
 ("squad_with11types_custom" side(isr) crew_nation(idf) name(idf_spot) c(300) g(spot) c1(idf_spotter:2) c2(idf_com:1) b(art_il_hqcar) brig(art_il) t(all_nz) cost(40) f(1) info(idf_spot))

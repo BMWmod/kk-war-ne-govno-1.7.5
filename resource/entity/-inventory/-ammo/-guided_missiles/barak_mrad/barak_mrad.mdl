@@ -1,0 +1,44 @@
+;BARAK MR interceptor of the Barak MX system, after the IAI brochure: 4.3 m long, 0.23 m thick
+{Skeleton
+	{bone "body"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "missile.ply"}
+		{bone "tail"
+			{Position -43.4	0	0}
+		}
+	}
+}
+{Volume "body"
+	{Cylinder 2.27 86}
+	{Bone "body"}
+	{Matrix34
+		0	-1	0
+		0	0	1
+		-1	0	0
+		0	0	0
+	}
+}
+{Volume "select"
+	{Cylinder 2.27 86}
+	{Bone "body"}
+	{Matrix34
+		0	-1	0
+		0	0	1
+		-1	0	0
+		0	0	0
+	}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera {origin 20 -330 46} {lookat -1 0 0} {fov 17} {horizon 0}}
+		{lights
+			{"0" {type point} {diffuse 0x404040} {position 30 -60 60}}
+			{"1" {type directional} {diffuse 0x707070} {direction -0.35 0.55 -0.6}}
+			{"2" {type point} {diffuse 0x404040} {position -60 -50 -20}}
+		}
+	}
+}
