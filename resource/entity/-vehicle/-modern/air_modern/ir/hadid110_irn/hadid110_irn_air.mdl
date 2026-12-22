@@ -1,0 +1,118 @@
+{Skeleton
+	{animation
+		{sequence "on_start" {speed 1}}
+		{sequence "basis" {speed 0.1}}
+		{sequence "engine_start" {speed 0.6}}
+		{sequence "engine_work" {speed 0.6}}
+		{sequence "engine_stop" {speed 0.6}}
+		{sequence "fly" {speed 0.3}}
+		{sequence "damage_fly" {speed 0.3}}
+	}
+	{bone "basis"
+		{parameters "SteerMax=20;Wheelradius=0.15;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone revolute "rudder_proj"
+			{limits -20 20}
+			{speed 0.04}
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-0.940851	0	1.02293
+			}
+			{bone revolute "elevator_proj"
+				{limits -20 20}
+				{speed 0.04}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					2.77382	0	0
+				}
+			}
+		}
+		{bone "pivot_front"
+			{Position 23.527	0	0}
+			{bone "supportfront"
+				{parameters "support;"}
+				{Position 1.03631	0	0}
+			}
+		}
+		{bone "pivot_back"
+			{Position -22.8551	0	0}
+			{bone "supportleft"
+				{parameters "support;"}
+				{Position -0.73724	24.4453	0}
+			}
+			{bone "supportright"
+				{parameters "support;"}
+				{Position 0.520365	-24.0468	0}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position 0	0	0}
+			{VolumeView "hull.ply"}
+			{bone "body_systems"
+				{Position 3.02628	0	-0.9133}
+			}
+			{bone "ir_2gen_emitter"
+				{Position -24 0 0}
+			}
+			{bone "ir_1gen_emitter"
+				{Position -23.9 0 0}
+			}
+			{bone "visor_ols"
+				{Position 26.5	0.0639801	-0.0193244}
+			}
+			{bone "aiming_mark"
+				{Position 26.5	0.0639801	-0.0193244}
+			}
+			{bone revolute "foresight1_rot"
+				{limits -180 180}
+				{speed 1}
+				{Position 28	0.0639801	-0.239013}
+				{bone revolute "foresight1"
+					{limits -85 85}
+					{speed 1}
+					{Matrix34
+						1	0	0
+						0	0	-1
+						0	1	0
+						0.243561	0	0
+					}
+				}
+			}
+			{bone "foresight_spawn"
+				{Position 29 0 0}
+			}
+			{bone "part4" {Position -13.2 0 -4.42}
+    {VolumeView "shoe.ply"}
+    {bone "fx_starter" {Orientation -1 0 0  0 -1 0  0 0 1} {Position -8 0 0}}
+}
+{bone "part1" {parameters "ID=engine;"} {Position -19.5 0 0} {VolumeView "motor.ply"}
+    {bone "kolpak" {Position -3.92 0 0} {VolumeView "turbine.ply"}
+    }
+}
+{bone "tail1" {parameters "ID=body;"} {VolumeView "fin1.ply"}}
+{bone "tail2" {parameters "ID=body;"} {VolumeView "fin2.ply"}}
+   }
+  }
+}
+{Obstacle "rectangle1" {Obb2 {Center 0 0} {Extent 4 4} {Axis -1 0}} {Rotate}}
+{Volume "body" {Box 43 8.56 6.36} {Bone "body"} {Position 1.5 0 0}}
+{Volume "engine" {Box 5 5.5 4.2} {Bone "part1"} {Position -1.98 0 0}}
+{Volume "body1" {Box 10 16 1.04} {Bone "body"} {Position -13.8 12 -0.39}}
+{Volume "body3" {Box 11 9 1.04} {Bone "body"} {Position -3 7.7 -0.12}}
+{Volume "tail1" {Box 7.1 2.85 5.67} {Bone "tail1"} {Position -17 6 4.6}}
+{Volume "body2" {Box 10 16 1.04} {Bone "body"} {Position -13.8 -12 -0.39}}
+{Volume "body4" {Box 11 9 1.04} {Bone "body"} {Position -3 -7.7 -0.12}}
+{Volume "tail2" {Box 7.1 2.85 5.67} {Bone "tail2"} {Position -17 -6 4.6}}
+{Volume "ammo_storage_autocannon" {Box 10 4 4} {Bone "body_systems"} {Position 12 0 0.91}}
+{Volume "electronics" {Box 4 4 2} {Bone "body_systems"} {Position 3 0 0.91}}
+{Volume "fuel_tank_internal_a" {Box 15 4 4} {Bone "body_systems"} {Position -10 0 0.91}}
+{Volume "part4" {Box 22 2.3 2.3} {Bone "part4"}}

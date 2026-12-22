@@ -1,16 +1,18 @@
 ; Iran. Army, IRGC and allied forces.
 
 ; common
-{"ir_reserves(irn)" {charge 120} {content "mp2/irn/ir_reserve:6 mp2/irn/ir_reserve_mg:1 mp2/irn/ir_reserve_rpg:1"} {tags "frontline_cp squad infantry irn all_nz infantry common"} {group "ir_reserves"} {button "common"} {cost 40} {fore 1} {info "ir_reserves(irn)"}}
 {"ir_bazookers(irn)" {charge 150} {content "mp2/irn/ir_rpg:1 mp2/irn/ir_rpg_assist:1"} {tags "frontline_cp squad infantry irn all_nz infantry common"} {group "ir_bazookers"} {button "common"} {cost 25} {fore 1} {info "ir_bazookers(irn)"}}
 {"ir_dragon_team(irn)" {charge 240} {content "mp2/irn/ir_dragon:1 mp2/irn/ir_dragon_assist:1"} {tags "frontline_cp squad infantry irn all_nz infantry common"} {group "ir_dragon_team"} {button "common"} {cost 45} {fore 1} {info "ir_dragon_team(irn)"}}
 {"pzrk(irn)" {charge 250} {content "mp2/irn/ir_pzrk:1 mp2/irn/ir_pzrk_assist:1"} {tags "frontline_cp squad infantry irn all_nz antiair common"} {group "ir_pzrk"} {button "common"} {cost 40} {fore 1} {info "pzrk(irn)"}}
-{"btr50_irn" {fore 1} ("v_explicit" c(300) sc(35) g(btr50_irn) b(common) brig(common) s(irn) i(1) cw(0) cp(5) t(all_nz infantry nobot) c1(btr50_irn)) {content "btr50_irn ( mp2/irn/ir_crew:2 )"}}
+{"samandar_irn" {fore 0.5} ("v_explicit" c(250) sc(55) g(samandar_irn) b(common) brig(common) s(irn) i(6) cw(0) cp(5) t(all_nz infantry aat antiair nobot) c1(samandar_irn)) {content "samandar_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_pzrk:1 mp2/irn/ir_pzrk_assist:1 )"}}
+{"sam358_irn" {fore 0} ("v_explicit" c(320) sc(95) g(sam358_irn) b(common) brig(common) s(irn) i(8) cw(0) cp(15) t(all_nz antiair aat support_frontline nobot) c1(sam358_irn)) {content "sam358_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
 {"safir_dshk_irn" {fore 1} ("v_explicit" c(180) sc(25) g(safir_dshk_irn) b(common) brig(common) s(irn) i(2) cw(0) cp(5) t(all_nz recon) c1(safir_dshk_irn)) {content "safir_dshk_irn ( mp2/irn/ir_driver:2 )"}}
-
+{"ir_reserves(irn)" {charge 120} {content "mp2/irn/ir_reserve:6 mp2/irn/ir_reserve_mg:1 mp2/irn/ir_reserve_rpg:1"} {tags "frontline_cp squad infantry irn all_nz infantry common"} {group "ir_reserves"} {button "common"} {cost 40} {fore 1} {info "ir_reserves(irn)"}}
 {"ir_reserve_ural" {fore 1} ("v_explicit" c(180) sc(50) g(ir_reserve_ural) b(common) brig(common) s(irn) i(4) cw(0) cp(12) t(all_nz infantry) c1(ural375_irn)) {content "ural375_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_reserve:6 mp2/irn/ir_reserve_mg:1 mp2/irn/ir_reserve_rpg:1 )"}}
-{"m113a_irn" {fore 1} ("v_explicit" c(180) sc(25) g(m113a_irn) b(common) brig(common) s(irn) i(5) cw(0) cp(5) t(all_nz infantry nobot) c1(m113a_irn)) {content "m113a_irn ( mp2/irn/ir_crew:2 )"}}
-{"m113ai_irn" {fore 1} ("v_explicit" c(240) sc(65) g(m113ai_irn) b(common) brig(common) s(irn) i(6) cw(0) cp(15) t(all_nz infantry) c1(m113a_irn)) {content "m113a_irn ( mp2/irn/ir_crew:2 mp2/irn/ir_reserve:6 mp2/irn/ir_reserve_mg:1 mp2/irn/ir_reserve_rpg:1 )"}}
+{"btr50_irn" {fore 1} ("v_explicit" c(300) sc(35) g(btr50_irn) b(common) brig(common) s(irn) i(1) cw(0) cp(5) t(all_nz infantry nobot) c1(btr50_irn)) {content "btr50_irn ( mp2/irn/ir_crew:2 )"}}
+{"btr50i_irn" {fore 1} ("v_explicit" c(360) sc(65) g(btr50i_irn) b(common) brig(common) s(irn) i(5) cw(0) cp(15) t(all_nz infantry) c1(btr50_irn)) {content "btr50_irn ( mp2/irn/ir_crew:2 mp2/irn/ir_reserve:6 mp2/irn/ir_reserve_mg:1 mp2/irn/ir_reserve_rpg:1 )"}}
+
+
 
 ; supl
 {"ural375_irn" {fore 1} ("v_explicit" c(120) sc(10) g(ural375_irn) b(supl) brig(common) s(irn) i(1) cw(0) cp(2) t(all_nz recon nobot) c1(ural375_irn)) {content "ural375_irn ( mp2/irn/ir_driver:1 )"}}
@@ -21,15 +23,16 @@
 {"ir_operators(irn)" {charge 30} {content "mp2/irn/ir_driver:2"} {tags "frontline_cp squad infantry irn all_nz nobot common"} {group "ir_operators"} {button "supl"} {cost 10} {fore 1} {info "ir_operators(irn)"}}
 {"ir_pilots(irn)" {charge 30} {content "mp2/irn/ir_pilot:1"} {tags "frontline_cp squad infantry irn all_nz nobot common"} {group "ir_pilots"} {button "supl"} {cost 15} {fore 1} {info "ir_pilots(irn)"}}
 {"ir_sappers(irn)" {charge 240} {content "mp2/irn/ir_sapper:2"} {tags "frontline_cp squad infantry irn all_nz infantry nobot common"} {group "ir_sappers"} {button "supl"} {cost 30} {fore 1} {info "ir_sappers(irn)"}}
+{"dideban_irn" {fore 1} ("v_explicit" c(230) sc(45) g(dideban_irn) b(supl) brig(common) s(irn) i(10) cw(0) cp(2) t(all_nz squad infantry nobot) c1(dideban_irn)) {content "mp2/irn/dideban_irn_operator:1 mp2/irn/dideban_irn_guard:1"} {info "dideban_irn"}}
 {"safir74_irn" {fore 0.5} ("v_explicit" c(300) sc(60) g(safir74_irn) b(supl) brig(common) s(irn) i(11) cw(0) cp(15) t(all_nz tanks_only duel_tanks90) c1(safir74_irn)) {content "safir74_irn ( )"}}
 
 ; art_irn_hqcar
 {"ir_observers(irn)" {charge 180} {content "mp2/irn/ir_spotter:2"} {tags "frontline_cp squad infantry irn all_nz infantry nobot art_irn"} {group "ir_observers"} {button "art_irn_hqcar"} {cost 40} {fore 1} {info "ir_observers(irn)"}}
 {"ir_2b14" {fore 1} ("v_explicit" c(300) sc(55) g(ir_2b14) b(art_irn_hqcar) brig(art_irn) s(irn) i(5) cw(0) cp(10) t(all_nz art support_frontline nobot) c1(2b14_podnos)) {content "2b14_podnos ( mp2/irn/ir_crew:2 )"}}
 {"d30_irn" {fore 0} ("v_explicit" c(400) sc(90) g(d30_irn) b(art_irn_hqcar) brig(art_irn) s(irn) i(1) cw(0) cp(20) t(all_nz art support_frontline nobot) c1(ural375_irn) c2(d30_irn)) {content "ural375_irn ( mp2/irn/ir_driver:1 ) d30_irn ( mp2/irn/ir_driver:2 )"}}
-{"m46_irn" {fore 0} ("v_explicit" c(900) sc(140) g(m46_irn) b(art_irn_hqcar) brig(art_irn) s(irn) i(2) cw(0) cp(20) t(all_nz art support_frontline nobot) c1(ural375_irn) c2(m46_irn)) {content "ural375_irn ( mp2/irn/ir_driver:1 ) m46_irn ( mp2/irn/ir_driver:2 )"}}
-{"2c1_irn" {fore 0.5} ("v_explicit" c(450) sc(155) g(2c1_irn) b(art_irn_hqcar) brig(art_irn) s(irn) i(3) cw(0) cp(20) t(all_nz art support_frontline nobot) c1(2c1_irn)) {content "2c1_irn ( mp2/irn/ir_crew:4 )"}}
-{"heidar41_irn" {fore 0} ("v_explicit" c(500) sc(165) g(heidar41_irn) b(art_irn_hqcar) brig(art_irn) s(irn) i(6) cw(0) cp(20) t(all_nz art support_frontline nobot) c1(heidar41_irn)) {content "heidar41_irn ( mp2/irn/ir_crew:3 )"}}
+{"m46_irn" {fore 0} ("v_explicit" c(900) sc(135) g(m46_irn) b(art_irn_hqcar) brig(art_irn) s(irn) i(2) cw(0) cp(20) t(all_nz art support_frontline nobot) c1(ural375_irn) c2(m46_irn)) {content "ural375_irn ( mp2/irn/ir_driver:1 ) m46_irn ( mp2/irn/ir_driver:2 )"}}
+{"2c1_irn" {fore 0.5} ("v_explicit" c(450) sc(145) g(2c1_irn) b(art_irn_hqcar) brig(art_irn) s(irn) i(3) cw(0) cp(20) t(all_nz art support_frontline nobot) c1(2c1_irn)) {content "2c1_irn ( mp2/irn/ir_crew:4 )"}}
+{"heidar41_irn" {fore 0} ("v_explicit" c(500) sc(155) g(heidar41_irn) b(art_irn_hqcar) brig(art_irn) s(irn) i(6) cw(0) cp(20) t(all_nz art support_frontline nobot) c1(heidar41_irn)) {content "heidar41_irn ( mp2/irn/ir_crew:3 )"}}
 {"m109a1b_irn" {fore 0} ("v_explicit" c(750) sc(220) g(m109a1b_irn) b(art_irn_hqcar) brig(art_irn) s(irn) i(4) cw(0) cp(55) t(all_nz art support_frontline nobot) c1(m109a1b_irn)) {content "m109a1b_irn ( mp2/irn/ir_crew:4 )"}}
 {"hm20_irn" {fore 0} ("v_explicit" c(600) sc(275) g(art_heavy) b(art_irn_hqcar) brig(art_irn) s(irn) i(7) cw(0) cp(25) t(all_nz art support_frontline nobot) c1(hm20_irn)) {content "hm20_irn ( mp2/irn/ir_driver:2 )"}}
 {"fajr5_irn" {fore 0} ("v_explicit" c(800) sc(340) g(fajr_irn) b(art_irn_hqcar) brig(art_irn) s(irn) i(9) cw(0) cp(65) t(all_nz art support_frontline nobot) c1(fajr5_irn)) {content "fajr5_irn ( mp2/irn/ir_crew:2 )"}}
@@ -41,72 +44,80 @@
 {"box_weapon_irn_fajr5_tb" {fore -10} ("v_explicit" c(240) sc(130) g(fajr_ammo_irn) b(art_irn_hqcar) brig(art_irn) s(irn) i(14) cw(0) cp(2) t(all_nz supply support_frontline nobot) c1(box_weapon_irn_fajr5_tb)) {content "box_weapon_irn_fajr5_tb ( )"}}
 
 ; pvo_irn_hqcar
+{"samavat_irn" {fore 0} ("v_explicit" c(250) sc(85) g(samavat_irn) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(1) cw(0) cp(15) t(all_nz art aat support_frontline nobot) c1(ural375_irn) c2(samavat_irn)) {content "ural375_irn ( mp2/irn/ir_driver:1 ) samavat_irn ( mp2/irn/ir_driver:2 )"}}
+{"majid_aras_irn" {fore 0} ("v_explicit" c(240) sc(105) g(majid_aras_irn) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(2) cw(0) cp(15) t(all_nz antiair aat support_frontline nobot) c1(majid_aras_irn)) {content "majid_aras_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
 {"mersad_irn" {fore 0} ("v_explicit" c(900) sc(160) g(mersad_irn) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(4) cw(0) cp(20) t(all_nz art aat support_frontline nobot) c1(ural375_irn) c2(mersad_irn)) {content "ural375_irn ( mp2/irn/ir_driver:1 ) mersad_irn ( mp2/irn/ir_driver:2 )"}}
 {"khordad3_irn" {fore 0} ("v_explicit" c(1000) sc(250) g(khordad3_irn) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(5) cw(0) cp(25) t(all_nz art aat support_frontline nobot) c1(khordad3_irn)) {content "khordad3_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:2 )"}}
+{"tor_m1_irn" {fore 0} ("v_explicit" c(269) sc(165) g(tor_m1_irn) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(3) cw(0) cp(25) t(all_nz art aat support_frontline nobot) c1(tor_m1_irn)) {content "tor_m1_irn ( mp2/irn/ir_crew:4 )"}}
+
 {"kavosh_irn" {fore 0.8} ("v_explicit" c(300) sc(90) g(kavosh_irn) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(6) cw(0) cp(5) t(all_nz art nobot support_frontline) c1(kavosh_irn)) {content "kavosh_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
 {"f4e_aa_irn" {fore -1.4} ("v_explicit" c(400) sc(165) g(air1) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(9) cw(0) cp(40) t(all_nz additional aircraft duel_fighter aat nobot support_frontline) c1(f4e_aa_irn)) {content "f4e_aa_irn ( mp2/irn/ir_pilot:2 )"}}
 {"mig29a_irn" {fore -1.4} ("v_explicit" c(400) sc(215) g(air1) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(10) cw(0) cp(40) t(all_nz additional aircraft duel_fighter aat nobot support_frontline) c1(mig29a_irn)) {content "mig29a_irn ( mp2/irn/ir_pilot:1 )"}}
-{"ir_boragh_aa" {fore 0.5} ("v_explicit" c(360) sc(110) g(ir_boragh_aa) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(7) cw(0) cp(12) t(all_nz infantry aat antiair nobot) c1(boragh_irn)) {content "boragh_irn ( mp2/irn/ir_crew:3 mp2/irn/ir_pzrk:2 mp2/irn/ir_pzrk_assist:2 )"}}
-{"samavat_irn" {fore 0} ("v_explicit" c(250) sc(85) g(samavat_irn) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(1) cw(0) cp(15) t(all_nz art aat support_frontline nobot) c1(ural375_irn) c2(samavat_irn)) {content "ural375_irn ( mp2/irn/ir_driver:1 ) samavat_irn ( mp2/irn/ir_driver:2 )"}}
-{"majid_aras_irn" {fore 0} ("v_explicit" c(240) sc(105) g(majid_aras_irn) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(2) cw(0) cp(15) t(all_nz antiair aat support_frontline nobot) c1(majid_aras_irn)) {content "majid_aras_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
-{"sam358_irn" {fore 0} ("v_explicit" c(320) sc(95) g(sam358_irn) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(8) cw(0) cp(15) t(all_nz antiair aat support_frontline nobot) c1(sam358_irn)) {content "sam358_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
 {"ural_art_pvo_irn" {fore 1} ("v_explicit" c(300) sc(110) g(ural_art_pvo_irn) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(12) cw(0) cp(2) t(all_nz supply support_frontline nobot) c1(ural_art_pvo_irn)) {content "ural_art_pvo_irn ( mp2/irn/ir_driver:2 )"}}
-{"tor_m1_irn" {fore 0} ("v_explicit" c(269) sc(165) g(tor_m1_irn) b(pvo_irn_hqcar) brig(pvo_irn) s(irn) i(3) cw(0) cp(25) t(all_nz art aat support_frontline nobot) c1(tor_m1_irn)) {content "tor_m1_irn ( mp2/irn/ir_crew:4 )"}}
 
 ; missile_irn_hqcar
-{"ababil_t_irn" {fore 1} ("v_explicit" c(420) sc(90) g(ababil_t_irn) b(missile_irn_hqcar) brig(missile_irn) s(irn) i(2) cw(0) cp(20) t(all_nz art nobot) c1(ababil_t_irn)) {content "ababil_t_irn ( mp2/irn/ir_driver:2 )"}}
+{"shahed136_rail_irn" {fore 1} ("v_explicit" c(669) sc(90) g(shahed136_rail_irn) b(missile_irn_hqcar) brig(missile_irn) s(irn) i(6) cw(0) cp(30) t(all_nz art nobot) c1(shahed136_rail_irn)) {content "shahed136_rail_irn ( mp2/irn/ir_driver:2 )"}}
+{"ababil_t_irn" {fore 1} ("v_explicit" c(420) sc(100) g(ababil_t_irn) b(missile_irn_hqcar) brig(missile_irn) s(irn) i(2) cw(0) cp(20) t(all_nz art nobot) c1(ababil_t_irn)) {content "ababil_t_irn ( mp2/irn/ir_driver:2 )"}}
+{"shahed238_prr_irn" {fore 1} ("v_explicit" c(880) sc(130) g(shahed238_prr_irn) b(missile_irn_hqcar) brig(missile_irn) s(irn) i(3) cw(0) cp(30) t(all_nz art nobot) c1(shahed238_prr_irn)) {content "shahed238_prr_irn ( mp2/irn/ir_driver:2 )"}}
+{"hadid110_irn" {fore 1} ("v_explicit" c(735) sc(165) g(hadid110_irn) b(missile_irn_hqcar) brig(missile_irn) s(irn) i(4) cw(0) cp(26) t(all_nz art nobot) c1(hadid110_irn)) {content "hadid110_irn ( mp2/irn/ir_driver:2 )"}}
+{"aras3_rezvan_irn" {fore 0} ("v_explicit" c(880) sc(220) g(aras3_rezvan_irn) b(missile_irn_hqcar) brig(missile_irn) s(irn) i(8) cw(0) cp(35) t(all_nz art support_frontline nobot) c1(aras3_rezvan_irn)) {content "aras3_rezvan_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
 {"zelzal2_irn" {fore 1} ("v_explicit" c(800) sc(245) g(zelzal2_irn) b(missile_irn_hqcar) brig(missile_irn) s(irn) i(5) cw(0) cp(55) t(all_nz art nobot) c1(zelzal2_irn)) {content "zelzal2_irn ( mp2/irn/ir_crew:2 )"}}
-{"shahed136_rail_irn" {fore 1} ("v_explicit" c(669) sc(155) g(shahed136_rail_irn) b(missile_irn_hqcar) brig(missile_irn) s(irn) i(6) cw(0) cp(30) t(all_nz art nobot) c1(shahed136_rail_irn)) {content "shahed136_rail_irn ( mp2/irn/ir_driver:2 )"}}
+{"fath360_irn" {fore 0} ("v_explicit" c(1170) sc(275) g(otrk) b(missile_irn_hqcar) brig(missile_irn) s(irn) i(9) cw(0) cp(65) t(all_nz art support_frontline nobot) c1(fath360_irn)) {content "fath360_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
 {"fateh110_irn" {fore 0} ("v_explicit" c(1330) sc(320) g(otrk) b(missile_irn_hqcar) brig(missile_irn) s(irn) i(7) cw(0) cp(75) t(all_nz art support_frontline nobot) c1(fateh110_irn)) {content "fateh110_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
+{"soumar_irn" {fore 0} ("v_explicit" c(1450) sc(350) g(soumar_irn) b(missile_irn_hqcar) brig(missile_irn) s(irn) i(10) cw(0) cp(75) t(all_nz art support_frontline nobot) c1(soumar_irn)) {content "soumar_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
 
 ; avia_irn_hqcar
 {"bell214a_irn" {fore 0} ("v_explicit" c(500) sc(105) g(air) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(1) cw(0) cp(15) t(all_nz heli infantry support_frontline nobot) c1(bell214a_irn)) {content "bell214a_irn ( mp2/irn/ir_pilot:2 mp2/irn/ir_vdv_leader:1 mp2/irn/ir_vdv_mg:1 mp2/irn/ir_vdv_mg_assist:1 mp2/irn/ir_vdv_rpg:1 mp2/irn/ir_vdv_rpg_assist:1 mp2/irn/ir_vdv_rifle:2 mp2/irn/ir_vdv_marksman:1 )"}}
 {"ah1j_irn" {fore 0} ("v_explicit" c(500) sc(150) g(air) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(2) cw(0) cp(20) t(all_nz heli support_frontline nobot) c1(ah1j_irn)) {content "ah1j_irn ( mp2/irn/ir_pilot:2 )"}}
 {"shahed285_irn" {fore 0} ("v_explicit" c(380) sc(105) g(air) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(4) cw(0) cp(15) t(all_nz heli support_frontline nobot) c1(shahed285_irn)) {content "shahed285_irn ( mp2/irn/ir_pilot:1 )"}}
-{"f5e_irn" {fore 0} ("v_explicit" c(600) sc(175) g(air) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(5) cw(0) cp(20) t(all_nz aircraft support_frontline nobot) c1(f5e_irn)) {content "f5e_irn ( mp2/irn/ir_pilot:1 )"}}
-{"su22m4_irn" {fore 0.15} ("v_explicit" c(1200) sc(240) g(air) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(6) cw(0) cp(35) t(all_nz aircraft support_frontline nobot) c1(su22m4_irn)) {content "su22m4_irn ( mp2/irn/ir_pilot:1 )"}}
+{"ababil3_aa_irn" {fore -0.33} ("v_explicit" c(300) sc(105) g(ababil3_aa_irn) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(8) cw(0) cp(10) t(all_nz aircraft nobot support_frontline) c1(ababil3_aa_irn)) {content "ababil3_aa_irn ( )"}}
 {"mohajer6_irn" {fore -0.25} ("v_explicit" c(400) sc(160) g(mohajer6_irn) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(9) cw(0) cp(12) t(all_nz aircraft nobot support_frontline) c1(mohajer6_irn)) {content "mohajer6_irn ( )"}}
 {"shahed129_irn" {fore -0.15} ("v_explicit" c(650) sc(190) g(shahed129_irn) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(10) cw(0) cp(18) t(all_nz aircraft nobot support_frontline) c1(shahed129_irn)) {content "shahed129_irn ( )"}}
-{"su22m4_nasr_irn" {fore 0.2} ("v_explicit" c(1600) sc(275) g(air) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(13) cw(0) cp(40) t(all_nz aircraft support_frontline nobot) c1(su22m4_nasr_irn)) {content "su22m4_nasr_irn ( mp2/irn/ir_pilot:1 )"}}
-{"su24mk_irn" {fore 0.3} ("v_explicit" c(2000) sc(300) g(air) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(7) cw(0) cp(50) t(all_nz aircraft support_frontline nobot) c1(su24mk_irn)) {content "su24mk_irn ( mp2/irn/ir_pilot:2 )"}}
-{"ababil3_aa_irn" {fore -0.33} ("v_explicit" c(300) sc(105) g(ababil3_aa_irn) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(8) cw(0) cp(10) t(all_nz aircraft nobot support_frontline) c1(ababil3_aa_irn)) {content "ababil3_aa_irn ( )"}}
-{"su30_irn" {fore 0} ("v_explicit" c(1600) sc(315) g(su30_irn) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(11) cw(0) cp(45) t(all_nz aircraft support_frontline nobot) c1(su30_irn)) {content "su30_irn ( mp2/irn/ir_pilot:2 )"}}
+
+{"f5e_irn" {fore 0} ("v_explicit" c(600) sc(175) g(air) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(5) cw(0) cp(20) t(all_nz aircraft support_frontline nobot) c1(f5e_irn)) {content "f5e_irn ( mp2/irn/ir_pilot:1 )"}}
+{"su24mk_irn" {fore 0.3} ("v_explicit" c(2000) sc(240) g(air) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(7) cw(0) cp(50) t(all_nz aircraft support_frontline nobot) c1(su24mk_irn)) {content "su24mk_irn ( mp2/irn/ir_pilot:2 )"}}
+{"su22m4_irn" {fore 0.15} ("v_explicit" c(1200) sc(340) g(air) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(6) cw(0) cp(35) t(all_nz aircraft support_frontline nobot) c1(su22m4_irn)) {content "su22m4_irn ( mp2/irn/ir_pilot:1 )"}}
+{"su22m4_nasr_irn" {fore 0.2} ("v_explicit" c(1600) sc(450) g(air) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(13) cw(0) cp(40) t(all_nz aircraft support_frontline nobot) c1(su22m4_nasr_irn)) {content "su22m4_nasr_irn ( mp2/irn/ir_pilot:1 )"}}
+{"su30_irn" {fore 0} ("v_explicit" c(1600) sc(280) g(su30_irn) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(11) cw(0) cp(45) t(all_nz aircraft support_frontline nobot) c1(su30_irn)) {content "su30_irn ( mp2/irn/ir_pilot:2 )"}}
 {"ural_avia_irn" {fore 1} ("v_explicit" c(28) sc(35) g(ural_avia_irn) b(avia_irn_hqcar) brig(avia_irn) s(irn) i(14) cw(0) cp(2) t(all_nz supply nobot) c1(ural_avia_irn)) {content "ural_avia_irn ( mp2/irn/ir_driver:2 )"}}
 
 ; artesh_irn_hqcar
 {"ir_mot(irn)" {charge 120} {content "mp2/irn/ir_leader:1 mp2/irn/ir_mg:1 mp2/irn/ir_mg_assist:1 mp2/irn/ir_rpg:1 mp2/irn/ir_rpg_assist:1 mp2/irn/ir_rifle:2 mp2/irn/ir_marksman:1"} {tags "frontline_cp squad infantry irn all_nz infantry artesh_irn"} {group "ir_mot"} {button "artesh_irn_hqcar"} {cost 65} {fore 1} {info "ir_mot(irn)"}}
 {"ir_snipers(irn)" {charge 300} {content "mp2/irn/ir_sniper:1 mp2/irn/ir_spotter:1"} {tags "frontline_cp squad infantry irn all_nz infantry artesh_irn"} {group "ir_snipers"} {button "artesh_irn_hqcar"} {cost 35} {fore 0.5} {info "ir_snipers(irn)"}}
-{"ir_bmp1" {fore 1} ("v_explicit" c(250) sc(45) g(ir_bmp1) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(13) cw(0) cp(10) t(all_nz infantry nobot) c1(bmp1_new)) {content "bmp1_new ( mp2/irn/ir_crew:3 )"}}
+{"m113a_irn" {fore 1} ("v_explicit" c(180) sc(25) g(m113a_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(4) cw(0) cp(5) t(all_nz infantry nobot) c1(m113a_irn)) {content "m113a_irn ( mp2/irn/ir_crew:2 )"}}
+{"m113ai_irn" {fore 1} ("v_explicit" c(240) sc(65) g(m113ai_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(13) cw(0) cp(15) t(all_nz infantry) c1(m113a_irn)) {content "m113a_irn ( mp2/irn/ir_crew:2 mp2/irn/ir_mountain_leader:1 mp2/irn/ir_mountain_mg:1 mp2/irn/ir_mountain_mg_assist:1 mp2/irn/ir_mountain_rpg:1 mp2/irn/ir_mountain_rifle:1 mp2/irn/ir_mountain_marksman:2 mp2/irn/ir_mountain_rpg_assist:1 )"}}
 {"ir_btr60" {fore 1} ("v_explicit" c(180) sc(30) g(ir_btr60) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(6) cw(0) cp(5) t(all_nz infantry nobot) c1(btr60)) {content "btr60 ( mp2/irn/ir_crew:2 )"}}
+{"ir_btr60i" {fore 0.5} ("v_explicit" c(300) sc(95) g(ir_btr60i) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(15) cw(0) cp(15) t(all_nz infantry) c1(btr60)) {content "btr60 ( mp2/irn/ir_crew:2 mp2/irn/ir_marine_leader:1 mp2/irn/ir_marine_mg:1 mp2/irn/ir_marine_mg_assist:1 mp2/irn/ir_marine_rpg:1 mp2/irn/ir_marine_rifle:3 mp2/irn/ir_marine_sapper:1 )"}}
 {"bmp2_iran" {fore 1} ("v_explicit" c(300) sc(60) g(bmp2_iran) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(1) cw(0) cp(10) t(all_nz infantry) c1(bmp2_iran)) {content "bmp2_iran ( mp2/irn/ir_crew:3 )"}}
-{"bmp2_irani" {fore 0.5} ("v_explicit" c(360) sc(120) g(bmp2_irani) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(2) cw(0) cp(20) t(all_nz infantry) c1(bmp2_iran)) {content "bmp2_iran ( mp2/irn/ir_crew:3 mp2/irn/ir_leader:1 mp2/irn/ir_mg:1 mp2/irn/ir_mg_assist:1 mp2/irn/ir_rpg:1 mp2/irn/ir_rpg_assist:1 mp2/irn/ir_rifle:1 mp2/irn/ir_marksman:1 )"}}
-{"zulfiqar-3" {fore 0} ("v_explicit" c(700) sc(125) g(zulfiqar-3) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(3) cw(0) cp(25) t(all_nz tanks_only duel_tanks2000) c1(zulfiqar-3)) {content "zulfiqar-3 ( mp2/irn/ir_crew:3 )"}}
-{"ee9_cascavel_irn" {fore 1} ("v_explicit" c(270) sc(55) g(ee9_cascavel_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(4) cw(0) cp(10) t(all_nz recon) c1(ee9_cascavel_irn)) {content "ee9_cascavel_irn ( mp2/irn/ir_crew:3 )"}}
-{"tosan_irn" {fore 1} ("v_explicit" c(285) sc(55) g(tosan_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(14) cw(0) cp(10) t(all_nz recon) c1(tosan_irn)) {content "tosan_irn ( mp2/irn/ir_crew:3 )"}}
-{"t72m1_iran" {fore 1} ("v_explicit" c(400) sc(100) g(t72m1_iran) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(7) cw(0) cp(15) t(all_nz tanks_only duel_tanks90) c1(t72m1_iran)) {content "t72m1_iran ( mp2/irn/ir_crew:3 )"}}
-{"boragh120_irn" {fore 1} ("v_explicit" c(500) sc(125) g(boragh120_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(10) cw(0) cp(20) t(all_nz art) c1(boragh120_irn)) {content "boragh120_irn ( mp2/irn/ir_crew:4 )"}}
-{"m60a1_irn" {fore 0.5} ("v_explicit" c(300) sc(85) g(m60a1_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(11) cw(0) cp(15) t(all_nz tanks_only duel_tanks2000) c1(m60a1_irn)) {content "m60a1_irn ( mp2/irn/ir_crew:4 )"}}
+{"bmp2_irani" {fore 0.5} ("v_explicit" c(360) sc(120) g(bmp2_irani) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(2) cw(0) cp(20) t(all_nz infantry) c1(bmp2_iran)) {content "bmp2_iran ( mp2/irn/ir_crew:3 mp2/irn/ir_mountain_leader:1 mp2/irn/ir_mountain_mg:1 mp2/irn/ir_mountain_mg_assist:1 mp2/irn/ir_mountain_rpg:1 mp2/irn/ir_mountain_rifle:1 mp2/irn/ir_mountain_marksman:2 )"}}
 {"boragh_irn" {fore 1} ("v_explicit" c(240) sc(40) g(boragh_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(8) cw(0) cp(8) t(all_nz infantry nobot) c1(boragh_irn)) {content "boragh_irn ( mp2/irn/ir_crew:3 )"}}
 {"boragh_irni" {fore 0.5} ("v_explicit" c(300) sc(100) g(boragh_irni) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(9) cw(0) cp(18) t(all_nz infantry) c1(boragh_irn)) {content "boragh_irn ( mp2/irn/ir_crew:3 mp2/irn/ir_leader:1 mp2/irn/ir_mg:1 mp2/irn/ir_mg_assist:1 mp2/irn/ir_rpg:1 mp2/irn/ir_rpg_assist:1 mp2/irn/ir_rifle:2 mp2/irn/ir_marksman:1 )"}}
-{"chieftain5p_irn" {fore 1} ("v_explicit" c(440) sc(95) g(chieftain5p_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(12) cw(0) cp(18) t(all_nz tanks_only duel_tanks90) c1(chieftain5p_irn)) {content "chieftain5p_irn ( mp2/irn/ir_crew:4 )"}}
+{"boragh120_irn" {fore 1} ("v_explicit" c(500) sc(125) g(boragh120_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(10) cw(0) cp(20) t(all_nz art) c1(boragh120_irn)) {content "boragh120_irn ( mp2/irn/ir_crew:4 )"}}
+; {"ee9_cascavel_irn" {fore 1} ("v_explicit" c(270) sc(55) g(ee9_cascavel_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(4) cw(0) cp(10) t(all_nz recon) c1(ee9_cascavel_irn)) {content "ee9_cascavel_irn ( mp2/irn/ir_crew:3 )"}}
+{"tosan_irn" {fore 1} ("v_explicit" c(285) sc(55) g(tosan_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(14) cw(0) cp(10) t(all_nz recon) c1(tosan_irn)) {content "tosan_irn ( mp2/irn/ir_crew:3 )"}}
+{"m60a1_irn" {fore 0.5} ("v_explicit" c(300) sc(85) g(m60a1_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(11) cw(0) cp(15) t(all_nz tanks_only duel_tanks2000) c1(m60a1_irn)) {content "m60a1_irn ( mp2/irn/ir_crew:4 )"}}
+{"sabalan_irn" {fore 0.5} ("v_explicit" c(375) sc(90) g(sabalan_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(5) cw(0) cp(15) t(all_nz tanks_only duel_tanks2000) c1(sabalan_irn)) {content "sabalan_irn ( mp2/irn/ir_crew:4 )"}}
+{"mobarez_irn" {fore 1} ("v_explicit" c(440) sc(95) g(mobarez_irn) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(12) cw(0) cp(18) t(all_nz tanks_only duel_tanks90) c1(mobarez_irn)) {content "mobarez_irn ( mp2/irn/ir_crew:4 )"}}
+{"t72m1_iran" {fore 1} ("v_explicit" c(400) sc(100) g(t72m1_iran) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(7) cw(0) cp(15) t(all_nz tanks_only duel_tanks90) c1(t72m1_iran)) {content "t72m1_iran ( mp2/irn/ir_crew:3 )"}}
+{"zulfiqar-3" {fore 0} ("v_explicit" c(700) sc(125) g(zulfiqar-3) b(artesh_irn_hqcar) brig(artesh_irn) s(irn) i(3) cw(0) cp(25) t(all_nz tanks_only duel_tanks2000) c1(zulfiqar-3)) {content "zulfiqar-3 ( mp2/irn/ir_crew:3 )"}}
 
 ; irgc_irn_hqcar
 {"ir_basij_squad(irn)" {charge 120} {content "mp2/irn/ir_basij:7 mp2/irn/ir_basij_rpg:1"} {tags "frontline_cp squad infantry irn all_nz infantry irgc_irn"} {group "ir_basij_squad"} {button "irgc_irn_hqcar"} {cost 35} {fore 1} {info "ir_basij_squad(irn)"}}
-{"ir_guard_squad(irn)" {charge 180} {content "mp2/irn/ir_guards_leader:1 mp2/irn/ir_guards:3 mp2/irn/ir_guards_mg:1 mp2/irn/ir_guards_assist:1 mp2/irn/ir_guards_rpg:1"} {tags "frontline_cp squad infantry irn all_nz infantry irgc_irn"} {group "ir_guard_squad"} {button "irgc_irn_hqcar"} {cost 80} {fore 1} {info "ir_guard_squad(irn)"}}
-{"ir_assault_team(irn)" {charge 300} {content "mp2/irn/ir_guards_leader:1 mp2/irn/ir_assault:4 mp2/irn/ir_assault_at:1"} {tags "frontline_cp squad infantry irn all_nz infantry irgc_irn"} {group "ir_assault_team"} {button "irgc_irn_hqcar"} {cost 75} {fore 0.5} {info "ir_assault_team(irn)"}}
-{"makran_irn" {fore 1} ("v_explicit" c(300) sc(80) g(makran_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(1) cw(0) cp(10) t(all_nz infantry) c1(makran_irn)) {content "makran_irn ( mp2/irn/ir_crew:3 )"}}
-{"makran_irn_i" {fore 0.5} ("v_explicit" c(360) sc(155) g(makran_irn_i) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(2) cw(0) cp(20) t(all_nz infantry) c1(makran_irn)) {content "makran_irn ( mp2/irn/ir_crew:3 mp2/irn/ir_guards_leader:1 mp2/irn/ir_guards:3 mp2/irn/ir_guards_mg:1 mp2/irn/ir_guards_assist:1 mp2/irn/ir_guards_rpg:1 )"}}
+{"ir_guard_squad(irn)" {charge 180} {content "mp2/irn/ir_guards_leader:1 mp2/irn/ir_guards:3 mp2/irn/ir_guards_mg:1 mp2/irn/ir_guards_assist:1 mp2/irn/ir_guards_rpg:1"} {tags "frontline_cp squad infantry irn all_nz infantry irgc_irn"} {group "ir_guard_squad"} {button "irgc_irn_hqcar"} {cost 75} {fore 1} {info "ir_guard_squad(irn)"}}
+{"ir_assault_team(irn)" {charge 300} {content "mp2/irn/ir_guards_leader:1 mp2/irn/ir_assault:4 mp2/irn/ir_assault_at:1"} {tags "frontline_cp squad infantry irn all_nz infantry irgc_irn"} {group "ir_assault_team"} {button "irgc_irn_hqcar"} {cost 70} {fore 0.5} {info "ir_assault_team(irn)"}}
+{"meraj521_irn" {fore 1} ("v_explicit" c(240) sc(40) g(meraj521_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(12) cw(0) cp(2) t(all_nz squad infantry nobot) c1(meraj521_irn)) {content "mp2/irn/meraj521_operator:1 mp2/irn/meraj521_guard:1"} {info "meraj521_irn"}}
+{"basij_moto_irn" {fore 1} ("v_explicit" c(120) sc(25) g(basij_moto_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(8) cw(0) cp(5) t(all_nz recon infantry) c1(basij_moto_irn)) {content "basij_moto_irn ( mp2/irn/ir_basij:1 mp2/irn/ir_basij_scout:1 )"}}
+; {"basij_moto_at_irn" {fore 1} ("v_explicit" c(180) sc(45) g(basij_moto_at_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(9) cw(0) cp(5) t(all_nz infantry att) c1(basij_moto_at_irn)) {content "basij_moto_at_irn ( mp2/irn/ir_basij_at_rider:1 mp2/irn/ir_basij_at_rpg29:1 )"}}
+{"makran_irn" {fore 1} ("v_explicit" c(300) sc(55) g(makran_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(1) cw(0) cp(10) t(all_nz infantry) c1(makran_irn)) {content "makran_irn ( mp2/irn/ir_crew:3 )"}}
+{"makran_irn_i" {fore 0.5} ("v_explicit" c(360) sc(130) g(makran_irn_i) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(2) cw(0) cp(20) t(all_nz infantry) c1(makran_irn)) {content "makran_irn ( mp2/irn/ir_crew:3 mp2/irn/ir_guards_leader:1 mp2/irn/ir_guards:3 mp2/irn/ir_guards_mg:1 mp2/irn/ir_guards_assist:1 mp2/irn/ir_guards_rpg:1 )"}}
+{"bmp2_sadid_irn" {fore 1} ("v_explicit" c(420) sc(135) g(bmp2_sadid_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(10) cw(0) cp(15) t(all_nz infantry) c1(bmp2_sadid_irn)) {content "bmp2_sadid_irn ( mp2/irn/ir_crew:3 )"}}
+{"toofan_mrap_irn" {fore 1} ("v_explicit" c(240) sc(45) g(toofan_mrap_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(4) cw(0) cp(5) t(all_nz infantry) c1(toofan_mrap_irn)) {content "toofan_mrap_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
+{"toofan_assault_irn" {fore 0.5} ("v_explicit" c(300) sc(110) g(toofan_assault_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(5) cw(0) cp(15) t(all_nz infantry) c1(toofan_mrap_irn)) {content "toofan_mrap_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 mp2/irn/ir_guards_leader:1 mp2/irn/ir_assault:4 mp2/irn/ir_assault_at:1 )"}}
+{"haidar_basij_irn" {fore 0.5} ("v_explicit" c(300) sc(100) g(haidar_basij_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(6) cw(0) cp(15) t(all_nz infantry) c1(haidar_irn)) {content "haidar_irn ( mp2/irn/ir_crew:2 mp2/irn/ir_basij:7 mp2/irn/ir_basij_rpg:1 )"}}
 {"safir_toophan_irn" {fore 1} ("v_explicit" c(300) sc(65) g(safir_toophan_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(3) cw(0) cp(5) t(all_nz) c1(safir_toophan_irn)) {content "safir_toophan_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
 {"pirooz_irn" {fore 1} ("v_explicit" c(420) sc(110) g(pirooz_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(11) cw(0) cp(10) t(all_nz) c1(pirooz_irn)) {content "pirooz_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
-{"toofan_mrap_irn" {fore 1} ("v_explicit" c(240) sc(50) g(toofan_mrap_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(4) cw(0) cp(5) t(all_nz infantry) c1(toofan_mrap_irn)) {content "toofan_mrap_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
-{"toofan_assault_irn" {fore 0.5} ("v_explicit" c(300) sc(125) g(toofan_assault_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(5) cw(0) cp(15) t(all_nz infantry) c1(toofan_mrap_irn)) {content "toofan_mrap_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 mp2/irn/ir_guards_leader:1 mp2/irn/ir_assault:4 mp2/irn/ir_assault_at:1 )"}}
-
-{"haidar_basij_irn" {fore 0.5} ("v_explicit" c(300) sc(100) g(haidar_basij_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(6) cw(0) cp(15) t(all_nz infantry) c1(haidar_irn)) {content "haidar_irn ( mp2/irn/ir_crew:2 mp2/irn/ir_basij:7 mp2/irn/ir_basij_rpg:1 )"}}
 {"t72s_irn" {fore 1} ("v_explicit" c(550) sc(115) g(t72s_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(7) cw(0) cp(20) t(all_nz tanks_only duel_tanks90) c1(t72s_irn)) {content "t72s_irn ( mp2/irn/ir_crew:3 )"}}
-{"meraj521_irn" {fore 1} ("v_explicit" c(240) sc(65) g(meraj521_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(12) cw(0) cp(2) t(all_nz squad infantry nobot) c1(meraj521_irn)) {content "mp2/irn/meraj521_operator:1 mp2/irn/meraj521_guard:1"} {info "meraj521_irn"}}
-{"basij_moto_irn" {fore 1} ("v_explicit" c(120) sc(25) g(basij_moto_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(8) cw(0) cp(5) t(all_nz recon infantry) c1(basij_moto_irn)) {content "basij_moto_irn ( mp2/irn/ir_basij:1 mp2/irn/ir_basij_scout:1 )"}}
-{"basij_moto_at_irn" {fore 1} ("v_explicit" c(180) sc(45) g(basij_moto_at_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(9) cw(0) cp(5) t(all_nz infantry att) c1(basij_moto_at_irn)) {content "basij_moto_at_irn ( mp2/irn/ir_basij_at_rider:1 mp2/irn/ir_basij_at_rpg29:1 )"}}
-{"bmp2_sadid_irn" {fore 1} ("v_explicit" c(420) sc(135) g(bmp2_sadid_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(10) cw(0) cp(15) t(all_nz infantry) c1(bmp2_sadid_irn)) {content "bmp2_sadid_irn ( mp2/irn/ir_crew:3 )"}}
+{"karrar_irn" {fore 0.5} ("v_explicit" c(800) sc(150) g(karrar_irn) b(irgc_irn_hqcar) brig(irgc_irn) s(irn) i(13) cw(0) cp(25) t(all_nz tanks_only duel_tanks2000) c1(karrar_irn)) {content "karrar_irn ( mp2/irn/ir_crew:3 )"}}
 
 ; proxy_irn_hqcar
 (define "ir_proxy_squad"
@@ -117,20 +128,23 @@
 )
 ("ir_proxy_squad" side(irn) name(ir_proxy_patrol) c(90) g(ir_proxy_patrol) c1(ir_proxy_yem_sks:2) c2(ir_proxy_yem_ak:1 ir_proxy_yem_ak_at:1) cost(20) f(1) )
 ("ir_proxy_squad" side(irn) name(ir_proxy_frag) c(150) g(ir_proxy_frag) c1(ir_proxy_yem_rpg:1) c2(ir_proxy_yem_loader:2) cost(25) f(1) )
+{"ir_proxy_btr80" {fore 1} ("v_explicit" c(260) sc(70) g(ir_proxy_btr80) b(proxy_irn_hqcar) brig(proxy_irn) s(irn) i(11) cw(0) cp(12) t(all_nz infantry) c1(ir_proxy_btr80)) {content "* ( ir_proxy_yem_crew:2 ir_proxy_yem_ak:3 ir_proxy_yem_sks:1 ir_proxy_yem_mg:1 ir_proxy_yem_rpg:1 ir_proxy_yem_loader:1 )"}}
+
 ("ir_proxy_squad" side(irn) name(ir_proxy_mg) c(180) g(ir_proxy_mg) c1(ir_proxy_irq_mg:2) c2(ir_proxy_irq_loader:2) cost(45) f(1) )
 ("ir_proxy_squad" side(irn) name(ir_proxy_gl) c(180) g(ir_proxy_gl) c1(ir_proxy_irq_gl:4) c2() cost(40) f(1) )
+{"ir_proxy_bmp1" {fore 0.5} ("v_explicit" c(300) sc(95) g(ir_proxy_bmp1) b(proxy_irn_hqcar) brig(proxy_irn) s(irn) i(10) cw(0) cp(15) t(all_nz infantry) c1(bmp1_new)) {content "bmp1_new ( ir_proxy_irq_crew:3 ir_proxy_irq_ak:3 ir_proxy_irq_gl:1 ir_proxy_irq_mg:1 ir_proxy_irq_loader:1 ir_proxy_irq_rpg:1 )"}}
+
 ("ir_proxy_squad" side(irn) name(ir_proxy_scout) c(240) g(ir_proxy_scout) c1(ir_proxy_lbn_lead:1) c2(ir_proxy_lbn_scout:3) cost(55) f(0.5) )
 ("ir_proxy_squad" side(irn) name(ir_proxy_mountain) c(360) g(ir_proxy_mountain) c1(ir_proxy_lbn_mt_com:1 ir_proxy_lbn_mt_obs:1) c2(ir_proxy_lbn_mt_dmr:2 ir_proxy_lbn_mt_rifle:1) cost(75) f(0.5) )
 ("ir_proxy_squad" side(irn) name(ir_proxy_at) c(300) g(ir_proxy_at) c1(ir_proxy_lbn_at:2) c2(ir_proxy_lbn_loader:2) cost(75) f(0.5) )
 ("ir_proxy_squad" side(irn) name(ir_proxy_fpv) c(240) g(fpv) c1(ir_proxy_lbn_fpv:1) c2() cost(120) f(1) )
+{"almas_lbn_irn" {fore 0} ("v_explicit" c(360) sc(110) g(almas_lbn_irn) b(proxy_irn_hqcar) brig(proxy_irn) s(irn) i(12) cw(0) cp(15) t(all_nz att support_frontline nobot) c1(almas_lbn_irn)) {content "almas_lbn_irn ( ir_proxy_lbn_crew:2 )"}}
 
 {"safir_m40_irn" {fore 1} ("v_explicit" c(300) sc(45) g(safir_m40_irn) b(proxy_irn_hqcar) brig(proxy_irn) s(irn) i(7) cw(0) cp(5) t(all_nz recon) c1(safir_m40_irn)) {content "safir_m40_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:2 )"}}
 {"zu23_truck_irn" {fore 1} ("v_explicit" c(180) sc(65) g(zu23_truck_irn) b(proxy_irn_hqcar) brig(proxy_irn) s(irn) i(8) cw(0) cp(10) t(all_nz antiair aat support_frontline) c1(zu23_truck_irn)) {content "zu23_truck_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:2 )"}}
 {"haseb_irn" {fore 0} ("v_explicit" c(250) sc(75) g(haseb_irn) b(proxy_irn_hqcar) brig(proxy_irn) s(irn) i(9) cw(0) cp(15) t(all_nz art support_frontline nobot) c1(ural375_irn) c2(haseb_irn)) {content "ural375_irn ( mp2/irn/ir_driver:1 ) haseb_irn ( mp2/irn/ir_driver:2 )"}}
 
-{"ir_proxy_bmp1" {fore 0.5} ("v_explicit" c(300) sc(95) g(ir_proxy_bmp1) b(proxy_irn_hqcar) brig(proxy_irn) s(irn) i(10) cw(0) cp(15) t(all_nz infantry) c1(bmp1_new)) {content "bmp1_new ( ir_proxy_irq_crew:3 ir_proxy_irq_ak:3 ir_proxy_irq_gl:1 ir_proxy_irq_mg:1 ir_proxy_irq_loader:1 ir_proxy_irq_rpg:1 )"}}
-{"ir_proxy_btr80" {fore 1} ("v_explicit" c(260) sc(70) g(ir_proxy_btr80) b(proxy_irn_hqcar) brig(proxy_irn) s(irn) i(11) cw(0) cp(12) t(all_nz infantry) c1(ir_proxy_btr80)) {content "* ( ir_proxy_yem_crew:2 ir_proxy_yem_ak:3 ir_proxy_yem_sks:1 ir_proxy_yem_mg:1 ir_proxy_yem_rpg:1 ir_proxy_yem_loader:1 )"}}
-{"almas_lbn_irn" {fore 0} ("v_explicit" c(360) sc(110) g(almas_lbn_irn) b(proxy_irn_hqcar) brig(proxy_irn) s(irn) i(12) cw(0) cp(15) t(all_nz att support_frontline nobot) c1(almas_lbn_irn)) {content "almas_lbn_irn ( ir_proxy_lbn_crew:2 )"}}
+{"ir_bmp1" {fore 1} ("v_explicit" c(250) sc(45) g(ir_bmp1) b(proxy_irn_hqcar) brig(proxy_irn) s(irn) i(13) cw(0) cp(10) t(all_nz infantry nobot) c1(bmp1_new)) {content "bmp1_new ( ir_proxy_irq_crew:3 )"}}
 
 ; extra
 ; art_irn
@@ -139,31 +153,31 @@
 {"raad2_sph_irn" {fore 0} ("v_explicit" c(950) sc(150) g(raad2_sph_irn) b(extra) brig(art_irn) s(irn) i(10) cw(0) cp(60) t(all_nz art support_frontline nobot) c1(raad2_sph_irn)) {content "raad2_sph_irn ( mp2/irn/ir_crew:4 )"}}
 
 ; pvo_irn
-{"karrar_aa_irn" {fore 0} ("v_explicit" c(600) sc(75) g(karrar_aa_irn) b(extra) brig(pvo_irn) s(irn) i(3) cw(0) cp(10) t(all_nz specnaz aircraft aat nobot support_frontline) c1(karrar_aa_irn)) {content "karrar_aa_irn ( )"}}
-{"khordad15_irn" {fore 0} ("v_explicit" c(1250) sc(200) g(khordad15_irn) b(extra) brig(pvo_irn) s(irn) i(11) cw(0) cp(30) t(all_nz art aat support_frontline nobot) c1(khordad15_irn)) {content "khordad15_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:2 )"}}
+{"karrar_aa_irn" {fore 0} ("v_explicit" c(600) sc(50) g(karrar_aa_irn) b(extra) brig(pvo_irn) s(irn) i(3) cw(0) cp(10) t(all_nz specnaz aircraft aat nobot support_frontline) c1(karrar_aa_irn)) {content "karrar_aa_irn ( )"}}
 {"f14a_irn" {fore -1.4} ("v_explicit" c(400) sc(150) g(f14a_irn) b(extra) brig(pvo_irn) s(irn) i(12) cw(0) cp(45) t(all_nz additional aircraft duel_fighter aat nobot support_frontline) c1(f14a_irn)) {content "f14a_irn ( mp2/irn/ir_pilot:2 )"}}
+{"khordad15_irn" {fore 0} ("v_explicit" c(1250) sc(200) g(khordad15_irn) b(extra) brig(pvo_irn) s(irn) i(11) cw(0) cp(30) t(all_nz art aat support_frontline nobot) c1(khordad15_irn)) {content "khordad15_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:2 )"}}
 
 ; missile_irn
 {"falaq2_irn" {fore 0} ("v_explicit" c(520) sc(75) g(falaq2_irn) b(extra) brig(missile_irn) s(irn) i(16) cw(0) cp(20) t(all_nz art support_frontline nobot) c1(falaq2_irn)) {content "falaq2_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
 {"arash2_irn" {fore 0} ("v_explicit" c(800) sc(150) g(arash2_irn) b(extra) brig(missile_irn) s(irn) i(17) cw(0) cp(25) t(all_nz art support_frontline nobot) c1(arash2_irn)) {content "arash2_irn ( mp2/irn/ir_driver:2 )"}}
-{"dezful_irn" {fore 0} ("v_explicit" c(1300) sc(250) g(dezful_irn) b(extra) brig(missile_irn) s(irn) i(18) cw(0) cp(65) t(all_nz art support_frontline nobot) c1(dezful_irn)) {content "dezful_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
+{"dezful_irn" {fore 0} ("v_explicit" c(1300) sc(200) g(dezful_irn) b(extra) brig(missile_irn) s(irn) i(18) cw(0) cp(65) t(all_nz art support_frontline nobot) c1(dezful_irn)) {content "dezful_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
 
 ; avia_irn
-{"miragef1_irn" {fore 0} ("v_explicit" c(950) sc(125) g(miragef1_irn) b(extra) brig(avia_irn) s(irn) i(13) cw(0) cp(35) t(all_nz aircraft support_frontline nobot) c1(miragef1_irn)) {content "miragef1_irn ( mp2/irn/ir_pilot:1 )"}}
-{"kowsar_irn" {fore 0} ("v_explicit" c(720) sc(100) g(kowsar_irn) b(extra) brig(avia_irn) s(irn) i(14) cw(0) cp(25) t(all_nz aircraft support_frontline nobot) c1(kowsar_irn)) {content "kowsar_irn ( mp2/irn/ir_pilot:2 )"}}
 {"shahed181_irn" {fore 0} ("v_explicit" c(710) sc(100) g(shahed181_irn) b(extra) brig(avia_irn) s(irn) i(15) cw(0) cp(18) t(all_nz aircraft support_frontline nobot) c1(shahed181_irn)) {content "shahed181_irn (  )"}}
+{"kowsar_irn" {fore 0} ("v_explicit" c(720) sc(125) g(kowsar_irn) b(extra) brig(avia_irn) s(irn) i(14) cw(0) cp(25) t(all_nz aircraft support_frontline nobot) c1(kowsar_irn)) {content "kowsar_irn ( mp2/irn/ir_pilot:2 )"}}
+{"miragef1_irn" {fore 0} ("v_explicit" c(950) sc(150) g(miragef1_irn) b(extra) brig(avia_irn) s(irn) i(13) cw(0) cp(35) t(all_nz aircraft support_frontline nobot) c1(miragef1_irn)) {content "miragef1_irn ( mp2/irn/ir_pilot:1 )"}}
 
 ; artesh_irn
+{"ir_nohed(irn)" {charge 480} {content "mp2/irn/ir_nohed_leader:1 mp2/irn/ir_nohed_rifle:4 mp2/irn/ir_nohed_mg:1 mp2/irn/ir_nohed_marksman:1 mp2/irn/ir_nohed_rpg:1 mp2/irn/ir_nohed_ghadir:2 mp2/irn/ir_nohed_sapper:2"} {tags "frontline_cp squad infantry irn all_nz infantry specnaz nobot artesh_irn"} {group "ir_nohed"} {button "extra"} {cost 50} {fore 0} {info "ir_nohed(irn)"}}
 {"soleiman402_irn" {fore 0} ("v_explicit" c(600) sc(100) g(soleiman402_irn) b(extra) brig(artesh_irn) s(irn) i(2) cw(0) cp(20) t(all_nz tanks_only duel_tanks2000 nobot) c1(soleiman402_irn)) {content "soleiman402_irn ( mp2/irn/ir_crew:4 )"}}
-{"ir_nohed(irn)" {charge 480} {content "mp2/irn/ir_nohed_leader:1 mp2/irn/ir_nohed_rifle:3 mp2/irn/ir_nohed_mg:1 mp2/irn/ir_nohed_marksman:1 mp2/irn/ir_nohed_rpg:1 mp2/irn/ir_nohed_sapper:1"} {tags "frontline_cp squad infantry irn all_nz infantry specnaz nobot artesh_irn"} {group "ir_nohed"} {button "extra"} {cost 50} {fore 0} {info "ir_nohed(irn)"}}
 {"qader_irn" {fore 0} ("v_explicit" c(1050) sc(175) g(qader_irn) b(extra) brig(artesh_irn) s(irn) i(19) cw(0) cp(40) t(all_nz art support_frontline nobot) c1(qader_irn)) {content "qader_irn ( mp2/irn/ir_driver:1 mp2/irn/ir_crew:1 )"}}
 
 ; irgc_irn
 {"ir_quds_squad(irn)" {charge 480} {content "mp2/irn/ir_quds_leader:1 mp2/irn/ir_quds:5 mp2/irn/ir_quds_mg:1 mp2/irn/ir_quds_support:2 mp2/irn/ir_quds_rpg:2 mp2/irn/ir_quds_at:1"} {tags "frontline_cp squad infantry irn all_nz infantry specnaz nobot irgc_irn"} {group "ir_quds_squad"} {button "extra"} {cost 50} {fore 0} {info "ir_quds_squad(irn)"}}
+{"tiam_irn" {fore 0} ("v_explicit" c(500) sc(75) g(tiam_irn) b(extra) brig(irgc_irn) s(irn) i(4) cw(0) cp(15) t(all_nz tanks_only duel_tanks2000 nobot) c1(tiam_irn)) {content "tiam_irn ( mp2/irn/ir_crew:4 )"}}
 {"mi17_iran" {fore 0} ("v_explicit" c(600) sc(100) g(mi17_iran) b(extra) brig(irgc_irn) s(irn) i(1) cw(0) cp(5) t(all_nz specnaz infantry nobot) c1(mi17_iran)) {content "mi17_iran ( mp2/irn/ir_pilot:2 mp2/irn/ir_guards_leader:1 mp2/irn/ir_guards_mg:1 mp2/irn/ir_guards_assist:1 mp2/irn/ir_assault:4 mp2/irn/ir_assault_at:1 )"}}
-{"karrar_irn" {fore 0} ("v_explicit" c(800) sc(150) g(karrar_irn) b(extra) brig(irgc_irn) s(irn) i(4) cw(0) cp(25) t(all_nz tanks_only duel_tanks2000 nobot) c1(karrar_irn)) {content "karrar_irn ( mp2/irn/ir_crew:3 )"}}
 
 ; proxy_irn
+{"ir_proxy_grad_p" {fore 0} ("v_explicit" c(480) sc(25) g(ir_proxy_grad_p) b(extra) brig(proxy_irn) s(irn) i(9) cw(0) cp(10) t(all_nz art support_frontline nobot) c1(grad_p)) {content "grad_p ( ir_proxy_lbn_crew:2 )"}}
+{"ir_proxy_shilka" {fore 0} ("v_explicit" c(600) sc(50) g(ir_proxy_shilka) b(extra) brig(proxy_irn) s(irn) i(8) cw(0) cp(15) t(all_nz aat antiair nobot) c1(ir_proxy_shilka)) {content "* ( ir_proxy_irq_crew:4 )"}}
 {"ir_proxy_t80bv" {fore 0} ("v_explicit" c(700) sc(100) g(ir_proxy_t80bv) b(extra) brig(proxy_irn) s(irn) i(7) cw(0) cp(25) t(all_nz tanks_only duel_tanks90 nobot) c1(ir_proxy_t80bv)) {content "* ( ir_proxy_yem_crew:3 )"}}
-{"ir_proxy_shilka" {fore 0} ("v_explicit" c(600) sc(75) g(ir_proxy_shilka) b(extra) brig(proxy_irn) s(irn) i(8) cw(0) cp(15) t(all_nz aat antiair nobot) c1(ir_proxy_shilka)) {content "* ( ir_proxy_irq_crew:4 )"}}
-{"ir_proxy_grad_p" {fore 0} ("v_explicit" c(480) sc(50) g(ir_proxy_grad_p) b(extra) brig(proxy_irn) s(irn) i(9) cw(0) cp(10) t(all_nz art support_frontline nobot) c1(grad_p)) {content "grad_p ( ir_proxy_lbn_crew:2 )"}}

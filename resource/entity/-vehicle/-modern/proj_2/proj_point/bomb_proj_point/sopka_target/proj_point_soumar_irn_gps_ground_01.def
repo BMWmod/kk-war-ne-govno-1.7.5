@@ -1,0 +1,16 @@
+{actor
+ (include "/properties/proj_point_gps_ground.ext")
+ {props "steel"}
+ {targetClass "proj_soumar_irn_01_gps"}
+ {props "soumar_irn_marker" "soumar_marker_01"}
+ ; Keep only the marker lit through day/night changes, including dark map cells.
+ {LightView "sopka_marker_light" {type point} {radius 1} {radiusfalloff 0} {intensity 0.01}}
+ {bone "basis"
+  {SpriteView "sopka_destination"
+   {Sprite "sopka_destination.ebm" {PreScaleX 0.5} {PreScaleY 0.5}}
+   {orientation billboard}
+   {layer debug}
+   {offset 0 0 12}
+  }
+ }
+}

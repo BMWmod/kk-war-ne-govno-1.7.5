@@ -1,0 +1,17 @@
+{actor
+ {able "-select"}
+ {lodclass "vehicle_small"}
+ {simulation {able 1} {disableLinked 1}}
+ {targetclass "tank" "ap fg bullet"}
+ {brain "actor"}
+ {props "steel" "stuff" "collectable" "nocover"}
+ {volume "body" {able clear {visible} {bullet} {contact_ground} {touch} {contact} {blast}} {Thickness 1}}
+ {volume "select" {able clear} {density 0} {Thickness 1}}
+ {obstacleID "stuff"}
+ {collider "stuff"}
+ {constrain ground}
+ {body {proper body sensible} {permit body}}
+ {Extension "dideban_irn_case.mdl"}
+ {extender "stuff" {item "dideban_irn_pack"}}
+ {nogroupmesh 1}
+}

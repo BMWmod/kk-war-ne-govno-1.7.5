@@ -693,6 +693,11 @@
 		{delay 0.1 {with_linked_entity "missile" {ani_play "move" loop}}}
 	}
 }
+{("CWPS_proj" missilename(aras3_rezvan_irn_air) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(21) tail(none) eng_time(1))("speed_slow" coeff(0.8))
+	{on "link_effects" overload
+		{delay 0.1 {with_linked_entity "missile" {ani_play "move" loop}}}
+	}
+}
 {("CWPS_proj" missilename(hero120) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(21) tail(none) eng_time(1))("speed_slow" coeff(0.8))
 	{on "link_effects" overload
 		{delay 0.1 {with_linked_entity "missile" {ani_play "move" loop}}}
@@ -741,10 +746,13 @@
 	}
 };ручное управление, нет запаса топлива на маневр во избежание фаршотов
 (include "shahed136_rail_irn_terminal.inc")
+(include "shahed238_prr_irn_terminal.inc")
 (include "arash2_irn_terminal.inc")
 (include "qader_irn_flight.inc")
 (include "delilah_idf_flight.inc")
+(include "soumar_irn_flight.inc")
 (include "ababil_t_irn_terminal.inc")
+(include "hadid110_irn_terminal.inc")
 {("CWPS_proj" missilename(tu141_base) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(35) tail(none) eng_time(1))
 }
 {"tu141_base_impactor"

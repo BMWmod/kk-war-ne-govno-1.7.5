@@ -7,8 +7,11 @@
 ;foldername
 	{"ammo"
 		{"ababil_t_irn base" "БПЛА Ababil-T"}
+		{"hadid110_irn base" "БПЛА Hadid-110 «Далаху»"}
 		{"ababil_t_irn_impactor" "Боевая часть Ababil-T"}
+		{"hadid110_irn_impactor" "Боевая часть Hadid-110"}
 		{"ababil_t_irn_impactor_direct_hit fg" "Осколочно-фугасный заряд Ababil-T"}
+		{"hadid110_irn_impactor_direct_hit fg" "Осколочно-фугасный заряд Hadid-110"}
 		{"arash2_irn_impactor" "Боевая часть Arash-2"}
 		{"arash2_irn_impactor_direct_hit fg" "Осколочно-фугасный заряд Arash-2"}
 		{"bina_irn_impactor" "Боевая часть ракеты «Бина»"}
@@ -23,6 +26,7 @@
 		{"sayyad3_irn kh15" "Зенитная ракета «Сайяд-3»"}
 		{"sayyad3_irn_impactor" "Боевая часть ракеты «Сайяд-3»"}
 		{"shahed136_rail_irn base" "БПЛА Shahed-136"}
+		{"shahed238_prr_irn base" "БПЛА Shahed-238 ПРР"}
 		{"simorgh_irn_impactor" "Боевая часть кассетной бомбы «Симург»"}
 		{"yasin_irn_impactor" "Боевая часть бомбы «Ясин»"}
         {"meraj521_irn" "Meraj-521 • Осколочный заряд"}
@@ -54,8 +58,11 @@
 {"arash2_irn_cat" "Пусковая установка Arash-2 ×5"}
 {"dezful_irn" "Кассетная ракета Dezful"}
 {"qader_irn_launcher" "Крылатая ракета Qader"}
+{"soumar_irn_launcher" "Крылатая ракета Soumar"}
 {"qader_irn_round" "Ракета Qader"}
+{"soumar_irn_round" "Ракета Soumar"}
 {"qader_irn_impactor" "Qader"}
+{"soumar_irn_impactor" "Soumar"}
 {"falaq2_irn" "РСЗО Falaq-2"}
 {"dezful_irn cl" "Кассетная ракета Dezful"}
 {"falaq2_irn fg" "Осколочно-фугасная ракета Falaq-2"}
@@ -75,12 +82,20 @@
 		{"bullet_m110_irn fg" "203-мм осколочно-фугасный снаряд для M110"}
 		{"bullet_tosan_irn fg bullet90_nato" "90-мм осколочно-фугасный снаряд NR 501A1 для Tosan"}
 		{"bullet_chieftain5p_irn hesh bullet120_UK" "120-мм бронебойно-фугасный снаряд L31 HESH для Chieftain Mk.5P"}
+		{"bullet_mobarez_irn apcr" "120-мм бронебойный подкалиберный снаряд L15 APDS\nБронепробиваемость на 2000 м — <c(26afeb)>315<c(FFFFFF)> мм"}
+		{"bullet_mobarez_irn fg" "120-мм иранский бронебойно-фугасный снаряд HESH типа L31\nПротив пехоты, лёгкой брони и укреплений."}
+		{"bullet_mobarez_irn sm" "120-мм дымовой снаряд L34 WP"}
+		{"120mm_l11a5_mobarez_irn gun" "120-мм нарезная пушка L11A5 · Mobarez\nДальность до 150 м. Перезарядка 8,5 с."}
 		{"bullet_m107_irn fg" "175-мм осколочно-фугасный снаряд"}
 		{"fateh110_irn fg" "Осколочно-фугасная ракета Fateh-110"}
+		{"fath360_irn fg" "Осколочно-фугасная ракета Fath-360"}
 		{"zelzal2_irn fg" "Осколочно-фугасная ракета Zelzal-2"}
 		{"bullet_soleiman402_irn apcr" "105-мм БОПС DIO APFSDS-T\nБронепробиваемость на 2000 м — <c(26afeb)>430<c(FFFFFF)> мм"}
 		{"bullet_soleiman402_irn cm" "105-мм кумулятивный выстрел M456A1\nБронепробиваемость — <c(FF1F00)>356<c(FFFFFF)> мм"}
 		{"bullet_soleiman402_irn fg" "105-мм осколочно-фугасный выстрел M60 HE-TK"}
+		{"bullet_tiam_irn apcr" "105-мм БОПС DIO APFSDS-T\nБронепробиваемость на 2000 м — <c(26afeb)>430<c(FFFFFF)> мм"}
+		{"bullet_tiam_irn cm" "105-мм кумулятивный выстрел M456A1\nБронепробиваемость — <c(FF1F00)>356<c(FFFFFF)> мм"}
+		{"bullet_tiam_irn fg" "105-мм осколочно-фугасный выстрел M60 HE-TK"}
 		{"bullet_m109a1b_irn fg" "155-мм осколочно-фугасный снаряд M107"}
 		{"bullet_m109a1b_irn sm" "155-мм дымовой снаряд"}
 		{"bullet_raad2_irn fg" "155-мм осколочно-фугасный M107 (Raad-2)"}
@@ -114,11 +129,16 @@
 		{"p2c fg"		"ПТУР <c(00FF00)>РК-2ОФ<c(FFFFFF)> к ПТРК «Барьер»\n масса ВВ экв - <c(FF1F00)>7,0<c(FFFFFF)> кг \n дальность - <c(FFAF00)>240<c(FFFFFF)> м.\n тип наведения - по лазерному лучу \n БЧ - осколочно-фугасная "}
 		{"m58_miclic_ammo"		"Удлинённый заряд разминирования <c(00FF00)>M58 MICLIC<c(FFFFFF)>\n шланг с <c(FFAF00)>790<c(FFFFFF)> кг C4, вытягивается ракетой <c(FFAF00)>MK22<c(FFFFFF)>\n 16 секций подрываются одновременно, проделывая проход в минном поле\n <c(FF4040)>пробитие укладки зарядов уничтожает машину<c(FFFFFF)>"}
 		{"m58_miclic_detector"		"<c(CF9FFF)>Service m58_miclic_detector</c>"}
-		{"hero120"		"БПЛА <c(00FF00)>Hero-120<c(FFFFFF)>\n масса БЧ - <c(FF1F00)>4,5<c(FFFFFF)> кг.\n бронебойность - <c(FF1F00)>650<c(FFFFFF)> мм\n тип наведения -<c(FF1F00)> оптический<c(FFFFFF)>"}
+		{"aras3_rezvan_irn_air" "Rezvan (Ra’ad-2)"}
+{"aras3_rezvan_irn_air_ammo" "Отметка цели Rezvan"}
+{"aras3_rezvan_irn_air_impactor" "Кумулятивная боевая часть Rezvan"}
+{"aras3_rezvan_irn_air_impactor_direct_hit" "Прямое попадание Rezvan"}
+{"hero120"		"БПЛА <c(00FF00)>Hero-120<c(FFFFFF)>\n масса БЧ - <c(FF1F00)>4,5<c(FFFFFF)> кг.\n бронебойность - <c(FF1F00)>650<c(FFFFFF)> мм\n тип наведения -<c(FF1F00)> оптический<c(FFFFFF)>"}
 		{"hero120_ammo"		"Боевая часть <c(00FF00)>Hero-120<c(FFFFFF)>\n бронебойность - <c(FF1F00)>650<c(FFFFFF)> мм"}
 		{"hero120_impactor"		"Hero-120: боевая часть"}
 		{"hero120_impactor_direct_hit"		"Hero-120: боевая часть"}
 		{"harpy_prr_seeker"		"Harpy: захват излучателя"}
+		{"shahed238_prr_irn_seeker" "Shahed-238 ПРР, поиск излучения РЛС"}
 		{"jdam_er"		"КАБ<c(FFAF00)> JDAM-ER<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>428<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>465<c(FFFFFF)> м."}
 		{"bullet203_rus fg"		"203мм ОФ снаряд\n масса ВВ - <c(FF1F00)>17,8<c(FFFFFF)> кг."}
 		{"mar290_he"		"290мм неуправляемая ракета<c(FFAF00)> MAR-290<c(FFFFFF)>\n фугасная БЧ - <c(FF1F00)>320<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>330<c(FFFFFF)> м."}
@@ -130,6 +150,7 @@
 		{"switchblade600_impactor"		"Switchblade 600: боевая часть"}
 		{"switchblade600_impactor_direct_hit"		"Switchblade 600: боевая часть"}
 		{"harpy_prr_impactor_direct_hit fg"		"Harpy: боевая часть"}
+		{"shahed238_prr_irn_impactor_direct_hit fg" "Боевая часть Shahed-238 ПРР"}
 		{"500kg_kamikadze"		"Заряд взрывчатки"}
 		{"m113_robot_blast"		"Заряд взрывчатки"}
 		{"bullet130_rus fg"		"130мм ОФ<c(FFAF00)> ОФ-482М<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>3,64<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>325<c(FFFFFF)> м."}
@@ -174,6 +195,7 @@
 	}
 	{"stuff"
         {"meraj521_pack" "Meraj-521 • Одноразовый пуск"}
+        {"dideban_irn_pack" "Dideban • Кейс разведывательного БПЛА"}
 		{"fpv_control_lr"												"<c(00FF00)>Усиленный пульт FPV<c(FFFFFF)>\n связь с FPV-дронами - <c(FFAF00)>250<c(FFFFFF)> м от оператора"}
 		{"ptur_almas_lbn" "Переносная установка Almas"}
 		{"lbn_mt_helmet" "Шлем Ops-Core с гарнитурой и ПНВ"}
@@ -194,6 +216,7 @@
 	}
 	{"weapon"
 		{"ababil_t_irn_cat" "Катапульта Ababil-T"}
+		{"hadid110_irn_cat" "Направляющая Hadid-110"}
 		{"arash2_irn_cat" "Пусковая установка Arash-2 ×5"}
 		{"arash2_irn_mark" "Атака Arash-2 до 135 м"}
 		{"dezful_irn" "Пусковая установка Dezful"}
@@ -205,9 +228,11 @@
 		{"loiter_irn_mark" "Атака барражирующим боеприпасом"}
 		{"miragef1_irn_defa gun" "30-мм пушки DEFA 553 ×2"}
 		{"qader_irn_launcher" "Пусковая установка Qader"}
+		{"soumar_irn_launcher" "Пусковая установка Soumar"}
 		{"sadid1_irn_x2" "ПТУР Sadid-1 ×2"}
 		{"sadid342_irn_x2" "Осколочно-фугасные авиабомбы Sadid-342 ×2"}
 		{"shahed136_rail_irn_cat" "Катапульта Shahed-136"}
+		{"shahed238_prr_irn_cat" "Пусковая установка Shahed-238"}
 		{"majid_karrar_aa_irn" "<c(FFAF00)>Маджид<c(FFFFFF)> ×1"}
 		{"fajr3_irn" "Fajr-3, 240 мм\nДвенадцать направляющих. Дальность до 395 м."}
 		{"155mm_hm44_raad2_sph_irn gun" "155-мм гаубица HM44\nОФ и дым до 290 м. ERFB-BB до 345 м. Basir до 255 м. Перезарядка 12 с."}
@@ -233,6 +258,7 @@
 		{"missilets_yasin_irn" "Корректируемая бомба «Ясин»"}
 		{"missilets_yasin_irn_aj" "Корректируемая бомба «Ясин»"}
 		{"ababil_t_irn_mark" "Атака Ababil-T до 110 м"}
+		{"hadid110_irn_mark" "Атака Hadid-110 до 130 м"}
 {"sam358_irn_cat" "ЗУР 358, две направляющие\nВоздушные цели до 110 м. Интервал пусков 13 с. Перезарядка 18 с."}
 {"sam358_irn_impactor" "Боевая часть ЗУР 358"}
 {"sam358_round" "Автоматический перехват БПЛА до 77 м"}
@@ -244,6 +270,8 @@
 		{"missilets_qaem_irn_aj" "Корректируемая авиабомба Qaem"}
 		{"su24mk_irn_gsh623m gun" "23-мм шестиствольная пушка ГШ-6-23М"}
 		{"105mm_m68_soleiman402_irn gun" "105-мм пушка M68 · Soleiman-402\nДальность до 145 м."}
+		{"105mm_m68_sabalan_irn gun" "105-мм пушка M68 · Sabalan\nДальность до 135 м."}
+		{"105mm_m68_tiam_irn gun" "105-мм пушка M68 · Tiam\nДальность до 140 м."}
 		{"rcws_soleiman402_irn" "Дистанционно управляемый пулемёт, 12,7×99 мм"}
 		{"106mm_safir_m40_irn" "106-мм безоткатное орудие M40\nДальность до 125 м. Перезарядка 8 с."}
 		{"fajr5_irn" "Fajr-5, 333 мм\nЧетыре направляющие. Дальность до 450 м."}
@@ -261,6 +289,7 @@
 		{"203mm_m2a2_m110_irn gun" "203-мм гаубица M2A2\nДальность до 245 м. Перезарядка 40 с."}
 		{"175mm_m113_m107_irn gun" "175-мм пушка M113\nДальность до 380 м. Перезарядка 28 с."}
 		{"fateh110_irn" "Fateh-110\nОдна ракета. Дальность до 450 м. Перезарядка 300 с."}
+		{"fath360_irn" "Fath-360 (BM-120) ×4\nДальность до 390 м. Интервал между пусками 6 с. Перезарядка 240 с."}
 		{"zelzal2_irn" "Zelzal-2\nОдиночный пуск. Большой разброс. Дальность до 480 м."}
 		{"khordad3_irn_x3" "3-й Хордад, три ЗУР\nДальность до 380 м. Интервал между пусками 8 с. Перезарядка 160 с."}
 		{"khordad15_irn_x4" "15-й Хордад, четыре ЗУР «Сайяд-3»\nДальность до 490 м. Интервал между пусками 10 с. Перезарядка 180 с."}
@@ -307,8 +336,11 @@
 		{"barier_x2_l"		" ПТРК<c(00FF00)> «Барьер»<c(FFFFFF)> (2 ПУ)\n дальность - <c(FFAF00)>240<c(FFFFFF)> м.\n тип наведения -<c(00FF00)> по лазерному лучу<c(FFFFFF)> "}
 		{"m58_miclic"		"Установка разминирования <c(00FF00)>M58 MICLIC<c(FFFFFF)> (2 пусковые)\n залп - <c(FFAF00)>левая, затем правая<c(FFFFFF)> пусковая\n дальность - <c(FFAF00)>52,7<c(FFFFFF)> м.\n между пусками - <c(FFAF00)>5<c(FFFFFF)> с., перезарядка - <c(FFAF00)>60<c(FFFFFF)> с."}
 		{"hero120_cat"		"<c(FFAF00)>Hero-120<c(FFFFFF)>"}
-		{"hero120_mark"		"<c(FFAF00)>Hero-120<c(FFFFFF)> атака цели"}
+		{"aras3_rezvan_irn_air_mark" "Атака Rezvan по отметке"}
+{"aras3_rezvan_irn_air_cat" "Пуск Rezvan ×5"}
+{"hero120_mark"		"<c(FFAF00)>Hero-120<c(FFFFFF)> атака цели"}
 		{"harpy_prr_mark"		"Пассивное противорадиолокационное наведение"}
+		{"shahed238_prr_irn_mark" "Пассивное наведение на РЛС"}
 		{"203mm_m201a1 gun"		"<c(FFFFFF)>203мм<c(FFAF00)> M201A1<c(FFFFFF)>\n дальность - <c(FFAF00)>320<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,5<c(FFFFFF)> т.д. "}
 		{"tamuz_x12"		"<c(FFFFFF)>ПТРК<c(00FF00)> «Тамуз»<c(FFFFFF)> (Spike NLOS), 12 ракет\n дальность - <c(FFAF00)>300<c(FFFFFF)> м."}
 		{"mar290_launcher"		"<c(FFFFFF)>290мм РСЗО<c(FFAF00)> MAR-290<c(FFFFFF)>\n дальность - <c(FFAF00)>330<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 4,0<c(FFFFFF)> т.д. "}

@@ -1,0 +1,43 @@
+; L11A5. L15 at 2 km is a balance estimate, not a measured value.
+{from "pattern tank_gun"
+	{filling "bullet_mobarez_irn" 3}
+	{fireSound "gun/120mm_Challenger2"}
+	{reloadSound "Abrams-Reload"}
+	{RecoveryTime 8.5}
+	{rechargeTime 8.5}
+	{range 150 155}
+	("speed" s(670))
+	{gravity 0.8}
+	("100-128caliber")
+	{calibre 15}
+	{projectileDamageTable {1 0}}
+	("CW_acc_common" mils(0.22))
+	("CW_acc_common_140" mils(0.22))
+	{cursor "cannon_on_fg_4"}
+	{cursorReloading "cannon_reload_fg"}
+	{parameters "bullet_mobarez_irn apcr"
+		("CW_APCR_damage_WC1500" penetr_2000m(315))
+		{range 150 155}
+		{RecoveryTime 8.5}
+		("CW_acc_common" mils(0.19))
+		("CW_acc_common_140" mils(0.19))
+		{cursor "cannon_on_apcr"}
+		{cursorReloading "cannon_reload_apcr"}
+		("speed" s(1370))
+	}
+	{parameters "bullet_mobarez_irn fg"
+		; Iranian 120 mm HESH. Game approximation of scabbing against monolithic armour.
+		{projectileDamageTable {1 150}}
+		{range 150 155}
+		("speed" s(670))
+		{cursor "cannon_on_fg_4"}
+		{cursorReloading "cannon_reload_fg"}
+	}
+	{parameters "bullet_mobarez_irn sm"
+		{range 150 155}
+		("CW_acc_common" mils(0.22))
+		("CW_acc_common_140" mils(0.22))
+		{cursor "cannon_on_sm_0"}
+		{cursorReloading "cannon_reload_sm"}
+	}
+}

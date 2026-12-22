@@ -1,0 +1,29 @@
+{actor
+	(include "/properties/projectile_impactor.ext")
+	{Extension "hadid110_irn_terminal.mdl"}
+	{props "projectile_impactor" "propfan"}
+	{extender "stuff"
+		{item "hadid110_irn_impactor"}
+	}
+	{volume "body" {thickness 1}
+		{able {contact} {bullet} {blast} {contact_ground}}
+	}
+	("targetable_impactor_small")
+	{Volume "body3" {thickness 1}
+		{tags "part"}
+	}
+	{Volume "body4" {thickness 1}
+		{tags "part"}
+	}
+	{Volume "engine" {thickness 1}
+		{tags "part"}
+	}
+	{Volume "tail1" {thickness 1}
+		{tags "part"}
+	}
+	{Volume "tail2" {thickness 1}
+		{tags "part"}
+	}
+    {Volume "body1" {thickness 1}}
+    {Volume "body2" {thickness 1}}
+}

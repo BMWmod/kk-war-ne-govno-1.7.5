@@ -1,0 +1,14 @@
+{from "pattern proj_impactor"
+	{entity "aras3_rezvan_irn_air_impactor_direct_hit"}
+              {inventory
+		{weight 100}
+		{size 5 1}
+	}
+	{tag "no_ricochet" "big" "size2" "88to105" "pierce" "rpg_shell" "fx_90_110" "fx_cm"}
+	{tag "he_2to4_5"}
+	{damage blastwave {energy 1.5} {area 4 5}}
+        {damage add blastwave {energy 3.5} {area 2.6 3}}
+        {damage add blastwave {energy 8} {area 0.5 0.5}}
+	{damage cumulative {damage 610} {distance 3}}
+
+}

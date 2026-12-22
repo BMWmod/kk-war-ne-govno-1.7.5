@@ -1560,7 +1560,9 @@
 {"pvo_irn_mp_flag" "<c(FFFFFF)e(shadow)>Противовоздушная оборона Ирана</c>"}
 {"missile_irn_mp_flag" "<c(FFFFFF)e(shadow)>Ракетные войска и дроны Ирана</c>"}
 {"safir_dshk_irn" "<c(FFFFFF)e(shadow)>Safir с ДШК</c>"}
+{"samandar_irn" "<c(FFFFFF)e(shadow)>ПЗРК на Salamander</c>"}
 {"m60a1_irn" "<c(FFFFFF)e(shadow)>M60A1</c>"}
+{"sabalan_irn" "<c(FFFFFF)e(shadow)>M47M Sabalan</c>"}
 {"makran_irn" "<c(FFFFFF)e(shadow)>Makran</c>"}
 {"m109a1b_irn" "<c(FFFFFF)e(shadow)>M109A1B</c>"}
 {"haseb_irn" "<c(FFFFFF)e(shadow)>Haseb с тягачом</c>"}
@@ -1576,16 +1578,28 @@
 {"shahed136_rail_irn_loaded" "<c(FFFFFF)e(shadow)>Shahed-136 для одиночной ПУ</c>"}
 {"shahed136_rail_irn_air" "<c(FFFFFF)e(shadow)>Shahed-136</c>"}
 {"meraj521_irn_air" "<c(FFFFFF)e(shadow)>Meraj-521</c>"}
+{"dideban_irn_air" "<c(FFFFFF)e(shadow)>Dideban</c>"}
 {"meraj521_irn_dive" "<c(FFFFFF)e(shadow)>Meraj-521</c>"}
 {"shahed136_rail_irn_carrier" "<c(FFFFFF)e(shadow)>Shahed-136</c>"}
+{"shahed238_prr_irn" "<c(FFFFFF)e(shadow)>ПУ Shahed-238 ПРР</c>"}
+{"shahed238_prr_irn_air" "<c(FFFFFF)e(shadow)>Shahed-238 ПРР</c>"}
+{"shahed238_prr_irn_loaded" "<c(FFFFFF)e(shadow)>Shahed-238 ПРР на направляющей</c>"}
+{"shahed238_prr_irn_carrier" "<c(FFFFFF)e(shadow)>Shahed-238 ПРР</c>"}
+{"shahed238_prr_irn_mark" "Пассивное наведение на РЛС"}
+{"shahed238_prr_irn_seeker" "Поиск работающей РЛС"}
 {"boragh_irn" "<c(FFFFFF)e(shadow)>Boragh с ДШК</c>"}
 {"fajr5_irn" "<c(FFFFFF)e(shadow)>Fajr-5</c>"}
 {"ababil_t_irn" "<c(FFFFFF)e(shadow)>ПУ Ababil-T</c>"}
+{"hadid110_irn" "<c(FFFFFF)e(shadow)>ПУ Hadid-110 «Далаху»</c>"}
 {"ababil_t_irn_loaded" "<c(FFFFFF)e(shadow)>Ababil-T для направляющей</c>"}
+{"hadid110_irn_loaded" "<c(FFFFFF)e(shadow)>Hadid-110 «Далаху» на направляющей</c>"}
 {"ababil_t_irn_air" "<c(FFFFFF)e(shadow)>Ababil-T</c>"}
+{"hadid110_irn_air" "<c(FFFFFF)e(shadow)>Hadid-110 «Далаху»</c>"}
 {"ababil_t_irn_carrier" "<c(FFFFFF)e(shadow)>Ababil-T</c>"}
+{"hadid110_irn_carrier" "<c(FFFFFF)e(shadow)>Hadid-110 «Далаху»</c>"}
 {"zu23_truck_irn" "<c(FFFFFF)e(shadow)>ЗУ-23-2 на Land Cruiser 79</c>"}
 {"safir74_irn" "<c(FFFFFF)e(shadow)>Safir-74 / Type 72Z</c>"}
+{"tiam_irn" "<c(FFFFFF)e(shadow)>Танк Tiam</c>"}
 {"shahed129_irn" "<c(FFFFFF)e(shadow)>Shahed-129 Ударный</c>"}
 {"shahed285_irn" "<c(FFFFFF)e(shadow)>Shahed-285A НАР</c>"}
 {"bell214a_irn" "<c(FFFFFF)e(shadow)>Bell 214A Десантный</c>"}
@@ -1594,6 +1608,7 @@
 {"m110_irn" "<c(FFFFFF)e(shadow)>M110</c>"}
 {"m107_irn" "<c(FFFFFF)e(shadow)>M107</c>"}
 {"fateh110_irn" "<c(FFFFFF)e(shadow)>Fateh-110</c>"}
+{"fath360_irn" "<c(FFFFFF)e(shadow)>Fath-360 (BM-120) ×4</c>"}
 {"zelzal2_irn" "<c(FFFFFF)e(shadow)>Zelzal-2</c>"}
 {"khordad3_irn" "<c(FFFFFF)e(shadow)>3-й Хордад</c>"}
 {"khordad15_irn" "<c(FFFFFF)e(shadow)>15-й Хордад</c>"}
@@ -1615,6 +1630,7 @@
 {"basij_moto_irn" "<c(FFFFFF)e(shadow)>Falat CRF 200</c>"}
 {"boragh120_irn" "<c(FFFFFF)e(shadow)>Boragh 120 мм</c>"}
 {"chieftain5p_irn" "<c(FFFFFF)e(shadow)>Chieftain Mk.5P</c>"}
+{"mobarez_irn" "<c(FFFFFF)e(shadow)>Mobarez</c>"}
 {"avia_irn_mp_flag" "<c(FFFFFF)e(shadow)>ВВС армии и КСИР</c>"}
 {"fajr3_irn" "<c(FFFFFF)e(shadow)>Fajr-3</c>"}
 {"box_weapon_irn_fajr3_korr" "Fajr-3 <c(FFAF00)>корректируемые ОФ ×12</c>"}
@@ -1641,13 +1657,19 @@
 {"shahed181_irn" "<c(FFFFFF)e(shadow)>Shahed-181 Ударный</c>"}
 {"su30_irn" "<c(FFFFFF)e(shadow)>Су-30МК ПРР</c>"}
 {"arash2_irn" "<c(FFFFFF)e(shadow)>ПУ Arash-2 на DAF</c>"}
+{"aras3_rezvan_irn" "<c(FFFFFF)e(shadow)>Aras-3 с БПЛА Rezvan</c>"}
+{"aras3_rezvan_irn_air" "<c(FFFFFF)e(shadow)>Rezvan</c>"}
+{"aras3_rezvan_irn_air_carrier" "<c(FFFFFF)e(shadow)>Rezvan</c>"}
+{"aras3_rezvan_irn_air_loaded" "<c(FFFFFF)e(shadow)>Rezvan в контейнере</c>"}
 {"dezful_irn" "<c(FFFFFF)e(shadow)>Dezful Кассетный</c>"}
 {"falaq2_irn" "<c(FFFFFF)e(shadow)>Falaq-2</c>"}
 {"qader_irn" "<c(FFFFFF)e(shadow)>Qader</c>"}
+{"soumar_irn" "<c(FFFFFF)e(shadow)>Soumar</c>"}
 {"arash2_irn_air" "<c(FFFFFF)e(shadow)>Arash-2</c>"}
 {"arash2_irn_carrier" "<c(FFFFFF)e(shadow)>Arash-2</c>"}
 {"arash2_irn_loaded" "<c(FFFFFF)e(shadow)>Arash-2 на направляющей</c>"}
 {"qader_irn_carrier" "<c(FFFFFF)e(shadow)>Крылатая ракета Qader</c>"}
+{"soumar_irn_carrier" "<c(FFFFFF)e(shadow)>Крылатая ракета Soumar</c>"}
 {"sadid1_irn_carrier" "<c(FFFFFF)e(shadow)>Sadid-1</c>"}
 {"soleiman402_irn" "<c(FFFFFF)e(shadow)>Soleiman-402</c>"}
 {"safir_m40_irn" "<c(FFFFFF)e(shadow)>Safir с M40</c>"}

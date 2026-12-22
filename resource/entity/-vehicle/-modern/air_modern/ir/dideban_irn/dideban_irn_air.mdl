@@ -1,0 +1,39 @@
+{Skeleton
+ {animation {sequence "engine_start" {speed 1}} {sequence "engine_work" {speed 1}} {sequence "engine_stop" {speed 1}} {sequence "on_start" {speed 1}} {sequence "basis" {speed 1}} {sequence "fly" {speed 1}} {sequence "damage_fly" {speed 1}} {sequence "move" {speed 1}}}
+ {bone "basis"
+  {parameters "SteerMax=20;Wheelradius=0.15;"}
+  {Orientation 1 0 0 0 -1 0 0 0 1}
+  {bone "pivot_front" {Position 5 0 0} {bone "supportfront" {parameters "support;"} {Position 0 0 -2.6}}}
+  {bone "pivot_back" {Position -5 0 0}
+   {bone "supportleft" {parameters "support;"} {Position 0 1 -2.6}}
+   {bone "supportright" {parameters "support;"} {Position 0 -1 -2.6}}}
+  {bone revolute "rudder_proj" {limits -20 20} {speed 0.04}
+   {bone revolute "elevator_proj" {limits -20 20} {speed 0.04} {Orientation 1 0 0 0 0 1 0 -1 0}}}
+  {bone "transition"
+   {bone "body" {parameters "ID=body;"} {VolumeView "body.ply"}
+    {bone "body_systems"}
+    {bone "visor_ols" {Position 7.9 -0.365 -2.2}}
+    {bone "visor_ols1" {Position 7.9 0.365 -2.2}}
+    {bone "aiming_mark" {Position 9 0 0}}
+    {bone "engine" {Position -1.6 0 0}}
+    {bone "engine_work"}
+    {bone "wingl1" {VolumeView "wingl1.ply"}
+     {bone "fanl1" {Position 0.51 6.56 0} {VolumeView "fan.ply"}}}
+    {bone "wingl2" {VolumeView "wingl2.ply"}
+     {bone "fanl2" {Position 0.24 13.39 0} {VolumeView "fan.ply"}}}
+    {bone "wingr1" {VolumeView "wingr1.ply"}
+     {bone "fanr1" {Position 0.51 -6.56 0} {VolumeView "fan.ply"}}}
+    {bone "wingr2" {VolumeView "wingr2.ply"}
+     {bone "fanr2" {Position 0.24 -13.39 0} {VolumeView "fan.ply"}}}
+   }
+  }
+ }
+}
+{Volume "body" {Bone "body"} {Box 18.2 3.25 2.85} {Position 0.6 0 0}}
+{Volume "select" {Bone "body"} {Box 21 29 6}}
+{Volume "engine" {Bone "engine"} {Box 1 3 1}}
+{Volume "electronics" {Bone "body_systems"} {Box 2.4 1.94 1.35} {Position 6.85 0 -1.61}}
+{Volume "wingl1" {Bone "wingl1"} {Box 6.6 7.2 0.82} {Position -3.2 4.95 0}}
+{Volume "wingl2" {Bone "wingl2"} {Box 4 5.3 0.64} {Position -3.2 11.13 0}}
+{Volume "wingr1" {Bone "wingr1"} {Box 6.6 7.2 0.82} {Position -3.2 -4.95 0}}
+{Volume "wingr2" {Bone "wingr2"} {Box 4 5.3 0.64} {Position -3.2 -11.13 0}}

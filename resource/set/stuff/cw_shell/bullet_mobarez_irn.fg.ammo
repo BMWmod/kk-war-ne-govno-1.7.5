@@ -1,0 +1,18 @@
+{from "pattern fg"
+	{tag "big" "size3" "122to128fg" "fx_111_145" "fg_120_shell" "he_2to4_5" "hesh" "hesh_shell"}
+	{detonationThickness 2}
+	{inventory {size 6 1}}
+	{mass 22}
+	{entity "shell_mobarez_irn_fg"}
+	{view "fg_fly"}
+	{trace
+		{view "/texture/fx/trace" {ScaleY 0.2}}
+		{length 2}
+	}
+	{damage blastwave {energy 0.7} {area 11 12.7}}
+	{damage add blastwave {energy 1.2} {area 9 10.4}}
+	{damage add blastwave {energy 2.5} {area 5.2 6}}
+	{damage add blastwave {energy 6.5} {area 2.8 3.2}}
+	{damage add blastwave {energy 11} {area 1.2 1.4}}
+	{damage add blastwave {energy 17} {area 0.1 0.2}}
+}

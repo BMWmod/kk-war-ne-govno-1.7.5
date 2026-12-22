@@ -1,0 +1,29 @@
+{bullet
+	{tag "ammo" "big" "shell" "itemin2hands" "no_ricochet" "sm" "fx_wp_med"}
+	{detonationThickness 2}
+	{inventory
+		{size 6 1}
+		{weight 100}
+		{fsm "stuff"}
+	}
+	{mass 22}
+	{entity "shell_mobarez_irn_sm"}
+	{view "fg_fly"}
+	{trace
+		{view "/texture/fx/trace" {ScaleY 0.2}}
+		{length 2}
+	}
+	{damage blastwave
+		{energy 0.7}
+		{area 1.2 1.3}
+	}
+	{damage add blastwave
+		{energy 1.2}
+		{area 0.5 1}
+	}
+	{damage add fire
+			{radius 4}
+			{heating 0.5}
+			{time 10}
+	}
+}

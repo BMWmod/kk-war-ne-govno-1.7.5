@@ -455,7 +455,7 @@
 		on "check_proj_type"
 		;sent to the target when a CWPS guided weapon is launched at it (missiles, ATGMs, laser and radar guidance); drones and loitering munitions are not detected
 		{
-			if stuff "fpv_attack_ammo"			else stuff "fpv_drone_ammo"			else stuff "lancet3m_ammo"			else stuff "shahed136_base_ammo"			else stuff "geran5_base_ammo"			else stuff "switchblade300_ammo"			else stuff "switchblade600_ammo"			else stuff "hero120_ammo"			else stuff "an196_base_ammo"			else stuff "tu141_base_ammo"			else stuff "persmarker"
+			if stuff "fpv_attack_ammo"			else stuff "fpv_drone_ammo"			else stuff "lancet3m_ammo"			else stuff "shahed136_base_ammo"			else stuff "geran5_base_ammo"			else stuff "switchblade300_ammo"			else stuff "switchblade600_ammo"			else stuff "hero120_ammo"			else stuff "aras3_rezvan_irn_air_ammo"			else stuff "an196_base_ammo"			else stuff "tu141_base_ammo"			else stuff "persmarker"
 			else
 			{
 				call "raam_sagol_launch"
@@ -2446,3 +2446,4 @@
 	}
 }
 (include "chieftain5p_irn.inc")
+(include "mobarez_irn.inc")

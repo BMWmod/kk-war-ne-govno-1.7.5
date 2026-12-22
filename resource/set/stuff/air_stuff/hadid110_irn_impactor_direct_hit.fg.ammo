@@ -1,0 +1,29 @@
+{from "pattern proj_impactor"
+	{entity "hadid110_irn_impactor"}
+              {inventory
+		{weight 100}
+		{size 5 1}
+	}
+	{tag "no_ricochet" "big" "size4" "88to105" "pierce" "ptrk" "fx_upto50kg"} 
+	
+	{damage blastwave {energy 0.7} {area 11.47 13.26}}
+    {damage add blastwave {energy 1.2} {area 9.75 11.23}}
+    {damage add blastwave {energy 2.5} {area 6.86 7.88}}
+    {damage add blastwave {energy 6.5} {area 5.30 6.08}}
+    {damage add blastwave {energy 11} {area 2.73 3.12}}
+	{damage add blastwave	 
+		{energy 25}
+		{area 0.16 0.31}
+	}
+	{damage add fire
+		{radius 7}
+		{heating 15}
+		{time 2}
+	}
+	{damage add fire
+		{radius 2}
+		{heating 50}
+		{time 1}
+	}
+ 
+}
