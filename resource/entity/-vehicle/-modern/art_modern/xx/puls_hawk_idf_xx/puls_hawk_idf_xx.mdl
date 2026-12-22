@@ -1,0 +1,263 @@
+;Elbit PULS "Lahav" on the HEMTT 8x8, IDF: two pods with two Predator Hawk ballistic missiles each; written by stage.py (2026-12-22)
+{Skeleton
+	{bone "basis"
+		{parameters "Wheelradius=0.65;SteerMax=32;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "pivot_front"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				49.04	0	10.3
+			}
+			{bone revolute "steer_l1"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.97437	-0.224951	0
+					0.224951	0.97437	0
+					0	0	1
+					15.24	-18.4	0
+				}
+				{bone revolute "wheelleft1"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0.337427	-1.46156	0
+					}
+					{VolumeView "wheel_l.ply"}
+				}
+			}
+			{bone revolute "steer_r1"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.97437	-0.224951	0
+					0.224951	0.97437	0
+					0	0	1
+					15.24	18.4	0
+				}
+				{bone revolute "wheelright1"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						-0.337427	1.46156	0
+					}
+					{VolumeView "wheel_r.ply"}
+				}
+			}
+			{bone revolute "steer_l2"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.990268	-0.139173	0
+					0.139173	0.990268	0
+					0	0	1
+					-15.24	-18.4	0
+				}
+				{bone revolute "wheelleft2"
+					{parameters "ID=wheelleft2;"}
+					{Matrix34
+						0.921061	0	0.389418
+						-0.389418	0	0.921061
+						0	-1	0
+						0.20876	-1.4854	0
+					}
+					{VolumeView "wheel_l.ply"}
+				}
+			}
+			{bone revolute "steer_r2"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.990268	-0.139173	0
+					0.139173	0.990268	0
+					0	0	1
+					-15.24	18.4	0
+				}
+				{bone revolute "wheelright2"
+					{parameters "ID=wheelright2;"}
+					{Matrix34
+						0.921061	0	0.389418
+						-0.389418	0	0.921061
+						0	-1	0
+						-0.20876	1.4854	0
+					}
+					{VolumeView "wheel_r.ply"}
+				}
+			}
+		}
+		{bone "pivot_back"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-49.04	0	10.3
+			}
+			{bone revolute "wheelleft3"
+				{parameters "ID=wheelleft3;"}
+				{Matrix34
+					0.696707	0	0.717356
+					-0.717356	0	0.696707
+					0	-1	0
+					15.24	-19.9	0
+				}
+				{VolumeView "wheel_l.ply"}
+			}
+			{bone revolute "wheelright3"
+				{parameters "ID=wheelright3;"}
+				{Matrix34
+					0.696707	0	0.717356
+					-0.717356	0	0.696707
+					0	-1	0
+					15.24	19.9	0
+				}
+				{VolumeView "wheel_r.ply"}
+			}
+			{bone revolute "wheelleft4"
+				{parameters "ID=wheelleft4;"}
+				{Matrix34
+					0.362358	0	0.932039
+					-0.932039	0	0.362358
+					0	-1	0
+					-15.24	-19.9	0
+				}
+				{VolumeView "wheel_l.ply"}
+			}
+			{bone revolute "wheelright4"
+				{parameters "ID=wheelright4;"}
+				{Matrix34
+					0.362358	0	0.932039
+					-0.932039	0	0.362358
+					0	-1	0
+					-15.24	19.9	0
+				}
+				{VolumeView "wheel_r.ply"}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Matrix34
+				0.999848	-0.000730831	0.0174371
+				0	0.999123	0.0418757
+				-0.0174524	-0.0418693	0.998971
+				-0.261786	-0.510787	22.187
+			}
+			{VolumeView "body.ply"}
+			{bone "deck"
+				{parameters "ID=body;"}
+				{Position -48	0	9}
+				{VolumeView "deck.ply"}
+			}
+			{bone "cabin"
+				{parameters "ID=cabin;"}
+				{Matrix34
+					0.99961	0	0.0279216
+					-0.000730903	0.999657	0.0261667
+					-0.0279121	-0.0261769	0.999268
+					81.717	-0.261769	9.27189
+				}
+				{VolumeView "cabin.ply"}
+				{bone "doorl"
+					{parameters "ID=cabin;"}
+					{Matrix34
+						0.529919	-0.848048	0
+						0.848048	0.529919	0
+						0	0	1
+						17.16	24	5
+					}
+					{VolumeView "doorl.ply"}
+				}
+				{bone "doorr"
+					{parameters "ID=cabin;"}
+					{Position 17.16	-24	5}
+					{VolumeView "doorr.ply"}
+				}
+			}
+			{bone "foot_fl"
+				{parameters "ID=body;"}
+				{Position -15.2	22	-13}
+				{VolumeView "foot.ply"}
+			}
+			{bone "foot_fr"
+				{parameters "ID=body;"}
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-15.2	-22	-14.6
+				}
+				{VolumeView "foot.ply"}
+			}
+			{bone "foot_rl"
+				{parameters "ID=body;"}
+				{Position -85.8	22	-13}
+				{VolumeView "foot.ply"}
+			}
+			{bone "foot_rr"
+				{parameters "ID=body;"}
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-85.8	-22	-14.6
+				}
+				{VolumeView "foot.ply"}
+			}
+			{bone "turret"
+				{parameters "ID=turret;"}
+				{Matrix34
+					0.970296	0.241922	0
+					-0.241922	0.970296	0
+					0	0	1
+					-57	0	9.9
+				}
+				{VolumeView "turret.ply"}
+				{bone "gun_rot"
+					{parameters "ID=gun;"}
+					{Matrix34
+						0.999848	0.00121742	0.0174099
+						-0.0174524	0.0697458	0.997412
+						0	-0.997564	0.0697565
+						-23	0	11.5
+					}
+					{VolumeView "gun.ply"}
+				}
+			}
+			{bone "pod_off"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.981617	-0.190642	-0.00914272
+					-0.185786	-0.965393	0.183028
+					-0.043719	-0.177964	-0.983065
+					-66.1636	-34.1354	2.43506
+				}
+				{VolumeView "pod_off.ply"}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 168 49.2 38}
+	{Bone "body"}
+	{Position -12	0	4}
+}
+{Volume "cabin"
+	{Box 34 48 34}
+	{Bone "body"}
+	{Position 84.4	0	13}
+}
+{Volume "turret"
+	{Box 105 21.8 13.1}
+	{Bone "pod_off"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		33.5	11.45	12.1
+	}
+}

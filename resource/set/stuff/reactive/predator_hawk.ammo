@@ -1,0 +1,22 @@
+;Predator Hawk, 370 mm guided ballistic missile (Elbit, Israel): 300 km, 140 kg warhead. The blast is that of this mod's ATACMS (227 kg) with the radii x 0.785, the square root of 140 / 227
+{bullet
+	{tag "big" "shell" "fg" "bomb" "no_ricochet" "fragmentary" "fx_upto250kg" "fg_150_shell" "he_over30"}
+	{inventory
+		{size 7 2}
+		{weight 800}
+	}
+	{mass 800}
+	{entity "predator_hawk_round"}
+	{view "predator_hawk_round"
+		{tail "rocket_smokebig_short_detwarh_atacms" "tail"}
+	}
+	{detonationThickness 1}
+	{applyProjectile}
+	{damage blastwave {energy 0.7} {area 19.1 22}}
+	{damage add blastwave {energy 1.2} {area 16.4 18.8}}
+	{damage add blastwave {energy 2.5} {area 12.2 14}}
+	{damage add blastwave {energy 6.5} {area 7.6 8.7}}
+	{damage add blastwave {energy 11} {area 3.5 4}}
+	{damage add blastwave {energy 22} {area 2 3.1}}
+	{damage add blastwave {energy 32} {area 0.4 0.8}}
+}

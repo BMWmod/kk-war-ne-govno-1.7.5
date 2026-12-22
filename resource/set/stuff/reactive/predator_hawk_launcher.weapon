@@ -1,0 +1,29 @@
+;PULS with four Predator Hawk: 370 mm guided ballistic missiles of Elbit, 300 km; every missile has its own aim point. A new pair of pods takes about ten minutes in reality
+{weapon_bullet
+	{tag "gun" "weapon" "skill_tankgun" "bullet" "prepare"}	;"bullet" is needed for work of levelling and skills
+	{Special
+		{Mode aim}
+		{PrepareTime 4}
+		{PrepareCursor "aimed_shot"}
+	}
+	("heavy_artillery")
+	{filling "ammo predator_hawk" 4}
+	{fillingVisible "cap"}	;cap00..cap03, the covers of the tubes: the one of a fired tube disappears
+	{fireSound "reactive/missile_big"}
+	{recoveryTime 5}
+	{rechargeTime 240}
+	{range 700 700}	;not the reach (see "predator_hawk" below): the adaptive aim lifts the tubes by 45 degrees x distance / this number,
+			;so they stand at 38 degrees at 600 m; nearer to 45 the engine cannot place the scatter behind the target and throws it aside
+	{gravity 2.0}
+	{speed 400}
+	{aimtype adaptive}
+	("accuracy_kab" kvo_meters(5))	;satellite and inertial guidance, CEP under 10 m; as the ATACMS of this mod
+	{cursor "tactical"}
+	{cursorReloading "cannon_reload_fg_timer_240"}
+	{parameters "predator_hawk"
+		{range 600 600}	;300 km, as the ATACMS of this mod
+		("accuracy_kab" kvo_meters(5))
+		{cursor "tactical"}
+		{cursorReloading "cannon_reload_fg_timer_240"}
+	}
+}

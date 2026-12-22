@@ -1,0 +1,39 @@
+;Predator Hawk 370 mm guided ballistic missile (Elbit), in flight and in the inventory: 4.75 m long
+{Skeleton
+	{bone "body"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "missile.ply"}
+		{bone "tail"
+			{Matrix34
+				-1	0	0
+				0	-1	0
+				0	0	1
+				-47.9	0	0
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 95 7.4 7.4}
+	{Bone "body"}
+	{Position 0	0	0}
+}
+{Volume "select"
+	{Box 95 9.62 9.62}
+	{Bone "body"}
+	{Position 0	0	0}
+}
+{Extender "preview"
+	{Stuff
+		{camera {origin 52 -130 54} {lookat 0 0 0} {fov 36} {horizon 0}}
+		{lights
+			{"0" {type point} {diffuse 0x404040} {position 30 -60 60}}
+			{"1" {type directional} {diffuse 0x707070} {direction -0.35 0.55 -0.6}}
+			{"2" {type point} {diffuse 0x404040} {position -60 -50 -20}}
+		}
+	}
+}

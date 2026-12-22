@@ -1,0 +1,15 @@
+; Travel lock of the PULS (place "travel_lock" of the def, manned by the driver). Not a weapon: it never fires and has no range.
+; Reason: when the launcher folds, the place of its gunner is empty and the engine leaves the launcher as it was aimed; {RestoreIKAfterAim} of this place turns it home while the truck drives.
+{from "pattern proj_weapon"
+	{tag "visor"}
+	{filling "puls_lock ammo" 1}
+	{foresight "foresight"}
+	{recoveryTime 1}
+	{rechargeTime 5}
+	{inventory {noView}}
+	{aimRange 0}
+	{maxRange 0}
+	{preloaded}
+	{ammoLocked}
+	{cursor "radar"}
+}

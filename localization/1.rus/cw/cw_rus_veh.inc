@@ -1542,6 +1542,8 @@
 {"d9r"						"<c(FFFFFF)e(shadow)>D9R «Дуби»</c>"}
 {"mar290_isr"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
 {"mar290_idf"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
+{"puls_hawk_isr"						"<c(FFFFFF)e(shadow)>PULS «Лахав» с Predator Hawk</c>"}
+{"puls_hawk_idf"						"<c(FFFFFF)e(shadow)>PULS «Лахав» с Predator Hawk</c>"}
 {"m270_delilah_isr"						"<c(FFFFFF)e(shadow)>M270 с ракетами «Далила»</c>"}
 {"m270_delilah_idf"						"<c(FFFFFF)e(shadow)>M270 с ракетами «Далила»</c>"}
 ; Iran
