@@ -1,0 +1,13 @@
+; one of the nine M99 of the M999: tungsten fragments, bursts 1.5 .. 2 m over the ground; its behaviour is in interaction_entity\idf_shells.inc
+{actor
+	(include "/properties/stuff_grenade.ext")
+	{Extension "m99_idf_element.mdl"}
+	{collider "projectile"}
+	{props "m99_idf_element"}
+	{Volume "body"
+		{able clear {contact} {contact_ground}}
+	}
+	{extender "stuff"
+		{item "m99_idf submunition"}
+	}
+}

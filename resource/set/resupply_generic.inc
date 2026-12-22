@@ -541,6 +541,10 @@
 	{item "bullet155_USA_h_r fg ammo" 1 {max 30}{value 15}}	
 	{item "bullet155_USA_pgk fg ammo" 1 {max 3}{value 60}}
 )
+(define "155mm_idf"	;own rounds of the Ro'em and the Israeli Paladin
+	{item "bullet155_IDF_m454 fg ammo" 1 {max 6}{value 30}}
+	{item "bullet155_IDF_m999 cl ammo" 1 {max 5}{value 30}}
+)
 (define "155mm_NATO"
 	{item "bullet155_GER fg ammo" 1 {max 40}{value 15}}				
 	{item "bullet155_GER_r fg ammo" 1 {max 40}{value 15}}				
@@ -1709,6 +1713,7 @@
 			("120mm_USA")
 			("120mm_NATO_mine")
 			("155mm_USA")
+			("155mm_idf")
 			{item "bullet_m110_irn fg ammo" 1 {max 8} {value 15}}
 			("rpg_usa")
 			("atgm_idf")
@@ -1752,6 +1757,7 @@
 		{resupply
 			("autocannons_usa")	;M61 Vulcan of the M163 / Machbet
 			("155mm_USA")
+			("155mm_idf")
 			{item "bullet_m110_irn fg ammo" 1 {max 8} {value 15}}
 			("105mm_usa")
 			("atacms")

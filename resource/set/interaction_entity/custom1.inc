@@ -726,6 +726,8 @@
 (include "m107_irn.inc")
 (include "m110_irn.inc")
 (include "irn_paint.inc")
+(include "idf_shells.inc")
 (include "d9r_dozer.inc")
 (include "t84u_ukr.inc")
 (include "delilah_idf.inc")
+(include "roem_idf.inc")

@@ -1532,6 +1532,8 @@
 {"brdm2_shmel"						"<c(FFFFFF)e(shadow)>БРДМ-2 Шмель</c>"}
 {"m110_isr"						"<c(FFFFFF)e(shadow)>M110A2 «Кардом»</c>"}
 {"m110_idf"						"<c(FFFFFF)e(shadow)>M110A2 «Кардом»</c>"}
+{"roem_isr"						"<c(FFFFFF)e(shadow)>SIGMA 155 «Роэм»</c>"}
+{"roem_idf"						"<c(FFFFFF)e(shadow)>SIGMA 155 «Роэм»</c>"}
 {"pereh_isr"						"<c(FFFFFF)e(shadow)>Pereh</c>"}
 {"pereh"						"<c(FFFFFF)e(shadow)>Pereh</c>"}
 {"d9r_isr"						"<c(FFFFFF)e(shadow)>D9R «Дуби»</c>"}

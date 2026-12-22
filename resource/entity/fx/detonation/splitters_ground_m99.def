@@ -1,0 +1,101 @@
+{fx
+	{particleview splitters_ground
+		{generator
+			{totalparticles 110}
+			{emissionarea
+				{radius 5 5}
+				{alpha0 0}
+				{alpha1 79}
+				{distributionlaw sphere}
+			}
+			{particleinit
+				{speed -20}
+				{lifetime 4 1}
+			}
+			{particlesinblock 110}
+			{timetolive 0.01}
+			{axisz}
+		}
+		{mover
+			{gravity
+				{value 0.1}
+			}
+			{damping 0.97}
+			{collisions
+				{terrain}
+				{restitution 1}
+			}
+		}
+		{visualizer
+			{#+ stage initial 
+				{sprite "$/smoke/smokesmal4ba"
+					{scale 1
+						{linear
+							{min 0.15 0.05}
+							{max 0.9 0.1}
+						}
+					}
+					{visibility 1
+						{## linear
+							{## min 1}
+							{max 0}
+						}
+						{## peak
+							{min 0}
+							{max 0.5 0.1}
+						}
+						{power
+							{min 1}
+							{max 0}
+							{pow 1}
+						}
+					}
+					{turn 1
+						{linear
+							{min 0}
+							{max 0 100}
+						}
+					}
+					{timer
+						{mode play }
+						{duration -1}
+					}
+					{preturn 90 90}
+					{highlight 0xff806f5b}
+				}
+			}
+			{stage collided 
+				{sprite "$/additional/smoke_light1_small"
+					{visibility 1
+						{power
+							{min 1}
+							{max 0}
+							{pow 1}
+						}
+					}
+					{## turn 1
+						{linear
+							{min 0}
+							{max 0 30}
+						}
+					}
+					{timer
+						{mode play }
+						{duration 0.3}
+					}
+					{preturn 90}
+					{scalex 0.25}
+					{scaley 1
+						{power
+							{min 0}
+							{max 2}
+							{pow 0.8}
+						}
+					}
+					{highlight 0xff866e5b}
+				}
+				{flags killparticle }
+			}
+		}
+	}
+}

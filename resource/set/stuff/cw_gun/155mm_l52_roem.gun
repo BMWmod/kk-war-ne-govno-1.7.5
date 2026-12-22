@@ -1,0 +1,27 @@
+; Ro'em (Elbit SIGMA 155), 155 mm L/52, automatic loader: 8 rounds a minute
+; Ranges: the table of the PzH 2000 (155mm_l52): HE 350, GPS fuse 400 m. The Israeli M454 and M999 (Desktop\Blender KK\IDF shells) reach 26 km = 322 m.
+; Only the rocket-assisted shell is our own: 455 m, as far as the PzH 2000 reaches with Vulcano (Elbit's brochure of July 2026: 41 km with standard rounds, 70 km with rocket-assisted ones).
+{from "155mm_l52 gun"
+	{filling "155ammo" 1}
+	{fireSound "gun/caesar_fire"}
+	{recoveryTime 7.5}
+	{rechargeTime 7.5}
+	{parameters "bullet155_IDF_m454 fg"
+		{range 322 322}	;M454 - 26km
+		{cursor "cannon_on_fg_2"}
+		{cursorReloading "cannon_reload_fg"}
+	}
+	{parameters "bullet155_IDF_m999 cl"
+		{range 322 322}	;M999
+		{cursor "cannon_on_fg_3"}
+		{cursorReloading "cannon_reload_fg"}
+		{Spreading {SpreadYadjust 3.0}}
+	}
+	{parameters "bullet155_USA_ar fg"
+		{gravity 1.42}
+		{range 455 455}
+		("CW_acc_artillery" mils(6))
+		{cursor "cannon_on_fg_5"}
+		{cursorReloading "cannon_reload_fg"}
+	}
+}

@@ -110,6 +110,7 @@
 		{"r17mp hwasong5"	"<c(FF8060)>Hwasong-5<c(FFFFFF)>\nКассетная. 100 осколочных суббоеприпасов.\nДальность 550 м."}
 		{"bullet35_ahead fg"		"35x228мм выстрел<c(FFAF00)> AHEAD<c(FFFFFF)> (KETF) с программируемым подрывом\n 152 вольфрамовых поражающих элемента\n срабатывает рядом с воздушной целью: самолёты, вертолёты, БПЛА, ракеты\n дальность - <c(FFAF00)>240<c(FFFFFF)> м (самоликвидация) "}
 		{"skynex_track"		"Луч радара сопровождения (Skynex)"}
+		{"roem_lock"		"Ствол закреплён по-походному"}
 		{"rg1ammo"		"Магазин гранатомета<c(FFAF00)> РГ-1<c(FFFFFF)>: 30x29мм выстрел<c(FFAF00)> BОГ-17М<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>0,04<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>64<c(FFFFFF)> м.\n 5 выстрелов = 1 магазин (<c(FFAF00)>1,75<c(FFFFFF)> кг) "}
 		{"3m8_krug_rocket" "ЗУР 3М8 для ЗРК «Круг»\nДальность: 380 м. Наведение по работающей РЛС."}
 		{"tamir"		"ЗУР <c(FFAF00)>Tamir<c(FFFFFF)> комплекса <c(00FF00)>Iron Dome<c(FFFFFF)>\n дальность - <c(FFAF00)>420<c(FFFFFF)> м.\n тип наведения -<c(4d6ff7)> РЛ<c(FFFFFF)> ГСН \n - противовоздушная - "}
@@ -158,6 +159,8 @@
 		{"bullet130_rus korr"		"130мм<c(FFAF00)> корректируемый<c(FFFFFF)>\n дальность - <c(FFAF00)>305<c(FFFFFF)> м."}
 		{"bullet155_fr satt 155ammo"		"155мм корректируемый<c(FFAF00)> KATANA<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>6<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>400..440<c(FFFFFF)> м."}
 		{"bullet155_ger sal 155ammo"		"155мм корректируемый<c(FFAF00)> Vulcano SAL<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>2,7<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>455<c(FFFFFF)> м.\n тип наведения -<c(FF1F00)> на пятно лазера<c(FFFFFF)>"}
+		{"bullet155_idf_m454 fg 155ammo"		"155мм осколочный<c(FFAF00)> M454<c(FFFFFF)><c(00FF00)> Super-HE<c(FFFFFF)>\n боевая часть на парашюте, 7000 стальных шариков\n масса ВВ - <c(FF1F00)>3<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>315..322<c(FFFFFF)> м.\n - воздушный подрыв - "}
+		{"bullet155_idf_m999 cl 155ammo"		"155мм кассетный<c(FFAF00)> M999<c(FFFFFF)><c(00FF00)> «Барак Эйтан»<c(FFFFFF)>\n 9 осколочных элементов M99, против пехоты\n дальность - <c(FFAF00)>315..322<c(FFFFFF)> м.\n - воздушный подрыв - "}
 		{"bullet90_fr ap bullet90_nato"		"90мм БФ<c(FFAF00)> NR 503A2<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>0,9<c(FFFFFF)> кг.\n бронебойность - <c(FF1F00)>80<c(FFFFFF)> мм\n дальность - <c(FFAF00)>130<c(FFFFFF)> м."}
 		{"bullet90_fr cm bullet90_nato"		"90мм КС<c(FFAF00)> NR 478A1<c(FFFFFF)>\n бронебойность - <c(FF1F00)>250<c(FFFFFF)> мм\n дальность - <c(FFAF00)>130<c(FFFFFF)> м."}
 		{"bullet90_fr fg bullet90_nato"		"90мм ОФ<c(FFAF00)> NR 501A1<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>0,8<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>130<c(FFFFFF)> м."}
@@ -211,6 +214,9 @@
 		{"molniya1_catapult"		"Катапульта - служит для запуска БПЛА Молния-1"}
 		{"molniya1_catapult_ukr"		"Катапульта - служит для запуска БПЛА Блискавка"}
 		{"eleron_control_ukr"		"Ретранслятор - служит для управления БПЛА Блискавка"}
+		{"m454_idf submunition"		"<c(CF9FFF)>Submunition M454</c>"}
+		{"m99_idf submunition"		"<c(CF9FFF)>Submunition M99</c>"}
+		{"roem_travel_lock"		"Стопор ствола"}
 		{"skynex_track_radar"		"Радар сопровождения"}
 		{"targeting_radar_kub"		"Радар наведения"}
 	}
@@ -342,6 +348,7 @@
 		{"harpy_prr_mark"		"Пассивное противорадиолокационное наведение"}
 		{"shahed238_prr_irn_mark" "Пассивное наведение на РЛС"}
 		{"203mm_m201a1 gun"		"<c(FFFFFF)>203мм<c(FFAF00)> M201A1<c(FFFFFF)>\n дальность - <c(FFAF00)>320<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,5<c(FFFFFF)> т.д. "}
+		{"155mm_l52_roem gun"		"<c(FFFFFF)>155мм<c(FFAF00)> SIGMA L52<c(FFFFFF)>\n дальность - <c(FFAF00)>322..455<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,0<c(FFFFFF)> т.д. "}
 		{"tamuz_x12"		"<c(FFFFFF)>ПТРК<c(00FF00)> «Тамуз»<c(FFFFFF)> (Spike NLOS), 12 ракет\n дальность - <c(FFAF00)>300<c(FFFFFF)> м."}
 		{"mar290_launcher"		"<c(FFFFFF)>290мм РСЗО<c(FFAF00)> MAR-290<c(FFFFFF)>\n дальность - <c(FFAF00)>330<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 4,0<c(FFFFFF)> т.д. "}
 		{"delilah_idf_launcher"		"ПУ <c(00FF00)>M270<c(FFFFFF)> с 2 ракетами<c(FFAF00)> Delilah"}

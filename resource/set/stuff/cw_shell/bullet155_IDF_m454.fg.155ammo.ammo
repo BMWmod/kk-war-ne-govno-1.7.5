@@ -1,0 +1,18 @@
+;M454 Super-HE (IMI / Elbit): the shell opens about 25 m over the target (branch in interaction_entity\grenade.inc), the warhead comes down on a drogue parachute and bursts at 3 m.
+;The effect is in cw_shell\submunition\m454_idf.submunition. The blast below is only for a shell that hits something before it has opened; from the opening height it does not reach the ground.
+{from "pattern fg"
+	{tag "big" "size2" "155ammo" "150to152fg" "fx_45_89"}
+	{tag "fg_150_shell"}
+	{mass 44}
+	{inventory
+		{size 6 1}
+	}
+	{entity "shell_idf_m454_155"}
+	{view "shell_idf_m454_155"}
+	{damage blastwave {energy 0.7} {area 6.5 7.5}}
+	{damage add blastwave {energy 1.2} {area 5 5.8}}
+	{damage add blastwave {energy 2.5} {area 3 3.5}}
+	{damage add blastwave {energy 6.5} {area 1.4 1.6}}
+	{damage add blastwave {energy 11} {area 0.4 0.5}}
+}
+;3 kg CLX663 and 7000 steel balls; area of more than 75 % kills 6400 m2 against 1250 m2 of a standard shell (Elbit); 22 km L/39, 26 km L/52

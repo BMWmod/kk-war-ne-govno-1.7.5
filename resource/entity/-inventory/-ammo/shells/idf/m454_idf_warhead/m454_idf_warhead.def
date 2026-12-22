@@ -1,0 +1,13 @@
+; warhead of the M454: 3 kg of explosive and steel balls, bursts about 3 m over the ground; its behaviour is in interaction_entity\idf_shells.inc
+{actor
+	(include "/properties/stuff_grenade.ext")
+	{Extension "m454_idf_warhead.mdl"}
+	{collider "projectile"}
+	{props "m454_idf_warhead"}
+	{Volume "body"
+		{able clear {contact} {contact_ground}}
+	}
+	{extender "stuff"
+		{item "m454_idf submunition"}
+	}
+}

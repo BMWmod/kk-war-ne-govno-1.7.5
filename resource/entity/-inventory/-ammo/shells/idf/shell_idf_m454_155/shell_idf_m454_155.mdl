@@ -1,0 +1,74 @@
+{Skeleton
+	{bone "body"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "body.ply"}
+		{bone "tail"
+			{Matrix34
+				-1	0	0
+				0	-1	0
+				0	0	1
+				-7.15998	-0.0421253	0.0346612
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 13.7921 3.01091 3.08021}
+	{Bone "body"}
+	{Position -0.0461749	-0.00707207	-0.00486302}
+}
+{Volume "select"
+	{Box 13.7921 3.01091 3.08021}
+	{Bone "body"}
+	{Position -0.0461749	-0.00707207	-0.00486302}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin -0.725975	31.5835	0.000520064}
+			{lookat -0.714314	8.5188	-0.0306278}
+			{fov 31.7555}
+			{horizon -0.170174}
+		}
+		{lights
+			{"0"
+				{type point}
+				{position 21.5726	0.0573746	10.5679}
+			}
+			{"1"
+				{type directional}
+				{direction 0.0457975	-0.45561	-0.200804}
+			}
+			{"2"
+				{type point}
+				{position -17.9295	-0.0204598	-5.49746}
+			}
+		}
+	}
+	{"Stuff_primary"
+		{camera
+			{origin 2.13445	21.935	0.000521158}
+			{lookat 2.14611	-1.12967	-0.0306267}
+			{fov 31.7555}
+			{horizon -0.170174}
+		}
+		{lights
+			{"0"
+				{type point}
+				{position 24.433	-9.5911	10.5679}
+			}
+			{"1"
+				{type directional}
+				{direction 0.0457975	-0.45561	-0.200804}
+			}
+			{"2"
+				{type point}
+				{position -15.0691	-9.66893	-5.49746}
+			}
+		}
+	}
+}

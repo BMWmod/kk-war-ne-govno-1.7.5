@@ -1,0 +1,16 @@
+;M999 (IMI / Elbit): the shell opens about 25 m over the target (branch in interaction_entity\grenade.inc) and drops nine M99 elements, one in the middle and eight in a ring.
+;The effect is in cw_shell\submunition\m99_idf.submunition. The blast below is only for a shell that hits something before it has opened.
+{from "pattern cl"
+	{tag "big" "size2" "155ammo" "150to152fg" "fx_45_89"}
+	{mass 46}
+	{inventory
+		{size 6 1}
+	}
+	{entity "shell_idf_m999_155"}
+	{view "shell_idf_m999_155"}
+	{damage blastwave {energy 0.7} {area 6.5 7.5}}
+	{damage add blastwave {energy 1.2} {area 5 5.8}}
+	{damage add blastwave {energy 2.5} {area 3 3.5}}
+	{damage add blastwave {energy 6.5} {area 1.4 1.6}}
+	{damage add blastwave {energy 11} {area 0.4 0.5}}
+}

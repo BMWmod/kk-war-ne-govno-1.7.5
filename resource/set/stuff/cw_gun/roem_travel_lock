@@ -1,0 +1,15 @@
+; Travel lock of the Ro'em (place "travel_lock" of roem_idf.def, manned by the driver). Not a weapon: it never fires and has no range.
+; Reason: when the gun folds, the gunner's place is empty and the engine leaves the turret as it was laid; {RestoreIKAfterAim} of this place turns it home while the truck drives.
+{from "pattern proj_weapon"
+	{tag "visor"}
+	{filling "roem_lock ammo" 1}
+	{foresight "foresight1"}
+	{recoveryTime 1}
+	{rechargeTime 5}
+	{inventory {noView}}
+	{aimRange 0}
+	{maxRange 0}
+	{preloaded}
+	{ammoLocked}
+	{cursor "radar"}
+}

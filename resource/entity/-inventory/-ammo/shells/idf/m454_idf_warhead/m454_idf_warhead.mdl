@@ -1,0 +1,24 @@
+{Skeleton
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{VolumeView "body.ply"}
+			{bone "chute0"
+				{VolumeView "chute0.ply"}
+			}
+			{bone "chute"
+				{parameters "CommonMesh;"}
+				{VolumeView "chute.ply"}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Cylinder 1.3 7.2}
+	{Bone "body"}
+	{Position 0	0	3.6}
+}
