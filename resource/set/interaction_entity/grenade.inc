@@ -1140,7 +1140,7 @@
 				bullet_detonate
 			}
 			else stuff "bullet155_IDF_m454"	;Super-HE under a parachute, see idf_shells.inc
-			{spawn "m454_idf_warhead" no_position no_normal {impulse dir 60 com}}
+			{spawn "m454_idf_warhead" no_position no_normal {impulse up 2.5 dir 60 com}}
 			{bullet_detonate}
 			else stuff "bullet155_IDF_m999"	;nine M99 elements, one in the middle and a ring of eight
 			{spawn "m99_idf_element" no_position no_normal {impulse dir 56 4 com}}
