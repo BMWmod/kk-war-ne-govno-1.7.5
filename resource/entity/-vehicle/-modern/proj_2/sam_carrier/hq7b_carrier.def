@@ -7,5 +7,6 @@
 	("maneuvrability_SAMs_short_cwps3" deg_per_s(44))
 	("antimissile_sensors")	;capable to detect 0.1m2 RCS targets
 	{props "radioproximity"}	;срабатывает только на металлические объекты
+	{collider "projectile_nopush"}	; set/colliders.set: touches are reported, houses and trees do not push the missile aside
 	{targetSelector "antimissile"}
 }

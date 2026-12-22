@@ -122,6 +122,10 @@
 		{collideWith "construction" "sandbag" "cannon" "cannon_small" "moto" "car" "truck" "armored" "tank.light" "tank.medium" "tank.heavy" "tree" "human" "particle" "particle.big" "proj_target" "projectile" "smokecloud" "projectile_target" "airborne" "airborne_medium"}
 		{noContactWith "smokecloud"}
 	}
+	; SAM and air-to-air missiles in flight: touches are reported to their scripts, but buildings and trees do not push them aside (their fuse disc reaches up to 10 m around them)
+	{"projectile_nopush" from "projectile"
+		{noContactsAtAll}
+	}
 	;///////////////////////////// special
 	{"torpedo"
 		{colliderId "car"}
