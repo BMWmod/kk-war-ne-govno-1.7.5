@@ -1276,6 +1276,8 @@
 				{"tunguska"								"<c(FFFFFF)e(shadow)>2С6 Тунгуска</c>"}
 			;ukr
 				{"bm_oplot"								"<c(FFFFFF)e(shadow)>БМ Оплот</c>"}
+{"t-84u_ukr"						"<c(FFFFFF)e(shadow)>Т-84У Оплот</c>"}
+{"t-84u"						"<c(FFFFFF)e(shadow)>Т-84У Оплот</c>"}
 				{"t-64b"								"<c(FFFFFF)e(shadow)>T-64Б Сосна обр.1980</c>"}
 				{"t-64bv"								"<c(FFFFFF)e(shadow)>T-64БВ Скиф</c>"}
 				{"t-64bm1"								"<c(FFFFFF)e(shadow)>T-64БМ1 Булат</c>"}
