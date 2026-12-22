@@ -79,6 +79,9 @@
 		{"rus_ir_asm_aj cwps2"}
 	}
 	{proj_rus_antirad
+		{"shahed238_prr_irn_antirad_mark"}
+		{"shahed238_prr_irn_antirad cwps2" {volume "body"}}
+		{"shahed238_prr_irn_antirad_aj cwps2" {volume "body"}}
 		{"missile_antirad_usa"}
 		{"usa_antirad cwps2" {volume "body"}}
 		
@@ -125,6 +128,9 @@
 		{"usa_ir_asm_aj cwps2"}
 	}
 	{proj_usa_antirad
+		{"shahed238_prr_irn_antirad_mark"}
+		{"shahed238_prr_irn_antirad cwps2" {volume "body"}}
+		{"shahed238_prr_irn_antirad_aj cwps2" {volume "body"}}
 		{"missile_antirad_rus"}
 		{"rus_antirad cwps2" {volume "body"}}
 		
@@ -486,7 +492,15 @@
     {"usa_gps cwps2" {volume "target"}}
     {"usa_gps cwps2" {ground}}
 }
+{proj_soumar_irn_gps
+    {"usa_gps cwps2" {volume "target"}}
+    {"usa_gps cwps2" {ground}}
+}
 {proj_qader_irn_01_gps
+    {"usa_gps cwps2" {volume "target"}}
+    {"usa_gps cwps2" {ground}}
+}
+{proj_soumar_irn_01_gps
     {"usa_gps cwps2" {volume "target"}}
     {"usa_gps cwps2" {ground}}
 }

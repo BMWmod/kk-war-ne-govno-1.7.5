@@ -1472,6 +1472,7 @@
 	"bmp1"		("bmp1_sound")	    	("73mm_2a28_grom")		("custom_single_launcher" weapon(gun2) foresight(foresight2) missile(9k14m) tail(none))
 }
 (include "boragh_irn.inc")
+(include "btr50_irn.inc")
 (include "tosan_irn.inc")
 (include "bmp2_sadid_irn.inc")
 {
@@ -5108,3 +5109,4 @@
 (include "khordad3_irn.inc")
 (include "khordad15_irn.inc")
 (include "safir74_irn.inc")
+(include "tiam_irn.inc")

@@ -1,0 +1,105 @@
+{Skeleton
+    {animation
+        {sequence "close" {speed 0.6}}
+        {sequence "fire" {speed 2}}
+    }
+    {bone revolute "basis"
+        {speed 0.01}
+        {Orientation 1 0 0  0 -1 0  0 0 1}
+        {bone "gunner" {Matrix34 0.8 -0.6 0  0.6 0.8 0  0 0 1  -15 35 0}}
+        {bone "commander" {Matrix34 0.8 0.6 0  -0.6 0.8 0  0 0 1  -15 -35 0}}
+        {bone "driver1" {Position -31 16 0}}
+        {bone "driver2" {Position -31 -16 0}}
+        {bone "seat1" {Matrix34 0 1 0  -1 0 0  0 0 1  -33.690 7.375 0}}
+        {bone "seat2" {Matrix34 0 -1 0  1 0 0  0 0 1  -40.308 -7.662 0.818}}
+        {bone "link1" {Position -49 0 5.7}}
+        {bone "emit" {Position -39 15 0}}
+        {bone "emit1" {Matrix34 0 -1 0  1 0 0  0 0 1  -15 42 0}}
+        {bone "emit2" {Matrix34 0 1 0  -1 0 0  0 0 1  -15 -42 0}}
+        {bone "emit3" {Position -32 -28 0}}
+        {bone "emit4" {Position 32 19 0}}
+        {bone "pivot_back" {Position -25 0 0}}
+        {bone "pivot_front"
+            {parameters "ID=body;"}
+            {Position 6 0 2.02}
+            {VolumeView "dolly.ply"}
+            {bone revolute "wheell"
+                {parameters "ID=wheelleft;Support=1;Radius=0.094;"}
+                {Matrix34 1 0 0  0 0 -1  0 1 0  0 12.6 0}
+                {VolumeView "roller.ply"}
+            }
+            {bone revolute "wheelr"
+                {parameters "ID=wheelright;Support=1;Radius=0.094;"}
+                {Matrix34 1 0 0  0 0 -1  0 1 0  0 -12.6 0}
+                {VolumeView "roller.ply"}
+            }
+            {bone "FXtraceL1" {Position 0 12.6 -2.02}}
+            {bone "FXtraceR1" {Position 0 -12.6 -2.02}}
+        }
+        {bone "body"
+            {parameters "ID=body;"}
+            {VolumeView "frame.ply"}
+            {bone "tow"
+                {Visibility 0}
+                {VolumeView "tow.ply"}
+            }
+            {bone "support1" {Position -21 8 0}}
+            {bone "support2" {Position -21 -8 0}}
+            {bone "support3" {Position 21 8 0}}
+            {bone "support4" {Position 21 -8 0}}
+            {bone "visor" {Position -10 6 10}}
+            {bone "visor2" {Position -10 -6 10}}
+            {bone "turret"
+                {parameters "ID=turret;"}
+                {Matrix34 0.970295726 0 0.241921896  0 1 0  -0.241921896 0 0.970295726  -2.64895138 0 24.33397771}
+                {VolumeView "cover.ply"}
+                {bone "gun"
+                    {parameters "ID=gun;"}
+                    {bone "starter_vis_00" {VolumeView "air_loaded.ply"}}
+                    {bone "starter" {Visibility 0} {VolumeView "air_loaded.ply"}}
+                }
+            }
+            {bone revolute "aim_yaw"
+                {Position 31.3114 0 32.80124}
+                {speed 1}
+                {bone revolute "foresight1"
+                    {Matrix34 1 0 0  0 0 -1  0 1 0  0 0 0}
+                    {limits -65 85}
+                    {speed 1}
+                }
+            }
+            {bone "spawn_level" {Position 54.722065 0 42.245326}}
+        }
+    }
+}
+{Obstacle "obstacle"
+    {Obb2 {Center 6 0} {Extent 5 14} {Axis -1 0}}
+    {Rotate}
+}
+{Obstacle "close"
+    {Obb2 {Center -9 0} {Extent 38 24} {Axis -1 0}}
+    {Tags "close"}
+    {Rotate}
+}
+{Obstacle "open"
+    {Obb2 {Center 0 0} {Extent 27 24} {Axis -1 0}}
+    {Tags "open"}
+    {Rotate}
+}
+{Volume "body" {Box 48 42 9} {Bone "body"} {Position -1 0 5.4}}
+{Volume "body1" {Box 7 8 1.6} {Bone "body"} {Position 20 0 10.6}}
+{Volume "turret" {Box 48 40 1} {Bone "turret"} {Position 0 0 -8.1}}
+{Volume "gun" {Box 34 4 2} {Bone "gun"} {Position -4 0 -6.4}}
+{Volume "wheelleft" {Cylinder 2.02 2.0} {Bone "wheell"}}
+{Volume "wheelright" {Cylinder 2.02 2.0} {Bone "wheelr"}}
+{Volume "select" {Box 56 49 34} {Bone "basis"} {Position 1 0 16}}
+{Extender "preview"
+    {Stuff
+        {camera {origin 73 -113 67} {lookat 2 0 16} {fov 35}}
+        {lights
+            {"0" {type point} {position 6 -9 14}}
+            {"1" {type directional} {direction 0.37 0.26 -0.25} {ambient 0x666666}}
+            {"2" {type point} {position -4 5 12}}
+        }
+    }
+}

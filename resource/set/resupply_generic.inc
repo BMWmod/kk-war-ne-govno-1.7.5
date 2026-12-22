@@ -1123,6 +1123,9 @@
             {item "bullet_soleiman402_irn apcr ammo" 1 {max 32} {value 2}}
             {item "bullet_soleiman402_irn cm ammo" 1 {max 13} {value 2}}
             {item "bullet_soleiman402_irn fg ammo" 1 {max 17} {value 2}}
+            {item "bullet_tiam_irn apcr ammo" 1 {max 21} {value 2}}
+            {item "bullet_tiam_irn cm ammo" 1 {max 10} {value 2}}
+            {item "bullet_tiam_irn fg ammo" 1 {max 12} {value 2}}
             {item "bullet105_USA apcr bullet105_NATO ammo" 1 {max 32} {value 2}}
             {item "bullet105_USA cm bullet105_NATO ammo" 1 {max 13} {value 2}}
             {item "bullet105_USA fg bullet105_NATO ammo" 1 {max 15} {value 2}}
@@ -1133,6 +1136,9 @@
             {item "tow_missile tow_rock ammo" 1 {max 4} {value 8}}
             {item "bullet120_UK sm ammo" 1 {max 8} {value 2}}
             {item "bullet_chieftain5p_irn hesh bullet120_UK ammo" 1 {max 24} {value 2}}
+            {item "bullet_mobarez_irn apcr ammo" 1 {max 31} {value 2}}
+            {item "bullet_mobarez_irn fg ammo" 1 {max 24} {value 2}}
+            {item "bullet_mobarez_irn sm ammo" 1 {max 8} {value 2}}
             {item "bullet120_UK apcr ammo" 1 {max 31} {value 2}}
             {item "round_safir_m40_irn cm ammo" 1 {max 7} {value 4}}
             {item "round_safir_m40_irn fg ammo" 1 {max 4} {value 4}}
@@ -1166,7 +1172,9 @@
             {item "bullet_raad2_irn sm ammo" 1 {max 4} {value 4}}
             {item "sam358_irn base ammo" 1 {max 2} {value 50}}
             {item "shahed136_rail_irn base ammo" 1 {max 2} {value 70}}
+            {item "shahed238_prr_irn base ammo" 1 {max 2} {value 100}}
             {item "arash2_irn base ammo" 1 {max 5} {value 90}}
+            {item "aras3_rezvan_irn_air ammo" 1 {max 5} {value 50}}
             {item "ababil_t_irn base ammo" 1 {max 2} {value 45}}
             {item "bullet23 ofzt zenite" 10 {max 400} {value 2}}
             {item "bullet23 bzt zenite" 10 {max 200} {value 2}}
@@ -1174,6 +1182,7 @@
             {item "bullet_m107_irn fg ammo" 1 {max 7} {value 20}}
             {item "dezful_irn cl ammo" 1 {max 1} {value 150}}
             {item "fateh110_irn fg ammo" 1 {max 1} {value 150}}
+            {item "fath360_irn fg ammo" 1 {max 4} {value 80}}
             {item "zelzal2_irn fg ammo" 1 {max 1} {value 110}}
             {item "9m38 buk ammo" 1 {max 3} {value 50}}
             {item "Hcb_ammo ammo" 50 {max 450} {value 1}}
@@ -2130,6 +2139,7 @@
 			("irg_heavy_items")
 			(mod "mp"
 				{item "ammo qader_irn_round" 1 {max 1} {value 200}}
+				{item "ammo soumar_irn_round" 1 {max 1} {value 200}}
 				{item "ammo s2_sopka_round" 1 {max 1} {value 200}}
 				{item "ammo luna_m_he" 1 {max 1} {value 225}}
 				{item "ammo r17mp 8f44" 1 {max 2} {value 300}}

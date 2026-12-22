@@ -1,0 +1,43 @@
+; Tiam, manually loaded M68. DIO APFSDS-T at 2 km uses the mod balance value.
+{from "pattern tank_gun"
+	{filling "bullet_tiam_irn" 3}
+	{fireSound "gun/m68"}
+	{reloadSound "Abrams-Reload"}
+	{RecoveryTime 7.5}
+	{rechargeTime 7.5}
+	{range 140 140}
+	("speed" s(737))
+	("100-128caliber")
+	{calibre 15}
+	("damage4" a(200) b(200) c(200) d(200) e(200))
+	("CW_acc_common" mils(0.29))
+	("CW_acc_common_130" mils(0.29))
+	{cursor "cannon_on_apcr"}
+	{cursorReloading "cannon_reload_apcr"}
+	{parameters "bullet_tiam_irn apcr"
+		("CW_APCR_damage_WC1500" penetr_2000m(430))
+		{range 140 140}
+		{RecoveryTime 5.0}
+		("CW_acc_common" mils(0.29))
+		("CW_acc_common_130" mils(0.29))
+		{cursor "cannon_on_apcr"}
+		{cursorReloading "cannon_reload_apcr"}
+		("speed" s(1475))
+	}
+	{parameters "bullet_tiam_irn cm"
+		("CW_acc_common" mils(0.29))
+		("CW_acc_common_130" mils(0.29))
+		{cursor "cannon_on_heat"}
+		{cursorReloading "cannon_reload_heat"}
+		{range 140 140}
+		("speed" s(1174))
+	}
+	{parameters "bullet_tiam_irn fg"
+		("CW_acc_common" mils(0.29))
+		("CW_acc_common_130" mils(0.29))
+		{cursor "cannon_on_fg_4"}
+		{cursorReloading "cannon_reload_fg"}
+		{range 140 140}
+		("speed" s(864))
+	}
+}

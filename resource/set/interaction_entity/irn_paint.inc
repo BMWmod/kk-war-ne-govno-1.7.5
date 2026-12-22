@@ -57,11 +57,15 @@
 {"irn_paint_m60a1_irn" ("irn_paint" olive(m60a1_irn_g) desert(m60a1_irn_s) white(m60a1_irn_w))}
 {"irn_paint_raad2_sph_irn" ("irn_paint" olive(raad2_sph_irn_g) desert(raad2_sph_irn_s) white(raad2_sph_irn_w))}
 {"irn_paint_safir_dshk_irn" ("irn_paint" olive(safir_dshk_irn_g) desert(safir_dshk_irn_s) white(safir_dshk_irn_w))}
+{"irn_paint_samandar_irn" ("irn_paint" olive(samandar_irn_g) desert(samandar_irn_s) white(samandar_irn_w))}
+{"irn_paint_shahed238_prr_irn" ("irn_paint" olive(shahed238_prr_irn_g) desert(shahed238_prr_irn_s) white(shahed238_prr_irn_w))}
+{"irn_paint_hadid110_irn" ("irn_paint" olive(hadid110_irn_g) desert(hadid110_irn_s) white(hadid110_irn_w))}
 {"irn_paint_safir_m40_irn" ("irn_paint" olive(safir_m40_irn_g) desert(safir_m40_irn_s) white(safir_m40_irn_w))}
 {"irn_paint_t72m1_iran" ("irn_paint" olive(t72m1_iran_g) desert(t72m1_iran_s) white(t72m1_iran_w))}
 {"irn_paint_t72s_irn" ("irn_paint" olive(t72s_irn_g) desert(t72s_irn_s) white(t72s_irn_w))}
 {"irn_paint_samavat_irn" ("irn_paint" olive(samavat_irn_g) desert(samavat_irn_s) white(samavat_irn_w))}
 {"irn_paint_majid_aras_irn" ("irn_paint" olive(majid_aras_irn_g) desert(majid_aras_irn_s) white(majid_aras_irn_w))}
+{"irn_paint_aras3_rezvan_irn" ("irn_paint" olive(aras3_rezvan_irn_g) desert(aras3_rezvan_irn_s) white(aras3_rezvan_irn_w))}
 {"irn_paint_tor_m1_irn" ("irn_paint" olive(tor_m1_irn_g) desert(tor_m1_irn_s) white(tor_m1_irn_w))}
 {"irn_paint_zulfiqar-3" ("irn_paint" olive(zulfiqar-3_g) desert(zulfiqar-3_s) white(zulfiqar-3_w))}
 {"irn_paint_chieftain5p_irn" ("irn_paint" olive(chieftain5p_irn_g) desert(chieftain5p_irn_s) white(chieftain5p_irn_w))}
@@ -73,11 +77,14 @@
 {"irn_paint_zelzal2_irn" ("irn_paint" olive(zelzal2_irn_g) desert(zelzal2_irn_s) white(zelzal2_irn_w))}
 {"irn_paint_dezful_irn" ("irn_paint" olive(dezful_irn_g) desert(dezful_irn_s) white(dezful_irn_w))}
 {"irn_paint_fateh110_irn" ("irn_paint" olive(fateh110_irn_g) desert(fateh110_irn_s) white(fateh110_irn_w))}
+{"irn_paint_fath360_irn" ("irn_paint" olive(fath360_irn_g) desert(fath360_irn_s) white(fath360_irn_w))}
+{"irn_paint_soumar_irn" ("irn_paint" olive(soumar_irn_g) desert(soumar_irn_s) white(soumar_irn_w))}
 {"irn_paint_m107_irn" ("irn_paint" olive(m107_irn_g) desert(m107_irn_s) white(m107_irn_w))}
 {"irn_paint_m110_irn" ("irn_paint" olive(m110_irn_g) desert(m110_irn_s) white(m110_irn_w))}
 {"irn_paint_mersad_irn" ("irn_paint" olive(mersad_irn_g) desert(mersad_irn_s) white(mersad_irn_w))}
 {"irn_paint_kavosh_irn" ("irn_paint" olive(kavosh_irn_g) desert(kavosh_irn_s) white(kavosh_irn_w))}
 {"irn_paint_safir74_irn" ("irn_paint" olive(safir74_irn_g) desert(safir74_irn_s) white(safir74_irn_w))}
+{"irn_paint_tiam_irn" ("irn_paint" olive(tiam_irn_g) desert(tiam_irn_s) white(tiam_irn_w))}
 {"irn_paint_zu23_truck_irn" ("irn_paint" olive(zu23_truck_irn_g) desert(zu23_truck_irn_s) white(zu23_truck_irn_w))}
 (include "basij_moto_at_irn.inc")
 {"irn_paint_basij_moto_irn"

@@ -281,9 +281,23 @@
     }
 }
 {selector
+    {type "soumar_irn"}
+    {group
+        {select {class proj_soumar_irn_gps}}
+        {sort distance}
+    }
+}
+{selector
     {type "qader_irn_01"}
     {group
         {sort {in_range 5000} {class proj_qader_irn_01_gps} distance}
+    }
+}
+{selector
+    {type "soumar_irn_01"}
+    {group
+        {select {class proj_soumar_irn_01_gps}}
+        {sort distance}
     }
 }
 {selector

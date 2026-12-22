@@ -618,6 +618,13 @@
     ("v_fov" v(180))
     ("vision_missile")
 }
+{"soumar_terminal"
+    ("radius" r(225))
+    ("uncover" u(225))
+    ("h_fov" h(360))
+    ("v_fov" v(180))
+    ("vision_missile")
+}
 {"s2_sopka_terminal"
     ("radius" r(175))
     ("uncover" u(175))

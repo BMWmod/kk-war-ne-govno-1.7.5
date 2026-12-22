@@ -1,28 +1,53 @@
-; Iranian BTR-50PK, enclosed unarmed troop carrier.
-{game_entity
-    actor
-    (include "/properties/tank_unarmed_M.ext")
+; Iranian BTR-50PK, commander-operated DShK.
+{ArmoredCar
+    (include "/properties/tank_amph.ext")
     (include "/properties/shadow/tank.inc" scale(1.2))
     (include "/properties/selection/vehicle.inc" scale(1.2))
     {texmod "irn_btr50"}
     {collider "tank.light"}
-    {props "light_M" "vision_lev04" "amphibia" "-turret"}
+    {props "light_M" "vision_lev04" "amphibia" "turret_rotator" "with_open_zpu" "btr50_irn"}
     {targetClass "light_tank"}
     {PatherID "amphibia"}
     {volume "body1" {tags "body"} {component "body"}}
     {volume "body2" {tags "body"} {component "body"}}
-    ("armor_light" turret(0 0 0 0) body(13 10 10 7))
+    ("armor_light" turret(7 7 7 7) body(13 10 10 7))
     ("armor_engine" t(30 30 20 22))
 
+    {volume "gun" {tags "gun"} {component "mgun"} {thickness 3}}
+    {volume "gun1" {tags "gun"} {component "mgun"} {thickness 3}}
+    {component "mgun" {RepairTime 10}}
+    {extender "inventory"
+        {weapon "mgun" {mask "weapon mgun"}}
+        {box
+            {item "Dshk_m" filled {user "mgun"}}
+            {item "ammo Hcb_ammo" 950}
+        }
+    }
+    {Weaponry
+        {place "mgun"
+            {LinkBone "dshkm"}
+            {LinkAnimation "off"}
+            {basic}
+            {gunner "gunner"}
+            {charger "gunner"}
+            ("CW_stab_no_stabiliser")
+        }
+    }
+    {sensor
+        {visor "main" {bone "visor1"} {vision "tank_driver"}}
+        {visor "mgun" {bone "visor-mgun"} {vision "vehicle_top_mgun"}}
+    }
     {boarder
         {anm "front"
             {forward {begin "board_tank_right"} {end "seat_passenger"}}
             {reverse {end "emit_tank_2_hold"}}
         }
-        {anm "cupola"
-            {forward {begin "board_tank_left"} {end "seat_passenger"} {base "open"}}
-            {reverse {end "emit_tank_2_hold"} {base "open"}}
+        {anm "gunner"
+            {forward {begin "board_tank_left"} {end "seat_gunner_stand"}}
+            {reverse {end "board_tank_left" -1}}
         }
+        {door "emit2"}
+        {link "emit2" "gunner" {anm "gunner"} {forward putoff} {reverse puton}}
         {anm "open_left"
             {forward {begin "board_tank_right"} {end "seat_passenger"} {base "openl"}}
             {reverse {end "emit_body" 1} {base "openl"}}
@@ -43,7 +68,9 @@
         }
     )
     ("btr50_irn_seat" place(driver) door(emit1) group(crew) animation(front))
-    ("btr50_irn_seat" place(commander) door(emit2) group(crew) animation(cupola))
+    {placer
+        {place "gunner" {group "crew"} {linkbone "gunner"} {turnoff {targetable 0}} {visor "mgun"} {openForCrush}}
+    }
     ("btr50_irn_seat" place(seat1) door(emit3) group(passengers) animation(open_left))
     ("btr50_irn_seat" place(seat2) door(emit4) group(passengers) animation(open_right))
     ("btr50_irn_seat" place(seat3) door(emit3) group(passengers) animation(open_left))
@@ -58,7 +85,6 @@
 
     {placer
         {place "driver" {visor "driver"}}
-        {place "commander" {visor "main"}}
     }
     {mass 14500}
     {props "gml_drive" "gml_v41" "cwfs_fuel_400"}

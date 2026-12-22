@@ -206,6 +206,7 @@
         }
 )
 (define "aviation_in_IR_and_optic_spectre"
+        {hadid110_irn (* %optic 0.64) {visible (* %optic 1.16)}}
         {stealth_plane (* %optic 1.57)
             {firing (* %firing_ir (* %optic 1.75))}
             {visible (* %optic 1.65)}
@@ -273,6 +274,7 @@
 (define "aviation_invisible"
         {stealth_plane  0.001}
         {small_UAV  0.001}
+        {hadid110_irn  0.001}
         {UAV  0.001}
         {plane  0.001}
         {helicopter  0.001}
@@ -305,6 +307,7 @@
 )
 (define "small_UAV_in_rad_spectre"
         {small_UAV  (* %radar 3.0)            {still (* %stand_radar (* %radar 1.4))}}
+        {hadid110_irn (* %radar 2.1) {still (* %stand_radar (* %radar 1.12))}}
 )
 (define "aviation_in_rad_spectre"
         {UAV  (* %radar 3.5)            {still (* %stand_radar (* %radar 1.4))}}
@@ -361,6 +364,7 @@
         ("ground_veh_invisible")
         ("stealth_plane_in_rad_spectre" radar(1) stand_radar(1))
         {small_UAV  4.4            {still 1.4}}
+        {hadid110_irn 3.3 {still 1.12}}
         {UAV  4.4            {still 1.4}}
         {plane  5.2 {still 1.8}}
         {helicopter  3.5 {still 2}}
@@ -604,6 +608,7 @@
         {small_UAV 0.001
 			{visible %r}
 		}
+        {hadid110_irn 0.001 {visible %r}}
         {UAV 0.001
 			{visible %r}
         }
@@ -1086,6 +1091,7 @@
         {small_UAV 0.001
 			{firing 1.2}
 		}
+        {hadid110_irn 0.001 {firing 1.2}}
         {UAV 0.001
 			{firing 0.8}
         }

@@ -458,6 +458,17 @@
 			}
 			{movement {speed_kph 156} {max_speed_kph 156}}
 		}
+		{"actor_state"
+			{selector
+				{source advanced}
+				{ignore_captured_by_user 0}
+				{group
+					{select {tag {tag gml_speed_pending}}}
+					{include {prop {prop gml_v110}}}
+				}
+			}
+			{movement {speed_kph 220} {max_speed_kph 220}}
+		}
 		{"entity_state"
 			{selector
 				{ignore_captured_by_user 0}

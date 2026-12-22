@@ -48,6 +48,19 @@
 				{"ir_rpg" "<c(FFFFFF)>Гранатомётчик Артеша</c>"}
 				{"ir_rpg_assist" "<c(FFFFFF)>Помощник гранатомётчика</c>"}
 				{"ir_marksman" "<c(FFFFFF)>Марксман Артеша</c>"}
+				{"ir_mountain_leader" "<c(FFFFFF)>Командир отделения горнострелков Артеша</c>"}
+				{"ir_mountain_mg" "<c(FFFFFF)>Пулемётчик горнострелков Артеша</c>"}
+				{"ir_mountain_mg_assist" "<c(FFFFFF)>Помощник пулемётчика горнострелков Артеша</c>"}
+				{"ir_mountain_rpg" "<c(FFFFFF)>Гранатомётчик горнострелков Артеша</c>"}
+				{"ir_mountain_rpg_assist" "<c(FFFFFF)>Помощник гранатомётчика горнострелков Артеша</c>"}
+				{"ir_mountain_rifle" "<c(FFFFFF)>Стрелок горнострелков Артеша</c>"}
+				{"ir_mountain_marksman" "<c(FFFFFF)>Марксман горнострелков Артеша</c>"}
+				{"ir_marine_leader" "<c(FFFFFF)>Командир отделения морской пехоты Ирана</c>"}
+				{"ir_marine_mg" "<c(FFFFFF)>Пулемётчик морской пехоты Ирана</c>"}
+				{"ir_marine_mg_assist" "<c(FFFFFF)>Помощник пулемётчика морской пехоты Ирана</c>"}
+				{"ir_marine_rpg" "<c(FFFFFF)>Гранатомётчик морской пехоты Ирана</c>"}
+				{"ir_marine_rifle" "<c(FFFFFF)>Стрелок морской пехоты Ирана</c>"}
+				{"ir_marine_sapper" "<c(FFFFFF)>Сапёр морской пехоты Ирана</c>"}
 				{"ir_vdv_leader" "<c(FFFFFF)>Командир отделения ВДВ Артеша</c>"}
 				{"ir_vdv_rifle" "<c(FFFFFF)>Стрелок ВДВ Артеша</c>"}
 				{"ir_vdv_mg" "<c(FFFFFF)>Пулемётчик ВДВ Артеша</c>"}
@@ -72,6 +85,8 @@
 				{"ir_guards_mg" "<c(FFFFFF)>Пулемётчик КСИР</c>"}
 				{"ir_guards_assist" "<c(FFFFFF)>Помощник пулемётчика КСИР</c>"}
 {"meraj521_operator" "<c(FFFFFF)>Оператор Meraj-521</c>"}
+{"dideban_irn_operator" "<c(FFFFFF)>Оператор Dideban</c>"}
+                {"dideban_irn_guard" "<c(FFFFFF)>Стрелок прикрытия Dideban</c>"}
                 {"meraj521_guard" "<c(FFFFFF)>Стрелок прикрытия КСИР</c>"}
 				{"ir_guards_rpg" "<c(FFFFFF)>Гранатомётчик КСИР</c>"}
 				{"ir_assault" "<c(FFFFFF)>Штурмовик КСИР</c>"}
@@ -81,6 +96,7 @@
 {"ir_nohed_mg" "<c(FFFFFF)>Пулемётчик NOHED</c>"}
 {"ir_nohed_marksman" "<c(FFFFFF)>Марксман NOHED</c>"}
 {"ir_nohed_rpg" "<c(FFFFFF)>Гранатомётчик NOHED</c>"}
+{"ir_nohed_ghadir" "<c(FFFFFF)>Гранатомётчик NOHED с РПГ-29 Ghadir</c>"}
 {"ir_nohed_sapper" "<c(FFFFFF)>Сапёр NOHED</c>"}
 {"ir_quds_leader" "<c(FFFFFF)>Командир «Аль-Кудс»</c>"}
 				{"ir_quds" "<c(FFFFFF)>Стрелок «Аль-Кудс»</c>"}

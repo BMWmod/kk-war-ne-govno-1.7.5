@@ -1,0 +1,47 @@
+{Skeleton
+	{animation
+		{sequence "move" {Speed 0.6}}
+	}
+	{bone "body"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "terminal.ply"}
+		{bone "kolpak"
+			{Parameters "ID=body;"}
+			{Position -16.526 0 0.5999975}
+			{VolumeView "kolpak.ply"}
+			{bone "propeller_work1"
+				{Visibility 0}
+				{VolumeView "propeller_work1.ply"}
+			}
+		}
+	}
+}
+{Volume "select"
+	{Box 39.1857 2.64678 33.3115}
+	{Bone "body"}
+	{Matrix34
+		0.857	0	0
+		0	0	0.857
+		0	-0.857	0
+		0.521183	0.78101	0.845798
+	}
+}
+{Volume "body"
+	{Box 29 2.73 2.73}
+ {Position -1.3 0 0.6}
+	{Bone "body"}
+}
+{Extender "preview"
+	{Stuff
+		{camera {origin 47.1027 -91.7563 15.2978} {lookat 1.33385 -4.0601 1.88165} {fov 16.5929} {horizon 2.83048}}
+		{lights
+			{"0" {type point} {position 4.23843 -5.67377 11.8156}}
+			{"1" {type directional} {direction -0.0793779 0.377597 -0.317993}}
+			{"2" {type point} {position -4.39621 -4.88662 9.04809}}
+		}
+	}
+}

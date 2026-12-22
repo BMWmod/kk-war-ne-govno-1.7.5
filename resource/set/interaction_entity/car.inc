@@ -5538,6 +5538,7 @@
 }
 (include "safir_m40_irn.inc")
 (include "majid_aras_irn.inc")
+(include "aras3_rezvan_irn.inc")
 (include "safir_toophan_irn.inc")
 (include "pirooz_irn.inc")
 (include "toofan_mrap_irn.inc")
@@ -5545,6 +5546,7 @@
 (include "arash2_irn.inc")
 (include "dezful_irn.inc")
 (include "fateh110_irn.inc")
+(include "fath360_irn.inc")
 (include "kavosh_irn.inc")
 (include "zu23_truck_irn.inc")
 

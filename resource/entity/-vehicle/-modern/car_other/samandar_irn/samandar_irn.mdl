@@ -1,0 +1,80 @@
+{Skeleton
+ {Animation
+  {Sequence "start"}
+  {Sequence "stop"}
+ }
+ {Bone revolute "basis"
+  {Limits 0 0}
+  {Parameters "Wheelradius=0.3625;SteerMax=32;"}
+  {Orientation 1 0 0  0 -1 0  0 0 1}
+  {Bone "emit1" {Matrix34 0 -1 0  1 0 0  0 0 1  -9 25 0}}
+  {Bone "emit2" {Matrix34 0 1 0  -1 0 0  0 0 1  -9 -25 0}}
+  {Bone "emit3" {Matrix34 0 -1 0  1 0 0  0 0 1  -16 26 0}}
+  {Bone "body"
+   {Parameters "ID=body;"}
+   {Position 0 0 12}
+   {VolumeView "body.ply"}
+   {Bone "frame" {VolumeView "frame.ply"}}
+   {Bone "cabin" {VolumeView "cabin.ply"}}
+   {Bone "stowage" {VolumeView "stowage.ply"}}
+   {Bone "spare" {VolumeView "spare.ply"}}
+   {Bone "engine" {Parameters "ID=engine;"} {Position -32 0 2.7}}
+   {Bone "driver" {Matrix34 0.9703 0 0.2419  0 1 0  -0.2419 0 0.9703  -7.65 6.9 -5.08}}
+   {Bone "seat1" {Matrix34 0.9563 0 0.2924  0 1 0  -0.2924 0 0.9563  -7.28 -6.9 -4.81}}
+   {Bone "seat2" {Matrix34 0.9962 0 0.0872  0 1 0  -0.0872 0 0.9962  -21.67 0 0.42}}
+   {Bone "visor1" {Position -7.1 6.9 16.9}}
+   {Bone "visor" {Position -18 0 23.2}}
+   {Bone "fxfire1" {Position -33 0 6}}
+   {Bone "fxfire2" {Position -21 -5 1}}
+   {Bone "fxsteam" {Position -36 2 6.5}}
+   {Bone "fxlight" {Position 30.75 0 1.3}}
+   {Bone "headlightl" {Position 30.75 4 1.3}}
+   {Bone "headlightr" {Position 30.75 -4 1.3}}
+   {Bone "fxstop1" {Matrix34 -1 0 0  0 -1 0  0 0 1  -40.54 8 4}}
+   {Bone "fxstop2" {Matrix34 -1 0 0  0 -1 0  0 0 1  -40.54 -8 4}}
+   {Bone "fxsmoke1" {Matrix34 -1 0 0  0 -1 0  0 0 1  -42.1 9.7 7.2}}
+  }
+  {Bone revolute "steer_l1"
+   {Matrix34 1 0 0  0 -1 0  0 0 -1  26 16 7.25}
+   {Bone revolute "wheell1"
+    {Parameters "ID=wheelleft1;"}
+    {Orientation 1 0 0  0 0 1  0 -1 0}
+    {VolumeView "wheel_l.ply"}
+   }
+  }
+  {Bone revolute "wheell2"
+   {Parameters "ID=wheelleft2;"}
+   {Matrix34 1 0 0  0 0 -1  0 1 0  -26 16 7.25}
+   {VolumeView "wheel_l.ply"}
+  }
+  {Bone "fxtracel1" {Matrix34 1 0 0  0 -1 0  0 0 -1  26 16 0.02}}
+  {Bone "fxtracel2" {Matrix34 1 0 0  0 -1 0  0 0 -1  -26 16 0.02}}
+  {Bone revolute "steer_r1"
+   {Matrix34 1 0 0  0 -1 0  0 0 -1  26 -16 7.25}
+   {Bone revolute "wheelr1"
+    {Parameters "ID=wheelright1;"}
+    {Orientation 1 0 0  0 0 1  0 -1 0}
+    {VolumeView "wheel_r.ply"}
+   }
+  }
+  {Bone revolute "wheelr2"
+   {Parameters "ID=wheelright2;"}
+   {Matrix34 1 0 0  0 0 -1  0 1 0  -26 -16 7.25}
+   {VolumeView "wheel_r.ply"}
+  }
+  {Bone "fxtracer1" {Matrix34 1 0 0  0 -1 0  0 0 -1  26 -16 0.02}}
+  {Bone "fxtracer2" {Matrix34 1 0 0  0 -1 0  0 0 -1  -26 -16 0.02}}
+ }
+}
+{Volume "body" {Box 44 26 3} {Bone "body"} {Position -4 0 -1.1}}
+{Volume "body1" {Box 15 16 3.8} {Bone "body"} {Position 23.7 0 1.5}}
+{Volume "body2" {Box 17 23 3.5} {Bone "body"} {Position 11.6 0 5.85}}
+{Volume "body3" {Box 30 1 5} {Bone "body"} {Position 0 13.5 0.6}}
+{Volume "body4" {Box 30 1 5} {Bone "body"} {Position 0 -13.5 0.6}}
+{Volume "cabin" {Box 2 25 5} {Bone "body"} {Position 2.45 0 7}}
+{Volume "engine" {Box 11 15 8.5} {Bone "engine"}}
+{Volume "fuel" {Box 10 10 4} {Bone "body"} {Position -21 0 0.8}}
+{Volume "wheelleft1" {Cylinder 7.25 6.4} {Bone "wheell1"} {Position 0 0 0}}
+{Volume "wheelleft2" {Cylinder 7.25 6.4} {Bone "wheell2"} {Position 0 0 0}}
+{Volume "wheelright1" {Cylinder 7.25 6.4} {Bone "wheelr1"} {Position 0 0 0}}
+{Volume "wheelright2" {Cylinder 7.25 6.4} {Bone "wheelr2"} {Position 0 0 0}}

@@ -437,6 +437,7 @@
 
 ;Storm Shadow GPS markers live 45 s instead of the generic 25 s
 (include "qader_irn.inc")
+(include "soumar_irn.inc")
 {"s2_sopka"
     {on fire "gun" overload
         ("low_speed_bullet")
@@ -537,6 +538,7 @@
 {"gml_v72"}
 {"gml_v74"}
 {"gml_v78"}
+{"gml_v110"}
 
 ;Iron Dome launcher (model from Nobody Except Us 2.0.25): 20 Tamir in one weapon. The pack does not turn, so the missile leaves along the aim bone gun_rot and engages all round
 {"iron_dome"
