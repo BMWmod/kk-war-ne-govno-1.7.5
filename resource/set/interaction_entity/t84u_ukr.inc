@@ -9,6 +9,24 @@
 		("cw_check_shooting" weap_id(mgun))
 	}
 	{on break overload
+		;a spent section of the side armour takes its whole skirt block with it (the block comes off by the same rule as after a blast)
+		{if component "d_a18"
+			{components "shieldl2" break}
+		else component "d_a19"
+			{components "shieldl3" break}
+		else component "d_a20"
+			{components "shieldl4" break}
+		else component "d_a21"
+			{components "shieldl4" break}
+		else component "d_a22"
+			{components "shieldr2" break}
+		else component "d_a23"
+			{components "shieldr3" break}
+		else component "d_a24"
+			{components "shieldr4" break}
+		else component "d_a25"
+			{components "shieldr4" break}
+		}
 		{if component "APU"
 			{if not tagged "destroyed"
 				{damage_report "APU" "component/armored/APU_damaged"}
