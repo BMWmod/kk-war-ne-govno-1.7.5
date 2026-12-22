@@ -1,0 +1,220 @@
+;MAN KAT1 4x4 "LKW 5t mil gl", second model (2026-12-22): own mesh and pictures after photographs, on the measures of the present 4x4 and of the 8x8 cab; written by stage.py
+{Skeleton
+	{bone revolute "basis"
+		{parameters "Wheelradius=0.62;SteerMax=35;"}
+		{limits 0 0}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone revolute "pivot_back"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-45	0	12.1
+			}
+			{bone revolute "spring_r"
+				{Position 0	16.93	0}
+				{bone revolute "wheelright2"
+					{parameters "ID=wheelright2;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	3.77	0
+					}
+					{VolumeView "wheelr.ply"}
+				}
+			}
+			{bone revolute "spring_l"
+				{Position 0	-16.93	0}
+				{bone revolute "wheelleft2"
+					{parameters "ID=wheelleft2;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	-3.77	0
+					}
+					{VolumeView "wheell.ply"}
+				}
+			}
+		}
+		{bone revolute "pivot_front"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				45	0	12.1
+			}
+			{bone revolute "steer_r"
+				{Position 0	16.93	0}
+				{bone revolute "wheelright1"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	3.77	0
+					}
+					{VolumeView "wheelr.ply"}
+				}
+			}
+			{bone revolute "steer_l"
+				{Position 0	-16.93	0}
+				{bone revolute "wheelleft1"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	-3.77	0
+					}
+					{VolumeView "wheell.ply"}
+				}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{animation
+				{sequence "break" {file "body_b.anm"}}
+			}
+			{Position 0	0	20}
+			{VolumeView "body.ply"}
+			{bone "bodyback"
+				{parameters "ID=bodyback;"}
+				{animation
+					{sequence "break" {file "bodyback_b.anm"}}
+				}
+				{Position -35.2	0	17}
+				{VolumeView "bodyback_open.ply"}
+				{bone "man_ammo"
+					{parameters "ID=bodyback;"}
+					{Position 0	0	7}
+					{VolumeView "load_avia.ply"}
+				}
+			}
+			{bone "nomer_back"
+				{parameters "ID=bodyback;"}
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-85.41	11.7	3.3
+				}
+				{VolumeView "nomer_back.ply"}
+			}
+			{bone "enumerator01"
+				{Matrix34
+					0	-1	0
+					0	0	1
+					-1	0	0
+					-85.41	11.7	3.3
+				}
+				{VolumeView "enumerator01.ply"}
+			}
+			{bone "cabin"
+				{parameters "ID=cabin;"}
+				{animation
+					{sequence "break" {file "cabin_b.anm"}}
+				}
+				{Position 48	0	15}
+				{VolumeView "cabin.ply"}
+				{bone "window2"
+					{parameters "ID=window2;"}
+					{Position 22.5	-11.3	10.4}
+					{VolumeView "window2.ply"}
+				}
+				{bone "window1"
+					{parameters "ID=window1;"}
+					{Position 22.5	11.3	10.4}
+					{VolumeView "window1.ply"}
+				}
+				{bone "doorl"
+					{parameters "ID=cabin;"}
+					{Position 21.74	24.185	2}
+					{VolumeView "doorl.ply"}
+					{bone "window3"
+						{parameters "ID=window3;"}
+						{Position -10.54	-0.483	6.6}
+						{VolumeView "window3.ply"}
+					}
+				}
+				{bone "doorr"
+					{parameters "ID=cabin;"}
+					{Position 21.74	-24.185	2}
+					{VolumeView "doorr.ply"}
+					{bone "window4"
+						{parameters "ID=window4;"}
+						{Position -10.54	0.483	6.6}
+						{VolumeView "window4.ply"}
+					}
+				}
+				{bone "salon"
+					{parameters "ID=cabin;"}
+					{Position 10	0	3}
+					{VolumeView "salon.ply"}
+				}
+				{bone "engine"
+					{parameters "ID=engine;"}
+					{animation
+						{sequence "break" {file "engine_b.anm"}}
+					}
+					{Position -15.36	23.746	7.8}
+					{VolumeView "engine.ply"}
+				}
+				{bone "spare_wheel"
+					{parameters "ID=cabin;"}
+					{Position -15.2	-17.1	8.8}
+					{VolumeView "spare_wheel.ply"}
+				}
+				{bone "nomer"
+					{parameters "ID=body;"}
+					{Position 25.31	0	-10.94}
+					{VolumeView "nomer.ply"}
+				}
+				{bone "enumerator"
+					{Matrix34
+						0	1	0
+						0	0	1
+						1	0	0
+						25.31	0	-10.94
+					}
+					{VolumeView "enumerator.ply"}
+				}
+			}
+			{bone "fuel"
+				{parameters "ID=body;"}
+				{Position -7.1	17.6	3.8}
+				{VolumeView "fuel.ply"}
+			}
+			{bone "detail2"
+				{parameters "ID=body;"}
+				{Position -65.8	21.4	4}
+				{VolumeView "detail2.ply"}
+			}
+		}
+	}
+}
+{Volume "wheelleft1"
+	{Cylinder 12.4 7.6}
+	{Bone "wheelleft1"}
+	{Position 0	0	0}
+}
+{Volume "wheelleft2"
+	{Cylinder 12.4 7.6}
+	{Bone "wheelleft2"}
+	{Position 0	0	0}
+}
+{Volume "wheelright1"
+	{Cylinder 12.4 7.6}
+	{Bone "wheelright1"}
+	{Position 0	0	0}
+}
+{Volume "wheelright2"
+	{Cylinder 12.4 7.6}
+	{Bone "wheelright2"}
+	{Position 0	0	0}
+}

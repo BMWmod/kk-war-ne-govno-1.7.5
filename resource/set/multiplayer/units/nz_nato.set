@@ -76,9 +76,9 @@
       
 
 ;===============================Вспомогательные войска===========================================                                   
- {"man_ammo" {fore 1} ("vs_nation" c(600) sc(50) g(supply5) b(supl) brig(common) s(nato) crew_nation(frg) i(1) cw(0) cp(-2) t(all_nz    ) n(2)               ) }
- {"man_repair" {fore 1} ("veger" c(240) sc(25) g(supply6) b(supl) brig(common) s(nato) crew_nation(frg) i(2) cw(0) cp(-2) t(all_nz    ) n(2)               ) }
- {"man_tanker" {fore 1} ("veger" c(240) sc(25) g(fuel) b(supl) brig(common) s(nato) crew_nation(frg) i(3) cw(0) cp(-2) t(all_nz    ) n(2)               ) }
+ {"man_ammo" {fore 1} ("v_explicit" c(600) sc(50) g(supply5) b(supl) brig(common) s(nato) crew_nation(frg) i(1) cw(0) cp(-2) t(all_nz    ) n(2)               ) {content "man_ammo_v2 ( mp2/frg/vehicle_supporter:2 )"} }
+ {"man_repair" {fore 1} ("v_explicit" c(240) sc(25) g(supply6) b(supl) brig(common) s(nato) crew_nation(frg) i(2) cw(0) cp(-2) t(all_nz    ) n(2)               ) {content "man_repair_v2 ( mp2/frg/engineer:2 )"} }
+ {"man_tanker" {fore 1} ("v_explicit" c(240) sc(25) g(fuel) b(supl) brig(common) s(nato) crew_nation(frg) i(3) cw(0) cp(-2) t(all_nz    ) n(2)               ) {content "man_tanker_v2 ( mp2/frg/engineer:2 )"} }
                            
 ("squad_with11types_custom" name(tankman) f(1)  c(1) cost(15) g(eng) b(supl) brig(common) side(nato) crew_nation(pol)    t(all_nz    ) info(tankman) c1(tankman:1)              ) 
 ("squad_with11types_custom" name(vehicle_supporter) f(1)  c(30) cost(15) g(support) b(supl) brig(common) side(nato) crew_nation(frg)    t(all_nz    ) info(vehicle_supporter) c1(vehicle_supporter:2)              ) 
@@ -112,12 +112,12 @@
 
 	  
                           
- {"man_avia" {fore 1} ("vs_nation" c(2000) sc(100) g(supairn) b(nrf_hqcar) brig(nrf) s(nato) crew_nation(brit) i(14) cw(0) cp(-2) t(all_nz aircraft   ) n(2)               ) }
+ {"man_avia" {fore 1} ("v_explicit" c(2000) sc(100) g(supairn) b(nrf_hqcar) brig(nrf) s(nato) crew_nation(brit) i(14) cw(0) cp(-2) t(all_nz aircraft   ) n(2)               ) {content "man_avia_v2 ( mp2/brit/vehicle_supporter:2 )"} }
                                    
 ;===============================NATO_ARTILERY===========================================                                   
                            
  {"l118" {fore 0.75} ("vartgb" c(600) sc(100) g(art) b(abn_hqcar) brig(abn) s(nato)  i(2) cw(5) cp(20) t(all_nz art support_frontline  ) n(2) c1(pinzgauer_710m) c2(l118) n1(vehicle_supporter:2) n2(vehicle_supporter:2)           ) }
- {"fh-70" {fore 0.5} ("vartg" c(600) sc(170) g(art) b(abn_hqcar) brig(abn) s(nato)  i(3) cw(5) cp(25) t(all_nz art support_frontline  ) n(2) c1(man_passenjer) c2(fh-70) n1(vehicle_supporter:2) n2(vehicle_supporter:2)           ) }
+ {"fh-70" {fore 0.5} ("vartg" c(600) sc(170) g(art) b(abn_hqcar) brig(abn) s(nato)  i(3) cw(5) cp(25) t(all_nz art support_frontline  ) n(2) c1(man_passenjer_v2) c2(fh-70) n1(vehicle_supporter:2) n2(vehicle_supporter:2)           ) }
  
  {"as_90" ("v_nation" c(300) brig(abn) t(all_nz art nobot) s(nato) n(5) crew_nation(frg) g(extra9)   sc(300) b(abn_hqcar) i(55) cw(0) cp(55))   {fore -2.0}}                           
  {"pzh2000" {fore 0.45} ("v_nation" c(1500) sc(480) g(art2) b(abn_hqcar) brig(abn) s(nato) crew_nation(frg) i(5) cw(0) cp(70) t(all_nz art   ) n(5)               ) }
@@ -151,7 +151,7 @@
   {"eurofighter_aa" {fore 0.3} ("air_nation" c(2000) sc(300) g(antiair) b(natoaa_hqcar) brig(nato_aa) s(nato) crew_nation(brit) i(100) cw(0) cp(50) t(all_nz aircraft aat support_frontline  ) n(1)               ) }
 
 
- {"man_art" {fore 1} ("vs_nation" c(300) sc(100) g(supply4) b(natoaa_hqcar) brig(nato_aa) s(nato) crew_nation(frg) i(6) cw(0) cp(-2) t(all_nz supply support_frontline  ) n(2)               ) }
+ {"man_art" {fore 1} ("v_explicit" c(300) sc(100) g(supply4) b(natoaa_hqcar) brig(nato_aa) s(nato) crew_nation(frg) i(6) cw(0) cp(-2) t(all_nz supply support_frontline  ) n(2)               ) {content "man_art_v2 ( mp2/frg/vehicle_supporter:2 )"} }
  
 ;===============================Bundeswehr====BUND=======================================                                   
 
@@ -162,9 +162,9 @@
 {"boxer_gun_B" ("v_explicit" c(450) c1(boxer_gun)brig(bund) t(all_nz inf_nato infantry) s(nato) n(3) n1(tankman:3) g(bmp4)  sc(110) b(bund_hqcar) i(421) cw(20) cp(15)) {content "boxer_gun ( mp2/frg/tankman:3 )"}  {fore 1}}
 {"puma_noptur_B" ("v_explicit" c(400) c1(puma_noptur)brig(bund) t(all_nz inf_nato infantry) s(nato) n(3) n1(tankman:3) g(bmp4)  sc(80) b(bund_hqcar) i(431) cw(20) cp(25)) {content "puma_noptur ( mp2/frg/tankman:3 )"}  {fore 0}}
 
-{"man_passenjeri" ("v_explicit" c(120) c1(man_passenjer)brig(bund) t(all_nz inf_nato infantry) s(nato) n(3)
+{"man_passenjeri" ("v_explicit" c(120) c1(man_passenjer_v2)brig(bund) t(all_nz inf_nato infantry) s(nato) n(3)
   n1(vehicle_supporter:2) n2(frg_com:1) n3(frg_gren:1) n4(frg_rpg:1) n5(frg_mgun:1) n6(frg_rifleman:1) n7(frg_rpghelp:1) n8(frg_rpg2:1) 
-  g(first_inf1)  sc(70) b(bund_hqcar) i(1) cw(0) cp(5)) {content "man_passenjer ( mp2/frg/vehicle_supporter:2 mp2/frg/frg_com:1 mp2/frg/frg_gren:1 mp2/frg/frg_rpg:1 mp2/frg/frg_mgun:1 mp2/frg/frg_rifleman:1 mp2/frg/frg_rpghelp:1 mp2/frg/frg_rpg2:1 )"}  {fore 1}
+  g(first_inf1)  sc(70) b(bund_hqcar) i(1) cw(0) cp(5)) {content "man_passenjer_v2 ( mp2/frg/vehicle_supporter:2 mp2/frg/frg_com:1 mp2/frg/frg_gren:1 mp2/frg/frg_rpg:1 mp2/frg/frg_mgun:1 mp2/frg/frg_rifleman:1 mp2/frg/frg_rpghelp:1 mp2/frg/frg_rpg2:1 )"}  {fore 1}
 }
 {"marder_1a3i" ("v_explicit" c(300) c1(marder_1a3)brig(bund) t(all_nz inf_nato infantry) s(nato) n(3) n1(tankman:3) n2(frg_com:1) n3(frg_gren:1) n4(frg_rpg:1) n5(frg_mgun:1) n6(frg_rifleman:1) n7(frg_rpg2:1) g(bmp1)  sc(111) b(bund_hqcar) i(39) cw(0) cp(5)) {content "marder_1a3 ( mp2/frg/tankman:3 mp2/frg/frg_com:1 mp2/frg/frg_gren:1 mp2/frg/frg_rpg:1 mp2/frg/frg_mgun:1 mp2/frg/frg_rifleman:1 mp2/frg/frg_rpg2:1 )"}  {fore 1}}
 {"boxer_gmgi" ("v_explicit" c(400) c1(boxer_gmg)brig(bund) t(all_nz inf_nato infantry) s(nato) n(3) n1(tankman:3) n2(frg_com:1) n3(frg_gren:1) n4(frg_rpg:1) n5(frg_mgun:1) n6(frg_rifleman:1) n7(frg_rpghelp:1) n8(frg_rpg2:1) g(bmp2)  sc(145) b(bund_hqcar) i(40) cw(20) cp(20)) {content "boxer_gmg ( mp2/frg/tankman:3 mp2/frg/frg_com:1 mp2/frg/frg_gren:1 mp2/frg/frg_rpg:1 mp2/frg/frg_mgun:1 mp2/frg/frg_rifleman:1 mp2/frg/frg_rpghelp:1 mp2/frg/frg_rpg2:1 )"}  {fore 1}}
@@ -254,7 +254,7 @@
  {"puma_noptur" {fore 0} ("h" c(900) sc(50) g(nzt) b(nzt) brig(bund) s(nato)  i(0) cw(20) cp(55) t(nzt    ) n(2)               ) }
  {"renault_gbc_180" {fore 0} ("h" c(900) sc(1) g(nzt) b(nzt) brig(bund) s(nato)  i(0) cw(0) cp(0) t(nzt    ) n(2)               ) }
  {"man_sx44" {fore 0} ("h" c(900) sc(1) g(nzt) b(nzt) brig(bund) s(nato)  i(0) cw(0) cp(0) t(nzt    ) n(2)               ) }
- {"man_passenjer" {fore 0} ("h" c(900) sc(1) g(nzt) b(nzt) brig(common) s(nato)  i(0) cw(0) cp(0) t(nzt    ) n(2)               ) }
+ {"man_passenjer" {fore 0} ("v_explicit" c(900) sc(1) g(nzt) b(nzt) brig(common) s(nato)  i(0) cw(0) cp(0) t(nzt    ) n(2)               ) {content "man_passenjer_v2 ( mp2/nato/vertpilot:2)"} }
  {"warrior" {fore 0} ("h" c(900) sc(15) g(nzt) b(nzt) brig(gb) s(nato)  i(0) cw(30) cp(15) t(nzt    ) n(2)               ) }
  {"fv432_mk2" {fore 0} ("h" c(900) sc(10) g(nzt) b(nzt) brig(gb) s(nato)  i(0) cw(30) cp(5) t(nzt    ) n(2)               ) }
  {"boxer_gun_noptur_gb" {fore 0} ("h" c(900) sc(20) g(nzt) b(nzt) brig(gb) s(nato)  i(0) cw(20) cp(35) t(nzt    ) n(2)               ) }

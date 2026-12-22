@@ -583,9 +583,9 @@
 			;fr
 				;amx10rcr
 					{"amx10rc"							"<c(FFFFFF)e(shadow)>AMX-10RC</c>"}
-					{"amx10rc_v2"							"<c(FFFFFF)e(shadow)>AMX-10RC v2</c>"}
+					{"amx10rc_v2"							"<c(FFFFFF)e(shadow)>AMX-10RC</c>"}
 					{"amx10rcr"							"<c(FFFFFF)e(shadow)>AMX-10RCR</c>"}
-					{"amx10rcr_v2"							"<c(FFFFFF)e(shadow)>AMX-10RCR v2</c>"}
+					{"amx10rcr_v2"							"<c(FFFFFF)e(shadow)>AMX-10RCR</c>"}
 				;vbi_reco
 					{"vbl_anf"							"<c(FFFFFF)e(shadow)>VBL - AN-F1 7.62</c>"}
 					{"vbl_milan"						"<c(FFFFFF)e(shadow)>VBL Milan</c>"}
@@ -692,9 +692,9 @@
 				{"brdm2_atgm"							"<c(FFFFFF)e(shadow)>9П148 Конкурс</c>"}
 				{"brdm2_strela"							"<c(FFFFFF)e(shadow)>9К31 Стрела-1</c>"}
 				{"btr60"								"<c(FFFFFF)e(shadow)>БТР-60ПБ</c>"}
-				{"btr60_v2"								"<c(FFFFFF)e(shadow)>БТР-60ПБ v2</c>"}
+				{"btr60_v2"								"<c(FFFFFF)e(shadow)>БТР-60ПБ</c>"}
 				{"btr70"								"<c(FFFFFF)e(shadow)>БТР-70 Обр.1972</c>"}
-				{"btr70_v2"								"<c(FFFFFF)e(shadow)>БТР-70 v2</c>"}
+				{"btr70_v2"								"<c(FFFFFF)e(shadow)>БТР-70 Обр.1972</c>"}
 				{"btr90"								"<c(FFFFFF)e(shadow)>БТР-90 Росток</c>"}
 				{"bumerang_k-16"						"<c(FFFFFF)e(shadow)>K-16 Бумеранг</c>"}
 				{"bumerang_k-17"						"<c(FFFFFF)e(shadow)>K-17 Бумеранг</c>"}
@@ -734,9 +734,10 @@
 				{"m1296"								"<c(FFFFFF)e(shadow)>M1296 Stryker Dragoon</c>"}
 				{"m1134"								"<c(FFFFFF)e(shadow)>M1134 Stryker ATGM</c>"}
 				{"M163"									"<c(FFFFFF)e(shadow)>M163 VADS</c>"}
-				{"m163_v2"									"<c(FFFFFF)e(shadow)>M163 VADS v2</c>"}
+				{"m163_v2"									"<c(FFFFFF)e(shadow)>M163 VADS</c>"}
+				{"m163_isr"								"<c(FFFFFF)e(shadow)>M163 VADS</c>"}
 				{"m163machbet"							"<c(FFFFFF)e(shadow)>Machbet</c>"}
-				{"m163machbet_v2"							"<c(FFFFFF)e(shadow)>Machbet v2</c>"}
+				{"m163machbet_v2"							"<c(FFFFFF)e(shadow)>Machbet</c>"}
 				{"m2_adats"								"<c(FFFFFF)e(shadow)>ADATS</c>"}
 				{"nasams_ii_launcher"					"<c(FFFFFF)e(shadow)>NASAMS 2</c>"}
 				{"shorad"								"<c(FFFFFF)e(shadow)>M-SHORAD</c>"}
@@ -872,13 +873,19 @@
 				{"dingo2a2_gun"							"<c(FFFFFF)e(shadow)>ATF Dingo 2A2</c>"}
 				;man
 					{"man_ammo"							"<c(FFFFFF)e(shadow)>Боеприпасы общ. MAN KAT1</c>"}
+					{"man_ammo_v2"							"<c(FFFFFF)e(shadow)>Боеприпасы общ. MAN KAT1</c>"}
 					{"man_art"							"<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы MAN KAT1</c>"}
+					{"man_art_v2"							"<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы MAN KAT1</c>"}
 					{"man_avia"							"<c(FFFFFF)e(shadow)>Авиабоеприпасы MAN KAT1</c>"}
+					{"man_avia_v2"							"<c(FFFFFF)e(shadow)>Авиабоеприпасы MAN KAT1</c>"}
 					{"man_passenjer"					"<c(FFFFFF)e(shadow)>MAN KAT1</c>"}
+					{"man_passenjer_v2"					"<c(FFFFFF)e(shadow)>MAN KAT1</c>"}
 					{"man_repair"						"<c(FFFFFF)e(shadow)>Инженерный MAN KAT1</c>"}
+					{"man_repair_v2"						"<c(FFFFFF)e(shadow)>Инженерный MAN KAT1</c>"}
 				{"kwm_ampv"								"<c(FFFFFF)e(shadow)>KWM AMPV</c>"}
 				{"man_kat_10t"							"<c(FFFFFF)e(shadow)>MAN KAT 10T 8x8</c>"}
 				{"man_tanker"							"<c(FFFFFF)e(shadow)>тТопливозаправщик MAN KAT1</c>"}
+				{"man_tanker_v2"							"<c(FFFFFF)e(shadow)>тТопливозаправщик MAN KAT1</c>"}
 				{"roland"								"<c(FFFFFF)e(shadow)>Roland 3</c>"}
 				{"wolf"									"<c(FFFFFF)e(shadow)>Mercedes-Benz G250D</c>"}
 			;rus
@@ -1198,9 +1205,9 @@
 					{"merkava_mk3d"						"<c(FFFFFF)e(shadow)>Merkava Mk.3D</c>"}
 				{"magach7"								"<c(FFFFFF)e(shadow)>Magach 7C</c>"}
 				{"namer"								"<c(FFFFFF)e(shadow)>Namer</c>"}
-				{"namer_v2"								"<c(FFFFFF)e(shadow)>Namer v2</c>"}
+				{"namer_v2"								"<c(FFFFFF)e(shadow)>Namer</c>"}
 				{"namer_30mm"							"<c(FFFFFF)e(shadow)>Namer (30 мм)</c>"}
-				{"namer_30mm_v2"							"<c(FFFFFF)e(shadow)>Namer v2 (30 мм)</c>"}
+				{"namer_30mm_v2"							"<c(FFFFFF)e(shadow)>Namer (30 мм)</c>"}
 				{"achzarit_mk2"							"<c(FFFFFF)e(shadow)>Achzarit Mk.2</c>"}
 				{"achzarit_mk1"							"<c(FFFFFF)e(shadow)>Achzarit Mk.1</c>"}
 				{"achzarit_rcws30"						"<c(FFFFFF)e(shadow)>Achzarit (30 мм)</c>"}
@@ -1519,9 +1526,9 @@
 {"leclerc_un"						"<c(FFFFFF)e(shadow)>Leclerc ООН</c>"}
 {"mi17_un"						"<c(FFFFFF)e(shadow)>Миротворцы на Ми-17</c>"}
 {"btr60_un"						"<c(FFFFFF)e(shadow)>БТР-60 ООН</c>"}
-{"btr60_un_v2"						"<c(FFFFFF)e(shadow)>БТР-60 ООН v2</c>"}
+{"btr60_un_v2"						"<c(FFFFFF)e(shadow)>БТР-60 ООН</c>"}
 {"btr70_un"						"<c(FFFFFF)e(shadow)>БТР-70 ООН</c>"}
-{"btr70_un_v2"						"<c(FFFFFF)e(shadow)>БТР-70 ООН v2</c>"}
+{"btr70_un_v2"						"<c(FFFFFF)e(shadow)>БТР-70 ООН</c>"}
 {"bmp1_un"						"<c(FFFFFF)e(shadow)>БМП-1 ООН</c>"}
 {"bmp2_un"						"<c(FFFFFF)e(shadow)>БМП-2 ООН</c>"}
 {"f-15e_support"						"<c(FFFFFF)e(shadow)>F-15E поддержки</c>"}
