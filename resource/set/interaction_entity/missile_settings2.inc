@@ -1629,4 +1629,19 @@
   }
  }
 }
+;AGM-45 Shrike of the Kilshon (2026-12-22): life of the AGM-88, but the first stage is only the booster's climb from the rail; the macro cuts it off (bone "starter") and the Shrike flies on with its own motor. No block of its own for the second stage: an overload of a macro's event from another block does not replace it, both run and two missiles appear
+{("CWPS_proj_2stage" missilename(agm45_shrike) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range40plus(08) tail(proj_jet_sam) eng_time(1.3)) ("speed_fast" coeff(0.95)) ("antislip")
+	{on "launch_procedures"
+		{if not tagged "cwps_not_first_stage"
+			{ani_play "kilshon_start" 1}
+		else
+			{with_linked_entity "missile"
+				{add_view "proj_jet_atgm" "proj_jet2" "tail2"}
+				{view start "proj_jet2"}
+				{view show "proj_jet2"}
+				{delay 3 {view pause "proj_jet2"} {view hide "proj_jet2"}}
+			}
+		}
+	}
+}
 {("CWPS_proj" missilename(sam358_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.04) range(26) tail(proj_jet_sam) eng_time(1.5)) ("speed_slow" coeff(1)) ("antislip")}

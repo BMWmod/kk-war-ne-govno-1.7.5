@@ -1546,6 +1546,8 @@
 {"puls_hawk_idf"						"<c(FFFFFF)e(shadow)>PULS «Лахав» с Predator Hawk</c>"}
 {"m270_delilah_isr"						"<c(FFFFFF)e(shadow)>M270 с ракетами «Далила»</c>"}
 {"m270_delilah_idf"						"<c(FFFFFF)e(shadow)>M270 с ракетами «Далила»</c>"}
+{"kilshon_isr"						"<c(FFFFFF)e(shadow)>Килшон</c>"}
+{"kilshon_idf"						"<c(FFFFFF)e(shadow)>Килшон</c>"}
 ; Iran
 {"ural375_irn" "<c(FFFFFF)e(shadow)>Урал-375</c>"}
 {"ural_art_irn" "<c(FFFFFF)e(shadow)>Урал-4320 с боеприпасами</c>"}

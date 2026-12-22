@@ -708,6 +708,13 @@
     ("v_fov" v(120))
     ("vision_antirad")
 }
+{"kilshon_seeker"	;AGM-45 Shrike of the Kilshon: harm_passive_radar, but only 10 degrees to each side: it goes for the radar it was launched at
+    ("radius" r(350))
+    ("uncover" u(350))
+    ("h_fov" h(20))
+    ("v_fov" v(120))
+    ("vision_antirad")
+}
 {"antiship_missile"
     ("radius" r(250))
     ("uncover" u(10))

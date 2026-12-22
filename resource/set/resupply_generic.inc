@@ -1771,6 +1771,7 @@
 			("mar290")
 			("puls_idf")
 			("delilah_idf")
+			{item "agm45_shrike ammo" 1 {max 2} {value 60}}	;Kilshon
 			("UAV_kamikadze_usa")
 			("kaz")
 			("mines")

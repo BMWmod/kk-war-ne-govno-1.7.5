@@ -1,0 +1,41 @@
+;AGM-45 Shrike with the booster of the Kilshon
+{Skeleton
+	{bone "body"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "missile.ply"}
+	}
+}
+{Volume "body"
+	{Cylinder 2.6 116.41}
+	{Bone "body"}
+	{Matrix34
+		0	-1	0
+		0	0	1
+		-1	0	0
+		0	0	0
+	}
+}
+{Volume "select"
+	{Cylinder 2.6 116.41}
+	{Bone "body"}
+	{Matrix34
+		0	-1	0
+		0	0	1
+		-1	0	0
+		0	0	0
+	}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera {origin 26 -430 62} {lookat -1 0 0} {fov 17} {horizon 0}}
+		{lights
+			{"0" {type point} {diffuse 0x404040} {position 30 -60 60}}
+			{"1" {type directional} {diffuse 0x707070} {direction -0.35 0.55 -0.6}}
+			{"2" {type point} {diffuse 0x404040} {position -60 -50 -20}}
+		}
+	}
+}

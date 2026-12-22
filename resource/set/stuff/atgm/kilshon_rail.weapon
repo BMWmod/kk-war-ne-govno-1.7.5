@@ -1,0 +1,18 @@
+{from "pattern proj_weapon"	;rail of the Kilshon: one AGM-45 Shrike with a booster
+	{tag "gun"}
+	{filling "ammo agm45_shrike" 1}
+	{fillingVisible "missile"}
+	{fireSound "reactive/missile_large/"}
+	{mass 50}
+	{recoveryTime 5}
+	{rechargeTime 60}	;the crew lifts a new missile onto the rail
+	{AimingTolerance 1}	;the aim points up steeply, so 5 degrees let the missile go with the rail still 14 degrees short of the target
+	{inventory {noView}}
+	{maxRange 350}	;as far as the receiver hears; the AGM-88 of the mod has the same
+	{aimRange 350}
+	{gravity 400}	;the shot is thought of as an arc, as for the Spike NLOS: houses and trees do not hold the launch back, the missile flies above them anyway
+	{speed 1000}
+	{aimtype curved}
+	{cursor "antiradar"}
+	{cursorReloading "cannon_reload_fg"}
+}

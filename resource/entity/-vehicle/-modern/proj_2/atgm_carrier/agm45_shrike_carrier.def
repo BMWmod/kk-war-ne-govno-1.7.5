@@ -1,0 +1,17 @@
+; AGM-45 Shrike in flight (Kilshon): passive seeker as the AGM-88 but in a narrow cone, start from the rail by our clip "kilshon_start"
+{actor
+	(include "/properties/projectile.ext")
+	{Extension "atgm_carrier_kilshon.mdl"}
+	("missile_placer" missile("agm45_shrike_impactor_link") country(isr) type(antirad) calibre(250) speed(fast) guidance())
+	("maneuvrability_cwps3" deg_per_s(45))
+	{sensor
+		{Visor "htc-pod"
+			{vision "kilshon_seeker"}
+			{bone "missle_foresight"}
+		}
+	}
+	("missile_antirad" country(isr) type(antirad))
+	{targetSelector "kilshon_seeker"}
+	{props "cwps_antirad_usa" "cwps_antirad_rus"}	; radars of both kinds
+	("targetable_missile")
+}

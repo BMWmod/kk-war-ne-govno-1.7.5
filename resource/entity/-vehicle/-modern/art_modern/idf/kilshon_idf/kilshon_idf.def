@@ -1,0 +1,110 @@
+{Entity
+	;Kilshon (Kachlilit): one AGM-45 Shrike with a booster on a lifting rail, turretless M4A1 hull of the M51 kind. IDF, 1982. Hunts working radars
+	;Folds for the road; when it stops the rail goes up and the support frame lies down on the glacis. Fires only when the rail is up.
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.3))
+	(include "/properties/selection/vehicle.inc"  scale(1.15))
+	{props "medium_M" "turret_rotator" "vision_lev03" "cw_artillery" "kilshon_idf"}
+	{targetSelector "missile_antirad"}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{volume "gun2"	;the rail with the missile: half of the picture, let it be clicked
+		{tags "gun2"}
+		{component "gun2"}
+		{able {select}}
+	}
+	;cast hull of the M4A1 (front 51-108, sides 38), the launcher is open steelwork
+	("armor_medium" turret(40 40 40 40) body(95 38 38 20))
+	("armor_engine" t(25))
+	{armor
+		{setting "turret"	;heavy pedestal and frame of the launcher: stop splinters and bullets. With 10 mm a Browning "pierced the turret" and the tank script killed the crew below
+			{thickness 40 40 40 40}
+			{durability {blast {koef 1} {value 22}} {pierce {koef 999}}}
+			{threshold {blast {koef 1} {value 7}}}
+		}
+		{setting "gun2"		;rail
+			{thickness 8}
+			{durability {blast {value 25}} {pierce {value 10}}}
+			{threshold {blast {value 7}} {pierce {value 6}}}
+		}
+	}
+
+	("crew_4_human")
+	{sensor
+		{visor "main"
+			{vision "vehicle_main"}
+			{bone "visor1"}
+		}
+		{visor "driver"
+			{vision "tank_driver"}
+			{bone "visor2"}
+		}
+		{visor "receiver1"	;three sectors of 120 degrees: working radars, nothing else
+			{vision "harm_passive_radar"}
+			{bone "visor3"}
+		}
+		{visor "receiver2"
+			{vision "harm_passive_radar"}
+			{bone "visor4"}
+		}
+		{visor "receiver3"
+			{vision "harm_passive_radar"}
+			{bone "visor5"}
+		}
+	}
+	{extender "inventory"
+		{box
+			{Size 8 10}
+			{weight 10000}
+			{item "agm45_shrike ammo" 2}	;spare missiles; the supply truck refills up to this number
+		}
+	}
+	{Weaponry
+		{place "gun2"
+			{weapon "kilshon_rail" filled}
+			{foresight "aim_rail"}
+			{gunner "gunner"}
+			{charger "charger"}
+			{shooter "none"}
+			{RestoreIKAfterAim}
+			{basic}
+			{SequentialAim 0}
+		}
+	}
+	(mod "mp"
+		{brain
+			{properties
+				{fire_mode hold}	;in MP it waits for an order, like the other rocket launchers
+			}
+		}
+	)
+	{mass 34000}
+	{props "gml_drive" "gml_v32"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.52) len(0.6166))
+		("CW_tracks"
+			Mass(34)
+			Width(2.95)
+			Power(460)
+			Realspeed(45)
+			Gamespeed(32)
+			Range(270)
+			Fuelvolume(606)
+		)
+		{DisableMoveWhileFiring}
+	}
+	{props "cwfs_fuel_300"}
+
+	("two_headlights")
+	{Extension "kilshon_idf.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(15))
+}
