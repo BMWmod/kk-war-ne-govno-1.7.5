@@ -1102,7 +1102,14 @@
             ("irn_infantry_supply")
             {item "fpv_drone" 1 {max 3} {value 15}}
             {item "meraj521_pack" 1 {max 1} {value 35}}
+            {item "dideban_irn_pack" 1 {max 1} {value 35}}
+            {item "TBG-29 RPG29 ammo" 1 {max 2} {value 3}}
             ("hmgun_rus")
+            ("73mm")
+            {item "9k14m ammo" 1 {max 4} {value 4}}
+            {item "9m133 cm ammo" 1 {max 4} {value 10}}
+            {item "sadid365 ammo" 1 {max 3} {value 5}}
+            {item "almas_irn ammo" 1 {max 3} {value 5}}
             {item "bullet125_h_rus rok ammo" 1 {max 6}{value 10}}
             {item "tur_kobra ammo" 1 {max 6}{value 10}}
             {item "tur_kombat ammo" 1 {max 6}{value 10}}
@@ -1161,6 +1168,7 @@
     {extender "supply_zone"
         {resupply
             ("type63_cn")
+            ("mortar_rus")
             {item "bullet122_RUS fg d30ammo ammo" 1 {max 24} {value 10}}
             {item "bullet122_RUS rok d30ammo ammo" 1 {max 5} {value 15}}
             {item "bullet122_RUS cm d30ammo ammo" 1 {max 5} {value 3}}
@@ -1178,6 +1186,7 @@
             {item "sam358_irn base ammo" 1 {max 2} {value 50}}
             {item "shahed136_rail_irn base ammo" 1 {max 2} {value 70}}
             {item "shahed238_prr_irn base ammo" 1 {max 2} {value 100}}
+            {item "hadid110_irn base ammo" 1 {max 2} {value 100}}
             {item "arash2_irn base ammo" 1 {max 5} {value 90}}
             {item "aras3_rezvan_irn_air ammo" 1 {max 5} {value 50}}
             {item "ababil_t_irn base ammo" 1 {max 2} {value 45}}
@@ -1188,9 +1197,12 @@
             {item "dezful_irn cl ammo" 1 {max 1} {value 150}}
             {item "fateh110_irn fg ammo" 1 {max 1} {value 150}}
             {item "fath360_irn fg ammo" 1 {max 4} {value 80}}
+            {item "qader_irn_round ammo" 1 {max 2} {value 200}}
+            {item "soumar_irn_round ammo" 1 {max 2} {value 200}}
             {item "zelzal2_irn fg ammo" 1 {max 1} {value 110}}
             {item "9m38 buk ammo" 1 {max 3} {value 50}}
             {item "Hcb_ammo ammo" 50 {max 450} {value 1}}
+            {item "50Nato ammo" 50 {max 1000} {value 1}}
             {item "bullet120_rus_mine bullet120_2b11_mine sm ammo" 1 {max 6} {value 3}}
             {item "bullet120_rus_mine bullet120_2b11_mine fg ammo" 2 {max 30} {value 5}}
             {item "falaq2_irn fg ammo" 1 {max 4} {value 50}}
@@ -1226,6 +1238,10 @@
             {item "fab_500 ammo" 1 {max 6} {value 12}}
             {item "yasin_irn ammo" 1 {max 2} {value 30}}
             {item "bina_irn ammo" 1 {max 2} {value 80}}
+            {item "fajr4_irn ammo" 1 {max 2} {value 80}}
+            {item "kh29l_irn ammo" 1 {max 2} {value 80}}
+            {item "magic2_ammo ammo" 1 {max 2} {value 7}}
+            {item "x31p ammo" 2 {max 6} {value 90}}
             {item "bullet80_DM cm ammo" 10 {max 40} {value 10}}
             {item "simorgh_irn ammo" 1 {max 2} {value 12}}
             {item "nasr_irn ammo" 1 {max 2} {value 90}}
@@ -1233,6 +1249,7 @@
             {item "M61ammo vulcan20mm ammo" 20 {max 500} {value 2}}
             {item "Bullet70_Hydra ammo" 9 {max 38} {value 3}}
             {item "GSH-30_ammo ap ammo" 10 {max 150} {value 2}}
+            {item "GSH-30_ammo fg ammo" 10 {max 150} {value 2}}
             {item "r-73 ammo" 1 {max 4} {value 5}}
             {item "fakour90_irn ammo" 1 {max 4} {value 15}}
             {item "sadid_irn_cm ammo" 1 {max 2} {value 9}}
@@ -1710,6 +1727,7 @@
 			("hmgun_nato")
 			("mk19_usa")
 			("mortar_usa")
+			{item "mortar 60mm sm ammo" 1 {max 10}{value 1}}
 			("fpv")
 			("autocannons_usa")
 			("hydra")
@@ -1772,6 +1790,7 @@
 			("mar290")
 			("bullseye_idf")
 			{item "agm45_shrike ammo" 1 {max 2} {value 60}}	;Kilshon
+			{item "spike_nlos cm ammo" 1 {max 4} {value 70}}	;Pereh
 			("puls_idf")
 			("UAV_kamikadze_usa")
 			("kaz")
