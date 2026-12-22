@@ -467,7 +467,7 @@
 (include "fajr4_irn_missile_targets.inc")
 (include "nasr_irn_missile_targets.inc")
 (include "sadid_irn_missile_targets.inc")
-(include "delilah_idf_missile_targets.inc")
+(include "bullseye_idf_missile_targets.inc")
 
 (define "csbbm2_selector"	
 	{proj_csbbm2_gps_%n

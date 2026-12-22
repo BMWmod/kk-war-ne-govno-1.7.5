@@ -1,0 +1,99 @@
+{actor
+	(include "/properties/projectile.ext")
+	{Extension "bullseye_flight.mdl"}
+	{props "normal" "gps_seeker" "gps" "bullseye_idf_01_channel"}
+	{Placer
+		{place "missile"
+			{entity "bullseye_idf_impactor_link"}
+			{Linkbone "missile_point"}
+			{obstacle disable}
+		}
+	}
+	{Weaponry
+		{place "targeting_sys"
+			{weapon "missilets_long" filling "bullseye_tv cwps2 ammo" 200}
+			{foresight "missle_foresight"}
+			{charger "driver"}
+			{gunner "driver"}
+			{basic}
+			{SequentialAim 0}
+		}
+	}
+	{Volume "precursor"
+		{Polyhedron "precursor.vol"}
+		{Bone "missle_foresight"}
+		{Matrix34
+			1	0	0
+			0	0	-1
+			0	1	0
+			10.6507	-9.84252	0
+		}
+	}
+	;the contact fuse. The core (Missile_M.inc) switches on the contact of every volume with the tag "missile" 0.1 s after the launch: the missile is still in its
+	;tube then and blew up there. So the fuse has a name of its own, "target" loses that tag, and bullseye_idf_flight.inc arms both when the missile is clear
+	{Volume "warhead"
+		{able clear {Overlap 1} {Visible 0}} {Thickness 0.1} {component "missile"}
+		{Cylinder 4 39}
+		{Bone "missile_point"}
+		{Matrix34
+			0	0	-1
+			0	1	0
+			1	0	0
+			21	0	0
+		}
+	}
+	{Volume "target"
+		{tags clear "target"}
+		{Cylinder 4 38}
+		{Bone "missile_point"}
+		{Matrix34
+			0	0	-1
+			0	1	0
+			1	0	0
+			-17	0	0
+		}
+	}
+	;The animated chain can cross the terrain between two contact checks.
+	;Release the free impactor just before its own ground marker.
+	{Volume "rangefinder1"
+		{Box 180 220 180}
+		{Bone "missle_foresight"}
+		{Position 50 -30 0}
+	}
+	;A separate sweep above the flight path meets the marker at half range.
+	{Volume "rangefinder2"
+		{Box 480 960 1800}
+		{Bone "bullseye_half"}
+		{Position -240 0 2400}
+	}
+	{Volume "overlap_volume"
+		{Cylinder 10 1}
+		{Bone "missle_foresight"}
+		{Matrix34
+			0	0	-1
+			0	1	0
+			1	0	0
+			800.0	0	0
+		}
+	}
+	("maneuvrability_cwps3" deg_per_s(75))
+	("allow_manual_control")
+	;Click the flying missile, not the stationary base of the animated chain.
+	{Volume "select"
+		{able clear {touch} {select}} {density 0}
+		{Box 88 26 26}
+		{Bone "missile_point"}
+	}
+	("targetable_missile")
+	{targetSelector "bullseye_idf_01"}
+	{sensor
+		{Visor "add"
+			{vision "tank_gunner_optic_2g"}
+			{bone "missle_foresight"}
+		}
+		{Visor "main"
+			{vision "bullseye_gps"}
+			{bone "missle_foresight"}
+		}
+	}
+}

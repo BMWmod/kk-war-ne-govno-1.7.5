@@ -144,7 +144,7 @@
 		{"jdam_er"		"КАБ<c(FFAF00)> JDAM-ER<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>428<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>465<c(FFFFFF)> м."}
 		{"bullet203_rus fg"		"203мм ОФ снаряд\n масса ВВ - <c(FF1F00)>17,8<c(FFFFFF)> кг."}
 		{"mar290_he"		"290мм неуправляемая ракета<c(FFAF00)> MAR-290<c(FFFFFF)>\n фугасная БЧ - <c(FF1F00)>320<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>330<c(FFFFFF)> м."}
-		{"delilah_idf_round"		"Крылатая ракета<c(FFAF00)> Delilah GL"}
+		{"bullseye_idf_round"		"Крылатая ракета<c(FFAF00)> Bullseye"}
 		{"agm45_shrike"		"Противорадиолокационная ракета<c(FFAF00)> AGM-45 Shrike<c(FFFFFF)> с ускорителем\n осколочно-фугасная БЧ - <c(FF1F00)>67<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>350<c(FFFFFF)> м.\n тип наведения -<c(4d6ff7)> пассивная РЛ<c(FFFFFF)> ГСН\n - только по работающим радарам - "}
 		{"predator_hawk"		"370мм управляемая баллистическая ракета<c(FFAF00)> Predator Hawk<c(FFFFFF)>\n осколочно-фугасная БЧ - <c(FF1F00)>140<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>600<c(FFFFFF)> м."}
 		{"puls_lock"		"Пусковая закреплена по-походному"}
@@ -357,7 +357,7 @@
 		{"155mm_l52_roem gun"		"<c(FFFFFF)>155мм<c(FFAF00)> SIGMA L52<c(FFFFFF)>\n дальность - <c(FFAF00)>322..455<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,0<c(FFFFFF)> т.д. "}
 		{"tamuz_x12"		"<c(FFFFFF)>ПТРК<c(00FF00)> «Тамуз»<c(FFFFFF)> (Spike NLOS), 12 ракет\n дальность - <c(FFAF00)>300<c(FFFFFF)> м."}
 		{"mar290_launcher"		"<c(FFFFFF)>290мм РСЗО<c(FFAF00)> MAR-290<c(FFFFFF)>\n дальность - <c(FFAF00)>330<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 4,0<c(FFFFFF)> т.д. "}
-		{"delilah_idf_launcher"		"ПУ <c(00FF00)>M270<c(FFFFFF)> с 2 ракетами<c(FFAF00)> Delilah"}
+		{"bullseye_idf_launcher"		"ПУ <c(00FF00)>M270<c(FFFFFF)> с 2 ракетами<c(FFAF00)> Bullseye"}
 		{"kilshon_rail"		"<c(FFFFFF)>ПУ<c(00FF00)> «Килшон»<c(FFFFFF)> с ракетой<c(FFAF00)> AGM-45 Shrike<c(FFFFFF)>\n дальность - <c(FFAF00)>350<c(FFFFFF)> м.\n - только по работающим радарам - "}
 		{"predator_hawk_launcher"		"ПУ <c(00FF00)>PULS<c(FFFFFF)> с 4 ракетами<c(FFAF00)> Predator Hawk<c(FFFFFF)>\n дальность - <c(FFAF00)>600<c(FFFFFF)> м."}
 		{"m113_robot_charge"		"Заряд взрывчатки\n подрыв по приказу атаковать не дальше <c(FFAF00)>7<c(FFFFFF)> м. от цели"}

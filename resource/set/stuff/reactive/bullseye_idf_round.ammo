@@ -1,0 +1,7 @@
+;Bullseye in its tube. What the launcher throws is an invisible pointer that leaves the marker; the missile itself is launched by bullseye_idf.inc, its blast is in bullseye_idf_impactor
+{from "pattern proj_pointer"
+	{entity "bullseye_idf_round"}
+	{inventory {weight 800} {size 6 2}}
+	{tag "no_ricochet" "cm" "big" "size4" "88to105" "ptrk" "bullseye_idf_gps"}
+	{possibleDamageRadius 110}	;nearer than this the missile has not finished its climb yet
+}

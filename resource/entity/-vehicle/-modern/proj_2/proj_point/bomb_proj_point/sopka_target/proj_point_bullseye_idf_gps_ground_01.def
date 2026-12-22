@@ -1,0 +1,16 @@
+{actor
+	(include "/properties/proj_point_gps_ground.ext")
+	{props "steel"}
+	{targetClass "proj_bullseye_idf_01_gps"}
+	{props "bullseye_idf_01_point"}	;spawns the half-range control marker (bullseye_idf.inc)
+	;keeps only the marker lit through day and night changes, dark map cells included
+	{LightView "sopka_marker_light" {type point} {radius 1} {radiusfalloff 0} {intensity 0.01}}
+	{bone "basis"
+		{SpriteView "sopka_destination"
+			{Sprite "sopka_destination.ebm" {PreScaleX 0.5} {PreScaleY 0.5}}
+			{orientation billboard}
+			{layer debug}
+			{offset 0 0 12}
+		}
+	}
+}

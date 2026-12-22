@@ -749,7 +749,7 @@
 (include "shahed238_prr_irn_terminal.inc")
 (include "arash2_irn_terminal.inc")
 (include "qader_irn_flight.inc")
-(include "delilah_idf_flight.inc")
+(include "bullseye_idf_flight.inc")
 (include "soumar_irn_flight.inc")
 (include "ababil_t_irn_terminal.inc")
 (include "hadid110_irn_terminal.inc")

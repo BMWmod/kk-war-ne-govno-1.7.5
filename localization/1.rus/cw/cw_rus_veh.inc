@@ -1546,8 +1546,10 @@
 {"d9r"						"<c(FFFFFF)e(shadow)>D9R «Дуби»</c>"}
 {"mar290_isr"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
 {"mar290_idf"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
-{"m270_delilah_isr"						"<c(FFFFFF)e(shadow)>M270 с ракетами «Далила»</c>"}
-{"m270_delilah_idf"						"<c(FFFFFF)e(shadow)>M270 с ракетами «Далила»</c>"}
+{"m270_bullseye_isr"						"<c(FFFFFF)e(shadow)>M270 с ракетами Bullseye</c>"}
+{"m270_bullseye_idf"						"<c(FFFFFF)e(shadow)>M270 с ракетами Bullseye</c>"}
+{"bullseye_idf_carrier"		"<c(FFFFFF)e(shadow)>Bullseye</c>"}
+{"bullseye_idf_01_carrier"		"<c(FFFFFF)e(shadow)>Bullseye</c>"}
 {"kilshon_isr"						"<c(FFFFFF)e(shadow)>Килшон</c>"}
 {"kilshon_idf"						"<c(FFFFFF)e(shadow)>Килшон</c>"}
 {"puls_hawk_isr"						"<c(FFFFFF)e(shadow)>PULS «Лахав» с Predator Hawk</c>"}

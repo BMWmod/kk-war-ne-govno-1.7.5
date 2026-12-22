@@ -618,9 +618,9 @@
     ("v_fov" v(180))
     ("vision_missile")
 }
-{"delilah_gps"	;Delilah, cruise: sees nothing but the markers of guided weapons; the nearer ones only, so that a missile keeps to its own
-	("radius" r(260))
-	("uncover" u(260))
+{"bullseye_gps"	;Bullseye cruises level until the final approach.
+	("radius" r(185))
+	("uncover" u(185))
 	("h_fov" h(360))
 	("v_fov" v(180))
 	("vision_missile")
