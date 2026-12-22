@@ -2158,6 +2158,12 @@
 	"btr60"		("btr60_sound")			("14_7mm_kpvt")
 }
 {
+	"btr60_v2"		("btr60_sound")			("14_7mm_kpvt")
+}
+{
+	"btr60_un_v2"		("btr60_sound")			("14_7mm_kpvt")
+}
+{
 	"btr70"		("btr60_sound")			("14_7mm_kpvt")
 }
 {

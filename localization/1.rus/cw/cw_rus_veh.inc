@@ -692,6 +692,7 @@
 				{"brdm2_atgm"							"<c(FFFFFF)e(shadow)>9П148 Конкурс</c>"}
 				{"brdm2_strela"							"<c(FFFFFF)e(shadow)>9К31 Стрела-1</c>"}
 				{"btr60"								"<c(FFFFFF)e(shadow)>БТР-60ПБ</c>"}
+				{"btr60_v2"								"<c(FFFFFF)e(shadow)>БТР-60ПБ v2</c>"}
 				{"btr70"								"<c(FFFFFF)e(shadow)>БТР-70 Обр.1972</c>"}
 				{"btr90"								"<c(FFFFFF)e(shadow)>БТР-90 Росток</c>"}
 				{"bumerang_k-16"						"<c(FFFFFF)e(shadow)>K-16 Бумеранг</c>"}
@@ -1515,6 +1516,7 @@
 {"bmp1_un"						"<c(FFFFFF)e(shadow)>БМП-1 ООН</c>"}
 {"bmp2_un"						"<c(FFFFFF)e(shadow)>БМП-2 ООН</c>"}
 {"f-15e_support"						"<c(FFFFFF)e(shadow)>F-15E поддержки</c>"}
+{"btr60_un_v2"						"<c(FFFFFF)e(shadow)>БТР-60 ООН v2</c>"}
 ;ОДКБ
 {"metis_m_odkb"						"<c(FFFFFF)e(shadow)>9К115-1 Метис-М</c>"}
 {"ptur_konkurs_3"						"<c(FFFFFF)e(shadow)>9К111-1 Конкурс</c>"}
