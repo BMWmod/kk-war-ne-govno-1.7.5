@@ -583,7 +583,9 @@
 			;fr
 				;amx10rcr
 					{"amx10rc"							"<c(FFFFFF)e(shadow)>AMX-10RC</c>"}
+					{"amx10rc_v2"							"<c(FFFFFF)e(shadow)>AMX-10RC v2</c>"}
 					{"amx10rcr"							"<c(FFFFFF)e(shadow)>AMX-10RCR</c>"}
+					{"amx10rcr_v2"							"<c(FFFFFF)e(shadow)>AMX-10RCR v2</c>"}
 				;vbi_reco
 					{"vbl_anf"							"<c(FFFFFF)e(shadow)>VBL - AN-F1 7.62</c>"}
 					{"vbl_milan"						"<c(FFFFFF)e(shadow)>VBL Milan</c>"}
@@ -1192,7 +1194,9 @@
 				{"namer"								"<c(FFFFFF)e(shadow)>Namer</c>"}
 				{"namer_30mm"							"<c(FFFFFF)e(shadow)>Namer (30 мм)</c>"}
 				{"achzarit_mk2"							"<c(FFFFFF)e(shadow)>Achzarit Mk.2</c>"}
+				{"namer_v2"								"<c(FFFFFF)e(shadow)>Namer v2</c>"}
 				{"achzarit_mk1"							"<c(FFFFFF)e(shadow)>Achzarit Mk.1</c>"}
+				{"namer_30mm_v2"							"<c(FFFFFF)e(shadow)>Namer v2 (30 мм)</c>"}
 				{"achzarit_rcws30"						"<c(FFFFFF)e(shadow)>Achzarit (30 мм)</c>"}
 				{"nagmachon"						"<c(FFFFFF)e(shadow)>Нагмахон</c>"}
 				{"zelda_idf"						"<c(FFFFFF)e(shadow)>M113 «Зельда»</c>"}

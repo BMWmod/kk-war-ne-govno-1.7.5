@@ -757,7 +757,29 @@
 	"namer"		("merkava4_sound")		("auto_gren_launcher" mgun(gun1))
 }
 {
+	"namer_v2"		("merkava4_sound")		("auto_gren_launcher" mgun(gun1))
+}
+{
 	"namer_30mm"
+	;Namer with the WarFighter 30 mm turret and Trophy (props kaz trophy): 30 mm, cases and Spike LR as the Puma
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel5"		"Foresight5"
+		}
+	}
+	("merkava4_sound")
+	{
+		on fire "mgun" overload
+		{
+			view start "flashbarrel5"
+		}
+		("cw_check_shooting" weap_id(mgun))
+	}
+	("autocannon")		("25-50mm_gilza" fxshell(fxshell))		("custom_multi_launcher"	weapon(gun2) tail(tail) shooter(shooter) missile(spike-lr))		("auto_gren_launcher" mgun(gun1))
+}
+{
+	"namer_30mm_v2"
 	;Namer with the WarFighter 30 mm turret and Trophy (props kaz trophy): 30 mm, cases and Spike LR as the Puma
 	{
 		on spawn
@@ -1455,6 +1477,9 @@
 }
 {
 	"amx10rc"		("smokegun_nospread" smokegun(mgun19))		("smokegun_nospread" smokegun(mgun20))
+}
+{
+	"amx10rc_v2"		("smokegun_nospread" smokegun(mgun19))		("smokegun_nospread" smokegun(mgun20))
 }
 {
 	"roland"		("man_kat_sound")		("custom_multi_launcher"	weapon(gun2) tail(tail) shooter(r_shooter) missile(xmim-115avt1))		("radar_params" triplex(additional_triplex) visor(visor3) anim_rotate(radar_loop) marker(antirad_generator_usa))				("update_hatch_event" event(operatable on) place(gunner2))		("update_hatch_event" event(operatable off) place(gunner2))		("update_hatch_event" event(crew in) place(gunner2))		("update_hatch_event" event(crew out) place(gunner2))
