@@ -1005,6 +1005,7 @@
 				{"Hmmwv_TOW_idf"							"<c(FFFFFF)e(shadow)>HMMWV TOW</c>"}
 				{"m939_eng"								"<c(FFFFFF)e(shadow)>Инженерный M939</c>"}
 				{"m939_eng_idf"								"<c(FFFFFF)e(shadow)>Инженерный M939</c>"}
+				{"m939_eng_idf_v2"								"<c(FFFFFF)e(shadow)>Инженерный M939</c>"}
 				{"m1097_avenger"						"<c(FFFFFF)e(shadow)>M1097 Avenger</c>"}
 				{"mtvr_m2"								"<c(FFFFFF)e(shadow)>Oshkosh MTVR Mk27</c>"}
 				{"oshkosh_m-atv"						"<c(FFFFFF)e(shadow)>Oshkosh M-ATV</c>"}
