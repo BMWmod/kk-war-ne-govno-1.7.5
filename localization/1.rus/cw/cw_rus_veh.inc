@@ -528,6 +528,7 @@
 				{"plz-07a"								"<c(FFFFFF)e(shadow)>PLZ-07A</c>"}
 				{"phl-03"								"<c(FFFFFF)e(shadow)>PHL-03</c>"}
 				{"phl_81"								"<c(FFFFFF)e(shadow)>PHL-81</c>"}
+				{"phl_81_v2"								"<c(FFFFFF)e(shadow)>PHL-81</c>"}
 			;gb
 				{"as_90"								"<c(FFFFFF)e(shadow)>AS-90</c>"}
 			;ger
