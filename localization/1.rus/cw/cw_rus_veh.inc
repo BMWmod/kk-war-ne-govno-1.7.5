@@ -1677,6 +1677,7 @@
 {"lahatut_desant_idf" "<c(FFFFFF)e(shadow)>Lahatut с десантом</c>"}
 {"toofan_mrap_irn" "<c(FFFFFF)e(shadow)>Toofan MRAP</c>"}
 {"haidar_irn" "<c(FFFFFF)e(shadow)>Haidar</c>"}
+{"haidar_irn_v2" "<c(FFFFFF)e(shadow)>Haidar</c>"}
 {"safir_toophan_irn" "<c(FFFFFF)e(shadow)>Safir с ПТРК Toophan</c>"}
 {"pirooz_irn" "<c(FFFFFF)e(shadow)>Pirooz с ПТРК Dehlaviyeh</c>"}
 {"basij_moto_at_irn" "<c(FFFFFF)e(shadow)>Мотоциклисты Басидж с РПГ-29</c>"}

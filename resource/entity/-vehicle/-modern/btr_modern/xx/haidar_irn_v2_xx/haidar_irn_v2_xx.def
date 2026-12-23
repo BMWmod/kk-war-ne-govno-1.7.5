@@ -1,0 +1,50 @@
+{game_entity
+	{Extension "haidar_irn_v2_xx.mdl"}
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	{mass 10200}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+		{thickness 7}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+		{thickness 7}
+	}
+	{volume "body3"
+		{tags "body"}
+		{component "body"}
+		{thickness 7
+			{front	10}
+		}
+	}
+	{volume "body4"
+		{tags "body"}
+		{component "body"}
+		{thickness 7
+			{front	10}
+		}
+	}
+	{volume "turret"
+		{component "turret"}
+		{tags "turret" "body"}
+		{thickness 7 }
+	}
+	{Volume "wheelleft1"
+	}
+	{Volume "wheelleft2"
+	}
+	{Volume "wheelleft3"
+	}
+	{Volume "wheelleft4"
+	}
+	{Volume "wheelright1"
+	}
+	{Volume "wheelright2"
+	}
+	{Volume "wheelright3"
+	}
+	{Volume "wheelright4"
+	}
+}

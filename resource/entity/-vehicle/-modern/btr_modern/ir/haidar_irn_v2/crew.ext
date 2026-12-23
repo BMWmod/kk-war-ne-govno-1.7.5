@@ -1,0 +1,55 @@
+;crew of haidar_irn_v2: as on btr60_v2, the men use the hatch of the driver and the two side doors
+{boarder
+	{anm "driver"
+		{forward	{begin	"board_hetzer"} {base "open_driver"}}
+		{reverse 	{end	"emit_tank_2_hold"} {base "open_driver" -1}}
+	}
+	{anm "gunner"
+		{forward	{begin	"board_SdKfz251-1"} {base "doorleft"}}
+		{reverse 	{end	"board_SdKfz251-1" -1.5} {base "doorleft" -1}}
+	}
+	{anm "passengers"
+		{forward	{begin	"board_SdKfz251-1"} {end "pose_seat_armor_1"} {base "doorright"}}
+		{reverse 	{end	"board_SdKfz251-1" -1.5} {base "doorright" -1}}
+	}
+	{anm "passengers_l"
+		{forward	{begin	"board_SdKfz251-1"} {end "pose_seat_armor_1"} {base "doorleft"}}
+		{reverse 	{end	"board_SdKfz251-1" -1.5} {base "doorleft" -1}}
+	}
+}
+{boarder
+	{door "emit1"}
+	{link "emit1" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+}
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+("crew_human" place(driver)		door(emit2) group(crew)		animation(driver))
+("crew_human" place(gunner)		door(emit4) group(crew)	    animation(gunner))
+ 	{placer
+		{place "driver"	{visor "driver"}}
+		{place "gunner"	{visor "main"}}
+	}
+("crew_human" place(seat1)	door(emit3) bone(seat01) animation(passengers) 	group(passengers))
+("crew_human" place(seat2)	door(emit4) bone(seat02) animation(passengers_l)	group(passengers))
+("crew_human" place(seat3)	door(emit3) bone(seat03) animation(passengers)	group(passengers))
+("crew_human" place(seat4)	door(emit4) bone(seat04) animation(passengers_l)	group(passengers))
+("crew_human" place(seat5)	door(emit3) bone(seat05) animation(passengers)	group(passengers))
+("crew_human" place(seat6)	door(emit4) bone(seat06) animation(passengers_l)	group(passengers))
+("crew_human" place(seat7)	door(emit3) bone(seat07) animation(passengers)	group(passengers))
+("crew_human" place(seat8)	door(emit4) bone(seat08) animation(passengers_l)	group(passengers))
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"} {linkbone "%bone"} {turnoff {sensor} {shadow}}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)

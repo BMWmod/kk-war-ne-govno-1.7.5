@@ -1790,6 +1790,7 @@
 {"lahatut_desant_idf" "<c(FFFF00)e(shadow)>Лёгкий десантный вертолёт</c>"}
 {"toofan_mrap_irn" "<c(FFFF00)e(shadow)>Транспортный бронеавтомобиль КСИР</c>"}
 {"haidar_irn" "<c(FFFF00)e(shadow)>Бронетранспортёр с динамической защитой</c>"}
+{"haidar_irn_v2" "<c(FFFF00)e(shadow)>Бронетранспортёр с динамической защитой</c>"}
 {"toofan_assault_irn" "<c(FFFF00)e(shadow)>Бронеавтомобиль со штурмовой группой КСИР</c>"}
 {"haidar_basij_irn" "<c(FFFF00)e(shadow)>Бронетранспортёр с отрядом Басидж</c>"}
 {"safir_toophan_irn" "<c(FFFF00)e(shadow)>Самоходный ПТРК КСИР</c>"}
