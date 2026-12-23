@@ -160,6 +160,7 @@
 {"t-55_ser"						"<c(FFFFFF)e(shadow)>Т-55А</c>"}
 {"t62m_v2_ser"						"<c(FFFFFF)e(shadow)>Т-62М</c>"}
 {"m113a_ser"						"<c(FFFFFF)e(shadow)>М-113</c>"}
+{"m113a_ser_v2"						"<c(FFFFFF)e(shadow)>М-113</c>"}
 
 
 
@@ -728,6 +729,7 @@
 					{"m1126_mk19"						"<c(FFFFFF)e(shadow)>M1126 Stryker ICV (Mk19)</c>"}
 				;m113
 					{"m113a"							"<c(FFFFFF)e(shadow)>M113</c>"}
+					{"m113a_v2"							"<c(FFFFFF)e(shadow)>M113</c>"}
 					{"m113a_idf"							"<c(FFFFFF)e(shadow)>M113</c>"}
 					{"m113a_israel"						"<c(FFFFFF)e(shadow)>M113</c>"}
 				{"aavp7"								"<c(FFFFFF)e(shadow)>AAVP-7A1 EAKK</c>"}
@@ -1237,7 +1239,9 @@
 				{"achzarit_rcws30"						"<c(FFFFFF)e(shadow)>Achzarit (30 мм)</c>"}
 				{"nagmachon"						"<c(FFFFFF)e(shadow)>Нагмахон</c>"}
 				{"zelda_idf"						"<c(FFFFFF)e(shadow)>M113 «Зельда»</c>"}
+				{"zelda_idf_v2"						"<c(FFFFFF)e(shadow)>M113 «Зельда»</c>"}
 				{"m113_robot_idf"						"<c(FFFFFF)e(shadow)>M113-камикадзе</c>"}
+				{"m113_robot_idf_v2"						"<c(FFFFFF)e(shadow)>M113-камикадзе</c>"}
 				{"hmmwv_rcws_idf"						"<c(FFFFFF)e(shadow)>HMMWV (M2HB)</c>"}
 				{"ram_idf"						"<c(FFFFFF)e(shadow)>RAM (M2HB)</c>"}
 				{"desert_raider_idf"						"<c(FFFFFF)e(shadow)>Дезерт Рейдер</c>"}
@@ -1539,6 +1543,7 @@
 ;Названия, которых не было (2026-12-15)
 ;ООН
 {"m113a_un"						"<c(FFFFFF)e(shadow)>M113 ООН</c>"}
+{"m113a_un_v2"						"<c(FFFFFF)e(shadow)>M113 ООН</c>"}
 {"ypr_765_un"						"<c(FFFFFF)e(shadow)>YPR-765 ООН</c>"}
 {"ptur_tow_un"						"<c(FFFFFF)e(shadow)>BMG-71 TOW</c>"}
 {"milan_stan_un"						"<c(FFFFFF)e(shadow)>MILAN-ER</c>"}
@@ -1613,6 +1618,7 @@
 {"ee9_cascavel_irn" "<c(FFFFFF)e(shadow)>EE-9 Cascavel</c>"}
 {"tosan_irn" "<c(FFFFFF)e(shadow)>Tosan</c>"}
 {"m113a_irn" "<c(FFFFFF)e(shadow)>M113A1</c>"}
+{"m113a_irn_v2" "<c(FFFFFF)e(shadow)>M113A1</c>"}
 {"t72m1_iran" "<c(FFFFFF)e(shadow)>Т-72М1</c>"}
 {"d30_irn" "<c(FFFFFF)e(shadow)>Д-30 с тягачом</c>"}
 {"m46_irn" "<c(FFFFFF)e(shadow)>М-46 с тягачом</c>"}

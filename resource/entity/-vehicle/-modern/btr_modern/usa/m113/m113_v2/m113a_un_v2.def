@@ -1,0 +1,82 @@
+;M113A1 of the United Nations, second model (2026-12-23). Values of the unit m113a_un.
+
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+
+	{collider "tank.light"}
+	{props "m113a" "light_M" "turret_rotator" "vision_lev04" "amphibia" "with_open_zpu"}
+        {targetClass "light_tank"}
+	{PatherID "amphibia"}
+
+	{extension "crew.ext"}
+	{extender "enumerator"}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+
+	("armor_light" turret(15 15 15 15) body(13 13 13 11))
+	("armor_engine"  t(20))
+
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon mgun"}
+		}
+		{Box
+			{size 8 8}
+			{item "ammo 50Nato" 2000}
+			{item "browning_m2hb" filled {user "mgun"}}
+		}
+	}
+	{Weaponry
+		{place "mgun"
+			{LinkBone "mgun"}
+			{LinkAnimation "off"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			("CW_stab_no_stabiliser")
+		}
+
+	}
+	{placer
+		{place "driver" {group "crew"} }
+		{place "gunner" {group "crew"} {linkbone "gunner"} {turnoff {targetable 0}} {visor "mgun"} {openForCrush}}
+	}
+	{sensor
+		{visor "main"
+			{vision "tank_driver"}
+			{bone "visor2"}
+		}
+		{visor "mgun"
+			{bone "mgun"}
+			{vision "vehicle_top_mgun"}
+		}
+	}
+
+	{mass 10400}
+	{props "gml_drive" "gml_v40"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(0.6173))
+		("CW_tracks"
+			Mass(10.4)
+			Width(2.69)
+			Power(215)
+			Realspeed(64)
+			Gamespeed(40)
+			Range(480)
+			Fuelvolume(360)
+		)
+	}
+	{props "cwfs_fuel_300"}
+
+	("CW_amphibia" Waterline(1.7) )
+	("two_headlights")
+	{Extension "m113_v2.mdl"}
+	{texmod "un"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+
+}

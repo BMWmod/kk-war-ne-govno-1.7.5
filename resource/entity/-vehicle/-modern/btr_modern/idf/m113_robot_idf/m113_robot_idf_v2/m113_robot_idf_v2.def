@@ -1,0 +1,94 @@
+;M113 robot: an old Zelda (M113 with the Toga armour) packed with explosives and driven by remote control, used to blow a way through mined streets.
+;No crew, the player drives it like the German Goliath; it blows up on an attack order and when it is destroyed.
+;Model: hull of our M113 v2 (2026-12-23) with Toga plates, baskets and mounts of its own; values of the unit m113_robot_idf.
+{ArmoredCar
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{collider "tank.light"}
+	{props "light_M" "-turret" "vision_lev03" "fuel_tank" "m113_robot_idf"}
+	{targetClass "light_tank"}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	("armor_light" turret(13 13 13 11) body(13 13 13 11))
+	("armor_engine"  t(20))
+;Toga: the plates stand off from the hull, stop heavy machine guns and set off HEAT rounds early
+	{component "shieldr1" {tags "shield"}}
+	{extender "shield"
+		{on}
+	}
+	{armor
+		{setting "shield"
+			{thickness 15}
+			{durability {blast {value 60}} {pierce {koef 999}}}
+			{threshold {blast {value 20}}}
+			{volumes "shield*"}
+		}
+	}
+	{placer
+		{crew 0}
+		{place "driver" remove}
+	}
+	{autooperatable 1}
+;never blows up by itself when an enemy is near: only on an order
+	{brain
+		{properties
+			{fire_mode hold}
+		}
+	}
+	{extender "inventory"
+		{box
+			{clear}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "weapon m113_robot_charge" filling "ammo m113_robot_trigger" 1}
+			{basic}
+			{gunner "driver"}
+			{charger "driver"}
+		}
+	}
+;the whole hull is packed with explosives: they go off when the vehicle is destroyed
+	{extender "stuff"
+		{item "m113_robot_blast ammo"}
+	}
+	{sensor
+		{visor "main"		;wide camera on the mast
+			{vision "vehicle_main_180"}
+			{bone "cam_mast"}
+		}
+		{visor "cam"		;narrow zoom camera on the mast
+			{vision "tank_gunner_optic_1g"}
+			{bone "cam_mast"}
+		}
+	}
+	{mass 12300}
+	{props "gml_drive" "gml_v34"}
+	{Chassis
+		("tank_trace" fx("tracks_sm") step(0.15) len(0.6173))
+		("CW_tracks"
+			Mass(12.3)
+			Width(2.69)
+			Power(215)
+			Realspeed(54)
+			Gamespeed(34)
+			Range(480)
+			Fuelvolume(360)
+		)
+	}
+	{props "cwfs_fuel_300"}
+	("two_headlights")
+	{Extension "m113_robot_idf_v2.mdl"}
+	{texmod "sand"}
+	{bone "charge_turn" {speed 0.2} {terminator}}
+	{bone "charge_tilt" {limits -80 30} {speed 0.2}}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+}
