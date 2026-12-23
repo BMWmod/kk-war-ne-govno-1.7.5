@@ -18,18 +18,42 @@
 		{component "body"}
 	}
 ;armour, front side rear top: the same aluminium hull as our M113
-	("armor_light" turret(15 15 15 15) body(13 13 13 11))
+;Stern 28 = 13 of the hull + 15: until 2026-12-23 the body of the add-on armour was closed at the stern too; its panels are not, the protection from behind stays as it was
+	("armor_light" turret(15 15 15 15) body(13 13 28 11))
 	("armor_engine"  t(20))
 ;Toga: the plates stand off from the hull, stop heavy machine guns and set off HEAT rounds early
+;Every panel falls by itself (2026-12-23): 1..8 = side from the stern forward, odd above, even below; 9 = corner; 10, 11 = front. The engine tears off only the names shieldl1..16 and shieldr1..16.
+;Blast: waves over 10 add up to 30 (old: the whole kit as one part, 20 and 60). Pierce: a shaped charge or a tank round (over 150 mm) knocks off the panel that it goes through; machine guns and autocannon do not.
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldl6" {tags "shield"}}
+	{component "shieldl7" {tags "shield"}}
+	{component "shieldl8" {tags "shield"}}
+	{component "shieldl9" {tags "shield"}}
+	{component "shieldl10" {tags "shield"}}
+	{component "shieldl11" {tags "shield"}}
 	{component "shieldr1" {tags "shield"}}
+	{component "shieldr2" {tags "shield"}}
+	{component "shieldr3" {tags "shield"}}
+	{component "shieldr4" {tags "shield"}}
+	{component "shieldr5" {tags "shield"}}
+	{component "shieldr6" {tags "shield"}}
+	{component "shieldr7" {tags "shield"}}
+	{component "shieldr8" {tags "shield"}}
+	{component "shieldr9" {tags "shield"}}
+	{component "shieldr10" {tags "shield"}}
+	{component "shieldr11" {tags "shield"}}
 	{extender "shield"
 		{on}
 	}
 	{armor
 		{setting "shield"
-			{thickness 15}
-			{durability {blast {value 60}} {pierce {koef 999}}}
-			{threshold {blast {value 20}}}
+			{thickness 15 15 1 15}	;front side back top: back = the inner face, a jet that leaves the hull on the far side does not knock off the panel there
+			{durability {blast {value 30}} {pierce {value 7}}}
+			{threshold {blast {value 10}} {pierce {value 150}}}
 			{volumes "shield*"}
 		}
 	}
