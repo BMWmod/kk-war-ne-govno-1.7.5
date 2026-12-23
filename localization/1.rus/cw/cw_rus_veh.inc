@@ -29,6 +29,7 @@
 {"cv9040"						"<c(FFFFFF)e(shadow)>CV9040 Mk II</c>"}
 {"t72av_turmst"						"<c(FFFFFF)e(shadow)>Т-72АВ TURMS-T</c>"}
 {"ypr_765"						"<c(FFFFFF)e(shadow)>YPR-765</c>"}
+{"ypr_765_v2"						"<c(FFFFFF)e(shadow)>YPR-765</c>"}
 {"caesar"						"<c(FFFFFF)e(shadow)>CAESAR</c>"}
 {"an_2_bomb"						"<c(FFFFFF)e(shadow)>АН-2БМВ</c>"}
 {"an_2_bomb_isis"						"<c(FFFFFF)e(shadow)>АН-2БМВ</c>"}
@@ -1563,6 +1564,7 @@
 {"m113a_un"						"<c(FFFFFF)e(shadow)>M113 ООН</c>"}
 {"m113a_un_v2"						"<c(FFFFFF)e(shadow)>M113 ООН</c>"}
 {"ypr_765_un"						"<c(FFFFFF)e(shadow)>YPR-765 ООН</c>"}
+{"ypr_765_un_v2"						"<c(FFFFFF)e(shadow)>YPR-765 ООН</c>"}
 {"ptur_tow_un"						"<c(FFFFFF)e(shadow)>BMG-71 TOW</c>"}
 {"milan_stan_un"						"<c(FFFFFF)e(shadow)>MILAN-ER</c>"}
 {"brdm2_un"						"<c(FFFFFF)e(shadow)>БРДМ-2 ООН</c>"}
