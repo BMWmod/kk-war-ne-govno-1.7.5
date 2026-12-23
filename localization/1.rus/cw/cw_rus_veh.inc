@@ -44,6 +44,7 @@
 {"kamaz_hj400"							"<c(FFFFFF)e(shadow)>Камаz с ракетой из трубы</c>"}
 {"luna_m"       "<c(FFFFFF)e(shadow)>9К52 «Луна-М»</c>"}
 {"zulfiqar-3"							"<c(FFFFFF)e(shadow)>Зульфикар-3</c>"}
+{"zulfiqar-3_v2"							"<c(FFFFFF)e(shadow)>Зульфикар-3</c>"}
 
 {"btr4e1_ptur"						"<c(FFFFFF)e(shadow)>БТР-4 Буцефал</c>"}
 {"btr4e1"						"<c(FFFFFF)e(shadow)>БТР-4 Буцефал</c>"}

@@ -1,0 +1,41 @@
+{game_entity
+	{Extension "zulfiqar-3_v2_xx.mdl"}
+	(include "/properties/shadow/tank.inc"  scale(1.4))
+	{Volume "body"
+		{tags "body"}
+		{component "body"}
+		{thickness 400}
+	}
+	{Volume "turret"
+		{tags "body"}
+		{component "body"}
+		{thickness 100}
+	}
+	{Volume "turret2"
+		{tags "body"}
+		{component "body"}
+		{thickness 60}
+	}
+	{Volume "turret3"
+		{tags "body"}
+		{component "body"}
+		{thickness 60}
+	}
+	{Volume "gun"
+		{tags "body"}
+		{component "body"}
+		{thickness 20}
+		{able clear {bullet 1}{CONTACT 0}{CONTACT_GROUND 0}{BLAST 1}{SELECT 0}{visible 0}}
+	}
+	{Volume "trackleft"
+		{tags "trackl"}
+		{component "trackl"}
+		{thickness 10}
+	}
+	{Volume "trackright"
+		{tags "trackr"}
+		{component "trackr"}
+		{thickness 10}
+	}
+	{mass 48000}
+}

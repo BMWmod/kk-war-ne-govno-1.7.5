@@ -1338,3 +1338,36 @@
 		("cw_check_shooting" weap_id(mgun))
 	}
 }
+{
+	"zulfiqar-3_v2"
+	{
+		on spawn
+		{
+			add_view		"exhaust_dark"	"engine_steam1" 		"FXsmoke1"
+		}
+		{
+			add_view		"exhaust_dark"	"engine_steam1" 		"FXsmoke2"
+		}
+		{
+			add_view	 	"flash_gun_big"	"shooter_00"		"shooter_00"
+		}
+		{
+			add_view	 	"flash_gun_big"	"shooter_01"		"shooter_01"
+		}
+	}
+	("zulfiqar_sound")	    ("2a46_type_gun")
+	{
+		on fire "mgun" overload			(define "fire_barrel"				name "%0"
+		{
+			view start "shooter_%0"
+		}
+		{
+			spawn "mgun_smoke" "shooter_%0" x
+		}
+		)
+		{
+			if ("fire_barrel" args 00)			 else ("fire_barrel" args 01)
+		}
+		("cw_check_shooting" weap_id(mgun))
+	}
+}
