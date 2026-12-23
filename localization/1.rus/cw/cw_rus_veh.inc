@@ -736,6 +736,7 @@
 					{"m113a_idf"							"<c(FFFFFF)e(shadow)>M113</c>"}
 					{"m113a_israel"						"<c(FFFFFF)e(shadow)>M113</c>"}
 				{"aavp7"								"<c(FFFFFF)e(shadow)>AAVP-7A1 EAKK</c>"}
+				{"aavp7_v2"								"<c(FFFFFF)e(shadow)>AAVP-7A1 EAKK</c>"}
 				{"lav-ad"								"<c(FFFFFF)e(shadow)>LAV-AD</c>"}
 				{"lav-atws"								"<c(FFFFFF)e(shadow)>LAV-ATWS</c>"}
 				{"lav25"								"<c(FFFFFF)e(shadow)>LAV-25</c>"}

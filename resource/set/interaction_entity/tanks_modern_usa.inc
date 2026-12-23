@@ -1659,6 +1659,23 @@
 	}
 }
 {
+	"aavp7_v2"
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel4"		"Foresight4"
+		}
+	}
+	("aavp7_sound")		("auto_gren_launcher" mgun(mgun))
+	{
+		on fire "mgun2" overload
+		{
+			view start "flashbarrel4"
+		}
+		("cw_check_shooting" weap_id(mgun2))
+	}
+}
+{
 	"m551"	         		("2a46_type_gun_nogilz")
 }
 {
