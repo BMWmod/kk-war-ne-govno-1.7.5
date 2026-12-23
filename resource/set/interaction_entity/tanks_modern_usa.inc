@@ -191,6 +191,43 @@
 	}
 }
 {
+	"m60a3_v2 tank"
+	{
+		on spawn
+		{
+			add_view "flash_gun_big" "flashbarrel2" "Foresight2"
+		}
+		{
+			add_view "flash_gun_small" "flashbarrel3" "Foresight3"
+		}
+		{
+			add_view "flash_gun_small" "flashbarrel4" "Foresight4"
+		}
+	}
+	("m60_sound")		("m68_type_gun")
+	{
+		on fire "mgun" overload
+		{
+			view start "flashbarrel2"
+		}
+		("cw_check_shooting" weap_id(mgun))
+	}
+	{
+		on fire "mgun1" overload
+		{
+			view start "flashbarrel3"
+		}
+		("cw_check_shooting" weap_id(mgun1))
+	}
+	{
+		on fire "mgun2" overload
+		{
+			view start "flashbarrel4"
+		}
+		("cw_check_shooting" weap_id(mgun2))
+	}
+}
+{
 	"m1a1 tank"
 	{
 		on spawn

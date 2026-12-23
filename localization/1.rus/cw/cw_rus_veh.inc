@@ -1360,6 +1360,7 @@
 				{"M1_Abrams"							"<c(FFFFFF)e(shadow)>M1 Abrams</c>"}
 				{"m1a2tusk"								"<c(FFFFFF)e(shadow)>M1A2A TUSK</c>"}
 				{"m60a3"								"<c(FFFFFF)e(shadow)>M60A3</c>"}
+				{"m60a3_v2"								"<c(FFFFFF)e(shadow)>M60A3</c>"}
 		;train_modern
 			{"2te10"									"<c(FFFFFF)e(shadow)>2ТЕ10</c>"}
 			{"locomote_tgmz_1010"						"<c(FFFFFF)e(shadow)>ТГМЗ 1010</c>"}
