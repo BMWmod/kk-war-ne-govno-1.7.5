@@ -283,7 +283,7 @@
 					0.999848	0.00152108	-0.017386
 					0	0.996195	0.0871557
 					0.0174524	-0.0871425	0.996043
-					-66.8636	37.0012	2.08013
+					-66.8624	37.3482	2.23027
 				}
 				{VolumeView "shieldl1.ply"}
 			}
@@ -293,13 +293,13 @@
 					0.999048	0.0120231	-0.0419296
 					0	0.961262	0.275637
 					0.0436194	-0.275375	0.960347
-					0.79292	38.3186	2.41916
+					0.79389	38.6691	2.44228
 				}
 				{VolumeView "shieldl3.ply"}
 			}
 			{bone "xshieldl4"
 				{parameters "ID=body;"}
-				{Position 26.9	36.38	2.14}
+				{Position 26.9	36.74	2.14}
 				{VolumeView "shieldl4.ply"}
 			}
 			{bone "xshieldl5"
@@ -308,13 +308,13 @@
 					0.999657	-0.00319017	0.0259818
 					0	0.992546	0.121869
 					-0.0261769	-0.121828	0.992206
-					53.9268	37.2614	2.00174
+					53.9232	37.5876	2.27621
 				}
 				{VolumeView "shieldl5.ply"}
 			}
 			{bone "xshieldr1"
 				{parameters "ID=body;"}
-				{Position -66.74	-36.38	2.14}
+				{Position -66.74	-36.74	2.14}
 				{VolumeView "shieldr1.ply"}
 			}
 			{bone "xshieldr2"
@@ -323,7 +323,7 @@
 					0.99863	-0.02376	-0.0466317
 					0	0.891007	-0.45399
 					0.052336	0.453368	0.889785
-					-33.3684	-39.5717	2.91591
+					-33.3661	-39.8981	2.96483
 				}
 				{VolumeView "shieldr2.ply"}
 			}
@@ -333,7 +333,7 @@
 					0.999391	0.00725601	0.0341369
 					0	0.978148	-0.207912
 					-0.0348995	0.207785	0.977552
-					1.34569	-37.8428	2.29804
+					1.34631	-38.2118	2.24843
 				}
 				{VolumeView "shieldr3.ply"}
 			}
@@ -343,7 +343,7 @@
 					0.999848	-0.00152108	-0.017386
 					0	0.996195	-0.0871557
 					0.0174524	0.0871425	0.996043
-					53.6183	-36.9822	2.29709
+					53.6166	-37.3584	2.1107
 				}
 				{VolumeView "shieldr5.ply"}
 			}
@@ -415,7 +415,7 @@
 						-0.469472	0	0.882948
 						0	1	0
 						-0.882948	0	-0.469472
-						-15	14	19.64
+						-17.2	14.16	20
 					}
 					{VolumeView "cover3.ply"}
 				}
@@ -425,7 +425,7 @@
 						0.275637	0	0.961262
 						0	1	0
 						-0.961262	0	0.275637
-						-17.8	-11.4	27.46
+						-15.36	-12.5	28.06
 					}
 					{VolumeView "cover_c.ply"}
 				}
@@ -435,18 +435,18 @@
 						0.95835	0.241922	-0.151788
 						-0.238943	0.970296	0.0378449
 						0.156434	0	0.987688
-						-20.4	-4.5	23.64
+						2.4	-12.5	24.12
 					}
 					{VolumeView "dshk.ply"}
 				}
 				{bone "part2"
 					{parameters "ID=turret;"}
-					{Position -50	-34	11.44}
+					{Position -48.4	-34	10.96}
 					{VolumeView "katok1.ply"}
 				}
 				{bone "part4"
 					{parameters "ID=turret;"}
-					{Position -50	34	11.44}
+					{Position -48.4	34	10.96}
 					{VolumeView "katok2.ply"}
 				}
 				{bone "xgun_canvas"
@@ -472,6 +472,26 @@
 							35.8	0	0
 						}
 						{VolumeView "gun.ply"}
+					}
+				}
+				{bone "xmgun_turret"
+					{parameters "ID=mgun_turret;"}
+					{Matrix34
+						0.857167	-0.515038	0
+						0.515038	0.857167	0
+						0	0	1
+						33.1	0	14.4
+					}
+					{VolumeView "mgun_turret.ply"}
+					{bone "xmgun_rot"
+						{parameters "ID=mgun;"}
+						{Matrix34
+							0.990268	0	-0.139173
+							0.139173	0	0.990268
+							0	-1	0
+							-2.14	0	10.1
+						}
+						{VolumeView "mgun_rot.ply"}
 					}
 				}
 			}
@@ -511,10 +531,15 @@
 {Volume "turret2"
 	{Polyhedron "turret2.vol"}
 	{Bone "turret"}
-	{Position -11.4	-11.4	20.9203}
+	{Position -9	-12.5	21.0732}
 }
 {Volume "turret3"
 	{Polyhedron "turret3.vol"}
 	{Bone "turret"}
-	{Position -7	14	17.8}
+	{Position -9.6	14.16	17.72}
+}
+{Volume "turret4"
+	{Polyhedron "turret4.vol"}
+	{Bone "turret"}
+	{Position 31.04	0	12.22}
 }
