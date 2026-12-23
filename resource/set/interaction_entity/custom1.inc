@@ -733,4 +733,5 @@
 (include "puls_idf.inc")
 (include "barakmx_idf.inc")
 (include "kilshon_idf.inc")
+(include "m2a2_bradley.inc")
 (include "roem_idf.inc")

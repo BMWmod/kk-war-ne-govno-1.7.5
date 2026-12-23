@@ -1,0 +1,81 @@
+
+{boarder
+	{anm "driver"
+		{forward	{begin	"board_tank_right"} {base "open_driver"}}
+		{reverse	{end "emit_tank_1_hold"} {base "open_driver" -1}}
+	}
+	{anm "commander"
+		{forward	{begin "board_tank_right"} {base "open_commander"}}
+		{reverse	{end "emit_tank_1_hold"} {base "open_commander" -1}}
+	}
+	{anm "gunner"
+		{forward	{begin "board_tank_left"} {base "open_gunner"}}
+		{reverse	{end "emit_tank_1_hold"} {base "open_gunner" -1}}
+	}
+
+	{anm "passengersr"
+			{forward	{end	"dismounting_ramp"}{base "open_aparel" 1}}
+			{reverse 	{begin	"mounting_ramp"}{end	"seat_passenger"}{base "open_aparel" 1}}
+	}
+	{anm "passengers"
+			{forward	{base "open_aparel" 1}}
+			{reverse 	{base "open_aparel" 1}}
+	}
+}
+
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+
+("crew_human" place(driver)		door(emit0) group(crew)		animation(driver))
+("crew_human" place(charger)	door(emit1) group(crew)	    animation(commander))
+("crew_human" place(gunner)		door(emit2) group(crew)	    animation(gunner))
+	{placer
+		{place "driver"	{visor "driver"}}
+		{place "charger"	{visor "panorama"}}
+		{place "gunner"	{visor "main"}}
+	}
+
+		{sensor
+		{visor "main"
+			{bone "Visor1"}
+			{vision "tank_gunner_optic_IR_3g"}
+		}
+		{visor "panorama"
+			{bone "Visor3"}
+			{vision "tank_gunner_optic_IR_3g"}
+		}
+		{visor "cam1"
+			{vision "vehicle_top_mgun"}
+			{bone "Visor5"}
+		}
+	}
+
+(define "crew_human_ap"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door" {auto_release_time 1.2}}
+		{node "node01"}
+		{node "node02"}
+		{link "%place" "node02"  {anm "passengersr"}}
+		{link "node02" "node01"  {anm "[fsm]"}}
+		{link "node01" "%door" {anm "passengers"} }
+	}
+
+)
+
+("crew_human_ap" place(seat1)	door(Emit4)  animation(passengers1)	group(passengers))
+("crew_human_ap" place(seat2)	door(Emit4)  animation(passengers1)	group(passengers))
+("crew_human_ap" place(seat3)	door(Emit4)  animation(passengers1)	group(passengers))
+("crew_human_ap" place(seat4)	door(emit4)  animation(passengers1)	group(passengers))
+("crew_human_ap" place(seat5)	door(emit4)  animation(passengers1)	group(passengers))
+("crew_human_ap" place(seat6)	door(emit4)  animation(passengers1)	group(passengers))
+("crew_human_ap" place(seat7)	door(emit4)  animation(passengers1)	group(passengers))

@@ -255,6 +255,8 @@
    {"marder_1a3_ukr_inf"								    "<c(FFFFFF)e(shadow)>Marder 1A3 с ДШВ</c>"}
    {"m2a3_brat_ukr"								    "<c(FFFFFF)e(shadow)>M2 Bradley</c>"}
    {"m2a3_brat_ukr_ifv"								    "<c(FFFFFF)e(shadow)>M2 Bradley с ДШВ</c>"}
+   {"m2a2_ods_ukr"								    "<c(FFFFFF)e(shadow)>M2A2 ODS-SA Bradley</c>"}
+   {"m2a2_ods_ukr_ifv"								    "<c(FFFFFF)e(shadow)>M2A2 ODS-SA Bradley с ДШВ</c>"}
 
    ;Арта и ПВО
    {"d30_ukr"								    "<c(FFFFFF)e(shadow)>Д-30</c>"}
@@ -715,6 +717,7 @@
 					{"bredly"							"<c(FFFFFF)e(shadow)>M2A2 Bradley</c>"}
 					{"m2a3"								"<c(FFFFFF)e(shadow)>M2A3 Bradley</c>"}
 					{"m2a3_brat"						"<c(FFFFFF)e(shadow)>M2A3 Bradley Busk II</c>"}
+					{"m2a2_ods_sa"						"<c(FFFFFF)e(shadow)>M2A2 ODS-SA Bradley</c>"}
 				;lav25_2
 					{"bund_hqcar"						"<c(FFFFFF)e(shadow)>Bundeswehr</c>"}
 					{"lav25_2"							"<c(FFFFFF)e(shadow)>LAV-25 C2</c>"}
