@@ -1,0 +1,285 @@
+;Renault GBC 180, second model (2026-12-23): own mesh and pictures after photographs; written by stage.py
+{Skeleton
+	{bone revolute "basis"
+		{parameters "Wheelradius=0.56;SteerMax=35;"}
+		{limits 0 0}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone revolute "pivot_back"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-31.4	0	10.96
+			}
+			{bone revolute "wheell2"
+				{parameters "ID=wheelleft2;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					12.8	-17.2	0
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell3"
+				{parameters "ID=wheelleft3;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					-12.8	-17.2	0
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheelr2"
+				{parameters "ID=wheelright2;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					12.8	17.2	0
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr3"
+				{parameters "ID=wheelright3;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					-12.8	17.2	0
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+		}
+		{bone revolute "pivot_front"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				47.6	0	10.96
+			}
+			{bone revolute "steer_r"
+				{Position 0	15.6	0}
+				{bone revolute "wheelright1"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	1.6	0
+					}
+					{VolumeView "wheelr1.ply"}
+				}
+			}
+			{bone revolute "steer_l"
+				{Position 0	-15.6	0}
+				{bone revolute "wheelleft1"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	-1.6	0
+					}
+					{VolumeView "wheell1.ply"}
+				}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{animation
+				{sequence "repair" {file "body_r.anm"}}
+			}
+			{Position -4	0	20}
+			{VolumeView "body.ply"}
+			{bone "bodyback"
+				{parameters "ID=bodyback;"}
+				{animation
+					{sequence "repair" {file "bodyback_r.anm"}}
+				}
+				{Position -24.7	0	16}
+				{VolumeView "bodyback.ply"}
+				{bone "shield"
+					{parameters "ID=shield;"}
+					{Position 0	0	18}
+					{VolumeView "shield.ply"}
+				}
+				{bone "kuzov"
+					{parameters "ID=bodyback;"}
+					{Position 0	0	2}
+					{VolumeView "kuzov.ply"}
+				}
+				{bone "fxstop2"
+					{Position -42.2	-18.5	-18.28}
+				}
+				{bone "fxstop1"
+					{Position -42.2	18.5	-18.28}
+				}
+			}
+			{bone "cabin"
+				{parameters "ID=cabin;"}
+				{animation
+					{sequence "repair" {file "cabin_r.anm"}}
+				}
+				{Position 48	0	15}
+				{VolumeView "cabin.ply"}
+				{bone "doorl"
+					{parameters "ID=cabin;"}
+					{Position -2.12	20.112	2}
+					{VolumeView "doorl.ply"}
+					{bone "window12"
+						{parameters "ID=window;"}
+						{Position -9.48	-0.708	9.8}
+						{VolumeView "window12.ply"}
+					}
+				}
+				{bone "doorr"
+					{parameters "ID=cabin;"}
+					{Position -2.12	-20.112	2}
+					{VolumeView "doorr.ply"}
+					{bone "window13"
+						{parameters "ID=window;"}
+						{Position -9.48	0.708	9.8}
+						{VolumeView "window13.ply"}
+					}
+				}
+				{bone "engine"
+					{parameters "ID=engine;"}
+					{animation
+						{sequence "repair" {file "engine_r.anm"}}
+					}
+					{Position 21.2	0	-5}
+					{VolumeView "engine.ply"}
+				}
+				{bone revolute "spare_wheel"
+					{parameters "ID=cabin;"}
+					{Matrix34
+						1	0	0
+						0	0.93358	-0.358368
+						0	0.358368	0.93358
+						-38.3	-12.2	-14.8
+					}
+					{VolumeView "spare_wheel.ply"}
+				}
+				{bone "salon"
+					{parameters "ID=cabin;"}
+					{Position -14	0	3}
+					{VolumeView "salon.ply"}
+				}
+				{bone "fxsteam"
+					{Matrix34
+						0	0	1
+						0	1	0
+						-1	0	0
+						18.5	0	-1
+					}
+				}
+				{bone "visor"
+					{Position -5.5	10.3	11.5}
+				}
+				{bone "headlightl"
+					{Matrix34
+						0.996	0	-0.087
+						0	1	0
+						0.087	0	0.996
+						22.9	12.68	-14
+					}
+				}
+				{bone "headlightr"
+					{Matrix34
+						0.996	0	-0.087
+						0	1	0
+						0.087	0	0.996
+						22.9	-12.68	-14
+					}
+				}
+				{bone "fxlight"
+					{Matrix34
+						0.996	0	-0.087
+						0	1	0
+						0.087	0	0.996
+						24.5	0	-13.6
+					}
+				}
+				{bone "driver"
+					{Matrix34
+						0.998	0	0.07
+						0	1	0
+						-0.07	0	0.998
+						-16.2	10.3	-9.5
+					}
+				}
+				{bone "commander"
+					{Matrix34
+						0.981	0	0.196
+						0	1	0
+						-0.196	0	0.981
+						-15	-1.6	-9.4
+					}
+				}
+				{bone "seat00"
+					{Matrix34
+						0.981	0	0.196
+						0	1	0
+						-0.196	0	0.981
+						-15	-11.9	-9.4
+					}
+				}
+				{bone "window1"
+					{parameters "ID=window1;"}
+					{Position -1.71204	0	12.2}
+					{VolumeView "window1.ply"}
+				}
+				{bone "window5"
+					{parameters "ID=window;"}
+					{Position -27	0	11.6}
+					{VolumeView "window5.ply"}
+				}
+				{bone "window10"
+					{parameters "ID=window;"}
+					{Position -22.8	-19.404	11.8}
+					{VolumeView "window10.ply"}
+				}
+				{bone "window11"
+					{parameters "ID=window;"}
+					{Position -22.8	19.404	11.8}
+					{VolumeView "window11.ply"}
+				}
+				{bone "fxfire1"
+					{Matrix34
+						0	0	1
+						0	1	0
+						-1	0	0
+						12	0	-2
+					}
+				}
+			}
+			{bone "fuel"
+				{parameters "ID=body;"}
+				{Position 12.7	16.2	-1.6}
+				{VolumeView "fuel.ply"}
+			}
+			{bone "link2"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-73.6	0	1.3
+				}
+			}
+			{bone "fxsmoke1"
+				{Matrix34
+					-0.74	0.656	-0.148
+					-0.542	-0.712	-0.446
+					-0.398	-0.25	0.883
+					22.8	15.6	-6.7
+				}
+			}
+		}
+	}
+}

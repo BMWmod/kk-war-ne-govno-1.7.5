@@ -692,6 +692,7 @@
 			;fr
 				{"peugeot_p4"							"<c(FFFF00)>Aвтомобиль</c>"}
 				{"renault_gbc_180"						"<c(FFFF00)>Грузовой автомобиль</c>"}
+				{"renault_gbc_180_v2"						"<c(FFFF00)>Грузовой автомобиль</c>"}
 				{"sampt_arabel"							"<c(FFFF00)>Радиолокационная станция</c>"}
 				{"sampt_mamba"							"<c(FFFF00)>Пусковая установка</c>"}
 			;gb

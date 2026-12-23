@@ -4068,6 +4068,9 @@
 	"renault_gbc_180"		("renaultGBC_sound")
 }
 {
+	"renault_gbc_180_v2"		("renaultGBC_sound")
+}
+{
 	"husky_tsv"		("husky_tsv_sound")
 }
 {

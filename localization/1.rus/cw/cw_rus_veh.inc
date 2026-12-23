@@ -866,6 +866,7 @@
 			;fr
 				{"peugeot_p4"							"<c(FFFFFF)e(shadow)>Peugeot P4</c>"}
 				{"renault_gbc_180"						"<c(FFFFFF)e(shadow)>Renault GBC 180</c>"}
+				{"renault_gbc_180_v2"						"<c(FFFFFF)e(shadow)>Renault GBC 180</c>"}
 				{"sampt_arabel"							"<c(FFFFFF)e(shadow)>SAMPT Arabel</c>"}
 				{"sampt_mamba"							"<c(FFFFFF)e(shadow)>SAMPT Mamba</c>"}
 			;gb
