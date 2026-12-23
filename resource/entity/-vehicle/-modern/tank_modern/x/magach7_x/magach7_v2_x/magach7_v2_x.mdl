@@ -120,6 +120,10 @@
 					{Position -49.276	0	10.9}
 					{VolumeView "line01.ply"}
 				}
+				{bone "gun_canvas"
+					{parameters "ID=turret;"}
+					{VolumeView "gun_canvas.ply"}
+				}
 				{bone revolute "gun_rot"
 					{parameters "ID=gun ;"}
 					{limits -10 25}
@@ -130,7 +134,6 @@
 						0	-1	0
 						20.784	0	5.9
 					}
-					{VolumeView "gun_rot.ply"}
 					{bone "gun"
 						{parameters "ID=gun ;"}
 						{Matrix34
