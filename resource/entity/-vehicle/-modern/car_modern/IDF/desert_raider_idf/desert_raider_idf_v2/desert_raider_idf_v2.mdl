@@ -1,0 +1,349 @@
+;AIL M-626 Desert Raider, second model (2026-12-23): own mesh and pictures after the factory drawing and photographs; written by stage.py
+{Skeleton
+	{animation
+		{sequence "start" {speed 0.6}}
+		{sequence "stop" {speed 0.6}}
+	}
+	{bone revolute "basis"
+		{parameters "Wheelradius=0.39;SteerMax=28;"}
+		{limits 0 0}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone revolute "pivot_back"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-19.2	0	7.7
+			}
+			{bone revolute "wheell2"
+				{parameters "ID=wheelleft2;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					9	-17.4	0
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheell3"
+				{parameters "ID=wheelleft3;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					-9	-17.4	0
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone "fxtracel2"
+				{Matrix34
+					-0.996	0	-0.087
+					0	1	0
+					0.087	0	-0.996
+					-9	-17.4	7.7
+				}
+			}
+			{bone revolute "wheelr2"
+				{parameters "ID=wheelright2;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					9	17.4	0
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "wheelr3"
+				{parameters "ID=wheelright3;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					-9	17.4	0
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone "fxtracer2"
+				{Matrix34
+					-0.996	0	-0.087
+					0	1	0
+					0.087	0	-0.996
+					-9	17.4	7.7
+				}
+			}
+		}
+		{bone revolute "pivot_front"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				29	0	7.7
+			}
+			{bone revolute "steer_r1"
+				{Position 0	14.8	0}
+				{bone revolute "wheelr1"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	2.6	0
+					}
+					{VolumeView "wheelr1.ply"}
+				}
+				{bone "fxtracer1"
+					{Matrix34
+						-0.996	0	-0.087
+						0	1	0
+						0.087	0	-0.996
+						0	2.6	7.7
+					}
+				}
+			}
+			{bone revolute "steer_l1"
+				{Position 0	-14.8	0}
+				{bone revolute "wheell1"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	-2.6	0
+					}
+					{VolumeView "wheell1.ply"}
+				}
+				{bone "fxtracel1"
+					{Matrix34
+						-0.996	0	-0.087
+						0	1	0
+						0.087	0	-0.996
+						0	-2.6	7.7
+					}
+				}
+			}
+		}
+		{bone "emit1"
+			{Matrix34
+				0	-1	0
+				1	0	0
+				0	0	1
+				13	25.2	0
+			}
+		}
+		{bone "emit2"
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				13	-25.6	0
+			}
+		}
+		{bone "emit3"
+			{Matrix34
+				0	-1	0
+				1	0	0
+				0	0	1
+				1	25.6	0
+			}
+		}
+		{bone "emit4"
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				1.5	-25.6	0
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position 0	0	24.18}
+			{VolumeView "body.ply"}
+			{bone "engine"
+				{parameters "ID=engine;"}
+				{Position -21	0	-7.18}
+				{VolumeView "engine.ply"}
+			}
+			{bone revolute "steerrudder"
+				{parameters "ID=WheelRadius=0.2;"}
+				{Matrix34
+					0.510077	0	0.860129
+					0	-1	0
+					0.860129	0	-0.510077
+					20.06	-0.18	1.42
+				}
+				{VolumeView "steerrudder.ply"}
+			}
+			{bone "glass1"
+				{parameters "ID=body;"}
+				{Position 22.6	0	5.82}
+				{VolumeView "glass1.ply"}
+			}
+			{bone "fxlight"
+				{Matrix34
+					0.996	0	-0.087
+					0	1	0
+					0.087	0	0.996
+					38.4	0	-2.98
+				}
+			}
+			{bone "headlightr"
+				{Matrix34
+					0.996	0	-0.087
+					0	1	0
+					0.087	0	0.996
+					33.44	-8.4	-2.68
+				}
+			}
+			{bone "headlightl"
+				{Matrix34
+					0.996	0	-0.087
+					0	1	0
+					0.087	0	0.996
+					33.44	8.4	-2.68
+				}
+			}
+			{bone "fxstop1"
+				{Position -37.92	16.7	0.46}
+			}
+			{bone "fxstop2"
+				{Position -37.92	-16.7	0.46}
+			}
+			{bone "fxsmoke1"
+				{Matrix34
+					-0.939202	-0.161583	-0.302968
+					0.169552	-0.985521	0
+					-0.298582	-0.0513689	0.953001
+					-36.84	-15.04	-8.22
+				}
+			}
+			{bone "fxsmoke2"
+				{Matrix34
+					-0.939202	0.161583	-0.302968
+					-0.169552	-0.985521	0
+					-0.298582	0.0513689	0.953001
+					-36.84	15.04	-8.22
+				}
+			}
+			{bone "driver"
+				{Position 14	0	-14.18}
+			}
+			{bone "commander"
+				{Matrix34
+					0.984808	-0.173648	0
+					0.173648	0.984808	0
+					0	0	1
+					11.2	-11.8	-14.18
+				}
+			}
+			{bone "visor"
+				{Position 18.3	0	7.57}
+			}
+			{bone "seat1"
+				{Matrix34
+					0.984808	0.173648	0
+					-0.173648	0.984808	0
+					0	0	1
+					11.2	11.8	-14.18
+				}
+			}
+			{bone "seat2"
+				{Position -5.9	0	-12.18}
+			}
+			{bone "visor2"
+				{Position 18.3	0	7.57}
+			}
+			{bone "visor1"
+				{Position 18.3	-11.4	9}
+			}
+		}
+	}
+}
+{Volume "body1"
+	{Box 72.36 24.08 2.42}
+	{Bone "body"}
+	{Position 0.18	0	-14.37}
+}
+{Volume "body2"
+	{Box 15 32.12 14}
+	{Bone "body"}
+	{Position -6.5	0	-7.58}
+}
+{Volume "body3"
+	{Box 20 33.6 1.58}
+	{Bone "body"}
+	{Position -26.6	0	1.05}
+}
+{Volume "body4"
+	{Box 8.6 16.84 12.8}
+	{Bone "body"}
+	{Position -31.9	0	-6.58}
+}
+{Volume "body5"
+	{Box 11.2 30.52 7.76}
+	{Bone "body"}
+	{Position -25.6	0	5.74}
+}
+{Volume "body6"
+	{Box 6.74 22.4 9.14}
+	{Bone "body"}
+	{Position 25.97	0	-5.61}
+}
+{Volume "body7"
+	{Box 7.34 30 4.6}
+	{Bone "body"}
+	{Position 9.07	0	-10.78}
+}
+{Volume "engine"
+	{Polyhedron "engine.vol"}
+	{Bone "engine"}
+	{Position 0	0	0}
+}
+{Volume "fuel"
+	{Box 6.62 2.48 8.8}
+	{Bone "body"}
+	{Position -6.49	-16	-2.18}
+}
+{Volume "wheelleft1"
+	{Cylinder 7.8 5.2}
+	{Bone "steer_l1"}
+	{Matrix34
+		1	0	0
+		0	0	1
+		0	-1	0
+		0	-2.6	0
+	}
+}
+{Volume "wheelleft2"
+	{Cylinder 7.8 5.2}
+	{Bone "wheell2"}
+	{Position 0	0	0}
+}
+{Volume "wheelleft3"
+	{Cylinder 7.8 5.2}
+	{Bone "wheell3"}
+	{Position 0	0	0}
+}
+{Volume "wheelright1"
+	{Cylinder 7.8 5.2}
+	{Bone "steer_r1"}
+	{Matrix34
+		1	0	0
+		0	0	1
+		0	-1	0
+		0	2.6	0
+	}
+}
+{Volume "wheelright2"
+	{Cylinder 7.8 5.2}
+	{Bone "wheelr2"}
+	{Position 0	0	0}
+}
+{Volume "wheelright3"
+	{Cylinder 7.8 5.2}
+	{Bone "wheelr3"}
+	{Position 0	0	0}
+}

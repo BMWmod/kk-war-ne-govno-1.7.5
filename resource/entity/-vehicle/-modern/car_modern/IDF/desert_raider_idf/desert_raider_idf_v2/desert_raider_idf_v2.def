@@ -1,0 +1,115 @@
+;AIL M-626 Desert Raider, second model (own mesh and pictures, 2026-12-23): six wheels, driver in the middle, two men beside him, one behind; armour, crew, inventory, sight and driving data as on desert_raider_idf.def
+{Entity
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc"  scale(0.7))
+	(include "/properties/selection/vehicle.inc"  scale(0.9))
+	{props "vehicle" "wheeled" "6_wheels" "car" "desert_raider_idf" "vision_lev03"}
+	{targetClass "car"}
+	{PatherId "vehicle.small"}
+	("armor_car_STANAG1")
+	{Volume "body1"
+		{tags "body"}
+		{component "body"}
+		{thickness 3}
+	}
+	{Volume "body2"
+		{tags "body"}
+		{component "body"}
+		{thickness 3}
+	}
+	{Volume "body3"
+		{tags "body"}
+		{component "body"}
+		{thickness 3}
+	}
+	{Volume "body4"
+		{tags "body"}
+		{component "body"}
+		{thickness 3}
+	}
+	{Volume "body5"
+		{tags "body"}
+		{component "body"}
+		{thickness 3}
+	}
+	{Volume "body6"
+		{tags "body"}
+		{component "body"}
+		{thickness 3}
+	}
+	{Volume "body7"
+		{tags "body"}
+		{component "body"}
+		{thickness 3}
+	}
+	{Volume "engine"
+		{tags "engine"}
+		{component "engine"}
+		{thickness 5}
+	}
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("wheel" args "wheelright3")
+	("wheel" args "wheelleft3")
+	("crew_2_human")
+	("crew_human" place(seat1) bone(seat1) door(emit3) animation(passenger1))
+	("crew_human" place(seat2) bone(seat2) door(emit4) animation(passenger2))
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_bigcar"} {end "seat_driver_car"}}
+			{reverse 	{end	"board_bigcar" -0.85}}
+		}
+		{anm "commander"
+			{forward	{begin	"board_bigcar"} {end "seat_passenger"}}
+			{reverse 	{end	"board_bigcar" -0.85}}
+		}
+		{anm "passenger1"
+			{forward	{begin	"board_bigcar"} {end "seat_passenger"}}
+			{reverse 	{end	"board_bigcar" -0.85}}
+		}
+		{anm "passenger2"
+			{forward	{begin	"board_bigcar"} {end "seat_passenger"}}
+			{reverse 	{end	"board_bigcar" -0.85}}
+		}
+	}
+	{placer
+		{place "driver"		{group "crew"} {visor "driver"}}
+		{place "commander"	{group "crew"} {visor "side"}}
+	}
+	{sensor
+		{visor "driver"
+			{bone "visor2"}
+			{vision "moto_crew"}
+		}
+		{visor "side"
+			{bone "visor1"}
+			{vision "vehicle_top_mgun"}
+		}
+	}
+	{extender "inventory"
+		{Box
+			{Size 6 8}
+			{weight 600}
+			{item "m136 weapon" 2 filling "m136 ammo" 1}
+		}
+	}
+	{mass 1900}
+	{props "gml_drive" "gml_v74"}
+	{Chassis
+		("CW_wheels"
+			Mass(1.9)
+			Turnradius(6)
+			Power(160)
+			Realspeed(130)
+			Gamespeed(74)
+			Range(600)
+			Fuelvolume(90)
+		)
+	}
+	{props "cwfs_fuel_80"}
+	("two_headlights")
+	{Extension "desert_raider_idf_v2.mdl"}
+	("missile_aimpoint_tanksize")
+}
