@@ -1,0 +1,31 @@
+{game_entity
+	{texmod "isr"}
+	{Extension "magach7_v2_xx.mdl"}
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+		{thickness 400}
+	}
+	{volume "gun"
+		{tags "gun"}
+		{component "gun"}
+		{thickness 30}
+	}
+	{volume "trackleft"
+		{tags "trackleft"}
+		{component "trackleft"}
+		{thickness 15}
+	}
+	{volume "trackright"
+		{tags "trackright"}
+		{component "trackright"}
+		{thickness 15}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+		{thickness 600}
+	}
+	{mass 48000}
+}

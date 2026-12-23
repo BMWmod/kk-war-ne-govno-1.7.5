@@ -16,6 +16,23 @@
 	("auto_gren_launcher" mgun(gun1))
 }
 {
+	"magach7_v2"
+	{
+		on spawn
+		{
+			add_view "flash_gun_big" "flashbarrel3" "Foresight2"
+		}
+	}
+	("m60_sound")		("m68_type_gun")
+	{
+		on fire "mgun"
+		{
+			view start "flashbarrel3"
+		}
+	}
+	("auto_gren_launcher" mgun(gun1))
+}
+{
 	"leopard"
 	{
 		on spawn

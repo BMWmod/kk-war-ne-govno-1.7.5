@@ -1,0 +1,219 @@
+;magach7_v2, second model (2026-12-23): hull, turret and running gear new. Weapons, armour, sensors, crew and driving values are those of the unit magach7.
+
+{Entity
+        (include "/properties/tank.ext")
+        (include "/properties/shadow/tank.inc"  scale(1.2))
+        (include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "medium_M" "turret_rotator" "vision_lev05" "6_barrels_smoke"}
+
+        ("armor_heavy" turret(254 140 57 25) body(109 50 35 114))
+	("armor_engine"  t(50))
+
+	{volume "shieldl11"	{Thickness 69}}
+	{volume "apploque_side3"	{Thickness 38}}
+	{volume "apploque_side4"	{Thickness 38}}
+
+	{volume "shieldl8"	{Thickness 69}}
+	{volume "shieldl9"	{Thickness 69}}
+	{volume "shieldl10"	{Thickness 69}}
+	{volume "shieldr9"	{Thickness 69}}
+	{volume "shieldr8"	{Thickness 69}}
+	{armor
+		{setting "skirts"			;thickness as before (none); a heavy shaped charge knocks off the skirt it hits and its neighbours, a big blast 14 m away one side, at 20 m none falls (tried in the simulator)
+			{durability {blast {value 15}} {pierce {koef 999}}}
+			{threshold {blast {value 5}}}
+			{volumes "shieldl1" "shieldl2" "shieldl3" "shieldl4" "shieldl5" "shieldl6" "shieldl7" "shieldr1" "shieldr2" "shieldr3" "shieldr4" "shieldr5" "shieldr6" "shieldr7"}
+		}
+		{setting "apploque_nld"
+			{thickness 69 69 69 69}
+			{durability {blast {value 100}} {pierce {value 7}}}
+			{threshold {blast {koef 2} {value 50}} {pierce {value 100}}}
+			{volumes "shieldl11"}
+		}
+		{setting "apploque_side"
+			{thickness 38 38 38 38}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "apploque_side3" "apploque_side4"}
+		}
+		{setting "apploque_turret"
+			{thickness 69 69 69 69}
+			{durability {blast {value 100}} {pierce {value 7}}}
+			{threshold {blast {koef 2} {value 50}} {pierce {value 100}}}
+			{volumes "shieldl8" "shieldl9" "shieldl10" "shieldr8" "shieldr9"}
+		}
+	}
+;Every panel comes off by itself (2026-12-23): shieldl1..7, r1..7 skirts from the bow to the stern, l8 / r8 side plates of the turret, l9 / r9 its slanting corners, l10 front block, l11 nose plate; the tiles d_a1..12 lie on the glacis. The engine tears off only the names shieldl1..16 and shieldr1..16.
+;Thickness and blast values are the old ones. New: a shaped charge or a tank round (over 100 mm) knocks off the panel that it goes through.
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldl6" {tags "shield"}}
+	{component "shieldl7" {tags "shield"}}
+	{component "shieldl8" {tags "shield"}}
+	{component "shieldl9" {tags "shield"}}
+	{component "shieldl10" {tags "shield"}}
+	{component "shieldl11" {tags "shield"}}
+	{component "shieldr1" {tags "shield"}}
+	{component "shieldr2" {tags "shield"}}
+	{component "shieldr3" {tags "shield"}}
+	{component "shieldr4" {tags "shield"}}
+	{component "shieldr5" {tags "shield"}}
+	{component "shieldr6" {tags "shield"}}
+	{component "shieldr7" {tags "shield"}}
+	{component "shieldr8" {tags "shield"}}
+	{component "shieldr9" {tags "shield"}}
+	{component "d_a1" {tags "d_a"}}
+	{component "d_a2" {tags "d_a"}}
+	{component "d_a3" {tags "d_a"}}
+	{component "d_a4" {tags "d_a"}}
+	{component "d_a5" {tags "d_a"}}
+	{component "d_a6" {tags "d_a"}}
+	{component "d_a7" {tags "d_a"}}
+	{component "d_a8" {tags "d_a"}}
+	{component "d_a9" {tags "d_a"}}
+	{component "d_a10" {tags "d_a"}}
+	{component "d_a11" {tags "d_a"}}
+	{component "d_a12" {tags "d_a"}}
+	("d_a_super_blazer")
+
+
+
+
+("crew_4_human_extended")
+		{boarder
+			{anm "driver"
+				{forward	{begin	"board_pz4_driver"}{end "seat_gunner_stand"} {base "open_driver"}}
+				{reverse 	{end	"board_pz4_driver" -1} {base "open_driver" -1}}
+			}
+			{anm "left"
+				{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"}}
+				{reverse 	{end	"emit_tank_2_hold"}}
+			}
+			{anm "right"
+				{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"}}
+				{reverse 	{end	"emit_tank_2_hold"}}			}
+			{anm "armor"
+				{forward	{begin	"board_highArmor"} 	{end "pose_seat_armor_1"}}
+				{reverse 	{end	"emit_tank_2"}}
+			}
+			{anm "armor1"
+				{forward	{begin	"board_lowArmor"} {end "pose_seat_armor_2"}}
+				{reverse 	{end	"emit_body"}}
+			}
+			{anm "armor2"
+				{forward	{begin	"board_lowArmor"} {end "pose_seat_armor_1"}}
+				{reverse 	{end	"emit_body"}}
+			}
+		}
+
+         {sensor
+            {visor "main"
+            {vision "tank_gunner_optic_2g"}
+            }
+            {visor "back"
+            {vision "tank_gunner_optic_3g"}
+             {bone "visor3"}
+            }
+         }
+
+         {extender "inventory"
+		{weapon "mgun"
+			{mask "weapon mgun"}
+		}
+                 {box
+		{Size 8 11}
+	       {item "Browning_m2HB" filled {user "mgun"}}
+                     {item "ammo bullet105_IDF apcr" 33}
+                     {item "ammo bullet105_IDF cm" 13}
+					 {item "ammo bullet105_IDF fg" 15}
+                     {item "ammo bullet105_IDF sm" 2}
+		{item "mortar of ammo" 10}
+;		{item "mortar fl ammo" 5}
+		{item "mortar sm ammo" 10}
+                     {item "ammo 50Nato" 1000}
+                     {item "ammo 762Nato" 12400}
+			;{item "ammo smoke_shtora" 12}
+
+                 }
+         }
+         {Weaponry
+                ("restore_ik_time")
+                {place "gun"
+                         {RestoreIKAfterAim}
+                         {weapon "105mm_M68" filling "ammo bullet105_IDF apcr" 1}
+			("CW_stab_abm" abm(0.33))
+			("CW_stab_ld_suo")
+                }
+		{place "mgun1"
+			{type "mgun_coaxial"}
+			{weapon "M240" filled}
+			{foresight "foresight4"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_abm" abm(0.60))
+			("CW_stab_ld_suo")
+		}
+		{place "mgun"
+			{type "mgun_hull"}
+			{LinkBone "mgun2"}
+			{LinkAnimation "off"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			{foresight "foresight2"}
+			("CW_stab_no_stabiliser")
+		}
+		{place "gun1"
+			{weapon "Min_modern" filling "ammo mortar of" 1}
+			{gunner "commander"}
+			{charger "commander"}
+			{foresight "foresight6"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun18"			;дым гранатометы
+			{type "mgun_left"}
+			{weapon "6xsmokegun_adrams" filling "smoke_shtora ammo" 6}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 6}
+		;	{basic}
+		}
+		{place "mgun19"			;дым гранатометы
+			{type "mgun_right"}
+			{weapon "6xsmokegun_adrams" filling "smoke_shtora ammo" 6}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight20"}
+			{barrels 6}
+		;	{basic}
+		}
+    }
+
+	{mass 46000}
+	{props "gml_drive" "gml_v33"}
+	{Chassis
+			("tank_trace" fx("tracks_mid") step(0.52) len(0.7090))
+			("CW_tracks"
+					  Mass(52.6)
+					  Width(3.27)
+					  Power(908)
+					  Realspeed(48)
+					  Gamespeed(33)
+					  Range(400)
+					  Fuelvolume(1457)
+			)
+	}
+	{props "cwfs_fuel_1000"}
+
+	("two_headlights")
+	{texmod "isr"}
+	{Extension "magach7_v2.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+}

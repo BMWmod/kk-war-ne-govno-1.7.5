@@ -1245,6 +1245,7 @@
 					{"merkava_mk3d_raam_segol"			"<c(FFFFFF)e(shadow)>Merkava Mk.3D «Ra'am Segol»</c>"}
 					{"merkava_mk3d"						"<c(FFFFFF)e(shadow)>Merkava Mk.3D</c>"}
 				{"magach7"								"<c(FFFFFF)e(shadow)>Magach 7C</c>"}
+				{"magach7_v2"								"<c(FFFFFF)e(shadow)>Magach 7C</c>"}
 				{"namer"								"<c(FFFFFF)e(shadow)>Namer</c>"}
 				{"namer_v2"								"<c(FFFFFF)e(shadow)>Namer</c>"}
 				{"namer_30mm"							"<c(FFFFFF)e(shadow)>Namer (30 мм)</c>"}
@@ -1659,6 +1660,7 @@
 {"safir_dshk_irn" "<c(FFFFFF)e(shadow)>Safir с ДШК</c>"}
 {"samandar_irn" "<c(FFFFFF)e(shadow)>ПЗРК на Salamander</c>"}
 {"m60a1_irn" "<c(FFFFFF)e(shadow)>M60A1</c>"}
+{"m60a1_irn_v2" "<c(FFFFFF)e(shadow)>M60A1</c>"}
 {"sabalan_irn" "<c(FFFFFF)e(shadow)>M47M Sabalan</c>"}
 {"makran_irn" "<c(FFFFFF)e(shadow)>Makran</c>"}
 {"m109a1b_irn" "<c(FFFFFF)e(shadow)>M109A1B</c>"}

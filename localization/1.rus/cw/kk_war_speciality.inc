@@ -1055,6 +1055,7 @@
 					{"merkava_mk3d_raam_segol"			"<c(FFFF00)>Основной боевой танк</c>"}
 					{"merkava_mk3d"						"<c(FFFF00)>Основной боевой танк</c>"}
 				{"magach7"								"<c(FFFF00)>Основной боевой танк</c>"}
+				{"magach7_v2"								"<c(FFFF00)>Основной боевой танк</c>"}
 				{"namer"								"<c(FFFF00)>Тяжёлый бронетранспортёр</c>"}
 				{"namer_v2"								"<c(FFFF00)>Тяжёлый бронетранспортёр</c>"}
 				{"namer_30mm"							"<c(FFFF00)>Тяжёлая боевая машина пехоты</c>"}
@@ -1781,6 +1782,7 @@
 {"missile_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
 {"safir_dshk_irn" "<c(FFFF00)e(shadow)>Разведывательный автомобиль</c>"}
 {"m60a1_irn" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
+{"m60a1_irn_v2" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
 {"sabalan_irn" "<c(FFFF00)e(shadow)>Модернизированный средний танк</c>"}
 {"makran_irn" "<c(FFFF00)e(shadow)>Боевая машина пехоты</c>"}
 {"makran_irn_i" "<c(FFFF00)e(shadow)>БМП с отделением КСИР</c>"}
