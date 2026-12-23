@@ -146,6 +146,7 @@
 {"2c4_tulpan"						"<c(FFFFFF)e(shadow)>2с4 Тюльпан</c>"}
 {"maz-537"						"<c(FFFFFF)e(shadow)>МАЗ-537</c>"}
 {"gaz_tigr_dz"							"<c(FFFFFF)e(shadow)>ГАЗ-233014 Тигр</c>"}
+{"gaz_tigr_dz_v2"							"<c(FFFFFF)e(shadow)>ГАЗ-233014 Тигр</c>"}
 
 {"mtlb_c60"								"<c(FFFFFF)e(shadow)>МТ-ЛБ с С-60</c>"}
 {"mtlb_vmk_ogon"						"<c(FFFFFF)e(shadow)>МТ-ЛБ с РСЗО А-22 Огонь</c>"}
@@ -922,6 +923,7 @@
 					{"gaz66_inf"						"<c(FFFFFF)e(shadow)>ГАЗ-66</c>"}
 				;gaz_tiger
 					{"gaz_tigr"							"<c(FFFFFF)e(shadow)>ГАЗ-233014 Тигр</c>"}
+					{"gaz_tigr_v2"							"<c(FFFFFF)e(shadow)>ГАЗ-233014 Тигр</c>"}
 					{"gaz_tigr_mgun"					"<c(FFFFFF)e(shadow)>ГАЗ-233014 Тигр</c>"}
 					{"gaz_tigr_mgun2"					"<c(FFFFFF)e(shadow)>ГАЗ-233014 Тигр</c>"}
 				;pantsir

@@ -142,6 +142,7 @@
 {"t62_isis"						"<c(FFFF00)e(shadow)>Средний танк</c>"}
 {"tos-1a_solntsepek_odkb"					"<c(FFFF00)>Реактивная система залпового огня</c>"}
 {"gaz_tigr_dz"							"<c(FFFF00)>Бронеавтомобиль</c>"}
+{"gaz_tigr_dz_v2"							"<c(FFFF00)>Бронеавтомобиль</c>"}
 {"hmmwv_knkrs"							"<c(FFFF00)>Бронеавтомобиль</c>"}
 {"leopard_2a4_dz"							"<c(FFFF00)>Основной боевой танк</c>"}
 {"t72a_ser"							"<c(FFFF00)>Основной боевой танк</c>"}
@@ -740,6 +741,7 @@
 					{"gaz66_inf"						"<c(FFFF00)>Грузовой автомобиль</c>"}
 				;gaz_tiger
 					{"gaz_tigr"							"<c(FFFF00)>Бронеавтомобиль</c>"}
+					{"gaz_tigr_v2"							"<c(FFFF00)>Бронеавтомобиль</c>"}
 					{"gaz_tigr_mgun"					"<c(FFFF00)>Бронеавтомобиль</c>"}
 					{"gaz_tigr_mgun2"					"<c(FFFF00)>Бронеавтомобиль</c>"}
 				;pantsir
