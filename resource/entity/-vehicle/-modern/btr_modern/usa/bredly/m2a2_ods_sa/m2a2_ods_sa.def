@@ -25,6 +25,21 @@
 	}
 
 ("d_a_BRAT")
+;tiles whose numbers the macro does not know, with the values it gives its side (88-92, turret) and its front (93-95, glacis)
+{armor
+	{setting "comp_d_a_side2"
+		{thickness 180}
+		{durability {blast {koef 12}} {pierce {value 120}}}
+		{threshold {blast {koef 1}} {pierce {koef 0.15} {calibre 6}}}
+		{volumes "comp_d_a88" "comp_d_a89" "comp_d_a90" "comp_d_a91" "comp_d_a92"}
+	}
+	{setting "comp_d_a_front2"
+		{thickness 75}
+		{durability {blast {koef 12}} {pierce {value 120}}}
+		{threshold {blast {koef 1}} {pierce {koef 0.15} {calibre 6}}}
+		{volumes "comp_d_a93" "comp_d_a94" "comp_d_a95"}
+	}
+}
 
 ("armor_IFV_multivolume_med" turret(47 40 10 10) body1(61 59 40 18) body2(61 59 40 8))
 
