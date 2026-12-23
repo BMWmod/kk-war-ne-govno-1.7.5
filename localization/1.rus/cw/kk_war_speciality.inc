@@ -824,7 +824,9 @@
 				{"oshkosh_mtvr_cargo_mk25"				"<c(FFFF00)>Грузовой автомобиль</c>"}
 				{"oshkosh_mtvr_tanker_mk25"				"<c(FFFF00)>Грузовой автомобиль</c>"}
 				{"patriot_truck"						"<c(FFFF00)>Седельный тягач</c>"}
+				{"patriot_truck_v2"						"<c(FFFF00)>Седельный тягач</c>"}
 				{"patriot_truck_idf"						"<c(FFFF00)>Седельный тягач</c>"}
+				{"patriot_truck_idf_v2"						"<c(FFFF00)>Седельный тягач</c>"}
 		;car_other
 			;uaz_car
 				{"UAZ_car"								"<c(FFFF00)>Автомобиль</c>"}

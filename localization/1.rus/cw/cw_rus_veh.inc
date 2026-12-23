@@ -998,7 +998,9 @@
 				{"oshkosh_mtvr_cargo_mk25"				"<c(FFFFFF)e(shadow)>Oshkosh MTVR MK.25</c>"}
 				{"oshkosh_mtvr_tanker_mk25"				"<c(FFFFFF)e(shadow)>Oshkosh MTVR MK.25 CST</c>"}
 				{"patriot_truck"						"<c(FFFFFF)e(shadow)>MAN KAT1</c>"}
+				{"patriot_truck_v2"						"<c(FFFFFF)e(shadow)>MAN KAT1</c>"}
 				{"patriot_truck_idf"						"<c(FFFFFF)e(shadow)>MAN KAT1</c>"}
+				{"patriot_truck_idf_v2"						"<c(FFFFFF)e(shadow)>MAN KAT1</c>"}
 		;car_other
 			;uaz_car
 				{"UAZ_car"								"<c(FFFFFF)e(shadow)>УАЗ-469</c>"}

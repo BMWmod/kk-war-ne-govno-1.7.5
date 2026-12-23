@@ -1,0 +1,283 @@
+;MAN KAT1 6x6 tractor of the Patriot and the Iron Dome, second model (2026-12-23): cab, wheels, axles and small parts are the meshes and pictures of the MAN trucks v2; the coupling point is that of the first model; written by stage.py
+{Skeleton
+	{bone revolute "basis"
+		{parameters "Wheelradius=0.62;SteerMax=35;"}
+		{limits 0 0}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "xpivot_front"
+			{parameters "ID=body;"}
+			{Position 57.3	0	10.1}
+			{VolumeView "pivot_front.ply"}
+			{bone revolute "xsteer_l"
+				{Matrix34
+					0.978148	0.207912	0
+					0.207912	-0.978148	0
+					0	0	-1
+					0	16.93	0
+				}
+				{bone revolute "xwheell1"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	-3.77	0
+					}
+					{VolumeView "wheell.ply"}
+				}
+			}
+			{bone revolute "xsteer_r"
+				{Matrix34
+					0.990268	0.139173	0
+					0.139173	-0.990268	0
+					0	0	-1
+					0	-16.93	0
+				}
+				{bone revolute "xwheelr1"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	3.77	0
+					}
+					{VolumeView "wheelr.ply"}
+				}
+			}
+		}
+		{bone "xpivot_back"
+			{parameters "ID=body;"}
+			{Position -49.3	0	10.1}
+			{VolumeView "pivot_back.ply"}
+			{bone revolute "xwheell2"
+				{parameters "ID=wheelleft2;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					13.7	20.7	0
+				}
+				{VolumeView "wheell.ply"}
+			}
+			{bone revolute "xwheell3"
+				{parameters "ID=wheelleft3;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-13.7	20.7	0
+				}
+				{VolumeView "wheell.ply"}
+			}
+			{bone revolute "xwheelr2"
+				{parameters "ID=wheelright2;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					13.7	-20.7	0
+				}
+				{VolumeView "wheelr.ply"}
+			}
+			{bone revolute "xwheelr3"
+				{parameters "ID=wheelright3;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-13.7	-20.7	0
+				}
+				{VolumeView "wheelr.ply"}
+			}
+		}
+		{bone "xbody"
+			{parameters "ID=body;"}
+			{Matrix34
+				0.999903	0.000511626	-0.0139528
+				0	0.999328	0.0366437
+				0.0139622	-0.0366401	0.999231
+				0.139622	-0.293114	17.9937
+			}
+			{VolumeView "body.ply"}
+			{bone "xcabin"
+				{parameters "ID=cabin;"}
+				{Position 60.3	0	15}
+				{VolumeView "cabin.ply"}
+				{bone "xspare_wheel"
+					{parameters "ID=cabin;"}
+					{Matrix34
+						1	0	0
+						0	0	-1
+						0	1	0
+						-15.2	-17.1	8.8
+					}
+					{VolumeView "spare_wheel.ply"}
+				}
+				{bone "xdoorl"
+					{parameters "ID=cabin;"}
+					{Matrix34
+						0.615661	-0.788011	0
+						0.786091	0.614162	0.0697565
+						-0.0549689	-0.0429464	0.997564
+						21.74	24.185	2
+					}
+					{VolumeView "doorl.ply"}
+				}
+				{bone "part1"
+					{parameters "ID=cabin;"}
+					{Matrix34
+						0.898794	0.438371	0
+						-0.438371	0.898794	0
+						0	0	1
+						21.74	-24.185	2
+					}
+					{VolumeView "doorr.ply"}
+				}
+				{bone "xwasherl"
+					{parameters "ID=cabin;"}
+					{Position 22.82	11.6	2.16}
+					{VolumeView "washerl.ply"}
+				}
+				{bone "xwasherr"
+					{parameters "ID=cabin;"}
+					{Matrix34
+						1	0	0
+						0	0.829038	0.559193
+						0	-0.559193	0.829038
+						22.82	-11.6	2.16
+					}
+					{VolumeView "washerr.ply"}
+				}
+			}
+			{bone "part2"
+				{parameters "ID=body;"}
+				{Matrix34
+					1	0	0
+					0	0.987688	-0.156434
+					0	0.156434	0.987688
+					8.4	-12	15.48
+				}
+				{VolumeView "spare_wheel2.ply"}
+			}
+			{bone "headlightl"
+				{Matrix34
+					0.996	0	-0.087
+					0	1	0
+					0.087	0	0.996
+					78.9	17.3	-0.3
+				}
+			}
+			{bone "headlightr"
+				{Matrix34
+					0.996	0	-0.087
+					0	1	0
+					0.087	0	0.996
+					78.9	-17.3	-0.3
+				}
+			}
+			{bone "fxstop1"
+				{Position -79.7	18.8	-0.8}
+			}
+			{bone "fxstop2"
+				{Position -79.7	-18.8	-0.8}
+			}
+			{bone "fxsmoke1"
+				{Matrix34
+					-0.998	0.06	0
+					-0.06	-0.998	0
+					0	0	1
+					10.7	18.38	-4
+				}
+			}
+			{bone "fxfire1"
+				{Matrix34
+					0	0	1
+					0	1	0
+					-1	0	0
+					45.6	1.1	4
+				}
+			}
+			{bone "fxfire2"
+				{Matrix34
+					0	0	1
+					0	1	0
+					-1	0	0
+					-12	0	12
+				}
+			}
+			{bone "fxsmoke2"
+				{Matrix34
+					0	0	1
+					0	1	0
+					-1	0	0
+					40	0	16
+				}
+			}
+		}
+		{bone revolute "pivot_back"
+			{Position -49.3	0	12.1}
+		}
+		{bone revolute "pivot_front"
+			{Position 57.3	0	12.1}
+		}
+	}
+}
+{Volume "body"
+	{Box 115.6 24.8 16.6}
+	{Bone "xbody"}
+	{Position -19.8	0	0.7}
+}
+{Volume "cabin"
+	{Box 52.5 46.2 35.5}
+	{Bone "xcabin"}
+	{Position -2.55	0	1.95}
+}
+{Volume "engine"
+	{Box 30.4 24.8 14}
+	{Bone "xbody"}
+	{Position 52.8	0	1}
+}
+{Volume "fuel"
+	{Box 25 48.2 14.1}
+	{Bone "xbody"}
+	{Position -6.7	0	0.85}
+}
+{Volume "inventory"
+	{Box 20.6 48.48 9.64}
+	{Bone "xbody"}
+	{Position 18.7	0	3.82}
+}
+{Volume "wheelleft1"
+	{Cylinder 12.4 7.6}
+	{Bone "xwheell1"}
+	{Position 0	0	0}
+}
+{Volume "wheelleft2"
+	{Cylinder 12.4 7.6}
+	{Bone "xwheell2"}
+	{Position 0	0	0}
+}
+{Volume "wheelleft3"
+	{Cylinder 12.4 7.6}
+	{Bone "xwheell3"}
+	{Position 0	0	0}
+}
+{Volume "wheelright1"
+	{Cylinder 12.4 7.6}
+	{Bone "xwheelr1"}
+	{Position 0	0	0}
+}
+{Volume "wheelright2"
+	{Cylinder 12.4 7.6}
+	{Bone "xwheelr2"}
+	{Position 0	0	0}
+}
+{Volume "wheelright3"
+	{Cylinder 12.4 7.6}
+	{Bone "xwheelr3"}
+	{Position 0	0	0}
+}
