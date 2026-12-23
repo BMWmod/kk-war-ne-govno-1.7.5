@@ -168,7 +168,7 @@
 ;УУУУУУУУУКРАИНА
    {"kord_stan_ukr"								"<c(FFFFFF)e(shadow)>КОРД</c>"}
    {"liaz_ukr"								    "<c(FFFFFF)e(shadow)>Лиаз</c>"}
-   {"kraz_6322_ukr"								"<c(FFFFFF)e(shadow)>КРАЗ(ПУСТОЙ)</c>"}
+   {"kraz_6322_ukr"								"<c(FFFFFF)e(shadow)>КрАЗ-6322</c>"}
    {"mtlb_kord_ukr"								"<c(FFFFFF)e(shadow)>МТ-ЛБ с КОРДом</c>"}
    {"btr70_ukr1"								"<c(FFFFFF)e(shadow)>БТР-70</c>"}
    {"btr60_ukr1"								"<c(FFFFFF)e(shadow)>БТР-60</c>"}
@@ -214,7 +214,7 @@
    
    ;Сапка
    {"mtlb_supl"								    "<c(FFFFFF)e(shadow)>МТ-ЛБ с универсальными боеприпасами</c>"}
-   {"kraz_6322_fuel_ukr"								    "<c(FFFFFF)e(shadow)>КРАЗ с топливом</c>"}
+   {"kraz_6322_fuel_ukr"								    "<c(FFFFFF)e(shadow)>КрАЗ-6322 с топливом</c>"}
    {"brem-1_ukr"								    "<c(FFFFFF)e(shadow)>БРЭМ-1</c>"}
    
    ;Авиация
@@ -236,6 +236,11 @@
 
    ;Сапка
    {"toyota_hilux_ammo_ukr"								    "<c(FFFFFF)e(shadow)>Toyota Hilux с боеприпасами</c>"}
+   {"kraz_6322_sup_ukr"								    "<c(FFFFFF)e(shadow)>КрАЗ-6322 с боеприпасами</c>"}
+   {"kraz_6322_eng_ukr"								    "<c(FFFFFF)e(shadow)>КрАЗ-6322 инженерный</c>"}
+   {"kraz_6322_avi_ukr"								    "<c(FFFFFF)e(shadow)>КрАЗ-6322 с авиабоеприпасами</c>"}
+   {"kraz_6322_pvo_ukr"								    "<c(FFFFFF)e(shadow)>КрАЗ-6322 (арт/ПВО)</c>"}
+   {"kraz_6322_art_ukr"								    "<c(FFFFFF)e(shadow)>КрАЗ-6322 (арт/ПВО)</c>"}
    {"mtlb_supl_h8l8l"								    "<c(FFFFFF)e(shadow)>МТ-ЛБ с универсальными боеприпасами</c>"}
    {"novator_ukr"								    "<c(FFFFFF)e(shadow)>Новатор с сапёрами</c>"}
    {"novator"						"<c(FFFFFF)e(shadow)>Новатор</c>"}
@@ -1573,13 +1578,25 @@
 {"ptur_konkurs_3"						"<c(FFFFFF)e(shadow)>9К111-1 Конкурс</c>"}
 {"2b11_odkb"						"<c(FFFFFF)e(shadow)>2С12 Сани</c>"}
 {"kraz_6322_sup"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с боеприпасами</c>"}
+{"kraz_6322_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322</c>"}
+{"kraz_6322_sup_ukr_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с боеприпасами</c>"}
+{"kraz_6322_avi_ukr_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с авиабоеприпасами</c>"}
+{"kraz_6322_art_pvo_ukr_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 (арт/ПВО)</c>"}
+{"kraz_6322_ukr_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322</c>"}
+{"kraz_6322_eng_ukr_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 инженерный</c>"}
+{"kraz_6322_fuel_ukr_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с топливом</c>"}
+{"kraz_6322_sup_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с боеприпасами</c>"}
 {"kraz_6322_eng"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 инженерный</c>"}
+{"kraz_6322_eng_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 инженерный</c>"}
 {"kraz_6322_fuel"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с топливом</c>"}
+{"kraz_6322_fuel_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с топливом</c>"}
 {"su24m_support"						"<c(FFFFFF)e(shadow)>Су-24М поддержки</c>"}
 {"su27"						"<c(FFFFFF)e(shadow)>Су-27</c>"}
 {"kraz_6322_avi"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с авиабоеприпасами</c>"}
+{"kraz_6322_avi_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 с авиабоеприпасами</c>"}
 {"giatsint_b"						"<c(FFFFFF)e(shadow)>2А36 Гиацинт-Б</c>"}
 {"kraz_6322_art_pvo"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 (арт/ПВО)</c>"}
+{"kraz_6322_art_pvo_v2"						"<c(FFFFFF)e(shadow)>КрАЗ-6322 (арт/ПВО)</c>"}
 {"shershen_d_stan_4"						"<c(FFFFFF)e(shadow)>Шершень-Д</c>"}
 ;Ополчение
 {"brdm2_shmel"						"<c(FFFFFF)e(shadow)>БРДМ-2 Шмель</c>"}

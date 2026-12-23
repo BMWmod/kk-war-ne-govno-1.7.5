@@ -1,0 +1,337 @@
+;KrAZ-6322 6x6, second model (2026-12-23): own mesh and pictures after the factory drawing and photographs of Ukrainian army trucks; written by stage.py
+{Skeleton
+	{bone "basis"
+		{parameters "Wheelradius=0.645;SteerMax=32;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone revolute "pivot_back"
+			{parameters "ID=body;"}
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-41.1	0	12.9
+			}
+			{VolumeView "axle_back.ply"}
+			{bone revolute "wheell2"
+				{parameters "ID=wheelleft2;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					14	-21.6	0
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell3"
+				{parameters "ID=wheelleft3;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					-14	-21.6	0
+				}
+				{VolumeView "wheell3.ply"}
+			}
+			{bone revolute "wheelr2"
+				{parameters "ID=wheelright2;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					14	21.6	0
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr3"
+				{parameters "ID=wheelright3;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					-14	21.6	0
+				}
+				{VolumeView "wheelr3.ply"}
+			}
+		}
+		{bone revolute "pivot_front"
+			{parameters "ID=body;"}
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				64.9	0	12.9
+			}
+			{VolumeView "axle_front.ply"}
+			{bone revolute "steer_l1"
+				{Position 0	-16.8	0}
+				{bone revolute "wheell1"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	-4.8	0
+					}
+					{VolumeView "wheell1.ply"}
+				}
+			}
+			{bone revolute "steer_r1"
+				{Position 0	16.8	0}
+				{bone revolute "wheelr1"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	4.8	0
+					}
+					{VolumeView "wheelr1.ply"}
+				}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position 0	0	30}
+			{VolumeView "body.ply"}
+			{bone "cabin"
+				{parameters "ID=cabin;"}
+				{Position 40.9	0	8}
+				{VolumeView "cabin.ply"}
+				{bone "engine"
+					{parameters "ID=engine;"}
+					{Position 30	0	-9}
+					{VolumeView "engine.ply"}
+				}
+				{bone "door_l"
+					{parameters "ID=cabin;"}
+					{Position 9.2	22.6	0}
+					{VolumeView "door_l.ply"}
+					{bone "window4"
+						{parameters "ID=window4;"}
+						{Position -7.8	-0.8	14.2}
+						{VolumeView "window4.ply"}
+					}
+				}
+				{bone "door_r"
+					{parameters "ID=cabin;"}
+					{Position 9.2	-22.6	0}
+					{VolumeView "door_r.ply"}
+					{bone "window5"
+						{parameters "ID=window5;"}
+						{Position -7.8	0.8	14.2}
+						{VolumeView "window5.ply"}
+					}
+				}
+				{bone "window1"
+					{parameters "ID=window1;"}
+					{Position 13.4	-9.4	14.6}
+					{VolumeView "window1.ply"}
+				}
+				{bone "window2"
+					{parameters "ID=window2;"}
+					{Position 13.4	9.4	14.6}
+					{VolumeView "window2.ply"}
+				}
+				{bone "window3"
+					{parameters "ID=window3;"}
+					{Position -12.2	0	14.2}
+					{VolumeView "window3.ply"}
+				}
+			}
+			{bone "spare_wheel"
+				{parameters "ID=body;"}
+				{Position 21.2	-11.3	7.7}
+				{VolumeView "spare_wheel.ply"}
+			}
+			{bone "bodyback"
+				{parameters "ID=bodyback;"}
+				{Position -36.6	0	2}
+				{VolumeView "bodyback_open.ply"}
+				{bone "boxs"
+					{parameters "ID=bodyback;"}
+					{Position 0	0	8}
+					{VolumeView "load_sup_ukr.ply"}
+				}
+			}
+			{bone "headlightl"
+				{Matrix34
+					0.996	0	-0.087
+					0	1	0
+					0.087	0	0.996
+					88.5	17.9	-6.88
+				}
+			}
+			{bone "headlightr"
+				{Matrix34
+					0.996	0	-0.087
+					0	1	0
+					0.087	0	0.996
+					88.5	-17.9	-6.88
+				}
+			}
+			{bone "fxstop1"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-85.3	17.5	-5.86
+				}
+			}
+			{bone "fxstop2"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-85.3	-17.5	-5.86
+				}
+			}
+			{bone "fxsmoke1"
+				{Matrix34
+					0	0.766	-0.643
+					-1	0	0
+					0	0.643	0.766
+					-16.7	20.2	-15.3
+				}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 167.4 18.8 10}
+	{Bone "body"}
+	{Position 0.2	0	-9}
+}
+{Volume "body1"
+	{Box 9.5 17.6 15.6}
+	{Bone "body"}
+	{Position 16.35	14.6	4.3}
+}
+{Volume "detail2"
+	{Box 10.6 25.8 25.7}
+	{Bone "spare_wheel"}
+	{Position 0	0	0.05}
+}
+{Volume "cabin"
+	{Box 24 41.6 2.8}
+	{Bone "cabin"}
+	{Position 0	0	21.7}
+}
+{Volume "cabin2"
+	{Box 4.3 45.2 20.2}
+	{Bone "cabin"}
+	{Position -10.15	0	-1.1}
+}
+{Volume "cabin3"
+	{Box 4 10.2 11.3}
+	{Bone "cabin"}
+	{Position -10	16.7	14.65}
+}
+{Volume "cabin4"
+	{Box 4 10.2 11.3}
+	{Bone "cabin"}
+	{Position -10	-16.7	14.65}
+}
+{Volume "engine"
+	{Polyhedron "engine.vol"}
+	{Bone "engine"}
+	{Position 0	0	0}
+}
+{Volume "door_l"
+	{Box 17.2 1.6 19.6}
+	{Bone "door_l"}
+	{Position -8.4	-0.4	-1.4}
+}
+{Volume "door_r"
+	{Box 17.2 1.6 19.6}
+	{Bone "door_r"}
+	{Position -8.4	0.4	-1.4}
+}
+{Volume "fuel1"
+	{Box 14.9 12.5 10.8}
+	{Bone "body"}
+	{Position 16.35	17.85	-9.9}
+}
+{Volume "fuel3"
+	{Box 14.9 12.5 10.8}
+	{Bone "body"}
+	{Position 16.35	-17.85	-9.9}
+}
+{Volume "bodyb"
+	{Box 98.7 1.7 8.9}
+	{Bone "bodyback"}
+	{Position 0.15	26.65	2.45}
+}
+{Volume "bodyb2"
+	{Box 98.7 1.7 8.9}
+	{Bone "bodyback"}
+	{Position 0.15	-26.65	2.45}
+}
+{Volume "bodyb1"
+	{Box 1.3 53 8.9}
+	{Bone "bodyback"}
+	{Position -48.75	0	2.45}
+}
+{Volume "bodyb3"
+	{Box 1.3 53 8.9}
+	{Bone "bodyback"}
+	{Position 49.05	0	2.45}
+}
+{Volume "bodyb4"
+	{Box 98.7 53.2 2.2}
+	{Bone "bodyback"}
+	{Position 0.15	0	-0.9}
+}
+{Volume "detail1_1"
+	{Box 97.9 1.6 13.5}
+	{Bone "bodyback"}
+	{Position 0.15	-26.1	13.65}
+}
+{Volume "detail1_3"
+	{Box 97.9 1.6 13.5}
+	{Bone "bodyback"}
+	{Position 0.15	26.1	13.65}
+}
+{Volume "detail1_2"
+	{Box 1 52 13.5}
+	{Bone "bodyback"}
+	{Position 48.8	0	13.65}
+}
+{Volume "body_back"
+	{Box 95 49.6 12.8}
+	{Bone "boxs"}
+	{Position 1.1	0	-1.2}
+}
+{Volume "wheelleft1"
+	{Cylinder 12.9 10.2}
+	{Bone "wheell1"}
+	{Position 0	0	0}
+}
+{Volume "wheelleft2"
+	{Cylinder 12.9 10.2}
+	{Bone "wheell2"}
+	{Position 0	0	0}
+}
+{Volume "wheelleft3"
+	{Cylinder 12.9 10.2}
+	{Bone "wheell3"}
+	{Position 0	0	0}
+}
+{Volume "wheelright1"
+	{Cylinder 12.9 10.2}
+	{Bone "wheelr1"}
+	{Position 0	0	0}
+}
+{Volume "wheelright2"
+	{Cylinder 12.9 10.2}
+	{Bone "wheelr2"}
+	{Position 0	0	0}
+}
+{Volume "wheelright3"
+	{Cylinder 12.9 10.2}
+	{Bone "wheelr3"}
+	{Position 0	0	0}
+}

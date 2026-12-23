@@ -44,11 +44,14 @@
 
  ("squad_with1types" name(vehicle_supporter) f(1)  c(30) cost(10) g(support) b(supl) brig(common) side(ukr)     t(all_nz    ) info(vehicle_supporter) c1(vehicle_supporter:2)              )
 
- {"toyota_hilux_ammo_ukr" {fore 1} ("v_explicit" c(600) sc(50) g(69) b(supl) brig(common) s(ukr)  i(20) cw(0) cp(-2) t(all_nz supply ) n(2) c1(toyota_hilux_ammo) n1(vehicle_supporter:2)      ) {content "toyota_hilux_ammo ( mp2/ukr/vehicle_supporter:2 )"} }
+ ;КрАЗ-6322: окремі вантажівки логістики замість універсальних Toyota і МТ-ЛБ (списки mp_cwr_ukr_* у resupply_generic.inc)
+ {"kraz_6322_sup_ukr" {fore 1} ("v_explicit" c(600) sc(50) g(kraz_sup_ukr) b(supl) brig(common) s(ukr)  i(20) cw(0) cp(-2) t(all_nz supply ) n(2) c1(kraz_6322_sup_ukr_v2) n1(vehicle_supporter:2) ) {content "kraz_6322_sup_ukr_v2 ( mp2/ukr/vehicle_supporter:2 )"} }
 
- {"mtlb_supl_h8l8l" {fore 1} ("v_explicit" c(600) sc(60) g(169) b(supl) brig(common) s(ukr)  i(21) cw(0) cp(-2) t(all_nz supply ) n(2) c1(mtlb_supl) n1(vehicle_supporter:2)      ) {content "mtlb_supl ( mp2/ukr/vehicle_supporter:2 )"} }
+ {"kraz_6322_eng_ukr" {fore 1} ("v_explicit" c(240) sc(25) g(kraz_eng_ukr) b(supl) brig(common) s(ukr)  i(21) cw(0) cp(-2) t(all_nz supply ) n(2) c1(kraz_6322_eng_ukr_v2) n1(vehicle_supporter:2) ) {content "kraz_6322_eng_ukr_v2 ( mp2/ukr/vehicle_supporter:2 )"} }
 
- {"kraz_6322_fuel_ukr" {fore 0} ("v_explicit" c(240)	sc(25) g(fuel) b(supl) brig(common) s(ukr)  i(1700) cw(0) cp(-2) t(all_nz ) c1(kraz_6322_fuel) n(2) n1(vehicle_supporter:1)      ) {content "kraz_6322_fuel ( mp2/ukr/vehicle_supporter:1 )"} }
+ {"kraz_6322_fuel_ukr" {fore 0} ("v_explicit" c(240) sc(25) g(fuel) b(supl) brig(common) s(ukr)  i(1700) cw(0) cp(-2) t(all_nz ) n(2) c1(kraz_6322_fuel_ukr_v2) n1(vehicle_supporter:1) ) {content "kraz_6322_fuel_ukr_v2 ( mp2/ukr/vehicle_supporter:1 )"} }
+
+ {"kraz_6322_ukr" {fore 1} ("v_explicit" c(120) sc(10) g(kraz_ukr_truck) b(supl) brig(common) s(ukr)  i(1704) cw(0) cp(1) t(all_nz ) n(2) c1(kraz_6322_ukr_v2) n1(vehicle_supporter:1) ) {content "kraz_6322_ukr_v2 ( mp2/ukr/vehicle_supporter:1 )"} }
 
  {"brem-1_ukr" {fore 0.0} ("v_explicit" c(900) sc(100) g(269)  b(supl) brig(common) s(ukr)  i(1701) cw(0) cp(-2) t(all_nz supply ) n(2) c1(brem-1) n1(vehicle_supporter:4)      ) {content "brem-1 ( mp2/ukr/vehicle_supporter:4 )"} }
 
@@ -92,6 +95,9 @@
  ;Мираж 2000-5 (6 AASM)
  {"mirage2000_5" {fore 0} ("v_explicit" c(600) sc(350) g(air_mirage_ua) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1085) cw(0) cp(50) t(all_nz) c1(mirage2000_5) n(1) n1(pilot:1) ) {content "mirage2000_5 ( mp2/ukr/pilot:1 )"} }
 
+ ;КрАЗ-6322 з авіаційними боєприпасами
+ {"kraz_6322_avi_ukr" {fore 1} ("v_explicit" c(28) sc(35) g(kraz_avi_ukr) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1086) cw(0) cp(-2) t(all_nz supply ) n(2) c1(kraz_6322_avi_ukr_v2) n1(vehicle_supporter:2) ) {content "kraz_6322_avi_ukr_v2 ( mp2/ukr/vehicle_supporter:2 )"} }
+
 
 ;=========================================ПВО=================================
 
@@ -119,6 +125,9 @@
  ;РЛС Купол
  {"kupol_ukr" {fore 0.0} ("v_explicit" c(1000) sc(250) g(kupol) b(ppo_ua_hqcar) brig(ppo_ua) s(ukr) i(9677) cw(5) cp(35) t(all_nz) n(2) c1(9s18_kupol) n1(vehicle_supporter:5) ) {content "9s18_kupol ( mp2/ukr/vehicle_supporter:5 )"} }
 
+ ;КрАЗ-6322 з боєприпасами для артилерії та ППО
+ {"kraz_6322_pvo_ukr" {fore 1} ("v_explicit" c(300) sc(110) g(kraz_pvo_ukr) b(ppo_ua_hqcar) brig(ppo_ua) s(ukr)  i(9678) cw(0) cp(-2) t(all_nz supply support_frontline ) n(2) c1(kraz_6322_art_pvo_ukr_v2) n1(vehicle_supporter:2) ) {content "kraz_6322_art_pvo_ukr_v2 ( mp2/ukr/vehicle_supporter:2 )"} }
+
 
 ;=========================================Артиллерия===========================================
 
@@ -144,6 +153,9 @@
  {"tochka_y_ukr" {fore 0} ("v_explicit" c(1460) sc(450) g(visocotoc)  b(art_ua_hqcar) brig(art_ua) s(ukr)  i(234) cw(0) cp(100) t(all_nz) c1(tochka_y) n(1) n1(tankman:2)   ) {content "tochka_y ( mp2/ukr/tankman:2 )"} }
  ;Блискавка (Молния-1 с ТМ-62), пуск с катапульты Элерона
  {"molniya1_catapult_ukr" {fore 1} ("vart" c(500) sc(100) g(lancet)  b(art_ua_hqcar) brig(art_ua) s(ukr)  i(2350) cw(0) cp(20) t(all_nz art) c1(eleron_control_ukr) c2(molniya1_catapult_ukr)  n1(vehicle_supporter:1)            ) }
+
+ ;КрАЗ-6322 з боєприпасами для артилерії та ППО
+ {"kraz_6322_art_ukr" {fore 1} ("v_explicit" c(300) sc(110) g(kraz_art_ukr) b(art_ua_hqcar) brig(art_ua) s(ukr)  i(23786) cw(0) cp(-2) t(all_nz supply support_frontline ) n(2) c1(kraz_6322_art_pvo_ukr_v2) n1(vehicle_supporter:2) ) {content "kraz_6322_art_pvo_ukr_v2 ( mp2/ukr/vehicle_supporter:2 )"} }
 
 
 ;=========================================ТРО (терроборона)===========================================

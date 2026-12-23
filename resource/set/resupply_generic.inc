@@ -2191,3 +2191,182 @@
 	}
 	("supply_decal")
 )
+
+;===================== Ukraine: own lists of the KrAZ-6322 trucks (2026-12-23) =====================
+;Soviet and western stock side by side: every weapon of nz_ukr.set is fed by one of the three lists.
+;Not here on purpose: throw-away launchers (RPG-26, M136, NLAW, M72, Matador) and the strike drones of the Tu-141 and An-196 bases.
+(define "ukr_inf"	;carried by Ukrainian soldiers and in no general list
+	{item "40x46ammo 40x46_natopg ammo fg" 1 {max 6}{value 1}}
+	{item "SMAW cm ammo" 1 {max 4}{value 2}}
+	{item "SMAW fg ammo" 1 {max 1}{value 2}}
+	{item "PG-7V RPG7 ammo" 1 {max 3}{value 1}}
+	{item "PG-7VS RPG7 ammo" 1 {max 4}{value 1}}
+	{item "mortar pd p ammo" 1 {max 4}{value 1}}
+	{item "l109a1 grenade" 1 {max 2}{value 1}}
+	{item "smoke grenade m18" 1 {max 3}{value 1}}
+	{item "smoke grenade rdg2b" 1 {max 3}{value 1}}
+	{item "smoke grenade smoke_gb" 1 {max 2}{value 1}}
+	{item "smoke grenade smoke_ger" 1 {max 2}{value 1}}
+	{item "rq11raven" 1 {max 4}{value 15}}
+)
+(define "guns_ukr"	;own lines instead of autocannons_nato: that list would also give the M2A3 French rounds
+	{item "bullet20_139 ap ammo" 10 {max 200}{value 2}}	;Marder
+	{item "bullet20_139 fg ammo" 10 {max 400}{value 2}}
+	{item "bullet25_USA ap ammo" 10 {max 225}{value 2}}	;M2A3
+	{item "bullet25_USA fg ammo" 10 {max 675}{value 2}}
+	{item "bullet30_gb apcr ammo" 10 {max 114}{value 2}}	;Warrior
+	{item "bullet30_gb fg ammo" 10 {max 114}{value 2}}
+	{item "bullet35 ap ammo" 10 {max 200}{value 2}}	;Gepard
+	{item "bullet35 apcr ammo" 10 {max 40}{value 2}}
+	{item "bullet35 fg ammo" 10 {max 400}{value 2}}
+	{item "40x53ammo mk19_ammo ammo cm" 30 {max 250}{value 3}}	;M-ATV
+)
+(define "atgm_ukr"	;M2A3, Marder, Javelin team, Shturm-S, Strela-1
+	{item "tow_missile tow2e ammo" 1 {max 4}{value 10}}
+	{item "tow_missile tow2b ammo" 1 {max 2}{value 10}}
+	{item "milan_rock milan-er ammo" 1 {max 4}{value 6}}
+	{item "jav_rock f ammo" 1 {max 4}{value 30}}
+	{item "9m120 shturm fg ammo" 1 {max 4}{value 20}}
+	{item "9m31 ammo" 1 {max 4}{value 9}}	;Strela-1 on the BRDM-2, a card of the common tab like the Strela-10
+)
+(define "122mm_ukr"	;D-30: its own four kinds, the general list "122mm" gives Chinese shells
+	{item "bullet122_RUS fg d30ammo ammo" 1 {max 24}{value 10}}
+	{item "bullet122_RUS cm d30ammo ammo" 1 {max 5}{value 3}}
+	{item "bullet122_RUS sm d30ammo ammo" 1 {max 5}{value 3}}
+	{item "bullet122_RUS rok d30ammo ammo" 1 {max 17}{value 15}}
+)
+(define "152mm_ukr"	;Dana
+	{item "bullet152_RUS_a fg bullet152_RUS ammo" 1 {max 40}{value 15}}
+	{item "bullet152_RUS fg ammo" 1 {max 40}{value 15}}
+)
+(define "155mm_ukr"	;Bohdana, Caesar, PzH 2000
+	("155mm_NATO")
+	{item "bullet155_GER sal 155ammo ammo" 1 {max 3}{value 80}}
+)
+(define "rockets_ukr"	;HIMARS, ATACMS, Grad, Tornado-S, Tochka-U
+	{item "m270 fg ammo" 6 {max 12}{value 240}}	;no "cl" line: a truck short of points would load it instead
+	{item "ATACMS fg ammo" 1 {max 2}{value 130}}
+	{item "ATACMS cl ammo" 1 {max 1}{value 130}}
+	{item "grad rok ammo" 8 {max 40}{value 100}}
+	{item "grad fg ammo" 10 {max 40}{value 50}}
+	{item "tornado_s 9m542 fg ammo" 3 {max 12}{value 150}}
+	("tochka")
+)
+(define "sam_ukr"	;Buk-M1 with its own 9M38 (sam_rus has the 9M317 only), NASAMS, Strela, and what may be captured
+	{item "9m38 buk ammo" 2 {max 8}{value 25}}
+	{item "AIM-120C7 ammo" 2 {max 6}{value 5}}
+	{item "strela10 9m333 ammo" 2 {max 8}{value 9}}
+	{item "9m31 ammo" 1 {max 4}{value 9}}
+	{item "9m33_rocket ammo" 2 {max 12}{value 9}}
+	{item "9m330 ammo" 2 {max 8}{value 20}}
+	{item "9m338 ammo" 4 {max 16}{value 10}}
+	{item "9m311 ammo" 2 {max 8}{value 25}}
+	{item "pantsir 57e6e ammo" 6 {max 12}{value 20}}
+)
+(define "air_stuff_ukr"	;what the western and the refitted Soviet aircraft carry
+	{item "r-73 ammo" 1 {max 4}{value 5}}	;the MiG-29 has four
+	{item "AIM-120C7 ammo" 2 {max 4}{value 5}}
+	{item "magic2_ammo ammo" 2 {max 4}{value 7}}
+	{item "agm88 ammo" 2 {max 4}{value 80}}
+	{item "storm_shadow ammo" 1 {max 2}{value 125}}
+	{item "aasm ammo" 1 {max 12}{value 15}}
+	{item "mam_l ammo" 2 {max 2}{value 35}}
+	{item "9m114m shturm cm ammo" 1 {max 4}{value 10}}	;Mi-24
+	{item "C5 cm_e ammo" 10 {max 64}{value 6}}	;Mi-17
+	{item "M61ammo vulcan20mm ammo" 20 {max 800}{value 2}}
+	{item "762Nato ammo" 100 {max 600}{value 4}}
+)
+(define "mp_cwr_ukr_common"
+	{extender "supply_zone"
+		{resupply
+			("smallarms_rus")
+			("smallarms_west")
+			("smallarms_nato")
+			("ukr_inf")
+			("hmgun_rus")
+			("hmgun_usa")
+			("ags30")
+			("mk19_usa")
+			("mortar_rus")
+			("mortar_usa")
+			("UAV_rus")
+			("fpv")
+			("autocannons_rus")
+			("guns_ukr")
+			("73mm")
+			("100mm")
+			("100mm_bmp3")
+			("100mm_rapira")
+			("105mm_usa")
+			("105mm_idf")
+			("105mm_ger")
+			("105mm_fr_short")
+			("115mm")
+			("120mm_UK")
+			("120mm_GER")
+			("120mm_USA")
+			("120mm_RUS_mine")
+			("120mm_NATO_mine")
+			("122mm_ukr")
+			("125mm")
+			("152mm_ukr")
+			("155mm_ukr")
+			("rpg_rus")
+			("rpg_nato")
+			("atgm_rus")
+			("atgm_ukr")
+			("manpads_rus")
+			("manpads_usa")
+			("smokes")
+			("kaz")
+		}
+		{radius 			10}
+		{resupplyPeriod 	5}
+		{regenerationPeriod 4.4}
+		{limit 				200}
+	}
+	("supply_decal")
+)
+(define "mp_cwr_ukr_artpvo"
+	{extender "supply_zone"
+		{resupply
+			("122mm_ukr")
+			("152mm_ukr")
+			("155mm_ukr")
+			("105mm_usa")
+			("rockets_ukr")
+			("sam_ukr")
+			("autocannons_rus")
+			("guns_ukr")
+			("hmgun_rus")
+			{item "762Nato ammo" 100 {max 600}{value 4}}
+			("UAV_molniya")
+			{item "molniya1 tm62 ammo" 1 {max 3}{value 50}}
+			("mines")
+		}
+		{radius 			10}
+		{resupplyPeriod 	8}
+		{regenerationPeriod 2.4}
+		{limit 				500}
+	}
+	("supply_decal")
+)
+(define "mp_cwr_ukr_avia"
+	{extender "supply_zone"
+		{resupply
+			("UAV_rus")
+			("autocannons_rus")
+			("hmgun_rus")
+			("c5")
+			("c8")
+			("c13")
+			("air_stuff_rus")
+			("air_stuff_ukr")
+		}
+		{radius 			20}
+		{resupplyPeriod 	5}
+		{regenerationPeriod 2.4}
+		{limit 				900}
+	}
+	("supply_decal")
+)
