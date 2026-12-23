@@ -1,4 +1,4 @@
-;Zulfiqar-3 (Iran), second model of 2026-12-23. Behaviour of zulfiqar-3.def: gun, rounds, twin DShK of the commander, smoke tubes, speeds, crew of three. Written by stage.py
+;Zulfiqar-3 (Iran), second model of 2026-12-23. Behaviour of zulfiqar-3.def: gun, rounds, 12.7 mm weapon of the commander (now on the pedestal over the mantlet, as on photographs of 2012), smoke tubes, speeds, crew of three. Written by stage.py
 {Entity
 	(include "/properties/tank.ext")
 	(include "/properties/shadow/tank.inc"  scale(1.4))
@@ -47,8 +47,12 @@
 	{volume "tbox_r" {component "stowage"} {thickness 6}}
 	{volume "turret2" {tags "turret"} {component "turret"}}
 	{volume "turret3" {tags "turret"} {component "turret"}}
-	;both barrels of the twin machine gun belong to one weapon
-	{volume "mgun1" {component "mgun"}}
+	{volume "turret4" {tags "turret"} {component "turret"}}
+	;the 12.7 mm gun on its pedestal over the mantlet
+	{volume "mgun_ped" {component "mgun"} {thickness 10}}
+	;housing behind the cupola
+	{volume "cbox" {component "stowage"} {thickness 8}}
+	{volume "cbox1" {component "stowage"} {thickness 8}}
 	;the commander's head stands in his cupola
 	{volume "commander_place1" {component "commander_place"} {thickness 3}}
 	{boarder
@@ -167,4 +171,7 @@
 	("missile_aimpoint_tanksize")
 	("cwts_buksir")
 	("CW_turr_speed" deg_per_s(24))
+	("CW_bone_speed" bone(mgun_turret) deg_per_s(48))
+	;the pedestal turns by itself: without the cut the turret would follow its target
+	{bone "mgun_turret" {terminator}}
 }
