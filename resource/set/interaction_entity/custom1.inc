@@ -156,6 +156,25 @@
 	}
 }
 
+;M110A2 with the new model (2026-12-23): as above; its spade goes up before it drives and down when it stands
+{"m110_idf_v2"
+	("paladin_sound")
+	{on spawn
+		{ani_wind "set" end}
+		{add_view "exhaust_dark" "engine_steam1" "FXsmoke1"}
+		{add_view "smoke_zenit" "zenite_smoke" "foresight1"}
+	}
+	{on move on {ani_play "set" -1 resume}}
+	{on move off {ani_play "set" 1 resume}}
+	{on fire "gun"
+		("tank_gun")
+		{ani_play "fire"}
+		{spawn "dust_shot_big" "basis"}
+		{spawn "canon_gaub_fire" "Foresight1" x}
+		{blastwave c4 1 r0 1.0 r1 3 bone "Foresight1"}
+	}
+}
+
 ;Pereh: twelve Tamuz (Spike NLOS) missiles. The launcher and the sight mast go up when the machine stands and fold when it drives; no shot while they are down.
 ;The probe carries the name of the cell's bone: missile_settings2.inc starts the missile there (it knows shooter00..03, shooter_r00..03, shooter_l00..03).
 {"pereh"
