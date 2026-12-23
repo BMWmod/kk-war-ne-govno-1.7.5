@@ -1,0 +1,29 @@
+;SDL
+{boarder
+	{anm "driver"
+		{forward	{begin	"board_big-midcar_driver"} {end	"seat_driver_car"} {base "open_doorL"}}
+		{reverse 	{end	"board_big-midcar_driver" -1} {base "open_doorL"}}
+	}
+	{anm "gunner"
+		{forward	{begin	"board_big-midcar"} {end "seat_passenger"} {base "open_doorR"}}
+		{reverse 	{end	"board_big-midcar" -1} {base "open_doorR"}}
+	}
+}
+
+{boarder
+	{door "emit1"}
+	{link "emit1" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+}
+
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"} {visor "%visor"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+
+("crew_human" place(driver)		door(emit1) group(crew)     animation(driver)       visor(driver))
+("crew_human" place(gunner)		door(emit2) group(crew)	    animation(gunner)	    visor(main))

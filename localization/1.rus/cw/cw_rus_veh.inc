@@ -554,11 +554,17 @@
 					{"m142_himarser"					"<c(FFFFFF)e(shadow)>M142 Himars ER</c>"}
 				;mlrs_new
 					{"mrls"								"<c(FFFFFF)e(shadow)>M270A1</c>"}
+					{"mrls_v2"								"<c(FFFFFF)e(shadow)>M270A1</c>"}
 					{"mrls_idf"								"<c(FFFFFF)e(shadow)>M270 «Менатец»</c>"}
+					{"mrls_idf_v2"								"<c(FFFFFF)e(shadow)>M270 «Менатец»</c>"}
 					{"mrls_2"							"<c(FFFFFF)e(shadow)>M270A1</c>"}
+					{"mrls_2_v2"							"<c(FFFFFF)e(shadow)>M270A1</c>"}
 					{"mrls_atacms"						"<c(FFFFFF)e(shadow)>MGM-140 ATACMS</c>"}
+					{"mrls_atacms_v2"						"<c(FFFFFF)e(shadow)>MGM-140 ATACMS</c>"}
 					{"mrls_atacms_2"					"<c(FFFFFF)e(shadow)>MGM-140 ATACMS кассетный</c>"}
+					{"mrls_atacms_2_v2"					"<c(FFFFFF)e(shadow)>MGM-140 ATACMS кассетный</c>"}
 					{"mrls_atacms_nato"					"<c(FFFFFF)e(shadow)>MGM-140 ATACMS</c>"}
+					{"mrls_atacms_nato_v2"					"<c(FFFFFF)e(shadow)>MGM-140 ATACMS</c>"}
 				{"dana_152mm"							"<c(FFFFFF)e(shadow)>vz.77 ДANA</c>"}
 				{"paladin"								"<c(FFFFFF)e(shadow)>M109A6 Paladin</c>"}
 				{"paladin_idf"								"<c(FFFFFF)e(shadow)>M109 «Дохер»</c>"}

@@ -1206,7 +1206,19 @@
 	"mrls"		("mlrs_m270")		("m270_sound")
 }
 {
+	"mrls_v2"		("mlrs_m270")		("m270_sound")
+}
+{
+	"mrls_2_v2"		("mlrs_m270")		("m270_sound")
+}
+{
 	"mrls_atacms"		("mlrs_m270")		("m270_sound")
+}
+{
+	"mrls_atacms_v2"		("mlrs_m270")		("m270_sound")
+}
+{
+	"mrls_atacms_2_v2"		("mlrs_m270")		("m270_sound")
 }
 {
 	"m142_himars"		("mlrs_m270")		("hemtt_sound")
