@@ -1,0 +1,512 @@
+;m2_adats_v2: Bradley hull of the M2 / M2A1 as modules (M2 ADATS v2/_build/bradley_hull.py), running gear, tracks and ADATS launcher modelled anew after photographs (2026-12-23); written by stage.py
+{Skeleton
+	{bone revolute "basis"
+		{parameters "Wheelradius=0.305;"}
+		{limits 0 0}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "wheelsl"
+			{parameters "ID=trackleft;"}
+			{Position 0	18.4	11.24}
+			{bone "trackl"
+				{parameters "ID=trackleft;"}
+				{Position 0	6	-1.24}
+				{VolumeView "trackl.ply"}
+			}
+			{bone revolute "wheell2"
+				{parameters "ID=trackleft;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					39.2	6	-4
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell3"
+				{parameters "ID=trackleft;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					24.9	6	-4
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell4"
+				{parameters "ID=trackleft;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					9.6	6	-4
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell5"
+				{parameters "ID=trackleft;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-9.7	6	-4
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell6"
+				{parameters "ID=trackleft;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-24.2	6	-4
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell7"
+				{parameters "ID=trackleft;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-39.04	6	-4
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone "fxtracel1"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					44.2	6	-10.04
+				}
+			}
+			{bone "fxtracel2"
+				{Matrix34
+					-0.939692	0	0.342021
+					0	-1	0
+					0.342021	0	0.939693
+					-44	6	-9.64
+				}
+			}
+		}
+		{bone "wheelsr"
+			{parameters "ID=trackright;"}
+			{Position 0	-18.4	11.24}
+			{bone "trackr"
+				{parameters "ID=trackright;"}
+				{Position 0	-6	-1.24}
+				{VolumeView "trackr.ply"}
+			}
+			{bone revolute "wheelr2"
+				{parameters "ID=trackright;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					39.2	-6	-4
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr3"
+				{parameters "ID=trackright;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					24.9	-6	-4
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr4"
+				{parameters "ID=trackright;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					9.6	-6	-4
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr5"
+				{parameters "ID=trackright;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-9.7	-6	-4
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr6"
+				{parameters "ID=trackright;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-24.2	-6	-4
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr7"
+				{parameters "ID=trackright;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-39.04	-6	-4
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone "fxtracer1"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					44.2	-6	-10.04
+				}
+			}
+			{bone "fxtracer2"
+				{Matrix34
+					-0.939692	0	0.34202
+					0	-1	0
+					0.34202	0	0.939692
+					-44	-6	-9.64
+				}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position 0	0	26}
+			{VolumeView "body.ply"}
+			{bone revolute "wheell1"
+				{parameters "ID=trackleft;Radius=0.262;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					56.4	24.4	-11.9
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheell8"
+				{parameters "ID=trackleft;Radius=0.256;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-52.9	24.4	-13.2
+				}
+				{VolumeView "wheell8.ply"}
+			}
+			{bone revolute "wheell9"
+				{parameters "ID=trackleft;Radius=0.118;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					31.2	24.4	-8.64
+				}
+				{VolumeView "wheell9.ply"}
+			}
+			{bone revolute "wheell10"
+				{parameters "ID=trackleft;Radius=0.150;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					0.4	24.4	-8.76
+				}
+				{VolumeView "wheell10.ply"}
+			}
+			{bone revolute "wheell11"
+				{parameters "ID=trackleft;Radius=0.118;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-31.2	24.4	-8.84
+				}
+				{VolumeView "wheell9.ply"}
+			}
+			{bone revolute "wheelr1"
+				{parameters "ID=trackright;Radius=0.262;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					56.4	-24.4	-11.9
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "wheelr8"
+				{parameters "ID=trackright;Radius=0.256;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-52.9	-24.4	-13.2
+				}
+				{VolumeView "wheelr8.ply"}
+			}
+			{bone revolute "wheelr9"
+				{parameters "ID=trackright;Radius=0.118;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					31.2	-24.4	-8.64
+				}
+				{VolumeView "wheelr9.ply"}
+			}
+			{bone revolute "wheelr10"
+				{parameters "ID=trackright;Radius=0.150;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					0.4	-24.4	-8.76
+				}
+				{VolumeView "wheelr10.ply"}
+			}
+			{bone revolute "wheelr11"
+				{parameters "ID=trackright;Radius=0.118;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-31.2	-24.4	-8.84
+				}
+				{VolumeView "wheelr9.ply"}
+			}
+			{bone "headlightl"
+				{Position 62.4	-23	-0.76}
+			}
+			{bone "headlightr"
+				{Position 62.4	23	-0.76}
+			}
+			{bone "fxlight"
+				{Position 62.4	0	-0.76}
+			}
+			{bone "fxstop1"
+				{Position -65.4789	-22.5	9.5}
+			}
+			{bone "fxstop2"
+				{Position -65.4789	22.5	9.5}
+			}
+			{bone "fxsmoke"
+				{Matrix34
+					-0.5	-0.866025	0
+					0.866025	-0.5	0
+					0	0	1
+					5.6	-25.8	13.8
+				}
+			}
+			{bone "engine"
+				{parameters "ID=engine;"}
+				{Position 21	-16	14}
+				{VolumeView "engine.ply"}
+			}
+			{bone "fxfire1"
+				{Matrix34
+					0	0	1
+					0	1	0
+					-1	0	0
+					19	-15.6	12.8
+				}
+			}
+			{bone "visor2"
+				{Position 32.4	11.8	13.1}
+			}
+			{bone "open_driver"
+				{parameters "ID=body;"}
+				{Position 18.5	11.8	13.66}
+				{VolumeView "open_driver.ply"}
+			}
+			{bone revolute "turret"
+				{parameters "ID=turret;"}
+				{speed 0.01}
+				{Position -6.8	-3.3	14}
+				{VolumeView "turret.ply"}
+				{bone "radar"
+					{parameters "ID=turret;"}
+					{Matrix34
+						-1	0	0
+						0	-1	0
+						0	0	1
+						-26.8	0	22.26
+					}
+					{VolumeView "radar.ply"}
+					{bone "visor3"
+						{Matrix34
+							0.999942	0	-0.0107755
+							0	1	2.34091e-05
+							0.0116527	-2.66705e-05	0.999932
+							2	0	10
+						}
+					}
+				}
+				{bone "antena"
+					{Position -42.5	8.6	18}
+					{VolumeView "antena.ply"}
+				}
+				{bone "antena1"
+					{Position -42.5	-8.6	18}
+					{VolumeView "antena1.ply"}
+				}
+				{bone "antena2"
+					{Position -7	3	21.1}
+					{VolumeView "antena2.ply"}
+				}
+				{bone "turr_radar"
+					{parameters "ID=turret;"}
+					{Position 16	0	4.3}
+					{VolumeView "turr_radar.ply"}
+					{bone "radar2"
+						{parameters "ID=turret;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							0	0	6.7
+						}
+						{VolumeView "radar2.ply"}
+					}
+				}
+				{bone revolute "gun_rot"
+					{parameters "ID=gun;"}
+					{limits -90 1}
+					{speed 0.01}
+					{Matrix34
+						1	0	0
+						0	0	-1
+						0	1	0
+						0	0	13.8
+					}
+					{bone "missile2"
+						{parameters "ID=gun;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							11	0.3	18.6
+						}
+						{VolumeView "missile2.ply"}
+						{bone "shooter00"
+							{Position 22.6	3.3	3.3}
+						}
+						{bone "tail00"
+							{Matrix34
+								-1	0	0
+								0	-1	0
+								0	0	1
+								-21.6	3.3	3.3
+							}
+						}
+						{bone "shooter02"
+							{Position 22.6	-3.3	3.3}
+						}
+						{bone "tail02"
+							{Matrix34
+								-1	0	0
+								0	-1	0
+								0	0	1
+								-21.6	-3.3	3.3
+							}
+						}
+						{bone "shooter04"
+							{Position 22.6	3.3	-3.3}
+						}
+						{bone "tail04"
+							{Matrix34
+								-1	0	0
+								0	-1	0
+								0	0	1
+								-21.6	3.3	-3.3
+							}
+						}
+						{bone "shooter06"
+							{Position 22.6	-3.3	-3.3}
+						}
+						{bone "tail06"
+							{Matrix34
+								-1	0	0
+								0	-1	0
+								0	0	1
+								-21.6	-3.3	-3.3
+							}
+						}
+					}
+					{bone "missile"
+						{parameters "ID=gun;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							11	0.3	-18.6
+						}
+						{VolumeView "missile.ply"}
+						{bone "shooter01"
+							{Position 22.6	-3.3	3.3}
+						}
+						{bone "tail01"
+							{Matrix34
+								-1	0	0
+								0	-1	0
+								0	0	1
+								-21.6	-3.3	3.3
+							}
+						}
+						{bone "shooter03"
+							{Position 22.6	3.3	3.3}
+						}
+						{bone "tail03"
+							{Matrix34
+								-1	0	0
+								0	-1	0
+								0	0	1
+								-21.6	3.3	3.3
+							}
+						}
+						{bone "shooter05"
+							{Position 22.6	-3.3	-3.3}
+						}
+						{bone "tail05"
+							{Matrix34
+								-1	0	0
+								0	-1	0
+								0	0	1
+								-21.6	-3.3	-3.3
+							}
+						}
+						{bone "shooter07"
+							{Position 22.6	3.3	-3.3}
+						}
+						{bone "tail07"
+							{Matrix34
+								-1	0	0
+								0	-1	0
+								0	0	1
+								-21.6	3.3	-3.3
+							}
+						}
+					}
+					{bone "foresight1"
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							33.6	0	0
+						}
+					}
+				}
+				{bone "visor1"
+					{Position 24.4	0	11.4}
+				}
+			}
+		}
+	}
+}

@@ -752,6 +752,169 @@
 	("radar_params" triplex(additional_triplex) visor(visor3) anim_rotate(radar_loop) marker(antirad_generator_usa))
 }
 {
+	"m2_adats_v2"		("bredly_sound")
+	{
+		on "init_gun2"
+		{
+			add_view 	"rok_tail"		"tail00"			"tail00"
+		}
+		{
+			add_view 	"rok_tail"		"tail01"			"tail01"
+		}
+		{
+			add_view 	"rok_tail"		"tail02"			"tail02"
+		}
+		{
+			add_view 	"rok_tail"		"tail03"			"tail03"
+		}
+		{
+			add_view 	"rok_tail"		"tail04"			"tail04"
+		}
+		{
+			add_view 	"rok_tail"		"tail05"			"tail05"
+		}
+		{
+			add_view 	"rok_tail"		"tail06"			"tail06"
+		}
+		{
+			add_view 	"rok_tail"		"tail07"			"tail07"
+		}
+	}
+	{
+		on fire "gun2" overload			(define "fire_barrel"				name "%0"
+		{
+			delay 0.1
+			{
+				if not tagged "radar_off"
+				{
+					spawn "adats_carrier" "shooter%0"   x
+				}
+				else
+				{
+					spawn "adats_carrier" "shooter%0"   x
+					{
+						delay 1.05
+						{
+							volumes "proximity" disable all
+						}
+					}
+				}
+			}
+		}
+		{
+			view start "tail%0"
+		}
+		{
+			spawn "startsmoke" "shooter%0" x
+		}
+		{
+			spawn "startsmoke" "tail%0" x
+		}
+		{
+			delay 0.4
+			{
+				view pause "tail%0"
+			}
+		}
+		)
+		{
+			if    ("fire_barrel" args 00)  else ("fire_barrel" args 01)				  else ("fire_barrel" args 02)  else ("fire_barrel" args 03)				  else ("fire_barrel" args 04)  else ("fire_barrel" args 05)					  else ("fire_barrel" args 06)  else ("fire_barrel" args 07)
+		}
+		("cw_check_shooting" weap_id(gun2))
+	}
+	{
+		on "cut_parts"
+		{
+			if rand 0.5
+			{
+				tear "piece_large_steel" bone "Missile" id "Gun_rot"
+				{
+					impulse dir 0.5 1
+				}
+				{
+					if rand 0.2
+					{
+						add_view "smoke_dead_norm" "smoke" "basis"
+					}
+					else
+					{
+						add_view "smoke_black" "smoke" "basis"
+					}
+				}
+				{
+					view start "smoke"
+				}
+				{
+					delay_effect 30 5 "pause"
+				}
+				{
+					delay 0.1
+					{
+						volumes "gun" disable obstacle
+					}
+				}
+			}
+		}
+		{
+			if rand 0.5
+			{
+				tear "piece_large_steel" bone "Missile2" id "Gun_rot"
+				{
+					impulse dir 0.5 1
+				}
+				{
+					if rand 0.2
+					{
+						add_view "smoke_dead_norm" "smoke" "basis"
+					}
+					else
+					{
+						add_view "smoke_black" "smoke" "basis"
+					}
+				}
+				{
+					view start "smoke"
+				}
+				{
+					delay_effect 30 5 "pause"
+				}
+				{
+					delay 0.1
+					{
+						volumes "gun" disable obstacle
+					}
+				}
+			}
+		}
+		{
+			if rand 0.5
+			{
+				tear "piece_large_steel" bone "Radar"
+				{
+					impulse dir 0.5 1
+				}
+				{
+					if rand 0.2
+					{
+						add_view "smoke_dead_norm" "smoke" "basis"
+					}
+					else
+					{
+						add_view "smoke_black" "smoke" "basis"
+					}
+				}
+				{
+					view start "smoke"
+				}
+				{
+					delay_effect 30 5 "pause"
+				}
+			}
+		}
+	}
+	("radar_params" triplex(additional_triplex) visor(visor3) anim_rotate(radar_loop) marker(antirad_generator_usa))
+}
+{
 	"zelda_idf"
 	;M2HB gunner in the cupola, two MAG gunners in the cargo hatch; they duck and come up together
 	("m113_sound")

@@ -739,6 +739,7 @@
 				{"m163machbet"							"<c(FFFFFF)e(shadow)>Machbet</c>"}
 				{"m163machbet_v2"							"<c(FFFFFF)e(shadow)>Machbet</c>"}
 				{"m2_adats"								"<c(FFFFFF)e(shadow)>ADATS</c>"}
+				{"m2_adats_v2"								"<c(FFFFFF)e(shadow)>ADATS</c>"}
 				{"nasams_ii_launcher"					"<c(FFFFFF)e(shadow)>NASAMS 2</c>"}
 				{"shorad"								"<c(FFFFFF)e(shadow)>M-SHORAD</c>"}
 		;cannon_modern
