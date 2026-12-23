@@ -33,9 +33,9 @@
         }
     }
     {Weaponry
-        ; Keep spot first so the launcher can resupply with an empty inventory.
-        {place "spot" {weapon "spot" filled}}
-        {place "gun"
+        ; cannon.ext creates gun first. Only the second slot can resupply without initial spares.
+        {place "gun" {weapon "spot" filled} {basic 0}}
+        {place "gun2"
             {weapon "weapon hadid110_irn_cat" filling "ammo hadid110_irn base" 1}
             {Barrels 1}
             {foresight "foresight1"}
@@ -43,6 +43,7 @@
             {charger "commander"}
             {basic}
         }
+        {current "gun2"}
     }
     {mass 180}
     {Extension "hadid110_irn.mdl"}
