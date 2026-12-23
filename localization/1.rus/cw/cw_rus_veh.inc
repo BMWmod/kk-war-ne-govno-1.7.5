@@ -1703,7 +1703,9 @@
 {"kavosh_irn" "<c(FFFFFF)e(shadow)>РЛС Кавош</c>"}
 {"mersad_irn" "<c(FFFFFF)e(shadow)>ЗРК Mersad с тягачом</c>"}
 {"m110_irn" "<c(FFFFFF)e(shadow)>M110</c>"}
+{"m110_irn_v2" "<c(FFFFFF)e(shadow)>M110</c>"}
 {"m107_irn" "<c(FFFFFF)e(shadow)>M107</c>"}
+{"m107_irn_v2" "<c(FFFFFF)e(shadow)>M107</c>"}
 {"fateh110_irn" "<c(FFFFFF)e(shadow)>Fateh-110</c>"}
 {"fath360_irn" "<c(FFFFFF)e(shadow)>Fath-360 (BM-120) ×4</c>"}
 {"zelzal2_irn" "<c(FFFFFF)e(shadow)>Zelzal-2</c>"}

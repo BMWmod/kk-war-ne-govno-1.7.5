@@ -744,6 +744,8 @@
 (include "heidar41_irn.inc")
 (include "m107_irn.inc")
 (include "m110_irn.inc")
+(include "m107_irn_v2.inc")
+(include "m110_irn_v2.inc")
 (include "irn_paint.inc")
 (include "idf_shells.inc")
 (include "d9r_dozer.inc")

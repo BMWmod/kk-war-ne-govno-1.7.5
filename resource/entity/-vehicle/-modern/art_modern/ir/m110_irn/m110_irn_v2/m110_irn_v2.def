@@ -1,0 +1,105 @@
+{Entity
+	;M110 / 203 mm of Iran, open gun mount. New model in true proportions on the common hull of the M110A2 (2026-12-23); weapon, armour, crew, ammunition and driving values are those of the unit m110_irn.
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.3))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{collider "tank.heavy"}
+	{props "Light_M" "vision_lev06" "turret_rotator" "cw_artillery" "m110_irn_v2" "irn_paint_m107_irn"}
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+	{volume "body3" {tags "body"} {component "body"}}
+	{volume "spade" {tags "body"} {component "body"}}
+	("armor_IFV" turret(10 10 10 10) body(13 13 13 10))
+	("armor_engine"  t(20))
+
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_tank_right"} {end "seat_driver_car"} {base "open_driver"}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open_driver"}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_tank_left"} {end "seat_passenger"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+		{anm "charger"
+			{forward	{begin	"board_tank_left"} {end "seat_passenger"}}
+			{reverse 	{end	"emit_tank_2_hold"}}
+		}
+		{door "emit1"}
+		{door "emit2"}
+		{door "emit3"}
+		{link "emit3" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+		{link "emit1" "gunner" {anm "gunner"} {forward putoff} {reverse puton}}
+		{link "emit2" "charger" {anm "charger"} {forward putoff} {reverse puton}}
+	}
+	{placer
+		{place "driver"		{group "crew"} {visor "driver"}}
+		{place "gunner"		{LinkBone "gunner"}  {group "crew"} {turnoff {sensor} {shadow}} {visor "main"}}
+		{place "charger"	{LinkBone "charger"} {group "crew"} {turnoff {sensor} {shadow}} {visor "main"}}
+	}
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_1g"}
+			{bone "visor1"}
+		}
+		{visor "driver"
+			{vision "tank_driver"}
+			{bone "visor2"}
+		}
+	}
+	{extender "inventory"
+		{box
+			{Size 12 6}
+			{weight 10000}
+			{item "ammo bullet_m110_irn fg" 5}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "203mm_m2a2_m110_irn" filling "ammo bullet_m110_irn fg" 1}
+			{gunner "gunner"}
+			{charger "charger"}
+			{foresight "foresight1"}
+			("CW_stab_artillery_rt" rechargetime(40))
+		}
+	}
+	{mass 28350}
+	{props "gml_drive" "gml_v36"}
+	{Chassis
+		("tank_trace" fx("tracks_big") step(0.5) len(0.6077))
+		("CW_tracks"
+			Mass(28.4)
+			Width(3.15)
+			Power(405)
+			Realspeed(55)
+			Gamespeed(36)
+			Range(520)
+			Fuelvolume(984)
+		)
+	}
+	{props "cwfs_fuel_300 cwfs_extfuel_600"}
+	{Extension "m110_irn_v2.mdl"}
+	("missile_aimpoint_tanksize")
+	("two_headlights")
+	{bone "gun_rot"
+		{limits -58 0}
+		{speed 0.005}
+	}
+	{bone "turret"
+		{limits -20 20}
+	}
+	("CW_turr_speed" deg_per_s(8))
+}
