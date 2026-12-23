@@ -641,6 +641,7 @@
 				{"wiesel1_gun"							"<c(FFFFFF)e(shadow)>Wiesel 1 Mk20</c>"}
 				{"wiesel1_tow"							"<c(FFFFFF)e(shadow)>Wiesel 1 TOW</c>"}
 				{"wiesel_2_leflasys"						"<c(FFFFFF)e(shadow)>Wiesel 2 LeFlaSys</c>"}
+				{"wiesel_2_leflasys_v2"						"<c(FFFFFF)e(shadow)>Wiesel 2 LeFlaSys</c>"}
 			;pol
 				{"kto_rosomak"							"<c(FFFFFF)e(shadow)>KTO Rosomak</c>"}
 			;rus
