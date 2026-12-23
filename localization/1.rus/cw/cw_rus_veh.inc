@@ -829,9 +829,13 @@
 			;cn
 				;shaanxi_sx2190_ammo
 					{"shaanxi_sx2190_ammo"				"<c(FFFFFF)e(shadow)>Боеприпасы общ. Shaanxi SX2190</c>"}
-					{"shaanxi_sx2190_ammo_track"		"<c(FFFFFF)e(shadow)>Боеприпасы общ. Shaanxi SX2190</c>"}	;Only Single player
+					{"shaanxi_sx2190_ammo_v2"				"<c(FFFFFF)e(shadow)>Боеприпасы общ. Shaanxi SX2190</c>"}
+					{"shaanxi_sx2190_ammo_track"		"<c(FFFFFF)e(shadow)>Боеприпасы общ. Shaanxi SX2190</c>"}
+					{"shaanxi_sx2190_ammo_track_v2"		"<c(FFFFFF)e(shadow)>Боеприпасы общ. Shaanxi SX2190</c>"}	;Only Single player
 					{"shaanxi_sx2190_art_pvo"			"<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы Shaanxi SX2190</c>"}
+					{"shaanxi_sx2190_art_pvo_v2"			"<c(FFFFFF)e(shadow)>Арт/ПВО боеприпасы Shaanxi SX2190</c>"}
 					{"shaanxi_sx2190_avia"				"<c(FFFFFF)e(shadow)>Авиабоеприпасы Shaanxi SX2190</c>"}
+					{"shaanxi_sx2190_avia_v2"				"<c(FFFFFF)e(shadow)>Авиабоеприпасы Shaanxi SX2190</c>"}
 				{"beijing_bj2022"						"<c(FFFFFF)e(shadow)>Beijing BJ2022</c>"}
 				{"dongfeng__mengshi_sk131"				"<c(FFFFFF)e(shadow)>Dongfeng Mengshi CSK-131 ККП</c>"}
 				{"dongfeng_mengshi_hj8"					"<c(FFFFFF)e(shadow)>Dongfeng Mengshi HJ-8 ПТУР</c>"} 
@@ -842,8 +846,11 @@
 				{"lyt2021_qlz04"						"<c(FFFFFF)e(shadow)>LYT-2021 с QLZ-04</c>"}
 				{"pcp001_cs_sm1"						"<c(FFFFFF)e(shadow)>PCP-001</c>"}
 				{"shaanxi_sx2190_passenger"				"<c(FFFFFF)e(shadow)>Shaanxi SX2190</c>"}
+				{"shaanxi_sx2190_passenger_v2"				"<c(FFFFFF)e(shadow)>Shaanxi SX2190</c>"}
 				{"shaanxi_sx2190_repair"				"<c(FFFFFF)e(shadow)>Инженерный Shaanxi SX2190</c>"}
+				{"shaanxi_sx2190_repair_v2"				"<c(FFFFFF)e(shadow)>Инженерный Shaanxi SX2190</c>"}
 				{"shaanxi_sx2190_tanker"				"<c(FFFFFF)e(shadow)>Топливозаправщик Shaanxi SX2190</c>"}
+				{"shaanxi_sx2190_tanker_v2"				"<c(FFFFFF)e(shadow)>Топливозаправщик Shaanxi SX2190</c>"}
 			;ir
 				{"shahed136_truck"						"<c(FFFFFF)e(shadow)>ПУ Shahed-136</c>"}					 
 			;cz

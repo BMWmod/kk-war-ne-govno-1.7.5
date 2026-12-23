@@ -656,9 +656,13 @@
 			;cn
 				;shaanxi_sx2190_ammo
 					{"shaanxi_sx2190_ammo"				"<c(FFFF00)>Грузовой автомобиль</c>"}
-					{"shaanxi_sx2190_ammo_track"		"<c(FFFF00)>Грузовой автомобиль</c>"}	;Only Single player
+					{"shaanxi_sx2190_ammo_v2"				"<c(FFFF00)>Грузовой автомобиль</c>"}
+					{"shaanxi_sx2190_ammo_track"		"<c(FFFF00)>Грузовой автомобиль</c>"}
+					{"shaanxi_sx2190_ammo_track_v2"		"<c(FFFF00)>Грузовой автомобиль</c>"}	;Only Single player
 					{"shaanxi_sx2190_art_pvo"			"<c(FFFF00)>Грузовой автомобиль</c>"}
+					{"shaanxi_sx2190_art_pvo_v2"			"<c(FFFF00)>Грузовой автомобиль</c>"}
 					{"shaanxi_sx2190_avia"				"<c(FFFF00)>Грузовой автомобиль</c>"}
+					{"shaanxi_sx2190_avia_v2"				"<c(FFFF00)>Грузовой автомобиль</c>"}
 				{"beijing_bj2022"						"<c(FFFF00)>Автомобиль</c>"}
 				{"dongfeng__mengshi_sk131"				"<c(FFFF00)>Бронеавтомобиль</c>"}
 				{"dongfeng_mengshi_hj8"					"<c(FFFF00)>Самоходный противотанковый ракетный комплекс</c>"}
@@ -668,8 +672,11 @@
 				{"lyt2021"								"<c(FFFF00)>Автомобиль</c>"}
 				{"pcp001_cs_sm1"						"<c(FFFF00)>Самоходный миномёт</c>"}
 				{"shaanxi_sx2190_passenger"				"<c(FFFF00)>Грузовой автомобиль</c>"}
+				{"shaanxi_sx2190_passenger_v2"				"<c(FFFF00)>Грузовой автомобиль</c>"}
 				{"shaanxi_sx2190_repair"				"<c(FFFF00)>Грузовой автомобиль</c>"}
+				{"shaanxi_sx2190_repair_v2"				"<c(FFFF00)>Грузовой автомобиль</c>"}
 				{"shaanxi_sx2190_tanker"				"<c(FFFF00)>Грузовой автомобиль</c>"}
+				{"shaanxi_sx2190_tanker_v2"				"<c(FFFF00)>Грузовой автомобиль</c>"}
 			;ir
 				{"shahed136_truck"						"<c(FFFF00)>Пусковая установка БПЛА</c>"}
 			;cz
