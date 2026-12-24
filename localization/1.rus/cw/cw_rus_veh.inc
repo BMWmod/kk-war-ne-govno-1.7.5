@@ -1703,6 +1703,7 @@
 {"m109a1b_irn" "<c(FFFFFF)e(shadow)>M109A1B</c>"}
 {"haseb_irn" "<c(FFFFFF)e(shadow)>Haseb с тягачом</c>"}
 {"hm20_irn" "<c(FFFFFF)e(shadow)>Hadid HM-20</c>"}
+{"hm20_irn_v2" "<c(FFFFFF)e(shadow)>Hadid HM-20</c>"}
 {"mig29a_irn" "<c(FFFFFF)e(shadow)>МиГ-29А УРВВ</c>"}
 {"sam358_irn" "<c(FFFFFF)e(shadow)>Aras-2 · ЗРК 358</c>"}
 {"sam358_irn_loaded" "<c(FFFFFF)e(shadow)>Перехватчик 358 с ускорителем</c>"}

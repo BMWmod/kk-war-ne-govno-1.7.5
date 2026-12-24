@@ -1826,6 +1826,7 @@
 {"m109a1b_irn" "<c(FFFF00)e(shadow)>155-мм самоходная гаубица</c>"}
 {"haseb_irn" "<c(FFFF00)e(shadow)>107-мм буксируемая РСЗО</c>"}
 {"hm20_irn" "<c(FFFF00)e(shadow)>122-мм РСЗО</c>"}
+{"hm20_irn_v2" "<c(FFFF00)e(shadow)>122-мм РСЗО</c>"}
 {"mig29a_irn" "<c(FFFF00)e(shadow)>Истребитель ПВО</c>"}
 {"sam358_irn" "<c(FFFF00)e(shadow)>ЗРК с самонаведением ракет</c>"}
 {"sam358_irn_air" "<c(FFFF00)e(shadow)>Одноразовый перехватчик БПЛА</c>"}

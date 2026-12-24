@@ -1,0 +1,288 @@
+;HM-20 on the Mercedes-Benz LAK 2624, second model (2026-12-24): own meshes and pictures after the works drawing, brochure and photographs; names of bones, volumes and clips as on hm20_irn; written by stage.py
+{Skeleton
+	{bone "basis"
+		{parameters "Wheelradius=0.575;SteerMax=30;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "pivot_front"
+			{Position 40	0	11.5}
+			{bone prizmatic "suspension_l1"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					0	-12	0
+				}
+				{bone revolute "steerr"
+					{Matrix34
+						0	1	0
+						1	0	0
+						0	0	-1
+						4.8	0	0
+					}
+					{bone revolute "wheelright1"
+						{parameters "ID=wheelright1;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							0	3.9	0
+						}
+						{VolumeView "wheel_fr.ply"}
+						{bone "diskr1"
+							{parameters "ID=body;"}
+							{Matrix34
+								1	0	0
+								0	0	1
+								0	-1	0
+								0	0	-3
+							}
+						}
+					}
+				}
+			}
+			{bone prizmatic "suspension_r1"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					0	12	0
+				}
+				{bone revolute "steerl"
+					{Matrix34
+						0	1	0
+						1	0	0
+						0	0	-1
+						-4.8	0	0
+					}
+					{bone revolute "wheelleft1"
+						{parameters "ID=wheelleft1;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							0	-3.9	0
+						}
+						{VolumeView "wheel_fl.ply"}
+						{bone "diskl1"
+							{parameters "ID=body;"}
+							{Matrix34
+								1	0	0
+								0	0	1
+								0	-1	0
+								0	0	3
+							}
+						}
+					}
+				}
+			}
+			{bone prizmatic "suspension_r2"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-80	12	0
+				}
+				{bone revolute "wheelleft2"
+					{parameters "ID=wheelleft2;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						-8.7	0	0
+					}
+					{VolumeView "wheel_rl.ply"}
+					{bone "diskl3"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							0	0	3
+						}
+					}
+				}
+			}
+			{bone prizmatic "suspension_l2"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-80	-12	0
+				}
+				{bone revolute "wheelright2"
+					{parameters "ID=wheelright2;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						8.7	0	0
+					}
+					{VolumeView "wheel_rr.ply"}
+					{bone "diskr3"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							0	0	-3
+						}
+					}
+				}
+			}
+			{bone prizmatic "suspension_r3"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-107	12	0
+				}
+				{bone revolute "wheelleft3"
+					{parameters "ID=wheelleft3;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						-8.7	0	0
+					}
+					{VolumeView "wheel_rl.ply"}
+					{bone "diskl5"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							0	0	3
+						}
+					}
+				}
+			}
+			{bone prizmatic "suspension_l3"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-107	-12	0
+				}
+				{bone revolute "wheelright3"
+					{parameters "ID=wheelright3;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						8.7	0	0
+					}
+					{VolumeView "wheel_rr.ply"}
+					{bone "diskr5"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							0	0	-3
+						}
+					}
+				}
+			}
+		}
+		{bone "pivot_back"
+			{Position -53.5	0	11.5}
+			{bone "spring_r"
+				{Position 0	-11.2	0}
+			}
+			{bone "spring_l"
+				{Position 0	11.2	0}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position -8.888	0	30.8}
+			{VolumeView "body.ply"}
+			{bone "hm20_irn_trim"
+				{parameters "ID=body;"}
+				{VolumeView "bed.ply"}
+			}
+			{bone "door_r1"
+				{parameters "ID=body;"}
+				{Position 47.788	-20.92	5.2}
+				{VolumeView "door_r1.ply"}
+				{bone "glass_r1"
+					{parameters "ID=glass_R1;"}
+					{Position -8.9	0.52	7.4}
+				}
+			}
+			{bone "door_l1"
+				{parameters "ID=body;"}
+				{Position 47.788	20.92	5.2}
+				{VolumeView "door_l1.ply"}
+				{bone "glass_l1"
+					{parameters "ID=glass_R2;"}
+					{Position -8.9	-0.52	7.4}
+				}
+			}
+			{bone "glass_f1"
+				{parameters "ID=glass_F1;"}
+				{Position 50.688	-9	13.8}
+			}
+			{bone "glass_f3"
+				{parameters "ID=glass_F3;"}
+				{Position 26.588	0	12.8}
+			}
+			{bone "glass_f2"
+				{parameters "ID=glass_F2;"}
+				{Position 50.688	9	13.8}
+			}
+			{bone "bm21_helper"
+				{Position 8.888	0	-30.8}
+				{bone "grad"
+					{parameters "ID=grad;"}
+					{Position -28.6	0	30.64}
+					{VolumeView "platform.ply"}
+					{bone revolute "turret"
+						{parameters "ID=turret;"}
+						{limits -70 110}
+						{speed 0.007}
+						{Position -29.4	0	0.16}
+						{VolumeView "turret.ply"}
+						{bone revolute "gun_rot"
+							{parameters "ID=gun;"}
+							{limits -1 45}
+							{Matrix34
+								1	0	0
+								0	0	1
+								0	-1	0
+								-10	0	7.8
+							}
+							{VolumeView "gun_rot.ply"}
+						}
+					}
+				}
+			}
+			{bone "engine"
+				{Matrix34
+					-1	0	0
+					0	0	1
+					0	1	0
+					58.888	0	-4.4
+				}
+				{bone "kapot"
+					{parameters "ID=body;"}
+					{Matrix34
+						-1	0	0
+						0	0	1
+						0	1	0
+						6.4	12.6	0
+					}
+				}
+			}
+		}
+		{bone "chassis"
+			{parameters "ID=body;"}
+			{Position -3.02	0	14.06}
+			{VolumeView "chassis.ply"}
+		}
+	}
+}
