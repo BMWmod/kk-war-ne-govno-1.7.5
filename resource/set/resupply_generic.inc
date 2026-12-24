@@ -1200,7 +1200,8 @@
             {item "qader_irn_round ammo" 1 {max 2} {value 200}}
             {item "soumar_irn_round ammo" 1 {max 2} {value 200}}
             {item "zelzal2_irn fg ammo" 1 {max 1} {value 110}}
-            {item "9m38 buk ammo" 1 {max 3} {value 50}}
+            {item "shahin_irn mersad ammo" 1 {max 3} {value 50}}
+            {item "taer2b_irn kh3 ammo" 1 {max 3} {value 50}}
             {item "Hcb_ammo ammo" 50 {max 450} {value 1}}
             {item "50Nato ammo" 50 {max 1000} {value 1}}
             {item "bullet120_rus_mine bullet120_2b11_mine sm ammo" 1 {max 6} {value 3}}

@@ -23,6 +23,13 @@
 		{"meraj521_irn fg" "Осколочный заряд Meraj-521"}
 		{"nasr_irn_impactor" "Боевая часть ракеты «Наср»"}
 		{"sam358_irn_impactor" "Боевая часть перехватчика 358"}
+		{"shahin_irn mersad" "Зенитная ракета Shahin"}
+		{"shahin_irn_impactor" "Боевая часть ракеты Shahin"}
+		{"taer2b_irn kh3" "Зенитная ракета Taer-2B"}
+		{"taer2b_irn_impactor" "Боевая часть ракеты Taer-2B"}
+		{"majid_ad08_irn_impactor" "Боевая часть ЗУР AD-08 «Маджид»"}
+		{"majid_air_irn" "Авиационная ракета «Маджид»"}
+		{"majid_air_irn_impactor" "Боевая часть авиационной ракеты «Маджид»"}
 		{"sayyad3_irn kh15" "Зенитная ракета «Сайяд-3»"}
 		{"sayyad3_irn_impactor" "Боевая часть ракеты «Сайяд-3»"}
 		{"shahed136_rail_irn base" "БПЛА Shahed-136"}
@@ -302,8 +309,12 @@
 		{"fateh110_irn" "Fateh-110\nОдна ракета. Дальность до 450 м. Перезарядка 300 с."}
 		{"fath360_irn" "Fath-360 (BM-120) ×4\nДальность до 390 м. Интервал между пусками 6 с. Перезарядка 240 с."}
 		{"zelzal2_irn" "Zelzal-2\nОдиночный пуск. Большой разброс. Дальность до 480 м."}
-		{"khordad3_irn_x3" "3-й Хордад, три ЗУР\nДальность до 380 м. Интервал между пусками 8 с. Перезарядка 160 с."}
+		{"khordad3_irn_x3" "3-й Хордад, три ЗУР Taer-2B\nДальность до 380 м. Интервал между пусками 8 с. Перезарядка 160 с."}
 		{"khordad15_irn_x4" "15-й Хордад, четыре ЗУР «Сайяд-3»\nДальность до 490 м. Интервал между пусками 10 с. Перезарядка 180 с."}
+		{"shahin_irn mersad" "ЗУР Shahin"}
+		{"taer2b_irn kh3" "ЗУР Taer-2B"}
+		{"majid_ad08_irn" "ЗУР AD-08 «Маджид»"}
+		{"majid_air_irn" "Ракета «Маджид»"}
 		{"sayyad3_irn kh15" "ЗУР «Сайяд-3»"}
 		{"f4e_aa_irn_aim9" "<c(FFAF00)>AIM-9 Sidewinder<c(FFFFFF)> ×4"}
 		{"f4e_aa_irn_aim7" "<c(FFAF00)>AIM-7 Sparrow<c(FFFFFF)> ×2"}

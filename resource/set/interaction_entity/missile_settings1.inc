@@ -251,6 +251,8 @@
 	else stuff "9m338 ammo"	
 	("spawn_proj_7" country(rus) type(active) weapon_tag(9m338_target) decoytype(chaff) decoyprob(0.03) min_alt(6))
 ;AA missiles
+	else stuff "majid_air_irn ammo"
+	("spawn_proj_7" country(rus) type(ir) weapon_tag(majid_air_irn_target) decoytype(flare) decoyprob(0.10) min_alt(4))
 	else stuff "fakour90_irn ammo"
 	("spawn_proj_7" country(usa) type(active) weapon_tag(fakour90_irn_target) decoytype(chaff) decoyprob(0.10) min_alt(10))
 	else stuff "magic2_ammo ammo"
