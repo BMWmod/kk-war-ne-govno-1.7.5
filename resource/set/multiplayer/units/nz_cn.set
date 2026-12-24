@@ -49,7 +49,7 @@
 
 ("squad_with1types" name(operator_bpla) side(cn) c(620) g(operator_bpla) c1(operator_bpla:1) b(supl) brig(common) t(all_nz nobot) cost(40) f(0.6) info(operator_bpla))
 {"radar_bs903"	("vs" c(1200) brig(common) t(all_nz nobot no_frontline) s(cn) n(2) g(psnr) sc(150) b(supl) i(9) cw(1) cp(35))  {fore 1}}
-{"zbd-86"		("v" c(250) brig(common) t(all_nz nobot no_frontline) s(cn) n(0) g(reserv_bmp)  sc(20) b(supl) i(10) cw(0) cp(2))  {fore 1}}
+{"zbd-86"		("v_explicit" c(250) brig(common) t(all_nz nobot no_frontline) s(cn) n(0) g(reserv_bmp)  sc(20) b(supl) i(10) cw(0) cp(2)) {content "zbd-86_v2 ( mp2/cn/tankman:0 )"}  {fore 1}}
 {"ztz_99_phase_2"		("v" c(450) brig(common) t(all_nz nobot no_frontline) s(cn) n(0) g(reserv_tonk)  sc(90) b(supl) i(119) cw(0) cp(2))  {fore 1}}
 
 
@@ -122,14 +122,14 @@
 
 
 ("squad_with11types" side(cn) name(spec) c(120) g(inf)  c1(spec_com:1) c2(spec_mgun:1) c3(spec_mgunhelp:1) c4(spec_rpg:1) c5(spec_rpghelp:1) c6(spec_sniper:1) c7(spec_smg2:2) c8(spec_minmen:1) b(cnheavy_hqcar) brig(cnheavy) t(all_nz infantry) cost(75) f(1.0) info(spec))
-{"zbd86a"		("v_explicit" c(300) c1(zbd86a)brig(cnheavy) t(all_nz inf_cn infantry) s(cn) n(2) n1(tankman:3) g(bmp11)  sc(55) b(cnheavy_hqcar) i(2) cw(20) cp(20)) {content "zbd86a ( mp2/cn/tankman:3 )"}  {fore 1}}
+{"zbd86a"		("v_explicit" c(300) c1(zbd86a_v2)brig(cnheavy) t(all_nz inf_cn infantry) s(cn) n(2) n1(tankman:3) g(bmp11)  sc(55) b(cnheavy_hqcar) i(2) cw(20) cp(20)) {content "zbd86a_v2 ( mp2/cn/tankman:3 )"}  {fore 1}}
 {"zbd04a"		("v_explicit" c(360) c1(zbd04a)brig(cnheavy) t(all_nz inf_cn infantry) s(cn) n(3) n1(tankman:3) g(bmp22)  sc(90) b(cnheavy_hqcar) i(3) cw(20) cp(25)) {content "zbd04a ( mp2/cn/tankman:3 )"}  {fore 1}}
 
 {"shaanxi_sx2190_passengeri_cnheavy"		("v_explicit" c(120) c1(shaanxi_sx2190_passenger_v2)brig(cnheavy) t(all_nz inf_cn infantry max5) s(cn) n(2)
   n1(vehicle_supporter:1) n2(spec_com:1) n3(spec_mgun:1) n4(spec_mgunhelp:1) n5(spec_rpg:1) n6(spec_rpghelp:1) n7(spec_sniper:1) n8(spec_smg2:2) n9(spec_minmen:1)
   g(first_inf1)  sc(60) b(cnheavy_hqcar) i(1) cw(0) cp(8)) {content "shaanxi_sx2190_passenger_v2 ( mp2/cn/vehicle_supporter:1 mp2/cn/spec_com:1 mp2/cn/spec_mgun:1 mp2/cn/spec_mgunhelp:1 mp2/cn/spec_rpg:1 mp2/cn/spec_rpghelp:1 mp2/cn/spec_sniper:1 mp2/cn/spec_smg2:2 mp2/cn/spec_minmen:1 )"}  {fore 1}
 }
-{"zbd86ai"		("v_explicit" c(300) c1(zbd86a)brig(cnheavy) t(all_nz inf_cn infantry) s(cn) n(2) n1(tankman:3) n2(spec_com:1) n3(spec_mgun:1) n4(spec_mgunhelp:1) n5(spec_rpg:1) n6(spec_rpghelp:1) n7(spec_sniper:1) n8(spec_smg2:1) g(bmp)  sc(111) b(cnheavy_hqcar) i(12) cw(0) cp(15)) {content "zbd86a ( mp2/cn/tankman:3 mp2/cn/spec_com:1 mp2/cn/spec_mgun:1 mp2/cn/spec_mgunhelp:1 mp2/cn/spec_rpg:1 mp2/cn/spec_rpghelp:1 mp2/cn/spec_sniper:1 mp2/cn/spec_smg2:1 )"}  {fore 1}}
+{"zbd86ai"		("v_explicit" c(300) c1(zbd86a_v2)brig(cnheavy) t(all_nz inf_cn infantry) s(cn) n(2) n1(tankman:3) n2(spec_com:1) n3(spec_mgun:1) n4(spec_mgunhelp:1) n5(spec_rpg:1) n6(spec_rpghelp:1) n7(spec_sniper:1) n8(spec_smg2:1) g(bmp)  sc(111) b(cnheavy_hqcar) i(12) cw(0) cp(15)) {content "zbd86a_v2 ( mp2/cn/tankman:3 mp2/cn/spec_com:1 mp2/cn/spec_mgun:1 mp2/cn/spec_mgunhelp:1 mp2/cn/spec_rpg:1 mp2/cn/spec_rpghelp:1 mp2/cn/spec_sniper:1 mp2/cn/spec_smg2:1 )"}  {fore 1}}
 {"zbd04ai"		("v_explicit" c(460) c1(zbd04a)brig(cnheavy) t(all_nz inf_cn infantry) s(cn) n(3) n1(tankman:3) n2(spec_com:1) n3(spec_mgun:1) n4(spec_mgunhelp:1) n5(spec_rpg:1) n6(spec_rpghelp:1) n7(spec_sniper:1) n8(spec_smg2:1)  g(bmp2)  sc(130) b(cnheavy_hqcar) i(13) cw(0) cp(35)) {content "zbd04a ( mp2/cn/tankman:3 mp2/cn/spec_com:1 mp2/cn/spec_mgun:1 mp2/cn/spec_mgunhelp:1 mp2/cn/spec_rpg:1 mp2/cn/spec_rpghelp:1 mp2/cn/spec_sniper:1 mp2/cn/spec_smg2:1 )"}  {fore 0.0}}
 
 ("squad_with2types" name(snipers2) side(cn) c(480) g(snipers) c1(motostrelk_sniper:1) c2(motostrelk_spotter:1) b(cnheavy_hqcar) brig(cnheavy) t(all_nz duel_snipers infantry) cost(50) f(0.5) info(snipers2))

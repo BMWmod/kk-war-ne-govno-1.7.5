@@ -606,8 +606,10 @@
 				{"pgz-04"								"<c(FFFFFF)e(shadow)>PGZ-04</c>"}
 				{"pgz-09"								"<c(FFFFFF)e(shadow)>PGZ-09</c>"}
 				{"zbd-86"								"<c(FFFFFF)e(shadow)>ZBD-86</c>"}
+				{"zbd-86_v2"								"<c(FFFFFF)e(shadow)>ZBD-86</c>"}
 				{"zbd04a"								"<c(FFFFFF)e(shadow)>ZBD-04A</c>"}
 				{"zbd86a"								"<c(FFFFFF)e(shadow)>ZBD-86A</c>"}
+				{"zbd86a_v2"								"<c(FFFFFF)e(shadow)>ZBD-86A</c>"}
 				{"zlt_11"								"<c(FFFFFF)e(shadow)>ZLT-11</c>"}
 			;fr
 				;amx10rcr

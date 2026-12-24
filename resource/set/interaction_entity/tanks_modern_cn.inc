@@ -14,7 +14,13 @@
 	"zbd-86"		("bmp1_sound")	    	("73mm_2a28_grom")		("atgm_single_launcher" weapon(gun2) foresight(foresight2) tail(tail))
 }
 {
+	"zbd-86_v2"		("bmp1_sound")	    	("73mm_2a28_grom")		("atgm_single_launcher" weapon(gun2) foresight(foresight2) tail(tail))
+}
+{
 	"zbd86a"		("bmp1_sound")	    ("autocannon")		("25-50mm_gilza" fxshell(fxshell))		("atgm_single_launcher" weapon(gun2) foresight(foresight5) tail(tail))		("smokegun_nospread" smokegun(mgun18))		("smokegun_nospread" smokegun(mgun19))
+}
+{
+	"zbd86a_v2"		("bmp1_sound")	    ("autocannon")		("25-50mm_gilza" fxshell(fxshell))		("atgm_single_launcher" weapon(gun2) foresight(foresight5) tail(tail))		("smokegun_nospread" smokegun(mgun18))		("smokegun_nospread" smokegun(mgun19))
 }
 {
 	"aft-9"
