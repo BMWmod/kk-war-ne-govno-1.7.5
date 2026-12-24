@@ -708,6 +708,8 @@
 				{"9p149_shturm-s"						"<c(FFFFFF)e(shadow)>9П149 Штурм-С</c>"}
 				{"bmd2"									"<c(FFFFFF)e(shadow)>БМД-2 Будка</c>"}
 				{"bmp1_new"								"<c(FFFFFF)e(shadow)>БМП-1</c>"}
+				{"bmp1_ukr_v2"								"<c(FFFFFF)e(shadow)>БМП-1</c>"}
+				{"bmp1_new_v2"								"<c(FFFFFF)e(shadow)>БМП-1</c>"}
 				{"bmp1_kliver"							"<c(FFFFFF)e(shadow)>БМП-1М Кливер</c>"}
 				{"bmp1_new_zbd-86"						"<c(FFFFFF)e(shadow)>ZBD86</c>"}
 				{"bmp2m_new"							"<c(FFFFFF)e(shadow)>БМП-2М Бережок</c>"}
@@ -1561,6 +1563,7 @@
 ;ИЗИС: названия, которых не было (2026-12-15)
 {"m48"						"<c(FFFFFF)e(shadow)>M48A5</c>"}
 {"bmp1_isis"						"<c(FFFFFF)e(shadow)>БМП-1</c>"}
+{"bmp1_isis_v2"						"<c(FFFFFF)e(shadow)>БМП-1</c>"}
 {"ee9_cascavel"						"<c(FFFFFF)e(shadow)>EE-9 Cascavel</c>"}
 {"spike_lr_stan"						"<c(FFFFFF)e(shadow)>Spike-LR</c>"}
 {"almas_stan_irg"						"<c(FFFFFF)e(shadow)>Almas</c>"}
@@ -1589,6 +1592,7 @@
 {"btr70_un"						"<c(FFFFFF)e(shadow)>БТР-70 ООН</c>"}
 {"btr70_un_v2"						"<c(FFFFFF)e(shadow)>БТР-70 ООН</c>"}
 {"bmp1_un"						"<c(FFFFFF)e(shadow)>БМП-1 ООН</c>"}
+{"bmp1_un_v2"						"<c(FFFFFF)e(shadow)>БМП-1 ООН</c>"}
 {"bmp2_un"						"<c(FFFFFF)e(shadow)>БМП-2 ООН</c>"}
 {"f-15e_support"						"<c(FFFFFF)e(shadow)>F-15E поддержки</c>"}
 ;ОДКБ
