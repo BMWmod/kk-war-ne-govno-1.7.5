@@ -1,0 +1,314 @@
+;Toyota Hilux Xtra Cab, second model (2026-12-24): car after photographs of the RN110R, own mounts and pictures; written by stage.py
+{Skeleton
+	{bone revolute "basis"
+		{parameters "Wheelradius=0.39;SteerMax=35;"}
+		{limits 0 0}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone revolute "wheelr2"
+			{parameters "ID=wheelright2;"}
+			{Matrix34
+				1	0	0
+				0	0	-1
+				0	1	0
+				-27.06	-14.3	7.7
+			}
+			{VolumeView "wheelr2.ply"}
+		}
+		{bone revolute "wheell2"
+			{parameters "ID=wheelleft2;"}
+			{Matrix34
+				1	0	0
+				0	0	-1
+				0	1	0
+				-27.06	14.3	7.7
+			}
+			{VolumeView "wheell2.ply"}
+		}
+		{bone revolute "steerl1"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				35.1	12.441	7.7
+			}
+			{bone revolute "wheell1"
+				{parameters "ID=wheelleft1;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					0	-1.859	0
+				}
+				{VolumeView "wheell1.ply"}
+			}
+		}
+		{bone revolute "steerl2"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				35.1	-12.441	7.7
+			}
+			{bone revolute "wheelr1"
+				{parameters "ID=wheelright1;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					0	1.859	0
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position -7.54	0	22.66}
+			{VolumeView "body.ply"}
+			{bone "door_l"
+				{parameters "ID=body;"}
+				{Position 31.98	16.7	-2.66}
+				{VolumeView "door_l.ply"}
+				{bone "glass6"
+					{parameters "ID=glass;"}
+					{Position -12.04	-2.9	9}
+					{VolumeView "glass6.ply"}
+				}
+			}
+			{bone "door_r"
+				{parameters "ID=body;"}
+				{Position 31.98	-16.7	-2.66}
+				{VolumeView "door_r.ply"}
+				{bone "glass5"
+					{parameters "ID=glass;"}
+					{Position -12.04	2.9	9}
+					{VolumeView "glass5.ply"}
+				}
+			}
+			{bone "glass8"
+				{parameters "ID=glass;"}
+				{Position 29.14	0	6.54}
+				{VolumeView "glass8.ply"}
+			}
+			{bone "glass2"
+				{parameters "ID=glass;"}
+				{Position 3.94	14	6.34}
+				{VolumeView "glass2.ply"}
+			}
+			{bone "glass7"
+				{parameters "ID=glass;"}
+				{Position 3.94	-14	6.34}
+				{VolumeView "glass7.ply"}
+			}
+			{bone "glass3"
+				{parameters "ID=glass;"}
+				{Position -0.86	0	7.14}
+				{VolumeView "glass3.ply"}
+			}
+			{bone revolute "steerrudder"
+				{parameters "ID=WheelRadius=0.2;"}
+				{Matrix34
+					0	1	0
+					0.615661	0	0.788011
+					0.788011	0	-0.615661
+					23.34	8.68	1.64
+				}
+				{VolumeView "steerrudder.ply"}
+			}
+			{bone "detail1"
+				{Position 11.54	0	-12.06}
+				{VolumeView "detail1.ply"}
+			}
+			{bone "detail3"
+				{Position 55.94	0	-8.06}
+				{VolumeView "detail3.ply"}
+			}
+			{bone "detail2"
+				{Position -6.66	6.9	2.14}
+				{VolumeView "detail2.ply"}
+			}
+			{bone "detail4"
+				{Position 8.54	0	13.74}
+				{VolumeView "detail4.ply"}
+			}
+			{bone "fxfire1"
+				{Position 45.54	0	-1.66}
+			}
+			{bone "fxlight"
+				{Position 56.34	0	-4.06}
+			}
+			{bone "fxstop1"
+				{parameters "Group=driver;"}
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-42.46	-15.5	-4.26
+				}
+			}
+			{bone "fxstop2"
+				{parameters "Group=driver;"}
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-42.46	15.5	-4.26
+				}
+			}
+			{bone "fxsmoke1"
+				{parameters "Group=driver;"}
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-39.06	8.14	-10.2
+				}
+			}
+			{bone "fxsmoke2"
+				{parameters "Group=driver;"}
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-39.06	8.14	-10.2
+				}
+			}
+			{bone "headlightl"
+				{parameters "Group=driver;"}
+				{Position 56.14	12	-4.06}
+			}
+			{bone "headlightr"
+				{parameters "Group=driver;"}
+				{Position 56.14	-12	-4.06}
+			}
+			{bone "visor"
+				{parameters "Group=driver;"}
+				{Position 25.54	0	8.54}
+			}
+			{bone "driver"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					15.6	8.68	-12.12
+				}
+			}
+			{bone "commander"
+				{Matrix34
+					0.866025	0.5	0
+					-0.5	0.866025	0
+					0	0	1
+					15.46	-8	-11.54
+				}
+			}
+		}
+	}
+}
+{Volume "body1"
+	{Polyhedron "body1.vol"}
+	{Bone "body"}
+	{Position 41.84	0	-5.36}
+}
+{Volume "body2"
+	{Box 28.2 32.8 1.5}
+	{Bone "body"}
+	{Position 12.44	0	-11.91}
+}
+{Volume "body3"
+	{Polyhedron "body3.vol"}
+	{Bone "body"}
+	{Position 3.54	0	0.69}
+}
+{Volume "body4"
+	{Box 40.2 1.6 12.5}
+	{Bone "body"}
+	{Position -21.76	16.2	-4.41}
+}
+{Volume "body5"
+	{Box 40.2 1.6 12.5}
+	{Bone "body"}
+	{Position -21.76	-16.2	-4.41}
+}
+{Volume "body6"
+	{Box 1.4 30.6 10.1}
+	{Bone "body"}
+	{Position -41.76	0	-3.21}
+}
+{Volume "body7"
+	{Box 39.4 30.6 5.36}
+	{Bone "body"}
+	{Position -21.36	0	-8.78}
+}
+{Volume "door_l"
+	{Box 22.74 2.1 12.7}
+	{Bone "door_l"}
+	{Position -11.17	-0.35	-2.05}
+}
+{Volume "door_r"
+	{Box 22.74 2.1 12.7}
+	{Bone "door_r"}
+	{Position -11.17	0.35	-2.05}
+}
+{Volume "glass6"
+	{Polyhedron "glass6.vol"}
+	{Bone "glass6"}
+	{Position 0.2	-0.2	-0.15}
+}
+{Volume "glass5"
+	{Polyhedron "glass5.vol"}
+	{Bone "glass5"}
+	{Position 0.2	0.2	-0.15}
+}
+{Volume "glass2"
+	{Polyhedron "glass2.vol"}
+	{Bone "glass2"}
+	{Position 0.7	-0.15	-0.15}
+}
+{Volume "glass7"
+	{Polyhedron "glass7.vol"}
+	{Bone "glass7"}
+	{Position 0.7	0.15	-0.15}
+}
+{Volume "glass3"
+	{Polyhedron "glass3.vol"}
+	{Bone "glass3"}
+	{Position 0.15	0	0.1}
+}
+{Volume "glass8"
+	{Polyhedron "glass8.vol"}
+	{Bone "glass8"}
+	{Position -0.8	0	0.05}
+}
+{Volume "detail2"
+	{Cylinder 7.7 5}
+	{Bone "detail2"}
+	{Matrix34
+		0	1	0
+		0	0	1
+		1	0	0
+		-0.00087114	0	0.000203919
+	}
+}
+{Volume "wheell1"
+	{Cylinder 7.8 5.4}
+	{Bone "wheell1"}
+	{Position 0	0	0}
+}
+{Volume "wheell2"
+	{Cylinder 7.8 5.4}
+	{Bone "wheell2"}
+	{Position 0	0	0}
+}
+{Volume "wheelr1"
+	{Cylinder 7.8 5.4}
+	{Bone "wheelr1"}
+	{Position 0	0	0}
+}
+{Volume "wheelr2"
+	{Cylinder 7.8 5.4}
+	{Bone "wheelr2"}
+	{Position 0	0	0}
+}

@@ -61,7 +61,8 @@
 
 {"mi24vbomb"								"<c(FFFF00)>Многоцелевой ударный вертолет</c>"} 
 {"toyota_hilux_nurs"								"<c(FFFF00)>Автомобиль</c>"} 
-{"toyota_hilux_kornet"								"<c(FFFF00)>Автомобиль</c>"} 
+{"toyota_hilux_kornet"								"<c(FFFF00)>Автомобиль</c>"}
+{"toyota_hilux_kornet_v2"								"<c(FFFF00)>Автомобиль</c>"} 
 {"ztq-15"								"<c(FFFF00)>Лёгкий танк</c>"} 
 {"2s7m_malka"								"<c(FFFF00)>Самоходная пушка</c>"} 
 
@@ -855,8 +856,13 @@
 			{"toyota_hilux"								"<c(FFFF00)>Автомобиль</c>"} 
 			{"toyota_hilux_ammo"						"<c(FFFF00)>Автомобиль</c>"}
 			{"toyota_hilux_dshkm"						"<c(FFFF00)>Автомобиль</c>"}
+			{"toyota_hilux_dshkm_ukr_v2"						"<c(FFFF00)>Автомобиль</c>"}
+			{"toyota_hilux_dshkm_v2"						"<c(FFFF00)>Автомобиль</c>"}
 			{"toyota_hilux_spg9"						"<c(FFFF00)>Автомобиль</c>"}
+			{"toyota_hilux_spg9_v2"						"<c(FFFF00)>Автомобиль</c>"}
 			{"toyota_hilux_transport"					"<c(FFFF00)>Автомобиль</c>"}
+			{"toyota_hilux_transport_un_v2"					"<c(FFFF00)>Автомобиль</c>"}
+			{"toyota_hilux_transport_v2"					"<c(FFFF00)>Автомобиль</c>"}
 			{"tractor_fiat25"							"<c(FFFF00)>Трактор</c>"}
 			{"uaz_van"									"<c(FFFF00)>Микроавтобус</c>"}
 			{"vaz_2106"									"<c(FFFF00)>Автомобиль</c>"}

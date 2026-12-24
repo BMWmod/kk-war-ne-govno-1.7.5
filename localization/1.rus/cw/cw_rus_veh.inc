@@ -58,6 +58,7 @@
 
 {"mi24vbomb"								"<c(FFFFFF)e(shadow)>МИ-25</c>"}
 {"toyota_hilux_kornet"								"<c(FFFFFF)e(shadow)>Toyota Hilux с ПТРК Корнет</c>"}
+{"toyota_hilux_kornet_v2"								"<c(FFFFFF)e(shadow)>Toyota Hilux с ПТРК Корнет</c>"}
 {"ztq-15"								"<c(FFFFFF)e(shadow)>ZTQ-15</c>"}
 {"2s7m_malka"								"<c(FFFFFF)e(shadow)>2C7М 'Малка'</c>"}
 {"uaz469_spg9"								"<c(FFFFFF)e(shadow)>УАЗ-469 с СПГ-9</c>"}
@@ -1044,8 +1045,13 @@
 			{"box_weapon_usa_gmlrs_cl"						"GMLRS<c(FFAF00)> M31A1 кассетный<c(FFFFFF)>"}
 			{"toyota_hilux_ammo_mp"						"<c(FFFFFF)e(shadow)>Toyota Hilux с боеприпасами</c>"}
 			{"toyota_hilux_dshkm"						"<c(FFFFFF)e(shadow)>Toyota Hilux с ДШКМ</c>"}
+			{"toyota_hilux_dshkm_ukr_v2"						"<c(FFFFFF)e(shadow)>Toyota Hilux с ДШКМ</c>"}
+			{"toyota_hilux_dshkm_v2"						"<c(FFFFFF)e(shadow)>Toyota Hilux с ДШКМ</c>"}
 			{"toyota_hilux_spg9"						"<c(FFFFFF)e(shadow)>Toyota Hilux с СПГ-9</c>"}
+			{"toyota_hilux_spg9_v2"						"<c(FFFFFF)e(shadow)>Toyota Hilux с СПГ-9</c>"}
 			{"toyota_hilux_transport"					"<c(FFFFFF)e(shadow)>Toyota Hilux</c>"}
+			{"toyota_hilux_transport_un_v2"					"<c(FFFFFF)e(shadow)>Toyota Hilux</c>"}
+			{"toyota_hilux_transport_v2"					"<c(FFFFFF)e(shadow)>Toyota Hilux</c>"}
 			{"tractor_fiat25"							"<c(FFFFFF)e(shadow)>FIAT 25</c>"}
 			{"uaz_van"									"<c(FFFFFF)e(shadow)>УАЗ-452</c>"}
 			{"vaz_2106"									"<c(FFFFFF)e(shadow)>ВАЗ-2106</c>"}
