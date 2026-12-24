@@ -10,16 +10,16 @@
 		}
 		{bone "xpivot_front"
 			{parameters "ID=body;"}
-			{Position 57.3	0	10.1}
+			{Position 57.3	0	12.1}
 			{VolumeView "pivot_front.ply"}
 			{bone revolute "xsteer_l"
 				{Matrix34
 					0.978148	0.207912	0
 					0.207912	-0.978148	0
 					0	0	-1
-					0	16.93	0
+					0	16.93	-2
 				}
-				{bone revolute "xwheell1"
+				{bone revolute "wheell1"
 					{parameters "ID=wheelleft1;"}
 					{Matrix34
 						1	0	0
@@ -35,9 +35,9 @@
 					0.990268	0.139173	0
 					0.139173	-0.990268	0
 					0	0	-1
-					0	-16.93	0
+					0	-16.93	-2
 				}
-				{bone revolute "xwheelr1"
+				{bone revolute "wheelr1"
 					{parameters "ID=wheelright1;"}
 					{Matrix34
 						1	0	0
@@ -51,45 +51,45 @@
 		}
 		{bone "xpivot_back"
 			{parameters "ID=body;"}
-			{Position -49.3	0	10.1}
+			{Position -49.3	0	12.1}
 			{VolumeView "pivot_back.ply"}
-			{bone revolute "xwheell2"
+			{bone revolute "wheell2"
 				{parameters "ID=wheelleft2;"}
 				{Matrix34
 					1	0	0
 					0	0	-1
 					0	1	0
-					13.7	20.7	0
+					13.7	20.7	-2
 				}
 				{VolumeView "wheell.ply"}
 			}
-			{bone revolute "xwheell3"
+			{bone revolute "wheell3"
 				{parameters "ID=wheelleft3;"}
 				{Matrix34
 					1	0	0
 					0	0	-1
 					0	1	0
-					-13.7	20.7	0
+					-13.7	20.7	-2
 				}
 				{VolumeView "wheell.ply"}
 			}
-			{bone revolute "xwheelr2"
+			{bone revolute "wheelr2"
 				{parameters "ID=wheelright2;"}
 				{Matrix34
 					1	0	0
 					0	0	-1
 					0	1	0
-					13.7	-20.7	0
+					13.7	-20.7	-2
 				}
 				{VolumeView "wheelr.ply"}
 			}
-			{bone revolute "xwheelr3"
+			{bone revolute "wheelr3"
 				{parameters "ID=wheelright3;"}
 				{Matrix34
 					1	0	0
 					0	0	-1
 					0	1	0
-					-13.7	-20.7	0
+					-13.7	-20.7	-2
 				}
 				{VolumeView "wheelr.ply"}
 			}
@@ -253,31 +253,31 @@
 }
 {Volume "wheelleft1"
 	{Cylinder 10.16 6.4}
-	{Bone "xwheell1"}
+	{Bone "wheell1"}
 	{Position 0	0	0}
 }
 {Volume "wheelleft2"
 	{Cylinder 10.16 6.4}
-	{Bone "xwheell2"}
+	{Bone "wheell2"}
 	{Position 0	0	0}
 }
 {Volume "wheelleft3"
 	{Cylinder 10.16 6.4}
-	{Bone "xwheell3"}
+	{Bone "wheell3"}
 	{Position 0	0	0}
 }
 {Volume "wheelright1"
 	{Cylinder 10.16 6.4}
-	{Bone "xwheelr1"}
+	{Bone "wheelr1"}
 	{Position 0	0	0}
 }
 {Volume "wheelright2"
 	{Cylinder 10.16 6.4}
-	{Bone "xwheelr2"}
+	{Bone "wheelr2"}
 	{Position 0	0	0}
 }
 {Volume "wheelright3"
 	{Cylinder 10.16 6.4}
-	{Bone "xwheelr3"}
+	{Bone "wheelr3"}
 	{Position 0	0	0}
 }
