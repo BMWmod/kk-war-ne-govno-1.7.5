@@ -1765,6 +1765,7 @@
 {"proxy_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
 {"art_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
 {"btr50_irn" "<c(FFFF00)e(shadow)>Плавающий бронетранспортёр с ДШК</c>"}
+{"btr50_irn_v2" "<c(FFFF00)e(shadow)>Плавающий бронетранспортёр с ДШК</c>"}
 {"btr50i_irn" "<c(FFFF00)e(shadow)>Бронетранспортёр с отделением резервистов</c>"}
 {"ee9_cascavel_irn" "<c(FFFF00)e(shadow)>Колёсная разведывательная машина</c>"}
 {"tosan_irn" "<c(FFFF00)e(shadow)>Лёгкий разведывательный танк</c>"}

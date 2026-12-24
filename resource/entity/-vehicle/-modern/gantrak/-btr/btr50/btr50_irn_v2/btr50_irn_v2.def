@@ -1,0 +1,107 @@
+;BTR-50PK of Iran with a DShKM at the commander's hatch, second model (2026-12-24). Weapon, crew, inventory, armour and driving values are those of the unit btr50_irn.
+{ArmoredCar
+    (include "/properties/tank_amph.ext")
+    (include "/properties/shadow/tank.inc" scale(1.2))
+    (include "/properties/selection/vehicle.inc" scale(1.2))
+    {texmod "irn_btr50"}
+    {collider "tank.light"}
+    {props "light_M" "vision_lev04" "amphibia" "turret_rotator" "with_open_zpu" "btr50_irn"}
+    {targetClass "light_tank"}
+    {PatherID "amphibia"}
+    {volume "body1" {tags "body"} {component "body"}}
+    {volume "body2" {tags "body"} {component "body"}}
+    {volume "body3" {tags "body"} {component "body"}}
+    ("armor_light" turret(7 7 7 7) body(13 10 10 7))
+    ("armor_engine" t(30 30 20 22))
+
+    {volume "gun" {tags "gun"} {component "mgun"} {thickness 3}}
+    {volume "gun1" {tags "gun"} {component "mgun"} {thickness 3}}
+    {component "mgun" {RepairTime 10}}
+    {extender "inventory"
+        {weapon "mgun" {mask "weapon mgun"}}
+        {box
+            {item "Dshk_m" filled {user "mgun"}}
+            {item "ammo Hcb_ammo" 950}
+        }
+    }
+    {Weaponry
+        {place "mgun"
+            {LinkBone "dshkm"}
+            {LinkAnimation "off"}
+            {basic}
+            {gunner "gunner"}
+            {charger "gunner"}
+            ("CW_stab_no_stabiliser")
+        }
+    }
+    {sensor
+        {visor "main" {bone "visor1"} {vision "tank_driver"}}
+        {visor "mgun" {bone "visor-mgun"} {vision "vehicle_top_mgun"}}
+    }
+    {boarder
+        {anm "front"
+            {forward {begin "board_tank_right"} {end "seat_passenger"} {base "open_driver"}}
+            {reverse {end "emit_tank_2_hold"} {base "open_driver"}}
+        }
+        {anm "gunner"
+            {forward {begin "board_tank_left"} {end "seat_gunner_stand"}}
+            {reverse {end "board_tank_left" -1}}
+        }
+        {door "emit2"}
+        {link "emit2" "gunner" {anm "gunner"} {forward putoff} {reverse puton}}
+        {anm "open_left"
+            {forward {begin "board_tank_left"} {end "seat_passenger"} {base "openl"}}
+            {reverse {end "emit_tank_2" 1} {base "openl"}}
+        }
+        {anm "open_right"
+            {forward {begin "board_tank_right"} {end "seat_passenger"} {base "openr"}}
+            {reverse {end "emit_tank_2" 1} {base "openr"}}
+        }
+    }
+
+    (define "btr50_irn_seat"
+        {placer
+            {place "%place" {group "%group"} {linkbone "%place"} {turnoff {sensor} {shadow}}}
+        }
+        {boarder
+            {door "%door"}
+            {link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+        }
+    )
+    ("btr50_irn_seat" place(driver) door(emit1) group(crew) animation(front))
+    {placer
+        {place "gunner" {group "crew"} {linkbone "gunner"} {turnoff {targetable 0}} {visor "mgun"} {openForCrush}}
+    }
+    ("btr50_irn_seat" place(seat1) door(emit3) group(passengers) animation(open_left))
+    ("btr50_irn_seat" place(seat2) door(emit4) group(passengers) animation(open_right))
+    ("btr50_irn_seat" place(seat3) door(emit3) group(passengers) animation(open_left))
+    ("btr50_irn_seat" place(seat4) door(emit4) group(passengers) animation(open_right))
+    ("btr50_irn_seat" place(seat5) door(emit3) group(passengers) animation(open_left))
+    ("btr50_irn_seat" place(seat6) door(emit4) group(passengers) animation(open_right))
+    ("btr50_irn_seat" place(seat7) door(emit3) group(passengers) animation(open_left))
+    ("btr50_irn_seat" place(seat8) door(emit4) group(passengers) animation(open_right))
+    ("btr50_irn_seat" place(seat9) door(emit3) group(passengers) animation(open_left))
+    ("btr50_irn_seat" place(seat10) door(emit4) group(passengers) animation(open_right))
+    ("btr50_irn_seat" place(seat11) door(emit3) group(passengers) animation(open_left))
+
+    {placer
+        {place "driver" {visor "driver"}}
+    }
+    {mass 14500}
+    {props "gml_drive" "gml_v41" "cwfs_fuel_400"}
+    {Chassis
+        ("tank_trace" fx("tracks_sm") step(0.15) len(0.5089))
+        ("CW_tracks"
+            Mass(14.5)
+            Width(3.15)
+            Power(300)
+            Realspeed(65)
+            Gamespeed(41)
+            Range(600)
+            Fuelvolume(462)
+        )
+    }
+    ("CW_amphibia" Waterline(1.35))
+	{props "irn_paint_btr50_irn"}
+    {Extension "btr50_irn_v2.mdl"}
+}

@@ -1650,6 +1650,7 @@
 {"proxy_irn_mp_flag" "<c(FFFFFF)e(shadow)>Ось сопротивления</c>"}
 {"art_irn_mp_flag" "<c(FFFFFF)e(shadow)>Артиллерия Ирана</c>"}
 {"btr50_irn" "<c(FFFFFF)e(shadow)>БТР-50ПК</c>"}
+{"btr50_irn_v2" "<c(FFFFFF)e(shadow)>БТР-50ПК</c>"}
 {"ee9_cascavel_irn" "<c(FFFFFF)e(shadow)>EE-9 Cascavel</c>"}
 {"tosan_irn" "<c(FFFFFF)e(shadow)>Tosan</c>"}
 {"m113a_irn" "<c(FFFFFF)e(shadow)>M113A1</c>"}
