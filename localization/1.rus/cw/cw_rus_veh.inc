@@ -981,6 +981,7 @@
 				{"kamaz-r142nm"							"<c(FFFFFF)e(shadow)>Р-142НМ Деймос</c>"}
 				{"kamaz_taifun"							"<c(FFFFFF)e(shadow)>КамАЗ-63968 Тайфун-К</c>"}
 				{"kornet-d"								"<c(FFFFFF)e(shadow)>Корнет-Д</c>"}
+				{"kornet-d_v2"								"<c(FFFFFF)e(shadow)>Корнет-Д</c>"}
 				{"kraz255b1_pmp"						"<c(FFFFFF)e(shadow)>КрАЗ-255Б1 ПМП</c>"}
 				{"maz7410"								"<c(FFFFFF)e(shadow)>МАЗ-7410</c>"}
 				{"maz7410_pricep"						"<c(FFFFFF)e(shadow)>ЧМЗАП-5247Г</c>"}
