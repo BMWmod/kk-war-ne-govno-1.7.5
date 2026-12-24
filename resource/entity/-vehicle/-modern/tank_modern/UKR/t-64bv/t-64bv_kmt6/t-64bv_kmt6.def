@@ -1,0 +1,168 @@
+;T-64BV, second model (own hull, turret and running gear after photographs and the T-64B manual, 2026-12-24). Weapons, armour, sensors, crew and driving values are those of t-64bv.def
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.4))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "heavy_M" "turret_rotator" "vision_lev06" "t64a" "4_barrels_smoke"}
+	{targetSelector "tank"}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+
+	("armor_heavy" turret(424 210 70 50) body(155 80 44 20))
+	("comp_armor_increment" turret(20) body(5))
+
+	("d_a_Kontakt1")
+
+	("shield_t-64a_1981")
+	{extender "shield"
+		{on}
+	}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldl6" {tags "shield"}}
+	{component "shieldl7" {tags "shield"}}
+	{component "shieldl8" {tags "shield"}}
+	{component "shieldl9" {tags "shield"}}
+	{component "shieldr3" {tags "shield"}}
+	{component "shieldr4" {tags "shield"}}
+	{component "shieldr5" {tags "shield"}}
+	{component "shieldr6" {tags "shield"}}
+	{component "shieldr7" {tags "shield"}}
+	{component "shieldr8" {tags "shield"}}
+	{component "shieldr9" {tags "shield"}}
+	{component "shieldr10" {tags "shield"}}
+	{component "shieldr11" {tags "shield"}}
+	{component "shieldr12" {tags "shield"}}
+	{component "shieldr13" {tags "shield"}}
+	{component "shieldl16" {tags "shield"}}
+	{component "shieldr16" {tags "shield"}}
+
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_pz4_driver"} {end "seat_gunner_stand"} {base "open_driver"}}
+			{reverse 	{end	"board_pz4_driver" -1} {base "open_driver" -1}}
+		}
+		{anm "left"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"} {base "open_gunner"}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open_gunner" -1}}
+		}
+		{anm "right"
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"} {base "open_commander"}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open_commander" -1}}
+		}
+	}
+(define "crew_human"
+	{placer
+		{place "%place"
+			{group "crew"}
+			{visor "%visor"}
+		}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%anm"} {forward putoff} {reverse puton}}
+	}
+)
+	("crew_human" place(driver)		door(emit0) anm(driver) visor(driver))
+	("crew_human" place(gunner)		door(emit1) anm(left) visor(main))
+	("crew_human" place(charger)		door(emit2) anm(right) visor(charger))
+	{sensor
+		{visor "driver"
+			{bone "visor2"}
+		}
+		{visor "main"
+			{vision "tank_gunner_optic_IR_3g"}
+			{bone "visor1"}
+		}
+		{visor "charger"
+			{vision "vehicle_top_mgun"}
+			{bone "visor3"}
+		}
+	}
+
+	{extender "inventory"
+		{box
+			{item "ammo bullet125_rus_m apcr" 12}
+			{item "ammo bullet125_rus_a cm" 5}
+			{item "ammo bullet125_RUS fg" 12}
+			{item "ammo tur_kobra" 6}
+			{item "ammo Hcb_ammo" 75}
+			{item "ammo osv_fg" 75}
+			{item "ammo PKM_ammo" 1000}
+		}
+	}
+
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "125mm_2A46M_1" filling "ammo bullet125_rus_m apcr" 1}
+			{gunner "gunner"}
+			{charger "gunner"}
+			("CW_stab_abm" abm(0.37))
+			("CW_stab_ldwind_suo")
+		}
+		{place "mgun"
+			{type "mgun_aa"}
+			{weapon "hcb" filled}
+			{foresight "foresight3"}
+			{gunner "charger"}
+			{charger "charger"}
+			{basic}
+			("CW_stab_abm" abm(0.77))
+			("CW_stab_no_suo")
+		}
+		{place "mgun1"
+			{type "mgun_coaxial"}
+			{weapon "PKT" filled}
+			{foresight "foresight5"}
+			{basic}
+			("CW_stab_abm" abm(0.78))
+			("CW_stab_ldwind_suo")
+		}
+		{place "mgun21"
+			{type "mgun_left"}
+			{weapon "4xsmokegun_bredly" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 4}
+		}
+	}
+
+	{mass 42400}
+	{props "gml_drive" "gml_v39"}
+	{Chassis
+		("tank_trace" fx("tracks_sm") step(0.3) len(0.656))
+		("CW_tracks"
+			Mass(42.4)
+			Width(3.41)
+			Power(700)
+			Realspeed(60)
+			Gamespeed(39)
+			Range(700)
+			Fuelvolume(1500)
+		)
+	}
+	{props "cwfs_fuel_700" "cwfs_extfuel_1500"}
+
+	("two_headlights")
+	{Extension "t-64bv_kmt6.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+
+	{bone "gun_rot"
+		{limits -6 14}
+		{speed 0.005}
+	}
+	{bone "mgun_turret" {terminator}}                                   ;the roof gun turns on the cupola and leaves the turret alone
+	("CW_turr_speed" deg_per_s(24))
+}
