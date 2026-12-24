@@ -255,6 +255,7 @@
    ;НГУ
    {"oshkosh_m-atv_ua_at"								    "<c(FFFFFF)e(shadow)>Oshkosh M-ATV с Mk 19 и ПТ-десантом</c>"}
    {"bmp1u"								    "<c(FFFFFF)e(shadow)>БМП-1У Шквал</c>"}
+   {"bmp1u_v2"								    "<c(FFFFFF)e(shadow)>БМП-1У Шквал</c>"}
 
    ;Бронетанковые
    {"t-64bm1_ukr"								    "<c(FFFFFF)e(shadow)>БМ Булат</c>"}
