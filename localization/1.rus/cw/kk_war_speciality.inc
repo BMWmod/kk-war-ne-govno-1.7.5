@@ -1932,5 +1932,6 @@
 {"soumar_irn_carrier" "<c(FFFF00)e(shadow)>Крылатая ракета Soumar</c>"}
 {"sadid1_irn_carrier" "<c(FFFF00)e(shadow)>Sadid-1</c>"}
 {"soleiman402_irn" "<c(FFFF00)e(shadow)>Модернизированный M60A1</c>"}
+{"soleiman402_irn_v2" "<c(FFFF00)e(shadow)>Модернизированный M60A1</c>"}
 {"safir_m40_irn" "<c(FFFF00)e(shadow)>106-мм безоткатное орудие</c>"}
 {"karrar_aa_irn" "<c(FFFF00)e(shadow)>Реактивный БПЛА-перехватчик</c>"}

@@ -1814,5 +1814,6 @@
 {"soumar_irn_carrier" "<c(FFFFFF)e(shadow)>Крылатая ракета Soumar</c>"}
 {"sadid1_irn_carrier" "<c(FFFFFF)e(shadow)>Sadid-1</c>"}
 {"soleiman402_irn" "<c(FFFFFF)e(shadow)>Soleiman-402</c>"}
+{"soleiman402_irn_v2" "<c(FFFFFF)e(shadow)>Soleiman-402</c>"}
 {"safir_m40_irn" "<c(FFFFFF)e(shadow)>Safir с M40</c>"}
 {"karrar_aa_irn" "<c(FFFFFF)e(shadow)>Karrar УРВВ</c>"}
