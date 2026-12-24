@@ -1,0 +1,54 @@
+; Boragh | two stern doors, four places per side
+{boarder
+	{anm "driver"
+		{forward {begin "board_tank_right"} {base "open_driver"}}
+		{reverse {end "emit_tank_1_hold"} {base "open_driver"}}
+	}
+	{anm "commander"
+		{forward {begin "board_tank_right"} {base "open_com"}}
+		{reverse {end "emit_tank_1_hold"} {base "open_com"}}
+	}
+	{anm "gunner"
+		{forward {begin "board_tank_right"} {end "seat_gunner_stand"}}
+		{reverse {end "board_tank_right" -1}}
+	}
+	{anm "rear_r"
+		{forward {begin "board_sd222_driver"} {base "open_d_r"}}
+		{reverse {end "board_sd222_driver" -1} {base "open_d_r"}}
+	}
+	{anm "rear_l"
+		{forward {begin "board_sd222_driver"} {base "open_d_l"}}
+		{reverse {end "board_sd222_driver" -1} {base "open_d_l"}}
+	}
+}
+{placer
+	{place "driver" {group "crew"} {visor "driver"}}
+	{place "commander" {group "crew"} {visor "commander"}}
+	{place "gunner" {group "crew"} {visor "main"} {linkbone "gunner"} {turnoff {targetable 0}} {openForCrush}}
+	{place "seat1" {group "passengers"}}
+	{place "seat2" {group "passengers"}}
+	{place "seat3" {group "passengers"}}
+	{place "seat4" {group "passengers"}}
+	{place "seat5" {group "passengers"}}
+	{place "seat6" {group "passengers"}}
+	{place "seat7" {group "passengers"}}
+	{place "seat8" {group "passengers"}}
+}
+{boarder
+	{door "emit5"}
+	{door "emit2"}
+	{door "emit3"}
+	{door "emit7"}
+	{door "emit8"}
+	{link "emit5" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+	{link "emit2" "commander" {anm "commander"} {forward putoff} {reverse puton}}
+	{link "emit3" "gunner" {anm "gunner"} {forward putoff} {reverse puton}}
+	{link "emit7" "seat1" {anm "rear_r"} {forward putoff} {reverse puton}}
+	{link "emit8" "seat2" {anm "rear_l"} {forward putoff} {reverse puton}}
+	{link "emit7" "seat3" {anm "rear_r"} {forward putoff} {reverse puton}}
+	{link "emit8" "seat4" {anm "rear_l"} {forward putoff} {reverse puton}}
+	{link "emit7" "seat5" {anm "rear_r"} {forward putoff} {reverse puton}}
+	{link "emit8" "seat6" {anm "rear_l"} {forward putoff} {reverse puton}}
+	{link "emit7" "seat7" {anm "rear_r"} {forward putoff} {reverse puton}}
+	{link "emit8" "seat8" {anm "rear_l"} {forward putoff} {reverse puton}}
+}

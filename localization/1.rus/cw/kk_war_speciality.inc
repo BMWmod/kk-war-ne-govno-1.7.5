@@ -1837,6 +1837,7 @@
 {"shahed238_prr_irn_air" "<c(FFFF00)e(shadow)>В прямом управлении укажите направление атаки. БПЛА ищет работающую РЛС противника.</c>"}
 {"shahed238_prr_irn_carrier" "<c(FFFF00)e(shadow)>Пассивное наведение на излучение РЛС</c>"}
 {"boragh_irn" "<c(FFFF00)e(shadow)>Гусеничный бронетранспортёр</c>"}
+{"boragh_irn_v2" "<c(FFFF00)e(shadow)>Гусеничный бронетранспортёр</c>"}
 {"boragh_irni" "<c(FFFF00)e(shadow)>БТР с отделением мотопехоты</c>"}
 {"fajr5_irn" "<c(FFFF00)e(shadow)>333-мм тяжёлая РСЗО</c>"}
 {"ababil_t_irn" "<c(FFFF00)e(shadow)>ПУ лёгкого БПЛА с тепловизором</c>"}
@@ -1882,6 +1883,7 @@
 {"basij_moto_at_irn" "<c(FFFF00)e(shadow)>Противотанковый расчёт КСИР</c>"}
 {"basij_moto_irn" "<c(FFFF00)e(shadow)>Разведывательный мотоцикл КСИР</c>"}
 {"boragh120_irn" "<c(FFFF00)e(shadow)>Самоходный миномёт</c>"}
+{"boragh120_irn_v2" "<c(FFFF00)e(shadow)>Самоходный миномёт</c>"}
 {"chieftain5p_irn" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
 {"mobarez_irn" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
 {"avia_irn_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}

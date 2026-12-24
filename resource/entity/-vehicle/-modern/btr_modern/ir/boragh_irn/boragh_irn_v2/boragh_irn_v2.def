@@ -1,0 +1,68 @@
+;Boragh, second model (own hull after measured photographs, 2026-12-24). Weapons, rounds, armour, sensors, crew, resupply and driving values are those of boragh_irn.def
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc" scale(1.1))
+	(include "/properties/selection/vehicle.inc" scale(1.1))
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "amphibia" "vision_lev04" "with_open_zpu" "boragh_irn"}
+	{PatherID "amphibia"}
+	{targetClass "light_tank"}
+	{extension "boragh_irn_crew.ext"}
+	{extender "enumerator"}
+	{volume "body1" {tags "body"} {component "body"}}
+	{volume "body2" {tags "body"} {component "body"}}
+	{volume "body3" {tags "body"} {component "body"}}
+	{volume "turret1" {tags "turret"} {component "turret"}}
+	{volume "turret2" {tags "turret"} {component "turret"}}
+	{volume "turret3" {tags "turret"} {component "turret"}}
+	{volume "turret4" {tags "turret"} {component "turret"}}
+	{volume "gun" {component "mgun"}}
+	("armor_IFV" turret(10 10 10 10) body(19 17 16 6))
+	("armor_engine" t(16))
+	("shield" args 10)
+	{extender "shield" {on}}
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldl6" {tags "shield"}}
+	{component "shieldl7" {tags "shield"}}
+	{component "shieldl8" {tags "shield"}}
+	{extender "inventory"
+		{weapon "mgun" {mask "weapon mgun"}}
+		{box
+			{item "Dshk_m" filled {user "mgun"}}
+			{item "ammo Hcb_ammo" 950}
+		}
+	}
+	{Weaponry
+		{place "mgun"
+			{LinkBone "dshkm"}
+			{LinkAnimation "off"}
+			{basic}
+			{gunner "gunner"}
+			{charger "gunner"}
+			("CW_stab_no_stabiliser")
+		}
+	}
+	{sensor
+		{visor "main" {bone "visor1"} {vision "vehicle_top_mgun"}}
+		{visor "commander" {bone "visor_com"} {vision "tank_main-l"}}
+	}
+	{mass 13200}
+	{props "gml_drive" "gml_v41"}
+	{Chassis
+		("tank_trace" fx("tracks_sm") step(0.15) len(0.7038))
+		("CW_tracks" Mass(13.2) Width(2.94) Power(300) Realspeed(65) Gamespeed(41) Range(600) Fuelvolume(462))
+	}
+	{props "cwfs_fuel_300" "cwfs_extfuel_400"}
+	("CW_amphibia" Waterline(1.5))
+	("two_headlights")
+	{props "irn_paint_boragh_irn"}
+	{Extension "boragh_irn_v2.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(35))
+	("CW_gun_rot_speed" deg_per_s(32))
+}

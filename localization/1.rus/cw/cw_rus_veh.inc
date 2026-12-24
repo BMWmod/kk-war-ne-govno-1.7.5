@@ -1722,6 +1722,7 @@
 {"shahed238_prr_irn_mark" "Пассивное наведение на РЛС"}
 {"shahed238_prr_irn_seeker" "Поиск работающей РЛС"}
 {"boragh_irn" "<c(FFFFFF)e(shadow)>Boragh с ДШК</c>"}
+{"boragh_irn_v2" "<c(FFFFFF)e(shadow)>Boragh с ДШК</c>"}
 {"fajr5_irn" "<c(FFFFFF)e(shadow)>Fajr-5</c>"}
 {"ababil_t_irn" "<c(FFFFFF)e(shadow)>ПУ Ababil-T</c>"}
 {"hadid110_irn" "<c(FFFFFF)e(shadow)>ПУ Hadid-110 «Далаху»</c>"}
@@ -1766,6 +1767,7 @@
 {"basij_moto_at_irn" "<c(FFFFFF)e(shadow)>Мотоциклисты Басидж с РПГ-29</c>"}
 {"basij_moto_irn" "<c(FFFFFF)e(shadow)>Falat CRF 200</c>"}
 {"boragh120_irn" "<c(FFFFFF)e(shadow)>Boragh 120 мм</c>"}
+{"boragh120_irn_v2" "<c(FFFFFF)e(shadow)>Boragh 120 мм</c>"}
 {"chieftain5p_irn" "<c(FFFFFF)e(shadow)>Chieftain Mk.5P</c>"}
 {"mobarez_irn" "<c(FFFFFF)e(shadow)>Mobarez</c>"}
 {"avia_irn_mp_flag" "<c(FFFFFF)e(shadow)>ВВС армии и КСИР</c>"}
