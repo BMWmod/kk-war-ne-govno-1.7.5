@@ -732,7 +732,9 @@
 				;bredly
 					{"bredly"							"<c(FFFFFF)e(shadow)>M2A2 Bradley</c>"}
 					{"m2a3"								"<c(FFFFFF)e(shadow)>M2A3 Bradley</c>"}
+					{"m2a3_v2"								"<c(FFFFFF)e(shadow)>M2A3 Bradley</c>"}
 					{"m2a3_brat"						"<c(FFFFFF)e(shadow)>M2A3 Bradley Busk II</c>"}
+					{"m2a3_brat_v2"						"<c(FFFFFF)e(shadow)>M2A3 Bradley Busk II</c>"}
 					{"m2a2_ods_sa"						"<c(FFFFFF)e(shadow)>M2A2 ODS-SA Bradley</c>"}
 				;lav25_2
 					{"bund_hqcar"						"<c(FFFFFF)e(shadow)>Bundeswehr</c>"}

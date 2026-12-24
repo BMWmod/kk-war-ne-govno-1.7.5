@@ -756,4 +756,5 @@
 (include "barakmx_idf.inc")
 (include "kilshon_idf.inc")
 (include "m2a2_bradley.inc")
+(include "m2a3_v2.inc")
 (include "roem_idf.inc")
