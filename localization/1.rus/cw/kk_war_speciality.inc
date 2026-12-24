@@ -140,6 +140,7 @@
 {"yaz_patrior"						"<c(FFFF00)e(shadow)>Внедорожник</c>"}
 {"ural-4320_long_zu23-2_h"						"<c(FFFF00)e(shadow)>Грузовой автомобиль</c>"}
 {"ural-4320_long_tent_h"						"<c(FFFF00)e(shadow)>Грузовой автомобиль</c>"}
+{"ural-4320_long_tent_h_v2"						"<c(FFFF00)e(shadow)>Грузовой автомобиль</c>"}
 {"yaz_patrior_rapira"						"<c(FFFF00)e(shadow)>Внедорожник</c>"}
 {"yaz_patrior_kornet"						"<c(FFFF00)e(shadow)>Внедорожник</c>"}
 {"yaz_patrior_zu23_2"						"<c(FFFF00)e(shadow)>Внедорожник</c>"}

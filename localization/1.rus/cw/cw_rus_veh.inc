@@ -161,6 +161,7 @@
 {"mtlb_c5_vasilek"						"<c(FFFFFF)e(shadow)>МТ-ЛБ с блоком С-5 и минометом Василек</c>"}
 {"yaz_patrior"						"<c(FFFFFF)e(shadow)>УАЗ Патриот снабжения</c>"}
 {"ural-4320_long_tent_h"						"<c(FFFFFF)e(shadow)>Урал снабжения</c>"}
+{"ural-4320_long_tent_h_v2"						"<c(FFFFFF)e(shadow)>Урал снабжения</c>"}
 {"ural-4320_long_zu23-2_h"						"<c(FFFFFF)e(shadow)>Урал 4320 с ЗУ-23-2 и доп.броней</c>"}
 {"yaz_patrior_rapira"						"<c(FFFFFF)e(shadow)>УАЗ Патриот с МТ-12 Рапира</c>"}
 {"yaz_patrior_kornet"						"<c(FFFFFF)e(shadow)>УАЗ Патриот с ПТРК Корнет</c>"}

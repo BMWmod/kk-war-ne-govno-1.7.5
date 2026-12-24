@@ -1,0 +1,953 @@
+;Ural-4320 with long tent and improvised armour, second model (2026-12-24): skeleton, meshes and pictures of the Ural-4320 v2 family by path, own armour sheets; written by stage.py
+{Skeleton
+	{animation
+		{sequence "doorleft" {speed 0.2}}
+		{sequence "doorright" {speed 0.2}}
+		{sequence "open_hood" {speed 0.1}}
+		{sequence "stop" {speed 1}}
+		{sequence "start" {speed 1}}
+	}
+	{bone "basis"
+		{parameters "Wheelradius=0.6;SteerMax=30;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "pivot_front"
+			{Position 39.3582	0	12.0153}
+			{bone prizmatic "suspension_l1"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-0.0296936	-11.6723	-0.0156403
+				}
+				{bone revolute "steerr"
+					{Matrix34
+						0	1	0
+						1	0	0
+						0	0	-1
+						4.27257	0.0297279	0.0156441
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/steerr.ply"}
+					{bone revolute "wheelright1"
+						{parameters "ID=wheelright1;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							0.00386047	3.63638	0.000728607
+						}
+						{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/wheel_r.ply"}
+						{bone "diskr1"
+							{parameters "ID=body;"}
+							{Matrix34
+								1	0	0
+								0	0	1
+								0	-1	0
+								-0.0329285	0.0113249	-4.15579
+							}
+						}
+					}
+					{bone "fxtracer1"
+						{parameters "Group=driver;"}
+						{Position 0	4.2863	12.0154}
+					}
+				}
+			}
+			{bone prizmatic "suspension_r1"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-0.0296936	11.3058	-0.0156403
+				}
+				{bone revolute "steerl"
+					{Matrix34
+						0	1	0
+						1	0	0
+						0	0	-1
+						-4.63908	0.0297012	0.0156403
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/steerl.ply"}
+					{bone revolute "wheelleft1"
+						{parameters "ID=wheelleft1;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							0.00294495	-3.63639	0.000699043
+						}
+						{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/wheel_l.ply"}
+						{bone "diskl1"
+							{parameters "ID=body;"}
+							{Matrix34
+								1	0	0
+								0	0	1
+								0	-1	0
+								-0.0320969	0.011343	4.15597
+							}
+						}
+					}
+					{bone "fxtracel1"
+						{parameters "Group=driver;"}
+						{Position -0.000137329	-3.4033	12.0153}
+					}
+				}
+			}
+			{bone prizmatic "suspension_r2"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-69.0317	11.3058	-0.0156403
+				}
+				{bone revolute "wheelleft2"
+					{parameters "ID=wheelleft2;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						-8.48204	-0.165998	0.0149021
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/wheel_l.ply"}
+					{bone "diskl3"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							-0.0121231	0.0320301	3.94934
+						}
+					}
+				}
+				{bone "fxtracel2"
+					{parameters "Group=driver;"}
+					{Matrix34
+						0	1	0
+						1	0	0
+						0	0	-1
+						-8.04242	-0.169193	-11.9997
+					}
+				}
+			}
+			{bone prizmatic "suspension_l2"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-69.0317	-11.6723	-0.0156403
+				}
+				{bone revolute "wheelright2"
+					{parameters "ID=wheelright2;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						8.11563	-0.165321	0.0149345
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/wheel_r.ply"}
+					{bone "diskr3"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							-0.0125923	0.0326233	-3.94918
+						}
+					}
+				}
+				{bone "fxtracer2"
+					{parameters "Group=driver;"}
+					{Matrix34
+						0	1	0
+						1	0	0
+						0	0	-1
+						8.55875	-0.169189	-11.9997
+					}
+				}
+			}
+			{bone prizmatic "suspension_r3"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-97.2297	11.3058	-0.0156403
+				}
+				{bone revolute "wheelleft3"
+					{parameters "ID=wheelleft3;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						-8.48203	0.229366	0.0149002
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/wheel_l.ply"}
+					{bone "diskl5"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							-0.0294876	-0.0175648	3.94938
+						}
+					}
+				}
+				{bone "fxtracel3"
+					{parameters "Group=driver;"}
+					{Matrix34
+						0	1	0
+						1	0	0
+						0	0	-1
+						-8.04242	0.226177	-11.9997
+					}
+				}
+			}
+			{bone prizmatic "suspension_l3"
+				{Matrix34
+					0	-1	0
+					1	0	0
+					0	0	1
+					-97.2297	-11.6723	-0.0156403
+				}
+				{bone revolute "wheelright3"
+					{parameters "ID=wheelright3;"}
+					{Matrix34
+						0	1	0
+						0	0	-1
+						-1	0	0
+						8.11561	0.23008	0.0149231
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/wheel_r.ply"}
+					{bone "diskr5"
+						{parameters "ID=body;"}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							-0.0298996	-0.0180225	-3.94923
+						}
+					}
+				}
+				{bone "fxtracer3"
+					{parameters "Group=driver;"}
+					{Matrix34
+						0	1	0
+						1	0	0
+						0	0	-1
+						8.55876	0.226196	-11.9997
+					}
+				}
+			}
+		}
+		{bone "pivot_back"
+			{Position -43.7402	0	12.0153}
+			{bone "spring_r"
+				{Position 0	-10.8268	0}
+			}
+			{bone "spring_l"
+				{Position 0	10.8268	0}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position -8.88843	0	30.8007}
+			{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/body_3.ply"}
+			{bone "door_r1"
+				{parameters "ID=body;"}
+				{Position 35.7388	-18.8289	5.97568}
+				{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/door_r1.ply"}
+				{bone "glass_r1"
+					{parameters "ID=glass_R1;"}
+					{Position -8.37027	0.628916	8.11537}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/glass_r1.ply"}
+				}
+				{bone "tactical_sign1"
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						-8.72762	-1.75823	-7.33842
+					}
+				}
+				{bone "armour_door_r"
+					{VolumeView "armour_door_r.ply"}
+				}
+			}
+			{bone "door_l1"
+				{parameters "ID=body;"}
+				{Position 35.8372	18.8511	5.9485}
+				{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/door_l1.ply"}
+				{bone "glass_l1"
+					{parameters "ID=glass_R2;"}
+					{Position -8.46882	-0.628918	8.11538}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/glass_l1.ply"}
+				}
+				{bone "tactical_sign2"
+					{Matrix34
+						-1	0	0
+						0	0	1
+						0	1	0
+						-8.82605	1.7555	-7.31125
+					}
+				}
+				{bone "armour_door_l"
+					{VolumeView "armour_door_l.ply"}
+				}
+				{bone "shieldl_10"
+					{Position -8.36877	1.1489	-4.4092}
+				}
+			}
+			{bone "glass_f1"
+				{parameters "ID=glass_F1;"}
+				{Position 36.6782	-8.85487	14.5408}
+				{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/glass_f1.ply"}
+			}
+			{bone "glass_f3"
+				{parameters "ID=glass_F3;"}
+				{Position 16.8932	0.00619125	13.7643}
+				{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/glass_f3.ply"}
+			}
+			{bone "glass_f2"
+				{parameters "ID=glass_F2;"}
+				{Position 36.6935	8.87287	14.5619}
+				{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/glass_f2.ply"}
+			}
+			{bone "commander"
+				{Position 26.605	0	-7.92088}
+			}
+			{bone "driver"
+				{Position 26.605	9.84252	-7.96602}
+			}
+			{bone "fxlight"
+				{Matrix34
+					1	-0.000426769	0
+					0.000426769	1	0.000274452
+					0	-0.000274452	1
+					72.3531	0.00898361	-1.58545
+				}
+			}
+			{bone "fxsmoke1"
+				{parameters "Group=driver;"}
+				{Matrix34
+					-0.00294892	-0.999996	-0.000274309
+					0.999996	-0.00294892	-1.04904e-05
+					0	-0.000274338	1
+					5.79806	-19.4303	-12.5525
+				}
+			}
+			{bone "headlightl"
+				{parameters "Group=driver;"}
+				{Matrix34
+					1	-0.000426769	0
+					0.000426769	1	0.000274452
+					0	-0.000274452	1
+					79.5884	16	-9.5607
+				}
+			}
+			{bone "headlightr"
+				{parameters "Group=driver;"}
+				{Matrix34
+					1	-0.000426769	0
+					0.000426769	1	0.000274452
+					0	-0.000274452	1
+					79.5884	-16	-9.5607
+				}
+			}
+			{bone "visor"
+				{parameters "Group=driver;"}
+				{Matrix34
+					1	-0.000426769	0
+					0.000426769	1	0.000274452
+					0	-0.000274452	1
+					41.7752	9.30474	14.562
+				}
+			}
+			{bone "seat01"
+				{Matrix34
+					1	-0.000426769	0
+					0.000426769	1	0.000274452
+					0	-0.000274452	1
+					26.605	-9.84252	-7.90917
+				}
+			}
+			{bone "spare_holder"
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					16.057	-11.4778	4.76753
+				}
+				{bone "spare_wheel"
+					{parameters "ID=kuzovumz;"}
+					{Matrix34
+						1	0	0
+						0	0	-1
+						0	1	0
+						-5.46857	-0.20823	-0.2778
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/wheel_spare.ply"}
+				}
+			}
+			{bone "tent_helper"
+				{Position -29.7927	0	0.774136}
+				{bone "seat1"
+					{Matrix34
+						0.0117986	0.99993	0.000274658
+						-0.99993	0.0117986	1.29286e-05
+						0	-0.000274792	1
+						-37.9189	-13.02	-2.05484
+					}
+				}
+				{bone "seat2"
+					{Matrix34
+						0.0014232	-0.999999	-0.00027421
+						0.999999	0.0014232	0
+						0	-0.000274197	1
+						-37.1453	13.0877	-2.04725
+					}
+				}
+				{bone "seat3"
+					{Matrix34
+						0.0117986	0.99993	0.000274658
+						-0.99993	0.0117986	1.29286e-05
+						0	-0.000274792	1
+						-27.1522	-13.02	-2.05484
+					}
+				}
+				{bone "seat4"
+					{Matrix34
+						0.0014232	-0.999999	-0.00027421
+						0.999999	0.0014232	0
+						0	-0.000274197	1
+						-24.5236	13.0819	-2.04725
+					}
+				}
+				{bone "seat5"
+					{Matrix34
+						0.0117986	0.99993	0.000274658
+						-0.99993	0.0117986	1.29286e-05
+						0	-0.000274792	1
+						-16.3855	-13.02	-2.05484
+					}
+				}
+				{bone "seat6"
+					{Matrix34
+						0.0014232	-0.999999	-0.00027421
+						0.999999	0.0014232	0
+						0	-0.000274197	1
+						-11.2288	13.0762	-2.04725
+					}
+				}
+				{bone "seat7"
+					{Matrix34
+						0.0117986	0.99993	0.000274658
+						-0.99993	0.0117986	1.29286e-05
+						0	-0.000274792	1
+						-5.61887	-13.02	-2.05484
+					}
+				}
+				{bone "seat8"
+					{Matrix34
+						0.0014232	-0.999999	-0.00027421
+						0.999999	0.0014232	0
+						0	-0.000274197	1
+						2.39449	13.0705	-2.04725
+					}
+				}
+				{bone "seat9"
+					{Matrix34
+						0.0117986	0.99993	0.000274658
+						-0.99993	0.0117986	1.29286e-05
+						0	-0.000274792	1
+						5.1478	-13.02	-2.05484
+					}
+				}
+				{bone "seat10"
+					{Matrix34
+						0.0014232	-0.999999	-0.00027421
+						0.999999	0.0014232	0
+						0	-0.000274197	1
+						13.5039	13.0649	-2.04725
+					}
+				}
+				{bone "seat11"
+					{Matrix34
+						0.0117986	0.99993	0.000274658
+						-0.99993	0.0117986	1.29286e-05
+						0	-0.000274792	1
+						15.9145	-13.02	-2.05484
+					}
+				}
+				{bone "seat13"
+					{Matrix34
+						0.0117986	0.99993	0.000274658
+						-0.99993	0.0117986	1.29286e-05
+						0	-0.000274792	1
+						26.6811	-13.02	-2.05484
+					}
+				}
+				{bone "seat12"
+					{Matrix34
+						0.0014232	-0.999999	-0.00027421
+						0.999999	0.0014232	0
+						0	-0.000274197	1
+						25.3052	13.0595	-2.04725
+					}
+				}
+				{bone "benchkung"
+					{parameters "ID=kung;"}
+					{Position -1.33958	0.0166445	3.86679}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/benches.ply"}
+				}
+				{bone "tablichka_1"
+					{parameters "ID=kung;"}
+					{Position -4.78765	-1.25512	11.2945}
+				}
+				{bone "wooden_bort"
+					{parameters "ID=kuzov;"}
+					{Position -0.000923157	0.00622559	-0.00296021}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/lattice.ply"}
+				}
+				{bone "arc"
+					{parameters "ID=kungammo;"}
+					{Position -6.56265	6.10352e-05	12.674}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/hoops.ply"}
+				}
+				{bone "tent"
+					{Position -0.0615845	0	3.8668}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/tilt.ply"}
+					{bone "armour_tilt"
+						{VolumeView "armour_tilt.ply"}
+					}
+				}
+			}
+			{bone "kuzov_ural_helper"
+				{Position 8.88843	0	-30.8007}
+				{bone "kuzov"
+					{parameters "ID=kuzovumz;"}
+					{Position -38.682	2.28882e-05	31.5718}
+					{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/bed.ply"}
+					{bone "fxstop1"
+						{parameters "Group=driver;"}
+						{Matrix34
+							-1	0.000428764	0
+							-0.000428764	-1	-0.000274658
+							0	-0.000274658	1
+							-45.818	-19.7	-6.9318
+						}
+					}
+					{bone "fxstop2"
+						{parameters "Group=driver;"}
+						{Matrix34
+							-1	0.000428764	0
+							-0.000428764	-1	-0.000274658
+							0	-0.000274658	1
+							-45.818	19.7	-6.9318
+						}
+					}
+					{bone "armour_bed"
+						{VolumeView "armour_bed.ply"}
+					}
+					{bone "shieldr1"
+						{Position -33.718	25.7	-11.2318}
+					}
+					{bone "shieldr2"
+						{Position -12.278	25.84	-11.6718}
+					}
+					{bone "shieldr3"
+						{Position 15.202	25.7	-11.5718}
+					}
+					{bone "shieldr4"
+						{Position 15.782	-25.7	-11.8718}
+					}
+					{bone "shieldr5"
+						{Position -13.578	-25.7	-11.7718}
+					}
+					{bone "shieldr6"
+						{Position -34.718	-25.7	-11.3718}
+					}
+				}
+			}
+			{bone "ass_volums"
+				{Position -11.5214	20.1578	-30.8007}
+			}
+			{bone "tail-pipe1"
+				{parameters "ID=body;"}
+				{Position 24.4119	-10.3229	-10.0131}
+			}
+			{bone "engine"
+				{Matrix34
+					-1	0	0
+					0	0	1
+					0	1	0
+					57.8443	0	-2.01057
+				}
+				{bone "kapot"
+					{parameters "ID=body;"}
+					{Matrix34
+						-1	0	0
+						0	0	1
+						0	1	0
+						14.0346	11.6823	0.00618172
+					}
+				}
+			}
+			{bone "visor1"
+				{Matrix34
+					1	-0.000426769	0
+					0.000426769	1	0.000274452
+					0	-0.000274452	1
+					41.7752	9.30474	14.562
+				}
+			}
+			{bone "armour_body"
+				{VolumeView "armour_body.ply"}
+			}
+			{bone "shieldl7"
+				{Position 52.9884	23.32	-1.8007}
+			}
+			{bone "shieldl9"
+				{Position 52.9884	-23.32	-1.8007}
+			}
+			{bone "shieldl8"
+				{Position 79.2884	17.58	-13.3607}
+			}
+			{bone "shield11"
+				{Position 79.2884	-17.58	-13.2607}
+			}
+			{bone "shieldl70"
+				{Position 78.8884	0	1.9993}
+			}
+		}
+		{bone "emit2"
+			{parameters "Group=driver;"}
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				10.5696	-32.6763	-1.05996
+			}
+		}
+		{bone "emit1"
+			{parameters "Group=driver;"}
+			{Matrix34
+				0	-1	0
+				1	0	0
+				0	0	1
+				10.5773	33.1085	-1.05996
+			}
+		}
+		{bone "emit4"
+			{parameters "Group=driver;"}
+			{Position -105.315	-10.471	0}
+		}
+		{bone "link2"
+			{parameters "Group=driver;"}
+			{Matrix34
+				-1	0	0
+				0	-1	0
+				0	0	1
+				-85	0	20.8
+			}
+		}
+		{bone "emit3"
+			{parameters "Group=driver;"}
+			{Position -105.315	10.9232	0}
+		}
+		{bone "emit5"
+			{parameters "Group=driver;"}
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				-65.1467	-35.9616	0
+			}
+		}
+		{bone "emit6"
+			{parameters "Group=driver;"}
+			{Matrix34
+				0	-1	0
+				1	0	0
+				0	0	1
+				-65.1467	35.1643	0
+			}
+		}
+		{bone "chassis"
+			{parameters "ID=body;"}
+			{Position -3.02286	-1.14441e-05	14.0648}
+			{VolumeView "/entity/-vehicle/-modern/car_modern/rus/ural-4320_all/ural-4320_v2/chassis.ply"}
+		}
+	}
+}
+{Volume "body"
+	{Polyhedron "body.vol"}
+	{Bone "body"}
+	{Position 4.49911	0	-13.0841}
+}
+{Volume "body1"
+	{Polyhedron "body1.vol"}
+	{Bone "body"}
+	{Position 58.7844	0	-2.7727}
+}
+{Volume "body2"
+	{Polyhedron "body2.vol"}
+	{Bone "body"}
+	{Position 39.4925	-1.09537e-05	0.77761}
+}
+{Volume "body3"
+	{Polyhedron "body3.vol"}
+	{Bone "body"}
+	{Position 17.3918	0.275826	0.690503}
+}
+{Volume "body4"
+	{Polyhedron "body4.vol"}
+	{Bone "body"}
+	{Position 27.3038	-1.18024e-05	20.7259}
+}
+{Volume "body5"
+	{Polyhedron "body5.vol"}
+	{Bone "body"}
+	{Position 17.3918	-15.5638	14.5971}
+}
+{Volume "body6"
+	{Polyhedron "body6.vol"}
+	{Bone "body"}
+	{Position 17.3918	16.0571	14.5971}
+}
+{Volume "door_l1"
+	{Polyhedron "door_l1.vol"}
+	{Bone "door_l1"}
+	{Position -8.60004	0	-5.25311}
+}
+{Volume "door_r1"
+	{Polyhedron "door_r1.vol"}
+	{Bone "door_r1"}
+	{Position -8.50149	0	-5.28029}
+}
+{Volume "driver_panel"
+	{Box 14.9669 6.62623 3.65972}
+	{Bone "ass_volums"}
+	{Matrix34
+		0	1	0
+		0	0	1
+		1	0	0
+		49.2979	-11.357	37.1923
+	}
+}
+{Volume "engine"
+	{Polyhedron "engine.vol"}
+	{Bone "engine"}
+	{Position 1.49855	0.0281103	0}
+}
+{Volume "fuel3"
+	{Polyhedron "fuel3.vol"}
+	{Bone "body"}
+	{Position 8.07241	17.4285	-11.0066}
+}
+{Volume "fuel_tank_internal_a"
+	{Box 16.6814 8.80408 13.0666}
+	{Bone "ass_volums"}
+	{Matrix34
+		-1	0	0
+		0	0	1
+		0	1	0
+		19.172	-2.70218	19.5175
+	}
+}
+{Volume "glass_f1"
+	{Polyhedron "glass_f1.vol"}
+	{Bone "glass_f1"}
+	{Position 0	0	0}
+}
+{Volume "glass_f2"
+	{Polyhedron "glass_f2.vol"}
+	{Bone "glass_f2"}
+	{Position 0	0	0}
+}
+{Volume "glass_f3"
+	{Polyhedron "glass_f3.vol"}
+	{Bone "glass_f3"}
+	{Position 0	0	0}
+}
+{Volume "glass_l1"
+	{Polyhedron "glass_l1.vol"}
+	{Bone "glass_l1"}
+	{Position 0	0	0}
+}
+{Volume "glass_r1"
+	{Polyhedron "glass_r1.vol"}
+	{Bone "glass_r1"}
+	{Position 0	0	0}
+}
+{Volume "kapot"
+	{Polyhedron "kapot.vol"}
+	{Bone "kapot"}
+	{Position 14.8139	-0.00619089	-3.27883}
+}
+{Volume "kung1"
+	{Polyhedron "kung1.vol"}
+	{Bone "tent_helper"}
+	{Position -5.34191	0.00621741	24.3925}
+}
+{Volume "kung2"
+	{Polyhedron "kung2.vol"}
+	{Bone "tent_helper"}
+	{Position 33.3377	1.24422	10.0404}
+}
+{Volume "kung3"
+	{Polyhedron "kung3.vol"}
+	{Bone "tent_helper"}
+	{Position -5.34191	23.6904	10.0426}
+}
+{Volume "kung4"
+	{Polyhedron "kung4.vol"}
+	{Bone "tent_helper"}
+	{Position -5.34191	-23.678	10.0383}
+}
+{Volume "kuzovumz"
+	{Polyhedron "kuzovumz.vol"}
+	{Bone "kuzov"}
+	{Position -5.34098	0	-3.87539}
+}
+{Volume "kuzovumz1"
+	{Polyhedron "kuzovumz1.vol"}
+	{Bone "kuzov"}
+	{Position -5.34097	23.9124	2.40665}
+}
+{Volume "kuzovumz2"
+	{Polyhedron "kuzovumz2.vol"}
+	{Bone "kuzov"}
+	{Position -5.34098	-23.9124	2.4084}
+}
+{Volume "kuzovumz3"
+	{Polyhedron "kuzovumz3.vol"}
+	{Bone "kuzov"}
+	{Position 33.2889	-1.09537e-05	2.51875}
+}
+{Volume "kuzovumz4"
+	{Polyhedron "kuzovumz4.vol"}
+	{Bone "kuzov"}
+	{Position -43.9709	0	2.53007}
+}
+{Volume "kuzovumz5"
+	{Polyhedron "kuzovumz5.vol"}
+	{Bone "spare_wheel"}
+	{Position -0.600584	-0.274497	0.00354862}
+}
+{Volume "panel_engine_connectors"
+	{Box 2.1101 23.5976 2.78506}
+	{Bone "ass_volums"}
+	{Matrix34
+		-0.864122	0	-0.503282
+		-0.503282	0	0.864122
+		0	1	0
+		48.7879	-10.2304	30.1728
+	}
+}
+{Volume "ppu"
+	{Box 11.7697 6.44088 7.01546}
+	{Bone "ass_volums"}
+	{Position 36.652	-9.19454	19.3126}
+}
+{Volume "shield11"
+	{Box 1.2 12.04 12.76}
+	{Bone "shield11"}
+	{Position 0	0	0}
+}
+{Volume "shieldl7"
+	{Box 27.72 1 6.6}
+	{Bone "shieldl7"}
+	{Position 0	0	0}
+}
+{Volume "shieldl70"
+	{Box 2 25.6 10.6}
+	{Bone "shieldl70"}
+	{Position 0	0	0}
+}
+{Volume "shieldl8"
+	{Box 1.2 12.28 12.96}
+	{Bone "shieldl8"}
+	{Position 0	0	0}
+}
+{Volume "shieldl9"
+	{Box 27.72 1 6.6}
+	{Bone "shieldl9"}
+	{Position 0	0	0}
+}
+{Volume "shieldl_10"
+	{Box 14.28 1 15.8}
+	{Bone "shieldl_10"}
+	{Position 0	0	0}
+}
+{Volume "shieldr1"
+	{Box 21.2 2 12.68}
+	{Bone "shieldr1"}
+	{Position 0	0	0}
+}
+{Volume "shieldr2"
+	{Box 20.3 2 13.08}
+	{Bone "shieldr2"}
+	{Position 0	0	0}
+}
+{Volume "shieldr3"
+	{Box 36.46 2 13.2}
+	{Bone "shieldr3"}
+	{Position 0	0	0}
+}
+{Volume "shieldr4"
+	{Box 35.6 2 14}
+	{Bone "shieldr4"}
+	{Position 0	0	0}
+}
+{Volume "shieldr5"
+	{Box 21.5 2 13.42}
+	{Bone "shieldr5"}
+	{Position 0	0	0}
+}
+{Volume "shieldr6"
+	{Box 19.4 2 12.8}
+	{Bone "shieldr6"}
+	{Position 0	0	0}
+}
+{Volume "transmission"
+	{Box 16.5887 9.59181 6.35933}
+	{Bone "ass_volums"}
+	{Matrix34
+		-1	0	0
+		0	0	1
+		0	1	0
+		39.2501	-19.3479	17.7969
+	}
+}
+{Volume "wheelleft1"
+	{Polyhedron "wheelleft1.vol"}
+	{Bone "wheelleft1"}
+	{Position -0.00286865	-0.000756264	0.000733376}
+}
+{Volume "wheelleft2"
+	{Polyhedron "wheelleft2.vol"}
+	{Bone "wheelleft2"}
+	{Position -0.00258446	0.0019803	-0.205921}
+}
+{Volume "wheelleft3"
+	{Polyhedron "wheelleft3.vol"}
+	{Bone "wheelleft3"}
+	{Position -0.00150299	-0.00289202	-0.205871}
+}
+{Volume "wheelright1"
+	{Polyhedron "wheelright1.vol"}
+	{Bone "wheelright1"}
+	{Position -0.00379944	-0.000831604	-0.000504971}
+}
+{Volume "wheelright2"
+	{Polyhedron "wheelright2.vol"}
+	{Bone "wheelright2"}
+	{Position -0.00309515	0.0026269	0.206058}
+}
+{Volume "wheelright3"
+	{Polyhedron "wheelright3.vol"}
+	{Bone "wheelright3"}
+	{Position -0.00197649	-0.0034256	0.206003}
+}
