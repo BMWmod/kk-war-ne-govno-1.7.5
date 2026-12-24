@@ -58,7 +58,7 @@
   {tags remove "mersad_next01"}
   {tags remove "mersad_next02"}
   {tags add "mersad_next01"}
-  {delay 0.1 {spawn "9m38_carrier" "shooter00" x}}
+  {delay 0.1 {spawn "shahin_irn_carrier" "shooter00" x}}
   {view start "tail00"}
   {spawn "startsmoke" "tail00" x}
   {delay 0.4 {view pause "tail00"}}
@@ -67,7 +67,7 @@
   {tags remove "mersad_next01"}
   {tags remove "mersad_next02"}
   {tags add "mersad_next02"}
-  {delay 0.1 {spawn "9m38_carrier" "shooter01" x}}
+  {delay 0.1 {spawn "shahin_irn_carrier" "shooter01" x}}
   {view start "tail01"}
   {spawn "startsmoke" "tail01" x}
   {delay 0.4 {view pause "tail01"}}
@@ -75,7 +75,7 @@
  {on "mersad_rail02"
   {tags remove "mersad_next01"}
   {tags remove "mersad_next02"}
-  {delay 0.1 {spawn "9m38_carrier" "shooter02" x}}
+  {delay 0.1 {spawn "shahin_irn_carrier" "shooter02" x}}
   {view start "tail02"}
   {spawn "startsmoke" "tail02" x}
   {delay 0.4 {view pause "tail02"}}

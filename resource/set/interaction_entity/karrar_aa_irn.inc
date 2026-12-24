@@ -25,7 +25,7 @@
             {bone hide "aam_00"}
             {view start "majid_flash"}
             {spawn "startsmoke" "aam_shooter_00" x}
-            {delay 0.1 {spawn "r-73_carrier" "aam_shooter_00" x}}
+            {delay 0.1 {spawn "majid_air_irn_carrier" "aam_shooter_00" x}}
             {delay 0.4 {view pause "majid_flash"}}
             {delay 0.2 {weapon_work "ptur" 0}}
         }
