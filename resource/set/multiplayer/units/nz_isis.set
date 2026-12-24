@@ -14,14 +14,14 @@
 {"pzrk2_iregular" {fore 0.9} ("v_explicit" c(500) sc(75) g(pzrk2) b(common) brig(common) s(iregular) i(10) cw(0) cp(0) t(all_nz aat) c1(toyota_hilux_transport_v2) n(2) n1(vehicle_supporter:1) n2(pzrk1:2) n3(pzrk2:2) n4(pzrk3:2) ) {content "toyota_hilux_transport_v2 ( mp2/iregular/vehicle_supporter:1 mp2/iregular/pzrk1:2 mp2/iregular/pzrk2:2 mp2/iregular/pzrk3:2 )"}}
 
 ; Поддержка
-{"toyota_hilux_ammo" {fore 1} ("v_explicit" c(600) sc(40) g(69) b(supl) brig(common) s(iregular) i(1) cw(0) cp(2) t(all_nz supply) n(2) c1(toyota_hilux_ammo) n1(vehicle_supporter:2) ) {content "toyota_hilux_ammo ( mp2/iregular/vehicle_supporter:2 )"} }
+{"toyota_hilux_ammo" {fore 1} ("v_explicit" c(600) sc(40) g(69) b(supl) brig(common) s(iregular) i(1) cw(0) cp(2) t(all_nz supply) n(2) c1(toyota_hilux_ammo_v2) n1(vehicle_supporter:2) ) {content "toyota_hilux_ammo_v2 ( mp2/iregular/vehicle_supporter:2 )"} }
 {"mtlb_supl" {fore 1} ("v_explicit" c(900) sc(65) g(169) b(supl) brig(common) s(iregular) i(2) cw(0) cp(10) t(all_nz supply) n(2) c1(mtlb_supl) n1(vehicle_supporter:2) ) {content "mtlb_supl ( mp2/iregular/vehicle_supporter:2 )"} }
 {"ural-4320_fuel_isis" {fore 0} ("v_explicit" c(300) sc(25) g(fuel) b(supl) brig(common) s(iregular) i(3) cw(0) cp(15) t(all_nz supply) c1(ural-4320_fuel_v2) n(1) n1(vehicle_supporter:2) ) {content "ural-4320_fuel_v2 ( mp2/iregular/vehicle_supporter:2 )"} }
 {"brem-1" {fore 1} ("v_explicit" c(200) sc(60) g(269) b(supl) brig(common) s(iregular) i(4) cw(0) cp(10) t(all_nz supply) n(2) c1(brem-1) n1(vehicle_supporter:4) ) {content "brem-1 ( mp2/iregular/vehicle_supporter:4 )"} }
 ("squad_with1types" name(tankman) f(1) c(30) cost(15) g(eng) b(supl) brig(common) side(iregular) t(all_nz ) info(tankman) c1(tankman:2) )
 ("squad_with1types" name(vehicle_supporter) f(1) c(30) cost(10) g(support) b(supl) brig(common) side(iregular) t(all_nz ) info(vehicle_supporter) c1(vehicle_supporter:4) )
 {"saper_squad" {fore 0} ("v_explicit" c(180) sc(55) g(sapres) b(supl) brig(common) s(iregular) i(7) cw(0) cp(10) t(all_nz inf_irg infantry) c1(toyota_hilux_transport_v2) n(1) n1(tankman:1) n2(saper:5) ) {content "toyota_hilux_transport_v2 ( mp2/iregular/tankman:1 mp2/iregular/saper:5 )"} }
-{"toyota_radar" {fore 1} ("v_explicit" c(450) sc(90) g(pizdec_radar) b(supl) brig(common) s(iregular) i(8) cw(0) cp(10) t(all_nz supply) n(2) c1(toyota_radar) n1(vehicle_supporter:3) n2(spotter:1) ) {content "toyota_radar ( mp2/iregular/vehicle_supporter:3 mp2/iregular/spotter:1 )"} }
+{"toyota_radar" {fore 1} ("v_explicit" c(450) sc(90) g(pizdec_radar) b(supl) brig(common) s(iregular) i(8) cw(0) cp(10) t(all_nz supply) n(2) c1(toyota_radar_v2) n1(vehicle_supporter:3) n2(spotter:1) ) {content "toyota_radar_v2 ( mp2/iregular/vehicle_supporter:3 mp2/iregular/spotter:1 )"} }
 {"btr152_163" {fore 1} ("v_explicit" c(120) sc(50) g(163) b(supl) brig(common) s(iregular) i(9) cw(0) cp(10) t(all_nz aat antiair) n(3) ) {content "btr152_163_v2 ( mp2/iregular/tankman:3 )"} }
 
 ; ВВС и ПВО
@@ -39,7 +39,7 @@
 {"uaz_car_konkurs" {fore 1} ("v_explicit" c(550) sc(150) g(FPV_OPERATOR) b(iart_hqcar) brig(iart) s(iregular) i(1) cw(0) cp(10) t(all_nz supply) n(2) c1(uaz_car_konkurs) n1(reserv5:1) n2(spotter:1) ) {content "uaz_car_konkurs ( mp2/iregular/reserv5:1 mp2/iregular/spotter:1 )"} }
 {"2b11_isis" {fore 1} ("v" c(300) sc(80) g(art5) b(iart_hqcar) brig(iart) s(iregular) i(2) cw(0) cp(15) t(all_nz art support_frontline) n(2) ) }
 {"grad_p" {fore 1} ("vs" c(350) sc(45) g(stan5) b(iart_hqcar) brig(iart) s(iregular) i(3) cw(1) cp(10) t(all_nz art) n(2) ) }
-{"toyota_hilux_t69" {fore 1} ("v" c(500) sc(85) g(no_uut) b(iart_hqcar) brig(iart) s(iregular) i(4) cw(0) cp(5) t(all_nz art support_frontline) n(4) ) }
+{"toyota_hilux_t69" {fore 1} ("v_explicit" c(500) sc(85) g(no_uut) b(iart_hqcar) brig(iart) s(iregular) i(4) cw(0) cp(5) t(all_nz art support_frontline) n(4) ) {content "toyota_hilux_t69_v2 ( mp2/iregular/tankman:4 )"} }
 {"type63_rocket2i" {fore 0.75} ("vart" c(250) sc(100) g(art6) b(iart_hqcar) brig(iart) s(iregular) i(5) cw(5) cp(15) t(all_nz art support_frontline) n(2) c1(mtlb_new) c2(type63_rocket2) n1(vehicle_supporter:2) ) }
 {"2c1_isis" {fore 0.75} ("v_explicit" c(300) sc(170) g(art_heavy) b(iart_hqcar) brig(iart) s(iregular) i(6) cw(5) cp(15) t(all_nz art support_frontline) n(2) c1(2c1_isis) n1(vehicle_supporter:4) ) {content "2c1_isis ( mp2/iregular/vehicle_supporter:4 )"} }
 {"2c3_akaciya_irg" {fore 0} ("v_explicit" c(500) sc(225) g(cacatiya) b(iart_hqcar) brig(iart) s(iregular) i(7) cw(0) cp(7) t(all_nz art) c1(2c3_akaciya) n(1) n1(tankman:4) ) {content "2c3_akaciya ( mp2/iregular/tankman:4 )"} }
@@ -76,7 +76,7 @@
 {"hmmwv_isis" {fore 1} ("vs" c(222) sc(35) g(reserv_5) b(isis_foreign_hqcar) brig(isis_foreign) s(iregular) i(3) cw(5) cp(5) t(all_nz) n(3) ) }
 {"ee9_cascavel_isis" {fore 1} ("v_explicit" c(220) sc(50) g(ee9) b(isis_foreign_hqcar) brig(isis_foreign) s(iregular) i(4) cw(0) cp(15) t(all_nz inf_irg infantry) c1(ee9_cascavel) n(1) n1(tankman:3) ) {content "ee9_cascavel ( mp2/iregular/tankman:3 )"} }
 {"ptur_tow_isis" {fore 1} ("v" c(200) sc(55) g(no_art1) b(isis_foreign_hqcar) brig(isis_foreign) s(iregular) i(5) cw(0) cp(5) t(all_nz art support_frontline) n(2) ) }
-{"toyota_hilux_tow" {fore 1} ("v" c(200) sc(70) g(no_art22) b(isis_foreign_hqcar) brig(isis_foreign) s(iregular) i(6) cw(0) cp(5) t(all_nz art support_frontline) n(4) ) }
+{"toyota_hilux_tow" {fore 1} ("v_explicit" c(200) sc(70) g(no_art22) b(isis_foreign_hqcar) brig(isis_foreign) s(iregular) i(6) cw(0) cp(5) t(all_nz art support_frontline) n(4) ) {content "toyota_hilux_tow_v2 ( mp2/iregular/tankman:4 )"} }
 {"spike_lr_stan_isis" {fore 0} ("v_explicit" c(300) sc(140) g(art_heavy) b(isis_foreign_hqcar) brig(isis_foreign) s(iregular) i(7) cw(5) cp(35) t(all_nz art support_frontline) n(2) c1(almas_stan_irg) n1(vehicle_supporter:2) ) {content "almas_stan_irg ( mp2/iregular/vehicle_supporter:2 )"} }
 {"brdm2_strelaii" {fore 1} ("v_explicit" c(200) sc(65) g(pvo_st) b(isis_foreign_hqcar) brig(isis_foreign) s(iregular) i(8) cw(0) cp(15) t(all_nz aat antiair) c1(brdm2_strela) n(1) n1(tankman:3) ) {content "brdm2_strela ( mp2/iregular/tankman:3 )"} }
 {"m1ip_1" {fore 1} ("v" c(260) sc(100) g(tank_old_new1) b(isis_foreign_hqcar) brig(isis_foreign) s(iregular) i(9) cw(0) cp(30) t(all_nz) n(4) ) }

@@ -19,6 +19,7 @@
 {"btr50"							"<c(FFFF00)>Боевая машина пехоты</c>"}
 {"m46"							"<c(FFFF00)>Буксируемая пушка</c>"}
 {"toyota_radar"							"<c(FFFF00)>Самоходная станция облучения мозгов</c>"}
+{"toyota_radar_v2"							"<c(FFFF00)>Самоходная станция облучения мозгов</c>"}
 {"bmp3_3_dz"							"<c(FFFF00)>Боевая машина пехоты</c>"}
 {"bmp3_2022_sh1"							"<c(FFFF00)>Боевая машина пехоты</c>"}
 {"wingloong_ii"						"<c(FFFF00)>Многоцелевой БПЛА</c>"}	
@@ -71,8 +72,10 @@
 {"uaz469_spg9"								"<c(FFFF00)>Автомобиль</c>"} 
 {"uaz469_ub32"								"<c(FFFF00)>Автомобиль</c>"} 
 {"dozor-b_1"								"<c(FFFF00)>Бронеавтомобиль</c>"} 
-{"toyota_hilux_t69"								"<c(FFFF00)>Автомобиль</c>"} 
-{"toyota_hilux_tow"								"<c(FFFF00)>Автомобиль</c>"} 
+{"toyota_hilux_t69"								"<c(FFFF00)>Автомобиль</c>"}
+{"toyota_hilux_t69_v2"								"<c(FFFF00)>Автомобиль</c>"} 
+{"toyota_hilux_tow"								"<c(FFFF00)>Автомобиль</c>"}
+{"toyota_hilux_tow_v2"								"<c(FFFF00)>Автомобиль</c>"} 
 {"2k12_kub"								"<c(FFFF00)>ЗРК</c>"}
 {"1s91_kub_radar"								"<c(FFFF00)>Станция обнаружения и целеуказания</c>"}
 {"milan_stan_2"								"<c(FFFF00)>ПТРК</c>"}
@@ -861,6 +864,8 @@
 			{"prado"									"<c(FFFF00)>Автомобиль</c>"}
 			{"toyota_hilux"								"<c(FFFF00)>Автомобиль</c>"} 
 			{"toyota_hilux_ammo"						"<c(FFFF00)>Автомобиль</c>"}
+			{"toyota_hilux_ammo_ukr_v2"						"<c(FFFF00)>Автомобиль</c>"}
+			{"toyota_hilux_ammo_v2"						"<c(FFFF00)>Автомобиль</c>"}
 			{"toyota_hilux_dshkm"						"<c(FFFF00)>Автомобиль</c>"}
 			{"toyota_hilux_dshkm_ukr_v2"						"<c(FFFF00)>Автомобиль</c>"}
 			{"toyota_hilux_dshkm_v2"						"<c(FFFF00)>Автомобиль</c>"}

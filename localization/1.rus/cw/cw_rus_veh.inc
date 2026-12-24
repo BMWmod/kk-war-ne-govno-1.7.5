@@ -21,6 +21,7 @@
 {"btr50"							"<c(FFFFFF)e(shadow)>Makran</c>"}
 {"m46"							"<c(FFFFFF)e(shadow)>М-46</c>"}
 {"toyota_radar"							"<c(FFFFFF)e(shadow)>Toyota Hilux с MPQ-50 IPAR</c>"}
+{"toyota_radar_v2"							"<c(FFFFFF)e(shadow)>Toyota Hilux с MPQ-50 IPAR</c>"}
 {"bmp3_3_dz"							"<c(FFFFFF)e(shadow)>БМП-3 обр.2022 с ДЗ</c>"}
 {"bmp3_2022_sh1"							"<c(FFFFFF)e(shadow)>БМП-3 обр.2022</c>"}
 
@@ -77,6 +78,7 @@
 {"9k33_osa_akm_isis"						"<c(FFFFFF)e(shadow)>Оса</c>"}
 
 {"toyota_hilux_tow"						"<c(FFFFFF)e(shadow)>Toyota Hilux с TOW</c>"}
+{"toyota_hilux_tow_v2"						"<c(FFFFFF)e(shadow)>Toyota Hilux с TOW</c>"}
 {"2s7_pion"						"<c(FFFFFF)e(shadow)>2C7 Пион</c>"}
 
 {"su-34_umpk"						"<c(FFFFFF)e(shadow)>СУ-34 УМПК</c>"}
@@ -111,6 +113,7 @@
 {"uaz69s"	"<c(FFFFFF)e(shadow)>УАЗ-69М</c>"}
 
 {"toyota_hilux_t69"	"<c(FFFFFF)e(shadow)>Toyota Hilux с Тип-69</c>"}
+{"toyota_hilux_t69_v2"	"<c(FFFFFF)e(shadow)>Toyota Hilux с Тип-69</c>"}
 {"toyota_hilux_grad_p"	"<c(FFFFFF)e(shadow)>Toyota Hilux с Град-п</c>"}
 {"toyota_hilux_nurs"	"<c(FFFFFF)e(shadow)>Toyota Hilux с УБ-32</c>"}
 {"uazpzrk"	"<c(FFFFFF)e(shadow)>УАЗ с РПО Шмель</c>"}
@@ -1044,6 +1047,8 @@
 			{"prado"									"<c(FFFFFF)e(shadow)>Toyota Land Cruiser Prado 150</c>"}
 			{"toyota_hilux"								"<c(FFFFFF)e(shadow)>Toyota Hilux</c>"}
 			{"toyota_hilux_ammo"						"<c(FFFFFF)e(shadow)>Toyota Hilux боеприпасы</c>"}
+			{"toyota_hilux_ammo_ukr_v2"						"<c(FFFFFF)e(shadow)>Toyota Hilux боеприпасы</c>"}
+			{"toyota_hilux_ammo_v2"						"<c(FFFFFF)e(shadow)>Toyota Hilux боеприпасы</c>"}
 			{"box_weapon_cn_krasnopol"						"155мм корректируемый<c(FFAF00)> 3ОФ39<c(FFFFFF)><c(00FF00)> «Краснополь»<c(FFFFFF)>"}
 			{"box_weapon_rus_krasnopol"						"152мм корректируемый<c(FFAF00)> 3ОФ39<c(FFFFFF)><c(00FF00)> «Краснополь»<c(FFFFFF)>"}
 			{"box_weapon_nato_vulcan"						"155mm корректируемый<c(FFAF00)><c(00FF00)> «Vulcan»<c(FFFFFF)>"}
