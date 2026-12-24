@@ -741,6 +741,7 @@
     }
 }
 (include "raad2_sph_irn.inc")
+(include "amx_auf1_v2.inc")
 (include "heidar41_irn.inc")
 (include "m107_irn.inc")
 (include "m110_irn.inc")
