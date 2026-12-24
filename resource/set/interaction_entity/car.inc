@@ -5560,3 +5560,4 @@
 (include "zu23_truck_irn.inc")
 
 (include "falaq2_irn.inc")
+(include "toyota_hilux_v2.inc")
