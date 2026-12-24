@@ -1,0 +1,24 @@
+;DF-15B launcher on the Taian TA5450 8x8, second model (2026-12-24): own mesh and pictures, measured on photographs; written by stage.py
+{Skeleton
+	{animation
+		{sequence "start" {speed 0.2}}
+	}
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{VolumeView "body.ply"}
+			{bone "fxtail"
+				{Matrix34
+					0	0	-1
+					0	1	0
+					1	0	0
+					0	0	0
+				}
+			}
+		}
+	}
+}

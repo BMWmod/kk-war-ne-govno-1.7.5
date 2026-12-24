@@ -1035,6 +1035,167 @@
 	}
 }
 {
+	"dong_feng_15b_v2"
+	{
+		on spawn
+		{
+			Volumes "ammo_storage_main" enable contact bullet blast
+		}
+		{
+			set "radar_up" 0
+		}
+	}
+	("9k72_sound")
+	{
+		on fire "gun"
+		{
+			spawn "dust_shot_big_2" "basis"
+		}
+		{
+			spawn "dust_shot_big_2" "FXtraceL4"
+		}
+		{
+			spawn "dust_shot_big_2" "FXtraceR4"
+		}
+		{
+			spawn "startsmoke_otrk" "turret"
+		}
+		{
+			spawn "df15b_missilelaunch_v2" "turret" x
+			{
+				ani_play "start"
+			}
+			{
+				add_view	"rocket_smokebig_short"	"start"	"fxtail"
+			}
+			{
+				view start "start"
+			}
+			{
+				view show "start"
+			}
+			{
+				delay 2.5
+				{
+					delete
+				}
+			}
+		}
+		{
+			Volumes "ammo_storage_main" disable contact bullet blast
+		}
+		{
+			delay 300
+			{
+				Volumes "ammo_storage_main" enable contact bullet blast
+			}
+		}
+	}
+	{
+		on break_armor
+		{
+			if volume "cabin"
+			{
+				components "cabin" break
+			}
+		}
+	}
+	{
+		on pierce
+		{
+			if component "ammo_storage_main"
+			{
+				spawn "ex_anti_size5" "Gun_rot"
+			}
+			{
+				spawn "iskander_ammo" "basis" x
+				{
+					stuff_detonate
+				}
+			}
+			{
+				call "_explosion"
+			}
+		}
+	}
+	{
+		on bullet_hit			(define "check_break_glass"			     else volume "glass%0"
+		{
+			volumes "glass%0" disable bullet contact blast
+		}
+		{
+			spawn "glass_hit2" "glass%0" x
+		}
+		{
+			delay 0.1
+			{
+				bone cut "glass%0"
+			}
+		}
+		)
+		{
+			if stuff "radar_ammo"			else stuff "laser_ammo"			else stuff "rus_IR_ff_beam ammo"			else stuff "usa_IR_ff_beam ammo"			else stuff "IR_ff_ammo"			("check_break_glass" args 1)			("check_break_glass" args 2)			("check_break_glass" args 3)			("check_break_glass" args 4)			("check_break_glass" args 5)			("check_break_glass" args 6)			("check_break_glass" args 7)
+		}
+	}
+	{
+		on break
+		{
+			if component "cabin"
+			{
+				spawn "tank_die_particle" "cabin"
+			}
+			else component "telo1"
+			{
+				spawn "tank_die_particle" "telo1"
+			}
+			else component "telo2"
+			{
+				spawn "tank_die_particle" "telo2"
+			}
+			else component "body"
+			{
+				Volumes "ammo_storage_main" enable contact_ground
+			}
+			{
+				tear "piece_medium_steel" bone "launch_table"
+				{
+					impulse up 4 1 dir 5 2 cx 5 2 cy 5 2 rnd_dir 6 no_position
+				}
+				{
+					delay_effect 20 5 "stop"
+				}
+			}
+		}
+	}
+	{
+		on repair
+		{
+			if component "cabin"			else component "telo1"			else component "telo2"
+		}
+	}
+	{
+		on "explosion"
+		{
+			set "big_explosion" 0
+		}
+		{
+			if explosive_amount 50
+			{
+				blastwave c4 25 r0 15 r1 35
+			}
+			{
+				spawn "train_die" "basis"
+			}
+			{
+				set "big_explosion" 1
+			}
+			{
+				con "big explosive"
+			}
+		}
+	}
+}
+{
 	"zlt_11"
 	{
 		on spawn

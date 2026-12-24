@@ -534,6 +534,7 @@
 		;art_modern
 			;cn
 				{"dong_feng_15b"						"<c(FFFFFF)e(shadow)>DF-15B</c>"}
+				{"dong_feng_15b_v2"						"<c(FFFFFF)e(shadow)>DF-15B</c>"}
 				{"pll-05"								"<c(FFFFFF)e(shadow)>PLL-05</c>"}
 				{"plz-05"								"<c(FFFFFF)e(shadow)>PLZ-05</c>"}
 				{"plz-07a"								"<c(FFFFFF)e(shadow)>PLZ-07A</c>"}
