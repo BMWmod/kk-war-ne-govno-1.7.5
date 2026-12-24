@@ -190,6 +190,7 @@
    {"leopard_1a4"								"<c(FFFFFF)e(shadow)>Леопард 1А4</c>"}
    {"pt-91_ukr"								    "<c(FFFFFF)e(shadow)>PT-91 Twardy</c>"}
    {"t-64bv_ukr"								"<c(FFFFFF)e(shadow)>Т-64БВ Скиф </c>"}
+   {"t-64bv_kmt6_ukr"								"<c(FFFFFF)e(shadow)>Т-64БВ с КМТ-6</c>"}
    {"m1ip_2"								    "<c(FFFFFF)e(shadow)>M1IP</c>"}
    {"leopard_2a4_dz"						    "<c(FFFFFF)e(shadow)>Леопард 2А4 с ДЗ</c>"}
    {"leopard_2a6_ukr"						    "<c(FFFFFF)e(shadow)>Леопард 2А6 с ДЗ</c>"}
@@ -1368,6 +1369,9 @@
 {"t-84u"						"<c(FFFFFF)e(shadow)>Т-84У Оплот</c>"}
 				{"t-64b"								"<c(FFFFFF)e(shadow)>T-64Б Сосна обр.1980</c>"}
 				{"t-64bv"								"<c(FFFFFF)e(shadow)>T-64БВ Скиф</c>"}
+				{"t-64bv_kmt6"								"<c(FFFFFF)e(shadow)>Т-64БВ с КМТ-6</c>"}
+				{"t-64bv_ukr_v2"								"<c(FFFFFF)e(shadow)>T-64БВ Скиф</c>"}
+				{"t-64bv_v2"								"<c(FFFFFF)e(shadow)>T-64БВ Скиф</c>"}
 				{"t-64bm1"								"<c(FFFFFF)e(shadow)>T-64БМ1 Булат</c>"}
 				{"t-64bm2"								"<c(FFFFFF)e(shadow)>T-64БМ2 Булат</c>"}
 			;usa
