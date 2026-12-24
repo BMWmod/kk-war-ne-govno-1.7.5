@@ -553,6 +553,7 @@
 				{"as_90"								"<c(FFFFFF)e(shadow)>AS-90</c>"}
 			;ger
 				{"lars2"								"<c(FFFFFF)e(shadow)>LARS 2</c>"}
+				{"lars2_v2"								"<c(FFFFFF)e(shadow)>LARS 2</c>"}
 				{"pzh2000"								"<c(FFFFFF)e(shadow)>PzH 2000 A1</c>"}
 			;rus
 				;9k72
