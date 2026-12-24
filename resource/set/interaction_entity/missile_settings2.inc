@@ -664,10 +664,10 @@
 {("CWPS_proj" missilename(aim7m_air) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.60) range(32) tail(proj_jet_sam) eng_time(3)) ("antislip")}
 {("CWPS_proj_2stage" missilename(9m38) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.36) range40plus(01) tail(proj_jet_sam) eng_time(3))("speed_fast" coeff(0.94)) ("antislip")}
 {("CWPS_proj_2stage" missilename(9m317) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.36) range40plus(03) tail(proj_jet_sam) eng_time(3))("speed_fast" coeff(0.94)) ("antislip")}
-{("CWPS_proj_2stage" missilename(shahin_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.36) range40plus(01) tail(proj_jet_sam) eng_time(3)) ("speed_fast" coeff(0.94)) ("antislip")}
-{("CWPS_proj_2stage" missilename(taer2b_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.36) range40plus(01) tail(proj_jet_sam) eng_time(3)) ("speed_fast" coeff(0.94)) ("antislip")}
-{("CWPS_proj" missilename(majid_ad08_irn) rotation(1) rand_move(0) smoke_vulnerable(0) decoyprob(0.25) range(16) tail(proj_jet_sam) eng_time(1.5)) ("speed_fast" coeff(0.89)) ("antislip")}
-{("CWPS_proj" missilename(majid_air_irn) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.30) range(21) tail(proj_jet_sam) eng_time(2)) ("speed_fast" coeff(0.94)) ("antislip")}
+{("CWPS_proj" missilename(shahin_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.44) range(39) tail(proj_jet_sam) eng_time(3.2)) ("speed_fast" coeff(0.82)) ("antislip")}
+{("CWPS_proj_2stage" missilename(taer2b_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.29) range40plus(06) tail(proj_jet_sam) eng_time(3.6)) ("speed_fast" coeff(1.06)) ("antislip")}
+{("CWPS_proj" missilename(majid_ad08_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.16) range(19) tail(proj_jet_sam) eng_time(1.8)) ("speed_fast" coeff(0.86)) ("antislip")}
+{("CWPS_proj" missilename(majid_air_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.18) range(22) tail(proj_jet_sam) eng_time(1.8)) ("speed_fast" coeff(0.91)) ("antislip")}
 (include "sayyad3_irn.inc")
 {("CWPS_proj_2stage" missilename(hq16a_missile) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.36) range40plus(01) tail(proj_jet_sam) eng_time(3))("speed_fast" coeff(0.94)) ("antislip")}
 {("CWPS_proj_2stage" missilename(hq16b_missile) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0.36) range40plus(03) tail(proj_jet_sam) eng_time(4)) ("antislip")}
