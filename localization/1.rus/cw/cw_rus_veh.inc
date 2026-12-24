@@ -1644,6 +1644,7 @@
 {"mar290_idf"						"<c(FFFFFF)e(shadow)>MAR-290 «Эшель ха-Ярден»</c>"}
 {"m270_bullseye_isr"						"<c(FFFFFF)e(shadow)>M270 с ракетами Bullseye</c>"}
 {"m270_bullseye_idf"						"<c(FFFFFF)e(shadow)>M270 с ракетами Bullseye</c>"}
+{"m270_bullseye_idf_v2"						"<c(FFFFFF)e(shadow)>M270 с ракетами Bullseye</c>"}
 {"bullseye_idf_carrier"		"<c(FFFFFF)e(shadow)>Bullseye</c>"}
 {"bullseye_idf_01_carrier"		"<c(FFFFFF)e(shadow)>Bullseye</c>"}
 {"kilshon_isr"						"<c(FFFFFF)e(shadow)>Килшон</c>"}
