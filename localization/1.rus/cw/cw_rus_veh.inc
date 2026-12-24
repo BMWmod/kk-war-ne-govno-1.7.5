@@ -715,6 +715,7 @@
 				{"bmp1_ukr_v2"								"<c(FFFFFF)e(shadow)>БМП-1</c>"}
 				{"bmp1_new_v2"								"<c(FFFFFF)e(shadow)>БМП-1</c>"}
 				{"bmp1_kliver"							"<c(FFFFFF)e(shadow)>БМП-1М Кливер</c>"}
+				{"bmp1_kliver_v2"							"<c(FFFFFF)e(shadow)>БМП-1М Кливер</c>"}
 				{"bmp1_new_zbd-86"						"<c(FFFFFF)e(shadow)>ZBD86</c>"}
 				{"bmp2m_new"							"<c(FFFFFF)e(shadow)>БМП-2М Бережок</c>"}
 				{"brdm2"								"<c(FFFFFF)e(shadow)>БРДМ-2</c>"}

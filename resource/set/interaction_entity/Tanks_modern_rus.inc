@@ -4553,6 +4553,9 @@
 	"bmp1_kliver"		("bmp1_sound")		("Kliver_module")
 }
 {
+	"bmp1_kliver_v2"		("bmp1_sound")		("Kliver_module")
+}
+{
 	"bmpt"
 	{
 		on spawn
