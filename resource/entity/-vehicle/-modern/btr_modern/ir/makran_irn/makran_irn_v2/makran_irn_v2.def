@@ -1,0 +1,87 @@
+;Makran of the IRGC (Iran), second model (2026-12-24). Weapons, rounds, crew, armour and driving values are those of the unit makran_irn.
+{ArmoredCar
+    (include "/properties/tank_amph.ext")
+    (include "/properties/shadow/tank.inc" scale(1.1))
+    (include "/properties/selection/vehicle.inc" scale(1.1))
+    {collider "tank.light"}
+    {props "light_M" "turret_rotator" "amphibia" "vision_lev04" "makran_irn" "3_barrels_smoke"}
+    {PatherID "amphibia"}
+    {targetClass "light_tank"}
+    {extension "makran_irn_v2_crew.ext"}
+    ("armor_IFV" turret(23 19 10 6) body(16 12 10 7))
+    ("armor_engine" t(12))
+    {volume "body1" {tags "body"} {component "body"}}
+    {volume "body2" {tags "body"} {component "body"}}
+    {volume "body3" {tags "body"} {component "body"}}
+    {volume "body4" {tags "body"} {component "body"}}
+    {extender "inventory"
+        {weapon "mgun"
+            {mask "weapon link_mmg"}
+        }
+        {box
+            {item "ammo pkm_ammo" 1750}
+            {item "ammo bullet30_RUS_aph ap" 130}
+            {item "ammo bullet30_RUS fg" 340}
+            {item "pkt" filled {user "mgun"}}
+        }
+    }
+    {Weaponry
+        {place "gun"
+            {foresight "foresight1"}
+            {weapon "30mm_makran_irn" filling "ammo bullet30_RUS_aph ap" 30}
+            ("CW_stab_abm" abm(0.35))
+            {gunner "gunner"}
+            {charger "gunner"}
+            ("CW_stab_no_suo")
+        }
+        {place "mgun"
+            {type "mgun_coaxial"}
+            {gunner "gunner"}
+            {charger "gunner"}
+            {foresight "foresight5"}
+            {LinkAnimation "off"}
+            {basic}
+            ("CW_stab_abm" abm(0.53))
+            ("CW_stab_no_suo")
+        }
+        {place "mgun18"
+            {type "mgun_left"}
+            {weapon "3xsmokegun_bmp2" filled}
+            {gunner "gunner"}
+            {charger "gunner"}
+            {foresight "foresight20"}
+            {barrels 3}
+        }
+        {place "mgun19"
+            {type "mgun_right"}
+            {weapon "3xsmokegun_bmp2" filled}
+            {gunner "gunner"}
+            {charger "gunner"}
+            {foresight "foresight21"}
+            {barrels 3}
+        }
+    }
+    {sensor
+        {visor "driver"
+            {bone "visor2"}
+        }
+        {visor "commander"
+            {bone "visor3"}
+            {vision "tank_gunner_optic_IR_1g"}
+        }
+        {visor "gunner"
+            {bone "visor1"}
+            {vision "tank_gunner_optic_IR_2g"}
+        }
+    }
+    {mass 15000}
+    {props "gml_drive" "gml_v35"}
+    {Chassis
+        ("tank_trace" fx("tracks_sm") step(0.15) len(0.5089))
+        ("CW_tracks" Mass(15) Width(3.15) Power(300) Realspeed(50) Gamespeed(35) Range(400) Fuelvolume(400))
+    }
+    ("CW_amphibia" Waterline(1.35))
+    {Extension "makran_irn_v2.mdl"}
+    {bone "gun_rot" {limits -55 5}}
+    ("CW_turr_speed" deg_per_s(35))
+}

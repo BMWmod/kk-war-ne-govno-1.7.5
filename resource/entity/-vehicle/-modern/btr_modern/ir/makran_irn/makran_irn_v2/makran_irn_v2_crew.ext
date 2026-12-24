@@ -1,0 +1,31 @@
+{placer
+    {place "driver" {group "crew"} {visor "driver"}}
+    {place "gunner" {group "crew"} {visor "gunner"}}
+    {place "commander" {group "crew"} {visor "commander"}}
+    {place "seat1" {group "passengers"} {linkbone "seat1"} {turnoff {sensor} {shadow}}}
+    {place "seat2" {group "passengers"} {linkbone "seat2"} {turnoff {sensor} {shadow}}}
+    {place "seat3" {group "passengers"} {linkbone "seat3"} {turnoff {sensor} {shadow}}}
+    {place "seat4" {group "passengers"} {linkbone "seat4"} {turnoff {sensor} {shadow}}}
+    {place "seat5" {group "passengers"} {linkbone "seat5"} {turnoff {sensor} {shadow}}}
+    {place "seat6" {group "passengers"} {linkbone "seat6"} {turnoff {sensor} {shadow}}}
+    {place "seat7" {group "passengers"} {linkbone "seat7"} {turnoff {sensor} {shadow}}}
+}
+{boarder
+    {anm "crewleft" {forward {begin "board_tank_left"} {base "open_driver"}} {reverse {end "emit_tank_2_hold"} {base "open_driver"}}}
+    {door "emit1"}
+    {link "emit1" "driver" {anm "crewleft"} {forward putoff} {reverse puton}}
+    {link "emit1" "gunner" {anm "crewleft"} {forward putoff} {reverse puton}}
+    {anm "passengerleft" {forward {begin "board_tank_left"} {end "seat_passenger"} {base "openl"}} {reverse {end "emit_tank_2" 1} {base "openl"}}}
+    {door "emit3"}
+    {link "emit3" "seat1" {anm "passengerleft"} {forward putoff} {reverse puton}}
+    {link "emit3" "seat3" {anm "passengerleft"} {forward putoff} {reverse puton}}
+    {link "emit3" "seat5" {anm "passengerleft"} {forward putoff} {reverse puton}}
+    {link "emit3" "seat7" {anm "passengerleft"} {forward putoff} {reverse puton}}
+    {anm "passengerright" {forward {begin "board_tank_right"} {end "seat_passenger"} {base "openr"}} {reverse {end "emit_tank_2" 1} {base "openr"}}}
+    {anm "crewright" {forward {begin "board_tank_right"} {base "openr"}} {reverse {end "emit_tank_2_hold"} {base "openr"}}}
+    {door "emit4"}
+    {link "emit4" "commander" {anm "crewright"} {forward putoff} {reverse puton}}
+    {link "emit4" "seat2" {anm "passengerright"} {forward putoff} {reverse puton}}
+    {link "emit4" "seat4" {anm "passengerright"} {forward putoff} {reverse puton}}
+    {link "emit4" "seat6" {anm "passengerright"} {forward putoff} {reverse puton}}
+}

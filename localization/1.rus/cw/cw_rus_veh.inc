@@ -1691,6 +1691,7 @@
 {"m60a1_irn_v2" "<c(FFFFFF)e(shadow)>M60A1</c>"}
 {"sabalan_irn" "<c(FFFFFF)e(shadow)>M47M Sabalan</c>"}
 {"makran_irn" "<c(FFFFFF)e(shadow)>Makran</c>"}
+{"makran_irn_v2" "<c(FFFFFF)e(shadow)>Makran</c>"}
 {"m109a1b_irn" "<c(FFFFFF)e(shadow)>M109A1B</c>"}
 {"haseb_irn" "<c(FFFFFF)e(shadow)>Haseb с тягачом</c>"}
 {"hm20_irn" "<c(FFFFFF)e(shadow)>Hadid HM-20</c>"}

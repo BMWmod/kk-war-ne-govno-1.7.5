@@ -1813,6 +1813,7 @@
 {"m60a1_irn_v2" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
 {"sabalan_irn" "<c(FFFF00)e(shadow)>Модернизированный средний танк</c>"}
 {"makran_irn" "<c(FFFF00)e(shadow)>Боевая машина пехоты</c>"}
+{"makran_irn_v2" "<c(FFFF00)e(shadow)>Боевая машина пехоты</c>"}
 {"makran_irn_i" "<c(FFFF00)e(shadow)>БМП с отделением КСИР</c>"}
 {"m109a1b_irn" "<c(FFFF00)e(shadow)>155-мм самоходная гаубица</c>"}
 {"haseb_irn" "<c(FFFF00)e(shadow)>107-мм буксируемая РСЗО</c>"}
