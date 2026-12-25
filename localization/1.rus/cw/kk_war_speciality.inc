@@ -1082,7 +1082,9 @@
 			;idf
 				;merkava_mk4
 					{"merkava_mk4"						"<c(FFFF00)>Основной боевой танк</c>"}
-					{"merkava_trophy"					"<c(FFFF00)>Основной боевой танк</c>"}	
+					{"merkava_mk4_v2"						"<c(FFFF00)>Основной боевой танк</c>"}
+					{"merkava_trophy"					"<c(FFFF00)>Основной боевой танк</c>"}
+					{"merkava_trophy_v2"					"<c(FFFF00)>Основной боевой танк</c>"}	
 					{"merkava_mk3d_raam_segol"			"<c(FFFF00)>Основной боевой танк</c>"}
 					{"merkava_mk3d"						"<c(FFFF00)>Основной боевой танк</c>"}
 				{"magach7"								"<c(FFFF00)>Основной боевой танк</c>"}

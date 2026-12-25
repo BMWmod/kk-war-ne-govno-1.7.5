@@ -1274,7 +1274,9 @@
 			;idf
 				;merkava_mk4
 					{"merkava_mk4"						"<c(FFFFFF)e(shadow)>Merkava Mk4</c>"}
-					{"merkava_trophy"					"<c(FFFFFF)e(shadow)>Merkava Mk4M Windbreaker</c>"}	
+					{"merkava_mk4_v2"						"<c(FFFFFF)e(shadow)>Merkava Mk4</c>"}
+					{"merkava_trophy"					"<c(FFFFFF)e(shadow)>Merkava Mk4M Windbreaker</c>"}
+					{"merkava_trophy_v2"					"<c(FFFFFF)e(shadow)>Merkava Mk4M Windbreaker</c>"}	
 					{"merkava_mk3d_raam_segol"			"<c(FFFFFF)e(shadow)>Merkava Mk.3D «Ra'am Segol»</c>"}
 					{"merkava_mk3d"						"<c(FFFFFF)e(shadow)>Merkava Mk.3D</c>"}
 				{"magach7"								"<c(FFFFFF)e(shadow)>Magach 7C</c>"}
