@@ -1611,6 +1611,8 @@
 {"t72b_un"						"<c(FFFFFF)e(shadow)>Т-72Б ООН</c>"}
 {"m101_KK_WAR"						"<c(FFFFFF)e(shadow)>M101 (105 мм)</c>"}
 {"leopard_1a4_un"						"<c(FFFFFF)e(shadow)>Leopard 1A4 ООН</c>"}
+{"leopard_1a4_v2"						"<c(FFFFFF)e(shadow)>Leopard 1A4</c>"}
+{"leopard_1a4_un_v2"						"<c(FFFFFF)e(shadow)>Leopard 1A4 ООН</c>"}
 {"leclerc_un"						"<c(FFFFFF)e(shadow)>Leclerc ООН</c>"}
 {"mi17_un"						"<c(FFFFFF)e(shadow)>Миротворцы на Ми-17</c>"}
 {"btr60_un"						"<c(FFFFFF)e(shadow)>БТР-60 ООН</c>"}
