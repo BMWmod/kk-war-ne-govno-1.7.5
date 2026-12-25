@@ -1,0 +1,81 @@
+;Tosan (Iran), second model (2026-12-24). Weapons, rounds, crew, armour and driving values are those of the unit tosan_irn.
+{Entity
+ (include "/properties/tank.ext")
+ (include "/properties/shadow/tank.inc" scale(0.86))
+ (include "/properties/selection/vehicle.inc" scale(0.86))
+ {collider "tank.light"}
+ {props "light_M" "turret_rotator" "vision_lev05" "tosan_irn" "irn_paint_tosan_irn" "3_barrels_smoke"}
+ {targetClass "light_tank"}
+
+ {volume "body" {tags "body"} {component "body"}}
+ {volume "body2" {tags "body"} {component "body"}}
+ ("armor_IFV" turret(22 16 12 8) body(19 13 10 7))
+ ("armor_engine" t(12))
+ {volume "body" {thickness 13 {front 19} {rear 10} {top 7} {bottom 6}}}
+ {volume "body2" {thickness 13 {front 19} {rear 10} {top 7} {bottom 6}}}
+ {volume "turret" {thickness 16 {front 22} {rear 12} {top 8} {bottom 8}}}
+ {volume "driver_panel" {thickness 2}}
+ {volume "transmission" {thickness 5}}
+ {volume "mgun" {thickness 5}}
+ {volume "turret_ring" {thickness 12}}
+ {volume "turret_move_engine" {thickness 2}}
+ {volume "stabilizer" {thickness 2}}
+ {volume "driver_triplex" {thickness 2}}
+ {volume "commander_triplex" {thickness 2}}
+ {volume "additional_triplex" {thickness 2}}
+ {volume "ammo_storage_main" {thickness 2}}
+ {volume "ammo_storage_mgun3" {thickness 2}}
+ {volume "fuel_tank_internal_d" {thickness 2}}
+ {placer
+  {place "driver" {group "crew"} {visor "driver"}}
+  {place "gunner" {group "crew"} {visor "main"}}
+  {place "commander" {group "crew"} {visor "commander"}}
+ }
+ {boarder
+  {anm "driver" {forward {begin "board_tank_left"} {base "open_driver"}} {reverse {end "emit_tank_1_hold"} {base "open_driver"}}}
+  {door "emit1"}
+  {link "emit1" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+  {anm "gunner" {forward {begin "board_tank_right"} {base "open_gunner"}} {reverse {end "emit_tank_2_hold"} {base "open_gunner"}}}
+  {door "emit2"}
+  {link "emit2" "gunner" {anm "gunner"} {forward putoff} {reverse puton}}
+  {anm "commander" {forward {begin "board_tank_left"} {base "open_commander"}} {reverse {end "emit_tank_2_hold"} {base "open_commander"}}}
+  {door "emit3"}
+  {link "emit3" "commander" {anm "commander"} {forward putoff} {reverse puton}}
+ }
+ {extender "inventory"
+  {box
+   {item "ammo 762Nato" 1900}
+   {item "ammo bullet90_fr cm bullet90_nato" 13}
+   {item "ammo bullet_tosan_irn fg bullet90_nato" 18}
+  }
+ }
+ {Weaponry
+  ("restore_ik_time")
+  {place "gun" {foresight "foresight1"} {charger "commander"} {gunner "gunner"} {RestoreIKAfterAim}
+   {weapon "90mm_ec90" filling "ammo bullet90_fr cm bullet90_nato" 1}
+   ("CW_stab_no_stabiliser")
+  }
+  {place "mgun" {type "mgun_coaxial"} {foresight "foresight3"} {charger "commander"} {gunner "gunner"} {RestoreIKAfterAim}
+   {weapon "fn_mag_optic" filled} {basic} {LinkAnimation "off"}
+   ("CW_stab_no_stabiliser")
+  }
+ }
+ {sensor
+  {visor "driver" {bone "visor2"}}
+  {visor "main" {bone "visor1"} {vision "tank_gunner_optic_IR_2g"}}
+  {visor "commander" {bone "visor3"} {vision "tank_gunner_optic_IR_1g"}}
+ }
+ {mass 8500}
+ {props "gml_drive" "gml_v45" "cwfs_fuel_300"}
+ {Chassis
+  ("tank_trace" fx("tracks_sm") step(0.1177) len(0.4709))
+  ("CW_tracks" Mass(8.5) Width(2.2) Power(195) Realspeed(72) Gamespeed(45) Range(600) Fuelvolume(300))
+ }
+ ("two_headlights")
+ {Extension "tosan_irn_v2.mdl"}
+ ("missile_aimpoint_tanksize")
+ ("recoil_side_common")
+ ("cwts_buksir")
+ ("CW_turr_speed" deg_per_s(28))
+ ("CW_gun_rot_speed" deg_per_s(18))
+}

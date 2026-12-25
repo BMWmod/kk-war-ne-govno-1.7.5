@@ -1689,6 +1689,7 @@
 {"btr50_irn_v2" "<c(FFFFFF)e(shadow)>БТР-50ПК</c>"}
 {"ee9_cascavel_irn" "<c(FFFFFF)e(shadow)>EE-9 Cascavel</c>"}
 {"tosan_irn" "<c(FFFFFF)e(shadow)>Tosan</c>"}
+{"tosan_irn_v2" "<c(FFFFFF)e(shadow)>Tosan</c>"}
 {"m113a_irn" "<c(FFFFFF)e(shadow)>M113A1</c>"}
 {"m113a_irn_v2" "<c(FFFFFF)e(shadow)>M113A1</c>"}
 {"t72m1_iran" "<c(FFFFFF)e(shadow)>Т-72М1</c>"}

@@ -1,0 +1,238 @@
+;tosan_irn_v2: light tank Tosan of Iran, second model (2026-12-24): own hull and running gear of the CVR(T) family, bins, bow and turret measured on photographs of the real vehicle; written by stage.py
+{Skeleton
+	{bone "basis"
+		{parameters "Wheelradius=0.305;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position 0	0	17}
+			{VolumeView "body.ply"}
+			{bone revolute "wheell1"
+				{parameters "ID=trackleft;Radius=0.230;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					39.16	16.41	-5.22
+				}
+				{VolumeView "wheell1.ply"}
+			}
+			{bone revolute "wheell7"
+				{parameters "ID=trackleft;Radius=0.222;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-38.24	16.41	-5.56
+				}
+				{VolumeView "wheell7.ply"}
+			}
+			{bone revolute "wheelr1"
+				{parameters "ID=trackright;Radius=0.230;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					39.16	-16.41	-5.22
+				}
+				{VolumeView "wheelr1.ply"}
+			}
+			{bone revolute "wheelr7"
+				{parameters "ID=trackright;Radius=0.222;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-38.24	-16.41	-5.56
+				}
+				{VolumeView "wheelr7.ply"}
+			}
+			{bone "lid_driver"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.986691	0	-0.162607
+					0	1	0
+					0.162607	0	0.986691
+					13.8325	11.2	10.0327
+				}
+				{VolumeView "lid_driver.ply"}
+			}
+			{bone revolute "turret"
+				{parameters "ID=turret;"}
+				{speed 0.01}
+				{Position -15.2	0	12.32}
+				{VolumeView "turret.ply"}
+				{bone revolute "gun_rot"
+					{parameters "ID=gun;"}
+					{limits -34 7}
+					{speed 0.01}
+					{Matrix34
+						-1	0	0
+						0	0	1
+						0	1	0
+						13.2	0	3.64
+					}
+					{VolumeView "gun_rot.ply"}
+					{bone "gun"
+						{parameters "ID=gun;"}
+						{VolumeView "gun.ply"}
+					}
+				}
+				{bone "lid_commander"
+					{parameters "ID=turret;"}
+					{Position -10.34	2.24	10.34}
+					{VolumeView "lid_commander.ply"}
+				}
+				{bone "lid_gunner"
+					{parameters "ID=turret;"}
+					{Position -12.14	-9.5	10.34}
+					{VolumeView "lid_gunner.ply"}
+				}
+			}
+			{bone "fxsmoke1"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-43	-1	7.4
+				}
+			}
+			{bone "fxsmoke2"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-43	-1	7.4
+				}
+			}
+			{bone "fxfire1"
+				{Position 14	-10.4	10.2}
+			}
+			{bone "fxfire2"
+				{Position -29	0	12.2}
+			}
+		}
+		{bone "wheelsl"
+			{parameters "ID=trackleft;"}
+			{Position 0	16.41	6.9}
+			{bone revolute "wheell2"
+				{parameters "ID=trackleft;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					25.6	0	0
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell3"
+				{parameters "ID=trackleft;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					12.8	0	0
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell4"
+				{parameters "ID=trackleft;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					0	0	0
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell5"
+				{parameters "ID=trackleft;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-12.8	0	0
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone revolute "wheell6"
+				{parameters "ID=trackleft;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-25.6	0	0
+				}
+				{VolumeView "wheell2.ply"}
+			}
+			{bone "trackl"
+				{parameters "ID=trackleft;"}
+				{Position 0	0	-6.9}
+				{VolumeView "trackl.ply"}
+			}
+		}
+		{bone "wheelsr"
+			{parameters "ID=trackright;"}
+			{Position 0	-16.41	6.9}
+			{bone revolute "wheelr2"
+				{parameters "ID=trackright;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					25.6	0	0
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr3"
+				{parameters "ID=trackright;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					12.8	0	0
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr4"
+				{parameters "ID=trackright;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					0	0	0
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr5"
+				{parameters "ID=trackright;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-12.8	0	0
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone revolute "wheelr6"
+				{parameters "ID=trackright;Radius=0.305;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-25.6	0	0
+				}
+				{VolumeView "wheelr2.ply"}
+			}
+			{bone "trackr"
+				{parameters "ID=trackright;"}
+				{Position 0	0	-6.9}
+				{VolumeView "trackr.ply"}
+			}
+		}
+	}
+}
