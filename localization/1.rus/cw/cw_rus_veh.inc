@@ -1822,6 +1822,7 @@
 {"aras3_rezvan_irn_air_loaded" "<c(FFFFFF)e(shadow)>Rezvan в контейнере</c>"}
 {"dezful_irn" "<c(FFFFFF)e(shadow)>Dezful Кассетный</c>"}
 {"falaq2_irn" "<c(FFFFFF)e(shadow)>Falaq-2</c>"}
+{"falaq2_irn_v2" "<c(FFFFFF)e(shadow)>Falaq-2</c>"}
 {"qader_irn" "<c(FFFFFF)e(shadow)>Qader</c>"}
 {"soumar_irn" "<c(FFFFFF)e(shadow)>Soumar</c>"}
 {"arash2_irn_air" "<c(FFFFFF)e(shadow)>Arash-2</c>"}

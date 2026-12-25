@@ -1940,6 +1940,7 @@
 {"aras3_rezvan_irn_air_loaded" "<c(FFFF00)e(shadow)>Боеприпас пусковой установки</c>"}
 {"dezful_irn" "<c(FFFF00)e(shadow)>Тактический ракетный комплекс</c>"}
 {"falaq2_irn" "<c(FFFF00)e(shadow)>Реактивная система ближней поддержки</c>"}
+{"falaq2_irn_v2" "<c(FFFF00)e(shadow)>Реактивная система ближней поддержки</c>"}
 {"qader_irn" "<c(FFFF00)e(shadow)>Наземная пусковая установка крылатых ракет</c>"}
 {"soumar_irn" "<c(FFFF00)e(shadow)>Наземная пусковая установка крылатых ракет</c>"}
 {"arash2_irn_air" "<c(FFFF00)e(shadow)>Arash-2</c>"}
