@@ -450,6 +450,13 @@
 	}
 	("T62_sound")
 }
+{"t64-55_v2"
+	{on spawn
+		{add_view	"exhaust_dark_small"	"exhaust"		"FXsmoke"}
+		{add_view	"exhaust_dark_small"	"exhaust"		"FXsmoke1"}
+	}
+	("T62_sound")
+}
 
 {"m60tsabra"
 	{on spawn

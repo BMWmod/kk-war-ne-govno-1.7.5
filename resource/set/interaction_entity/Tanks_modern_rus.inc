@@ -318,7 +318,37 @@
 	("T64_sound")	    	("2a46_type_gun_nogilz")
 }
 {
+	"t-64bm1_v2"
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel4"		"Foresight5"
+		}
+	}
+	("T64_sound")	    	("2a46_type_gun_nogilz")
+}
+{
+	"t-64bm1_ukr_v2"
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel4"		"Foresight5"
+		}
+	}
+	("T64_sound")	    	("2a46_type_gun_nogilz")
+}
+{
 	"t-64bm2"
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel4"		"Foresight5"
+		}
+	}
+	("T64_sound")	    	("2a46_type_gun_nogilz")
+}
+{
+	"t-64bm2_v2"
 	{
 		on spawn
 		{

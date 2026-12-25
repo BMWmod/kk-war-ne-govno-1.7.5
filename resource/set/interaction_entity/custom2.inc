@@ -17,6 +17,25 @@
 	}
 	
 }
+{"t-64bm2_v2"
+	{on spawn
+		{call "rand_tex"}	
+	}
+	{on "rand_tex"	
+				(define "rand_tex" 
+						{if rand %r1
+							{delay 0.05 
+								{tex_mod "%r2"}	
+							}
+						}
+				)	
+("rand_tex" r1(0.15) r2(serb_1))	
+("rand_tex" r1(0.15) r2(serb_2))	
+
+
+	}
+	
+}
 {"toyota_hilux_dshkm"
 	{on spawn
 		{call "rand_tex"}	
@@ -443,6 +462,10 @@
  	}
 }
 {"t-64b_ser"
+	("T64_sound")
+	("2a46_type_gun")
+}
+{"t-64b_ser_v2"
 	("T64_sound")
 	("2a46_type_gun")
 }

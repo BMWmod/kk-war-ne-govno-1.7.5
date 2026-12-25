@@ -1,0 +1,219 @@
+;T-64-55, second model: turret of a T-55A on the hull and reactive armour of the T-64BV v2, after the factory photographs of the real machine (2026-12-24). Gun, armour, crew and driving values are those of t64-55.def; reactive armour, side screens, smoke mortars and the DShKM of the real machine are new
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.4))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "heavy_M" "turret_rotator" "vision_lev05" "auto_dig_in" "remote_mgun" "4_barrels_smoke"}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+
+	("armor_heavy" turret(424 210 70 50) body(150 80 40 100))
+	("comp_armor_increment" turret(50) body(15))
+
+	("d_a_Kontakt1")
+
+	("armor_engine"  t(40 80 80 40))
+
+	("shield_t-64a_1981")
+	{extender "shield"
+		{on}
+	}
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldl6" {tags "shield"}}
+	{component "shieldl7" {tags "shield"}}
+	{component "shieldl8" {tags "shield"}}
+	{component "shieldl9" {tags "shield"}}
+	{component "shieldl10" {tags "shield"}}
+	{component "shieldl11" {tags "shield"}}
+	{component "shieldl12" {tags "shield"}}
+	{component "shieldl13" {tags "shield"}}
+	{component "shieldr1" {tags "shield"}}
+	{component "shieldr2" {tags "shield"}}
+	{component "shieldr3" {tags "shield"}}
+	{component "shieldr4" {tags "shield"}}
+	{component "shieldr5" {tags "shield"}}
+	{component "shieldr6" {tags "shield"}}
+	{component "shieldr7" {tags "shield"}}
+	{component "shieldr8" {tags "shield"}}
+	{component "shieldr9" {tags "shield"}}
+	{component "shieldr10" {tags "shield"}}
+	{component "shieldr11" {tags "shield"}}
+	{component "shieldr12" {tags "shield"}}
+	{component "shieldr13" {tags "shield"}}
+
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_pz4_driver"} {end "seat_gunner_stand"} {base "open_driver"}}
+			{reverse 	{end	"board_pz4_driver" -1} {base "open_driver" -1}}
+		}
+		{anm "left"
+			{forward	{begin	"board_tank_right"} {end "seat_gunner_stand"} {base "open1"}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open1" -1}}
+		}
+		{anm "right"
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"} {base "open2"}}
+			{reverse 	{end	"emit_tank_2_hold"} {base "open2" -1}}
+		}
+	}
+(define "crew_one_door"
+	{placer
+		{place "%place"
+			{group "crew"}
+			{visor "%visor"}
+		}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%anm"} {forward putoff} {reverse puton}}
+	}
+)
+(define "crew_two_doors"
+	{placer
+		{place "%place"
+			{group "crew"}
+			{visor "%visor"}
+		}
+	}
+	{boarder
+		{door "emit1"}
+		{door "emit2"}
+		{link "emit1" "%place" {anm "left"} {forward putoff} {reverse puton}}
+		{link "emit2" "%place" {anm "right"} {forward putoff} {reverse puton}}
+	}
+)
+	("crew_one_door" place(driver)		door(emit0) anm(driver) visor(driver))
+	("crew_two_doors" place(gunner)		visor(main))
+	("crew_two_doors" place(charger)	visor(charger))
+	("crew_two_doors" place(commander)	visor(main))
+
+	(define "define_place"
+		{placer
+			{place "%place" {LinkBone "%bone"}{openForCrush} {turnoff {shadow}}{attach squat_lie} }
+		}
+			{boarder
+			{door "%door"}
+			{link "%door" "%place" {anm "%animation"} }
+		}
+		{Volume "%place"
+			{tags "attach" "attach_%place"}
+			{able clear {bullet 0} {touch 1}}
+		}
+	)
+	("define_place" place(seat1) bone(seat01) door(emit3)  animation(armor1))
+	("define_place" place(seat2) bone(seat02) door(emit4)  animation(armor))
+	("define_place" place(seat3) bone(seat03) door(emit6)  animation(armor))
+	("define_place" place(seat4) bone(seat04) door(emit5)  animation(armor1))
+	{extender "enumerator"}
+
+	{sensor
+		{visor "driver"
+			{vision "moto"}
+			{bone "visor2"}
+		}
+		{visor "main"
+			{vision "tank_gunner_optic_IR_1g"}
+			{bone "visor1"}
+		}
+		{visor "charger"
+			{vision "vehicle_top_mgun"}
+			{bone "visor3"}
+		}
+	}
+
+	{extender "inventory"
+		{box
+			{item "ammo PKM_ammo" 1250}
+			{item "ammo bullet100_RUS apcr" 15}
+			{item "ammo bullet100_RUS cm" 10}
+			{item "ammo bullet100_RUS fg" 17}
+			{item "ammo Hcb_ammo" 75}
+			{item "ammo osv_fg" 75}
+		}
+	}
+
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "100mm_D-10T" filling "ammo bullet100_RUS apcr" 1}
+			{gunner "gunner"}
+			{charger "charger"}
+			("CW_stab_abm" abm(0.17))
+			("CW_stab_no_suo")
+		}
+		{place "mgun"
+			{type "mgun_aa"}
+			{weapon "Dshk_m" filled}
+			{foresight "foresight3"}
+			{gunner "charger"}
+			{charger "charger"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun1"
+			{type "mgun_coaxial"}
+			{weapon "PKT" filled}
+			{foresight "foresight5"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_abm" abm(0.41))
+			("CW_stab_no_suo")
+		}
+		{place "mgun20"
+			{type "mgun_right"}
+			{weapon "4xsmokegun_bredly" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight20"}
+			{barrels 4}
+		}
+		{place "mgun21"
+			{type "mgun_left"}
+			{weapon "4xsmokegun_bredly" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 4}
+		}
+	}
+
+	{mass 38500}
+	{props "gml_drive" "gml_v34"}
+	{Chassis
+		("tank_trace" fx("tracks_sm") step(0.3) len(0.656))
+		("CW_tracks"
+			Mass(38.5)
+			Width(3.41)
+			Power(700)
+			Realspeed(50)
+			Gamespeed(34)
+			Range(700)
+			Fuelvolume(1500)
+		)
+	}
+	{props "cwfs_fuel_700" "cwfs_extfuel_1500"}
+
+	("two_headlights")
+	{Extension "t64-55_v2.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+
+	{bone "gun_rot"
+		{limits -5 18}
+		{speed 0.005}
+	}
+	{bone "mgun_turret" {terminator}}                                   ;the roof gun turns on the hatch ring and leaves the turret alone
+	("CW_turr_speed" deg_per_s(20))
+}

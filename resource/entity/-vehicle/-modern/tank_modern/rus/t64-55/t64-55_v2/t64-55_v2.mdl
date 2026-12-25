@@ -1,0 +1,3902 @@
+;T-64-55: turret of a T-55A after the factory photographs on the hull and armour of t-64bv_v2 (files of that folder by path); written by stage55.py (2026-12-24)
+{Skeleton
+	{animation
+		{sequence "start"}
+		{sequence "stop"}
+		{sequence "fire"}
+		{sequence "fire_front"}
+		{sequence "fire_left"}
+		{sequence "fire_right"}
+		{sequence "fire_back"}
+		{sequence "open_driver"}
+		{sequence "open1"}
+		{sequence "open2"}
+	}
+	{bone revolute "basis"
+		{parameters "Wheelradius=0.275;"}
+		{limits 0 0}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "emit0"
+			{visibility 0}
+			{Matrix34
+				-1	0	0
+				0	-1	0
+				0	0	1
+				75.9	0	0
+			}
+		}
+		{bone "emit1"
+			{visibility 0}
+			{Matrix34
+				0	-1	0
+				1	0	0
+				0	0	1
+				3	47.2	0
+			}
+		}
+		{bone "emit2"
+			{visibility 0}
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				1	-47.6	0
+			}
+		}
+		{bone "wheelsl"
+			{parameters "ID=trackleft;"}
+			{Position 0	27.3	11}
+			{bone "trackl"
+				{parameters "ID=trackleft;"}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/trackl.ply"}
+			}
+			{bone revolute "wheell1"
+				{parameters "ID=trackleft;Radius=0.275;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					57.38	0	4.26
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheell1.ply"}
+			}
+			{bone revolute "wheell2"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					43.3	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheell2.ply"}
+			}
+			{bone revolute "wheell3"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					27.5	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheell3.ply"}
+			}
+			{bone revolute "wheell4"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					10.2	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheell4.ply"}
+			}
+			{bone revolute "wheell5"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-5.5	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheell5.ply"}
+			}
+			{bone revolute "wheell6"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-21.9	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheell6.ply"}
+			}
+			{bone revolute "wheell7"
+				{parameters "ID=trackleft;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-38.1	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheell7.ply"}
+			}
+			{bone revolute "wheell8"
+				{parameters "ID=trackleft;Radius=0.3142;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-51.42	0	5.5
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheell8.ply"}
+			}
+			{bone "fxtracel1"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					44	0	-10.4
+				}
+			}
+			{bone "fxtracel2"
+				{Matrix34
+					-0.9397	0	0.342
+					0	-1	0
+					0.342	0	0.9397
+					-47	0	-8.6
+				}
+			}
+		}
+		{bone "wheelsr"
+			{parameters "ID=trackright;"}
+			{Position 0	-27.3	11}
+			{bone "trackr"
+				{parameters "ID=trackright;"}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/trackr.ply"}
+			}
+			{bone revolute "wheelr1"
+				{parameters "ID=trackright;Radius=0.275;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					57.38	0	4.26
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheelr1.ply"}
+			}
+			{bone revolute "wheelr2"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					43.3	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheelr2.ply"}
+			}
+			{bone revolute "wheelr3"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					27.5	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheelr3.ply"}
+			}
+			{bone revolute "wheelr4"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					10.2	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheelr4.ply"}
+			}
+			{bone revolute "wheelr5"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-5.5	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheelr5.ply"}
+			}
+			{bone revolute "wheelr6"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-21.9	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheelr6.ply"}
+			}
+			{bone revolute "wheelr7"
+				{parameters "ID=trackright;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-38.1	0	-3.7
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheelr7.ply"}
+			}
+			{bone revolute "wheelr8"
+				{parameters "ID=trackright;Radius=0.3142;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-51.42	0	5.5
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/wheelr8.ply"}
+			}
+			{bone "fxtracer1"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					44	0	-10.4
+				}
+			}
+			{bone "fxtracer2"
+				{Matrix34
+					-0.9397	0	0.342
+					0	-1	0
+					0.342	0	0.9397
+					-47	0	-8.6
+				}
+			}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position 0	0	20}
+			{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/body.ply"}
+			{bone "luk_driver"
+				{parameters "ID=body;"}
+				{Position 30.8	-7.1	9.4}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/luk_driver.ply"}
+			}
+			{bone "shieldl1"
+				{parameters "ID=body;"}
+				{Position 48.834	34.7925	0.878135}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl1.ply"}
+				{bone "d_a95"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	0.999903	0.0139
+						0	0.0139	-0.999903
+						-1	0	0
+						7.006	1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a95.ply"}
+				}
+				{bone "d_a96"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	0.999903	0.0139
+						0	0.0139	-0.999903
+						-1	0	0
+						-0.014002	1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a96.ply"}
+				}
+				{bone "d_a97"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	0.999903	0.0139
+						0	0.0139	-0.999903
+						-1	0	0
+						-6.554	1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a97.ply"}
+				}
+			}
+			{bone "shieldl2"
+				{parameters "ID=body;"}
+				{Position 31.735	34.7925	0.878135}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl2.ply"}
+				{bone "d_a98"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	0.999903	0.0139
+						0	-0.0139	0.999903
+						1	0	0
+						3.885	1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a98.ply"}
+				}
+				{bone "d_a99"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	0.999903	0.0139
+						0	-0.0139	0.999903
+						1	0	0
+						-2.695	1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a99.ply"}
+				}
+			}
+			{bone "shieldl3"
+				{parameters "ID=body;"}
+				{Position 18.49	34.7925	0.878135}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl3.ply"}
+				{bone "d_a100"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	0.999903	0.0139
+						0	-0.0139	0.999903
+						1	0	0
+						3.95	1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a100.ply"}
+				}
+				{bone "d_a101"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	0.999903	0.0139
+						0	-0.0139	0.999903
+						1	0	0
+						-2.59	1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a101.ply"}
+				}
+			}
+			{bone "shieldl4"
+				{parameters "ID=body;"}
+				{Position 5.27	34.7925	0.878135}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl4.ply"}
+				{bone "d_a102"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	0.999903	0.0139
+						0	-0.0139	0.999903
+						1	0	0
+						3.87	1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a102.ply"}
+				}
+				{bone "d_a103"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	0.999903	0.0139
+						0	-0.0139	0.999903
+						1	0	0
+						-2.75	1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a103.ply"}
+				}
+			}
+			{bone "shieldl5"
+				{parameters "ID=body;"}
+				{Position -7.905	34.7925	0.878135}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl5.ply"}
+				{bone "d_a104"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	0.999903	0.0139
+						0	0.0139	-0.999903
+						-1	0	0
+						3.525	1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a104.ply"}
+				}
+				{bone "d_a105"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	0.999903	0.0139
+						0	0.0139	-0.999903
+						-1	0	0
+						-3.115	1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a105.ply"}
+				}
+			}
+			{bone "shieldl6"
+				{parameters "ID=body;"}
+				{Position 41.87	34.015	0.44}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl6.ply"}
+			}
+			{bone "shieldl7"
+				{parameters "ID=body;"}
+				{Position 16.75	33.915	0.44}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl7.ply"}
+			}
+			{bone "shieldl8"
+				{parameters "ID=body;"}
+				{Position -3.05	33.975	0.44}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl8.ply"}
+			}
+			{bone "shieldl9"
+				{parameters "ID=body;"}
+				{Position -20.69	34.01	0.0400001}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl9.ply"}
+			}
+			{bone "shieldl10"
+				{parameters "ID=body;"}
+				{Position -37.31	34.2914	0.0400001}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl10.ply"}
+			}
+			{bone "shieldl11"
+				{parameters "ID=body;"}
+				{Position -52.92	34.2914	0.0400001}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl11.ply"}
+			}
+			{bone "shieldl12"
+				{parameters "ID=body;"}
+				{Position 59.19	27.865	0.709153}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl12.ply"}
+			}
+			{bone "shieldl13"
+				{parameters "ID=body;"}
+				{Position -59.04	28.4	1.64656}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldl13.ply"}
+			}
+			{bone "shieldr1"
+				{parameters "ID=body;"}
+				{Position 49.434	-34.7925	0.878135}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr1.ply"}
+				{bone "d_a110"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	-0.999903	0.0139
+						0	0.0139	0.999903
+						-1	0	0
+						7.006	-1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a110.ply"}
+				}
+				{bone "d_a111"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	-0.999903	0.0139
+						0	0.0139	0.999903
+						-1	0	0
+						-0.0140014	-1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a111.ply"}
+				}
+				{bone "d_a112"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	-0.999903	0.0139
+						0	0.0139	0.999903
+						-1	0	0
+						-6.554	-1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a112.ply"}
+				}
+			}
+			{bone "shieldr2"
+				{parameters "ID=body;"}
+				{Position 32.335	-34.7925	0.878135}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr2.ply"}
+				{bone "d_a113"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	-0.999903	0.0139
+						0	-0.0139	-0.999903
+						1	0	0
+						3.885	-1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a113.ply"}
+				}
+				{bone "d_a114"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	-0.999903	0.0139
+						0	-0.0139	-0.999903
+						1	0	0
+						-2.695	-1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a114.ply"}
+				}
+			}
+			{bone "shieldr3"
+				{parameters "ID=body;"}
+				{Position 19.09	-34.7925	0.878135}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr3.ply"}
+				{bone "d_a115"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	-0.999903	0.0139
+						0	-0.0139	-0.999903
+						1	0	0
+						3.95	-1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a115.ply"}
+				}
+				{bone "d_a116"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	-0.999903	0.0139
+						0	-0.0139	-0.999903
+						1	0	0
+						-2.59	-1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a116.ply"}
+				}
+			}
+			{bone "shieldr4"
+				{parameters "ID=body;"}
+				{Position 5.87	-34.7925	0.878135}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr4.ply"}
+				{bone "d_a117"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	-0.999903	0.0139
+						0	-0.0139	-0.999903
+						1	0	0
+						3.87	-1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a117.ply"}
+				}
+				{bone "d_a118"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	-0.999903	0.0139
+						0	-0.0139	-0.999903
+						1	0	0
+						-2.75	-1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a118.ply"}
+				}
+			}
+			{bone "shieldr5"
+				{parameters "ID=body;"}
+				{Position -7.305	-34.7925	0.878135}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr5.ply"}
+				{bone "d_a119"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	-0.999903	0.0139
+						0	0.0139	0.999903
+						-1	0	0
+						3.525	-1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a119.ply"}
+				}
+				{bone "d_a120"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0	-0.999903	0.0139
+						0	0.0139	0.999903
+						-1	0	0
+						-3.115	-1.8425	1.08187
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a120.ply"}
+				}
+			}
+			{bone "shieldr6"
+				{parameters "ID=body;"}
+				{Position 41.87	-34.015	0.44}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr6.ply"}
+			}
+			{bone "shieldr7"
+				{parameters "ID=body;"}
+				{Position 16.75	-33.915	0.44}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr7.ply"}
+			}
+			{bone "shieldr8"
+				{parameters "ID=body;"}
+				{Position -3.05	-33.975	0.44}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr8.ply"}
+			}
+			{bone "shieldr9"
+				{parameters "ID=body;"}
+				{Position -17.65	-34.01	0.0400001}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr9.ply"}
+			}
+			{bone "shieldr10"
+				{parameters "ID=body;"}
+				{Position -31.8	-34.2856	0.0400001}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr10.ply"}
+			}
+			{bone "shieldr11"
+				{parameters "ID=body;"}
+				{Position -50.45	-34.2856	0.0400001}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr11.ply"}
+			}
+			{bone "shieldr12"
+				{parameters "ID=body;"}
+				{Position 59.19	-27.865	0.709153}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr12.ply"}
+			}
+			{bone "shieldr13"
+				{parameters "ID=body;"}
+				{Position -59.04	-28.4	1.64656}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/shieldr13.ply"}
+			}
+			{bone "body_systems"
+			}
+			{bone "engine"
+				{parameters "ID=engine;"}
+				{Position -42	0	4}
+			}
+			{bone "visor2"
+				{Position 36.6	0.2	8.6}
+			}
+			{bone "link2"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-61	0	-5
+				}
+			}
+			{bone "driver_place"
+				{Position 29	0	0}
+			}
+			{bone "headlightl"
+				{Position 53.36	16.8	3.56}
+			}
+			{bone "headlightr"
+				{Position 53.36	-16.8	3.56}
+			}
+			{bone "fxlight"
+				{Position 56	0	4}
+			}
+			{bone "fxstop1"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-59.8	20.4	7.5
+				}
+			}
+			{bone "fxstop2"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-59.8	-21.2	7.5
+				}
+			}
+			{bone "fxfire1"
+				{Matrix34
+					0	0	1
+					0	1	0
+					-1	0	0
+					-41	0	11.2
+				}
+			}
+			{bone "fxfire2"
+				{Matrix34
+					0	0	1
+					0	1	0
+					-1	0	0
+					29	1	9.4
+				}
+			}
+			{bone "fxsmoke1"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-60.4	8.4	8.6
+				}
+			}
+			{bone "fxsmoke2"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-60.4	1	8.6
+				}
+			}
+			{bone "fxsmoke3"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-60.4	-7	8.6
+				}
+			}
+			{bone "d_a63"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.382683	0	0.92388
+					0	1	0
+					-0.92388	0	0.382683
+					57.9979	-6.93	-0.424857
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a63.ply"}
+			}
+			{bone "d_a64"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.382683	0	0.92388
+					0	1	0
+					-0.92388	0	0.382683
+					57.9979	-1.4	-0.424857
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a64.ply"}
+			}
+			{bone "d_a65"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.382683	0	0.92388
+					0	1	0
+					-0.92388	0	0.382683
+					57.9979	2.72	-0.424857
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a65.ply"}
+			}
+			{bone "d_a66"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.382683	0	0.92388
+					0	1	0
+					-0.92388	0	0.382683
+					58.0325	6.87	-0.572503
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a66.ply"}
+			}
+			{bone "d_a67"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.292372	0	0.956305
+					0	1	0
+					-0.956305	0	0.292372
+					58.6797	-13.36	-0.675069
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a67.ply"}
+			}
+			{bone "d_a68"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.292372	0	0.956305
+					0	1	0
+					-0.956305	0	0.292372
+					58.6797	13.26	-0.675069
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a68.ply"}
+			}
+			{bone "d_a69"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.382683	0	0.92388
+					0	1	0
+					-0.92388	0	0.382683
+					52.7379	-6.93	1.80714
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a69.ply"}
+			}
+			{bone "d_a70"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.382683	0	0.92388
+					0	1	0
+					-0.92388	0	0.382683
+					52.7379	-1.38	1.80714
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a70.ply"}
+			}
+			{bone "d_a71"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.382683	0	0.92388
+					0	1	0
+					-0.92388	0	0.382683
+					52.7379	4.19	1.80714
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a71.ply"}
+			}
+			{bone "d_a72"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.374607	0	0.927184
+					0	1	0
+					-0.927184	0	0.374607
+					47.4834	-6.94	3.94488
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a72.ply"}
+			}
+			{bone "d_a73"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.374607	0	0.927184
+					0	1	0
+					-0.927184	0	0.374607
+					47.4834	-1.36	3.94488
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a73.ply"}
+			}
+			{bone "d_a74"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.374607	0	0.927184
+					0	1	0
+					-0.927184	0	0.374607
+					47.4834	4.22	3.94488
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a74.ply"}
+			}
+			{bone "d_a75"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.374607	0	0.927184
+					0	1	0
+					-0.927184	0	0.374607
+					47.4834	8.36	3.94488
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a75.ply"}
+			}
+			{bone "d_a76"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.267238	0	0.96363
+					0	1	0
+					-0.96363	0	0.267238
+					42.2569	-6.99	6.05991
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a76.ply"}
+			}
+			{bone "d_a77"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.267238	0	0.96363
+					0	1	0
+					-0.96363	0	0.267238
+					42.2569	-2.8	6.05991
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a77.ply"}
+			}
+			{bone "d_a78"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.267238	0	0.96363
+					0	1	0
+					-0.96363	0	0.267238
+					42.2569	1.41	6.05991
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a78.ply"}
+			}
+			{bone "d_a79"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.267238	0	0.96363
+					0	1	0
+					-0.96363	0	0.267238
+					42.2569	6.97	6.05991
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a79.ply"}
+			}
+			{bone "d_a80"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.292372	0	0.956305
+					0	1	0
+					-0.956305	0	0.292372
+					38.2997	-12.55	7.62493
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a80.ply"}
+			}
+			{bone "d_a81"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.292372	0	0.956305
+					0	1	0
+					-0.956305	0	0.292372
+					38.3997	12.54	7.60493
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a81.ply"}
+			}
+			{bone "d_a82"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.258819	0	0.965926
+					0	1	0
+					-0.965926	0	0.258819
+					44.2227	-12.55	5.83834
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a82.ply"}
+			}
+			{bone "d_a83"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.258819	0	0.965926
+					0	1	0
+					-0.965926	0	0.258819
+					44.3027	12.54	5.77834
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a83.ply"}
+			}
+			{bone "d_a84"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.507538	0	0.861629
+					0	1	0
+					-0.861629	0	0.507538
+					49.2123	-12.55	3.72978
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a84.ply"}
+			}
+			{bone "d_a85"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.507538	0	0.861629
+					0	1	0
+					-0.861629	0	0.507538
+					49.2923	12.54	3.66978
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a85.ply"}
+			}
+			{bone "d_a86"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.241922	0	0.970296
+					0	1	0
+					-0.970296	0	0.241922
+					45.653	-16.72	4.93628
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a86.ply"}
+			}
+			{bone "d_a87"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.309017	0	0.951057
+					0	1	0
+					-0.951057	0	0.309017
+					40.2093	16.72	6.93297
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a87.ply"}
+			}
+			{bone "d_a88"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.366501	0	0.930418
+					0	1	0
+					-0.930418	0	0.366501
+					48.3489	16.76	4.08266
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a88.ply"}
+			}
+			{bone "d_a89"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.573576	0	-0.819152
+					0	-1	0
+					-0.819152	0	-0.573576
+					61.3471	-14.83	-4.31888
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a89.ply"}
+			}
+			{bone "d_a90"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.573576	0	-0.819152
+					0	-1	0
+					-0.819152	0	-0.573576
+					61.3471	-9.23	-4.31888
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a90.ply"}
+			}
+			{bone "d_a91"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.573576	0	-0.819152
+					0	-1	0
+					-0.819152	0	-0.573576
+					61.3471	-3.62	-4.31888
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a91.ply"}
+			}
+			{bone "d_a92"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.573576	0	-0.819152
+					0	-1	0
+					-0.819152	0	-0.573576
+					61.3471	3.47	-4.31888
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a92.ply"}
+			}
+			{bone "d_a93"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.573576	0	-0.819152
+					0	-1	0
+					-0.819152	0	-0.573576
+					61.3471	9.06	-4.31888
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a93.ply"}
+			}
+			{bone "d_a94"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0.573576	0	-0.819152
+					0	-1	0
+					-0.819152	0	-0.573576
+					61.3471	14.63	-4.31888
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a94.ply"}
+			}
+			{bone "d_a106"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0	0.999903	0.0139
+					0	0.0139	-0.999903
+					-1	0	0
+					32.23	34.315	7.8
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a106.ply"}
+			}
+			{bone "d_a107"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0	0.999903	0.0139
+					0	0.0139	-0.999903
+					-1	0	0
+					19.02	34.315	7.8
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a107.ply"}
+			}
+			{bone "d_a108"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0	0.999903	0.0139
+					0	0.0139	-0.999903
+					-1	0	0
+					5.67	34.315	7.8
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a108.ply"}
+			}
+			{bone "d_a109"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0	0.999903	0.0139
+					0	0.0139	-0.999903
+					-1	0	0
+					-7.66	34.315	7.8
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a109.ply"}
+			}
+			{bone "d_a121"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0	-0.999903	0.0139
+					0	0.0139	0.999903
+					-1	0	0
+					32.83	-34.315	7.8
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a121.ply"}
+			}
+			{bone "d_a122"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0	-0.999903	0.0139
+					0	0.0139	0.999903
+					-1	0	0
+					19.62	-34.315	7.8
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a122.ply"}
+			}
+			{bone "d_a123"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0	-0.999903	0.0139
+					0	0.0139	0.999903
+					-1	0	0
+					6.27	-34.315	7.8
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a123.ply"}
+			}
+			{bone "d_a124"
+				{parameters "id=d_a;"}
+				{Matrix34
+					0	-0.999903	0.0139
+					0	0.0139	0.999903
+					-1	0	0
+					-7.06	-34.315	7.8
+				}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a124.ply"}
+			}
+			{bone "fxsmoke"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-60.4	8.4	8.6
+				}
+			}
+			{bone "seat01"
+				{Matrix34
+					-0.0205829	0.999551	0.0217724
+					-0.999604	-0.0209932	0.0187858
+					0.0192345	-0.0213771	0.999587
+					-18.6652	36.1536	0.840481
+				}
+			}
+			{bone "seat02"
+				{Matrix34
+					-0.0205829	0.999551	0.0217724
+					-0.999604	-0.0209932	0.0187858
+					0.0192345	-0.0213771	0.999587
+					-44.3494	36.0456	0.732758
+				}
+			}
+			{bone "seat03"
+				{Matrix34
+					0.0205831	-0.999551	-0.0217722
+					0.999604	0.0209933	-0.0187854
+					0.0192341	-0.0213768	0.999587
+					-46.9904	-34.0651	-0.288974
+				}
+			}
+			{bone "seat04"
+				{Matrix34
+					0.0205831	-0.999551	-0.0217722
+					0.999604	0.0209933	-0.0187854
+					0.0192341	-0.0213768	0.999587
+					-23.3707	-33.9842	-0.232361
+				}
+			}
+			{bone "emit3"
+				{visibility 0}
+				{Matrix34
+					-0.0871381	-0.996193	-0.00249379
+					0.996159	-0.0871563	0.00847938
+					-0.00866444	-0.00174533	0.999962
+					-26.1613	46.7692	-15.5155
+				}
+			}
+			{bone "emit4"
+				{visibility 0}
+				{Matrix34
+					1.51223e-05	-0.999998	-0.00174527
+					0.999963	0	0.00866445
+					-0.00866444	-0.00174533	0.999962
+					-44.4085	46.7691	-15.6736
+				}
+			}
+			{bone "emit5"
+				{visibility 0}
+				{Matrix34
+					-1.51214e-05	0.999998	0.00174516
+					-0.999963	0	-0.00866445
+					-0.00866444	-0.00174522	0.999962
+					-45.005	-43.1819	-14.6326
+				}
+			}
+			{bone "emit6"
+				{visibility 0}
+				{Matrix34
+					-1.51214e-05	0.999998	0.00174516
+					-0.999963	0	-0.00866445
+					-0.00866444	-0.00174522	0.999962
+					-24.1277	-43.1818	-14.4518
+				}
+			}
+			{bone revolute "turret"
+				{parameters "ID=turret;"}
+				{speed 0.02}
+				{Position -1.8	0	10}
+				{VolumeView "turret.ply"}
+				{bone "cover_com"
+					{parameters "ID=turret;"}
+					{Position -8.14	11.1	16.74}
+					{VolumeView "cover_com.ply"}
+				}
+				{bone "cover_gunner"
+					{parameters "ID=turret;"}
+					{Position -16.18	-8.98	17.3}
+					{VolumeView "cover_gunner.ply"}
+				}
+				{bone "antenna"
+					{parameters "ID=turret;"}
+					{Position -1.6	17.38	21.2}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/antenna.ply"}
+				}
+				{bone revolute "gun_rot"
+					{parameters "ID=gun;"}
+					{limits -5 18}
+					{speed 0.005}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						23.6	0	5.98
+					}
+					{VolumeView "gun_rot.ply"}
+					{bone "gun"
+						{parameters "ID=gun;"}
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							30.2	0	0
+						}
+						{VolumeView "gun.ply"}
+						{bone "foresight1"
+							{Position 57.3266	0	0}
+						}
+					}
+					{bone "foresight5"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							2.2	1.78	6.84
+						}
+					}
+				}
+				{bone "gun_canvas"
+					{parameters "ID=gun;"}
+					{Position 23.6	0	5.98}
+					{VolumeView "gun_canvas.ply"}
+				}
+				{bone revolute "mgun_turret"
+					{parameters "ID=mgun;"}
+					{speed 0.02}
+					{Terminator}
+					{Position -3.64	-9.08	18.3}
+					{VolumeView "mgun_turret.ply"}
+					{bone revolute "mgun_rot"
+						{parameters "ID=mgun;"}
+						{limits -5 60}
+						{speed 0.02}
+						{Matrix34
+							1	0	0
+							0	0	1
+							0	-1	0
+							-0.34	0.1	2.62
+						}
+						{VolumeView "mgun_rot.ply"}
+						{bone "mgun"
+							{parameters "ID=mgun;"}
+							{Matrix34
+								1	0	0
+								0	0	-1
+								0	1	0
+								13	1.78	-0.38
+							}
+							{VolumeView "mgun.ply"}
+							{bone "foresight3"
+								{Position 16.0481	-0.44	1.3}
+							}
+							{bone "fx_shell"
+								{Matrix34
+									0	-1	0
+									1	0	0
+									0	0	1
+									-7.62	-2.2	0.5
+								}
+							}
+						}
+					}
+					{bone "visor3"
+						{Position 7.44	4.68	8.9}
+					}
+				}
+				{bone "turret_systems"
+					{Position 1.8	0	6}
+				}
+				{bone "gun_recoil"
+					{Position 12.2	0	-24}
+				}
+				{bone "visor1"
+					{Position 29.2	7.7	6.6}
+				}
+				{bone "foresight20"
+					{Matrix34
+						0.821149	0	0.570714
+						0	1	0
+						-0.570714	0	0.821149
+						3.55692	-27.1	11.4566
+					}
+				}
+				{bone "foresight21"
+					{Matrix34
+						0.821149	0	0.570714
+						0	1	0
+						-0.570714	0	0.821149
+						3.55692	27	11.4566
+					}
+				}
+				{bone "d_a33"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						30.0417	-11.9516	4.83387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a33.ply"}
+				}
+				{bone "d_a34"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						27.2425	-8.8141	9.47002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a34.ply"}
+				}
+				{bone "d_a35"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						28.0776	-13.8624	4.89387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a35.ply"}
+				}
+				{bone "d_a36"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						25.2197	-10.7122	9.55002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a36.ply"}
+				}
+				{bone "d_a37"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						26.1057	-15.7612	4.97387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a37.ply"}
+				}
+				{bone "d_a39"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						24.1416	-17.6719	5.03387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a39.ply"}
+				}
+				{bone "d_a40"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						21.2208	-14.5288	9.66002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a40.ply"}
+				}
+				{bone "d_a41"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						22.1208	-19.5603	5.09387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a41.ply"}
+				}
+				{bone "d_a42"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						19.2218	-16.4116	9.72002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a42.ply"}
+				}
+				{bone "d_a43"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						20.1644	-21.4829	5.18387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a43.ply"}
+				}
+				{bone "d_a44"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						17.1857	-18.2762	9.78002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a44.ply"}
+				}
+				{bone "d_a45"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						18.1632	-23.3755	5.24387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a45.ply"}
+				}
+				{bone "d_a46"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						15.1726	-20.1764	9.83002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a46.ply"}
+				}
+				{bone "d_a47"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						14.8886	-23.7536	6.11387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a47.ply"}
+				}
+				{bone "d_a48"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						11.8191	-20.4456	10.71
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a48.ply"}
+				}
+				{bone "d_a49"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						11.8803	-24.5712	6.17387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a49.ply"}
+				}
+				{bone "d_a50"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	-0.226676	0.948876
+						0.718127	0.695912	0
+						-0.660335	0.681413	0.315649
+						8.82137	-21.2143	10.75
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a50.ply"}
+				}
+				{bone "d_a1"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						30.0418	11.9516	4.83387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a33.ply"}
+				}
+				{bone "d_a2"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						27.2426	8.81407	9.47002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a34.ply"}
+				}
+				{bone "d_a3"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						28.0776	13.8623	4.89387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a35.ply"}
+				}
+				{bone "d_a4"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						25.2197	10.7122	9.55002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a36.ply"}
+				}
+				{bone "d_a5"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						26.1058	15.7612	4.97387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a37.ply"}
+				}
+				{bone "d_a6"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						23.2164	12.6146	9.61002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a38.ply"}
+				}
+				{bone "d_a7"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						24.1416	17.6719	5.03387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a39.ply"}
+				}
+				{bone "d_a8"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						21.2208	14.5288	9.66002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a40.ply"}
+				}
+				{bone "d_a9"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						22.1209	19.5603	5.09387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a41.ply"}
+				}
+				{bone "d_a10"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						19.2218	16.4116	9.72002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a42.ply"}
+				}
+				{bone "d_a11"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						20.1644	21.4829	5.18387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a43.ply"}
+				}
+				{bone "d_a12"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						17.1857	18.2762	9.78002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a44.ply"}
+				}
+				{bone "d_a13"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						18.1632	23.3754	5.24387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a45.ply"}
+				}
+				{bone "d_a14"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						15.1726	20.1764	9.83002
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a46.ply"}
+				}
+				{bone "d_a15"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						14.8886	23.7535	6.11387
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a47.ply"}
+				}
+				{bone "d_a16"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.219664	0.226675	0.948876
+						-0.718126	0.695913	0
+						-0.660335	-0.681413	0.315649
+						11.8191	20.4456	10.71
+					}
+					{VolumeView "/entity/-vehicle/-modern/tank_modern/UKR/t-64bv/t-64bv_v2/d_a48.ply"}
+				}
+				{bone "d_a17"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.98058	0.196116	0
+						-0.196116	0.980581	0
+						0	0	1
+						29.8	9.83999	5.80003
+					}
+					{VolumeView "d_a1.ply"}
+				}
+				{bone "d_a18"
+					{parameters "id=d_a;"}
+					{Matrix34
+						0.98058	-0.196116	0
+						0.196116	0.980581	0
+						0	0	1
+						29.8	-9.83999	5.80003
+					}
+					{VolumeView "d_a1.ply"}
+				}
+			}
+		}
+	}
+}
+{Volume "trackleft"
+	{Polyhedron "trackleft.vol"}
+	{Bone "wheelsl"}
+	{Position 3.301	0	0.869}
+}
+{Volume "trackright"
+	{Polyhedron "trackright.vol"}
+	{Bone "wheelsr"}
+	{Position 3.207	0	0.881}
+}
+{Volume "shieldl1"
+	{Box 0.7 20.188 12.0765}
+	{Bone "shieldl1"}
+	{Matrix34
+		0	-1	0.000525553
+		1	0	0
+		0	0.000525553	1
+		0	1.13467	0.000348506
+	}
+}
+{Volume "shieldl2"
+	{Box 0.7 14.11 12.0764}
+	{Bone "shieldl2"}
+	{Matrix34
+		0	-1	0.000382631
+		1	0	0
+		0	0.000382631	1
+		0	1.13544	0.000253436
+	}
+}
+{Volume "shieldl3"
+	{Box 0.7 14.06 12.0764}
+	{Bone "shieldl3"}
+	{Matrix34
+		0	-1	0.00039715
+		1	0	0
+		0	0.00039715	1
+		0	1.13536	0.000263085
+	}
+}
+{Volume "shieldl4"
+	{Box 0.7 13.9 12.0764}
+	{Bone "shieldl4"}
+	{Matrix34
+		0	-1	0.000403371
+		1	0	0
+		0	0.000403371	1
+		0	1.13532	0.000267219
+	}
+}
+{Volume "shieldl5"
+	{Box 0.7 13.63 12.0764}
+	{Bone "shieldl5"}
+	{Matrix34
+		0	-1	0.000392304
+		1	0	0
+		0	0.000392304	1
+		0	1.13538	0.000259864
+	}
+}
+{Volume "shieldl6"
+	{Box 0.7 32.86 11.52}
+	{Bone "shieldl6"}
+	{Matrix34
+		0	-1	0
+		1	0	0
+		0	0	1
+		0	0.135	0
+	}
+}
+{Volume "shieldl7"
+	{Box 0.7 37.02 11.52}
+	{Bone "shieldl7"}
+	{Matrix34
+		0	-1	0
+		1	0	0
+		0	0	1
+		0	0.0349998	0
+	}
+}
+{Volume "shieldl8"
+	{Box 0.7 29.7 11.52}
+	{Bone "shieldl8"}
+	{Matrix34
+		0	-1	0
+		1	0	0
+		0	0	1
+		0	0.0950015	0
+	}
+}
+{Volume "shieldl9"
+	{Box 0.7 15.06 8.48}
+	{Bone "shieldl9"}
+	{Matrix34
+		0	1	0
+		1	0	0
+		0	0	-1
+		0	0.139999	0
+	}
+}
+{Volume "shieldl10"
+	{Box 0.7 18.02 8.48}
+	{Bone "shieldl10"}
+	{Matrix34
+		0	1	0
+		1	0	0
+		0	0	-1
+		0	-0.141435	0
+	}
+}
+{Volume "shieldl11"
+	{Box 0.7 13.04 8.48}
+	{Bone "shieldl11"}
+	{Matrix34
+		0	1	0
+		1	0	0
+		0	0	-1
+		0	-0.141435	0
+	}
+}
+{Volume "shieldl12"
+	{Polyhedron "shieldl12.vol"}
+	{Bone "shieldl12"}
+	{Position -0.000756381	0.00261776	0.000229763}
+}
+{Volume "shieldl13"
+	{Box 0.7 14.4 4.99964}
+	{Bone "shieldl13"}
+	{Matrix34
+		0.850265	0	-0.526355
+		0	1	0
+		0.526355	0	0.850265
+		-0.0267212	0	0.00526382
+	}
+}
+{Volume "shieldr1"
+	{Box 0.7 20.188 12.0762}
+	{Bone "shieldr1"}
+	{Matrix34
+		0	-1	0.00051013
+		1	0	0
+		0	0.00051013	1
+		0	-1.13551	-0.000301847
+	}
+}
+{Volume "shieldr2"
+	{Box 0.7 14.11 12.0762}
+	{Bone "shieldr2"}
+	{Matrix34
+		0	-1	0.000398057
+		1	0	0
+		0	0.000398057	1
+		0	-1.13594	-0.000235358
+	}
+}
+{Volume "shieldr3"
+	{Box 0.7 14.06 12.0762}
+	{Bone "shieldr3"}
+	{Matrix34
+		0	-1	0.000404722
+		1	0	0
+		0	0.000404722	1
+		0	-1.13592	-0.00023931
+	}
+}
+{Volume "shieldr4"
+	{Box 0.7 13.9 12.0763}
+	{Bone "shieldr4"}
+	{Matrix34
+		0	-1	0.000394029
+		1	0	0
+		0	0.000394029	1
+		0	-1.13596	-0.00023297
+	}
+}
+{Volume "shieldr5"
+	{Box 0.7 13.63 12.0762}
+	{Bone "shieldr5"}
+	{Matrix34
+		0	-1	0.000402539
+		1	0	0
+		0	0.000402539	1
+		0	-1.13593	-0.000238015
+	}
+}
+{Volume "shieldr6"
+	{Box 0.7 32.86 11.52}
+	{Bone "shieldr6"}
+	{Matrix34
+		0	-1	0
+		1	0	0
+		0	0	1
+		0	-0.135	0
+	}
+}
+{Volume "shieldr7"
+	{Box 0.7 37.02 11.52}
+	{Bone "shieldr7"}
+	{Matrix34
+		0	-1	0
+		1	0	0
+		0	0	1
+		0	-0.0349998	0
+	}
+}
+{Volume "shieldr8"
+	{Box 0.7 29.7 11.52}
+	{Bone "shieldr8"}
+	{Matrix34
+		0	-1	0
+		1	0	0
+		0	0	1
+		0	-0.0950015	0
+	}
+}
+{Volume "shieldr9"
+	{Box 0.7 8.98 8.48}
+	{Bone "shieldr9"}
+	{Matrix34
+		0	1	0
+		1	0	0
+		0	0	-1
+		0	-0.139999	0
+	}
+}
+{Volume "shieldr10"
+	{Box 0.7 21.08 8.48}
+	{Bone "shieldr10"}
+	{Matrix34
+		0	1	0
+		1	0	0
+		0	0	-1
+		0	0.135646	0
+	}
+}
+{Volume "shieldr11"
+	{Box 0.7 17.98 8.48}
+	{Bone "shieldr11"}
+	{Matrix34
+		0	1	0
+		1	0	0
+		0	0	-1
+		0	0.135646	0
+	}
+}
+{Volume "shieldr12"
+	{Polyhedron "shieldr12.vol"}
+	{Bone "shieldr12"}
+	{Position 0.00106675	0.00150004	0.000499416}
+}
+{Volume "shieldr13"
+	{Box 0.7 14.4 4.99964}
+	{Bone "shieldr13"}
+	{Matrix34
+		0.850265	0	-0.526355
+		0	1	0
+		0.526355	0	0.850265
+		-0.0267212	0	0.00526382
+	}
+}
+{Volume "d_a63"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a63"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a63"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a63"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a64"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a64"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a64"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a64"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a65"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a65"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a65"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a65"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a66"
+	{Box 1.61632 5.49 5.46696}
+	{Bone "d_a66"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a66"
+	{Box 1.61632 5.49 5.46696}
+	{Bone "d_a66"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a67"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a67"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a67"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a67"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a68"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a68"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a68"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a68"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a69"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a69"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a69"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a69"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a70"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a70"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a70"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a70"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a71"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a71"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a71"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a71"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a72"
+	{Box 1.37 5.51 5.29}
+	{Bone "d_a72"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a72"
+	{Box 1.37 5.51 5.29}
+	{Bone "d_a72"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a73"
+	{Box 1.37 5.51 5.29}
+	{Bone "d_a73"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a73"
+	{Box 1.37 5.51 5.29}
+	{Bone "d_a73"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a74"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a74"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a74"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a74"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a75"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a75"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a75"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a75"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a76"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a76"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a76"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a76"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a77"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a77"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a77"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a77"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a78"
+	{Box 1.37 5.53 5.29}
+	{Bone "d_a78"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a78"
+	{Box 1.37 5.53 5.29}
+	{Bone "d_a78"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a79"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a79"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a79"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a79"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a80"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a80"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a80"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a80"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a81"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a81"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a81"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a81"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a82"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a82"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a82"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a82"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a83"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a83"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a83"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a83"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a84"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a84"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a84"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a84"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a85"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a85"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a85"
+	{Box 1.37 5.47 5.29}
+	{Bone "d_a85"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a86"
+	{Polyhedron "d_a86.vol"}
+	{Bone "d_a86"}
+	{Position 0.0188567	0.0027222	0.00786517}
+}
+{Volume "comp_d_a86"
+	{Polyhedron "comp_d_a86.vol"}
+	{Bone "d_a86"}
+	{Position 0.0200093	0.000494135	0.00710915}
+}
+{Volume "d_a87"
+	{Box 1.64498 2.71 11.1446}
+	{Bone "d_a87"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a87"
+	{Box 1.64498 2.71 11.1446}
+	{Bone "d_a87"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a88"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a88"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a88"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a88"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a89"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a89"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a89"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a89"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a90"
+	{Box 1.37 5.53 5.29}
+	{Bone "d_a90"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a90"
+	{Box 1.37 5.53 5.29}
+	{Bone "d_a90"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a91"
+	{Box 1.37 5.51 5.29}
+	{Bone "d_a91"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a91"
+	{Box 1.37 5.51 5.29}
+	{Bone "d_a91"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a92"
+	{Box 1.37 5.53 5.29}
+	{Bone "d_a92"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a92"
+	{Box 1.37 5.53 5.29}
+	{Bone "d_a92"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a93"
+	{Box 1.37 5.51 5.29}
+	{Bone "d_a93"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a93"
+	{Box 1.37 5.51 5.29}
+	{Bone "d_a93"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a94"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a94"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a94"
+	{Box 1.37 5.49 5.29}
+	{Bone "d_a94"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a95"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a95"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a95"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a95"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a96"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a96"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a96"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a96"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a97"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a97"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a97"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a97"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a98"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a98"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a98"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a98"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a99"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a99"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a99"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a99"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a100"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a100"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a100"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a100"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a101"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a101"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a101"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a101"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a102"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a102"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a102"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a102"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a103"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a103"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a103"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a103"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a104"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a104"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a104"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a104"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a105"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a105"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a105"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a105"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a106"
+	{Box 1.37 2.71 11.79}
+	{Bone "d_a106"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a106"
+	{Box 1.37 2.71 11.79}
+	{Bone "d_a106"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a107"
+	{Box 1.37 2.71 11.53}
+	{Bone "d_a107"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a107"
+	{Box 1.37 2.71 11.53}
+	{Bone "d_a107"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a108"
+	{Box 1.37 2.71 11.79}
+	{Bone "d_a108"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a108"
+	{Box 1.37 2.71 11.79}
+	{Bone "d_a108"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a109"
+	{Box 1.37 2.71 11.77}
+	{Bone "d_a109"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a109"
+	{Box 1.37 2.71 11.77}
+	{Bone "d_a109"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a110"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a110"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a110"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a110"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a111"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a111"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a111"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a111"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a112"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a112"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a112"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a112"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a113"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a113"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a113"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a113"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a114"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a114"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a114"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a114"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a115"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a115"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a115"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a115"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a116"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a116"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a116"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a116"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a117"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a117"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a117"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a117"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a118"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a118"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a118"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a118"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a119"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a119"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a119"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a119"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a120"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a120"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a120"
+	{Box 1.45023 8.48144 5.29}
+	{Bone "d_a120"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a121"
+	{Box 1.37 2.71 11.79}
+	{Bone "d_a121"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a121"
+	{Box 1.37 2.71 11.79}
+	{Bone "d_a121"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a122"
+	{Box 1.37 2.71 11.53}
+	{Bone "d_a122"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a122"
+	{Box 1.37 2.71 11.53}
+	{Bone "d_a122"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a123"
+	{Box 1.37 2.71 11.79}
+	{Bone "d_a123"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a123"
+	{Box 1.37 2.71 11.79}
+	{Bone "d_a123"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a124"
+	{Box 1.37 2.71 11.77}
+	{Bone "d_a124"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a124"
+	{Box 1.37 2.71 11.77}
+	{Bone "d_a124"}
+	{Matrix34
+		0.999999	0	0
+		0	0.999999	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_armor_body"
+	{Box 27.6 40.8 0.1}
+	{Bone "body_systems"}
+	{Matrix34
+		0.923683	0	-0.383157
+		0	1	0
+		0.383157	0	0.923683
+		45.6701	0	2.84579
+	}
+}
+{Volume "engine"
+	{Box 23.2 38.8 15}
+	{Bone "engine"}
+	{Position -1.4	0	-4.9}
+}
+{Volume "transmission"
+	{Box 5.2 36 7.2}
+	{Bone "body_systems"}
+	{Position -54.6	0	0.4}
+}
+{Volume "ammo_storage_main"
+	{Cylinder 18.8 10.4}
+	{Bone "body_systems"}
+	{Position -1.8	0	-3.6}
+}
+{Volume "ammo_storage_main1"
+	{Box 13.8 8 8}
+	{Bone "body_systems"}
+	{Position 28.9	-13.2	-4.6}
+}
+{Volume "fuel_tank_internal_a"
+	{Box 22.2 9.8 11.8}
+	{Bone "body_systems"}
+	{Position 35.9	12.7	-3.5}
+}
+{Volume "fuel_tank_internal_b"
+	{Box 22.4 9.8 11.8}
+	{Bone "body_systems"}
+	{Position 35.8	-13.1	-3.5}
+}
+{Volume "driver_place"
+	{Box 16 10 13.4}
+	{Bone "body_systems"}
+	{Position 30.6	0	-1.7}
+}
+{Volume "driver_panel"
+	{Box 2.6 16 5.6}
+	{Bone "body_systems"}
+	{Position 41.1	0	-0.4}
+}
+{Volume "driver_triplex"
+	{Box 1.8 5.4 1.6}
+	{Bone "body_systems"}
+	{Position 34.9	0.1	8.2}
+}
+{Volume "ppu"
+	{Box 2 6.8 5.6}
+	{Bone "body_systems"}
+	{Position 40.8	-4.8	-6.4}
+}
+{Volume "ppu1"
+	{Box 13.8 2 6.6}
+	{Bone "body_systems"}
+	{Position 30.9	6.6	-6.1}
+}
+{Volume "panel_engine_connectors"
+	{Box 75.6 6 1.4}
+	{Bone "body_systems"}
+	{Position 8.2	0	-8.3}
+}
+{Volume "front_wheels"
+	{Box 2.8 41.2 2.4}
+	{Bone "body_systems"}
+	{Position 54.6	0	-2.8}
+}
+{Volume "turret_ring2"
+	{Cylinder 20 1.6}
+	{Bone "body"}
+	{Position -1.8	0	7.7}
+}
+{Volume "recoil_gun_front"
+	{Polyhedron "recoil_gun_front.vol"}
+	{Bone "body_systems"}
+	{Position 7.73738	0	-14.4}
+}
+{Volume "recoil_gun_left"
+	{Polyhedron "recoil_gun_left.vol"}
+	{Bone "body_systems"}
+	{Position -1.8	9.53738	-14.4}
+}
+{Volume "recoil_gun_back"
+	{Polyhedron "recoil_gun_back.vol"}
+	{Bone "body_systems"}
+	{Position -11.3374	0	-14.4}
+}
+{Volume "recoil_gun_right"
+	{Polyhedron "recoil_gun_right.vol"}
+	{Bone "body_systems"}
+	{Position -1.8	-9.53738	-14.4}
+}
+{Volume "body"
+	{Polyhedron "body.vol"}
+	{Bone "body"}
+	{Position 0.7	0	0.5}
+}
+{Volume "turret"
+	{Polyhedron "turret.vol"}
+	{Bone "turret"}
+	{Position -0.72	0.752	7.36}
+}
+{Volume "gun"
+	{Cylinder 2 78.9266}
+	{Bone "gun"}
+	{Matrix34
+		0	0	-1
+		0	1	0
+		1	0	0
+		17.4633	0	0
+	}
+}
+{Volume "d_a33"
+	{Polyhedron "d_a33.vol"}
+	{Bone "d_a33"}
+	{Position 0.651438	0.00261784	-0.203514}
+}
+{Volume "comp_d_a33"
+	{Polyhedron "comp_d_a33.vol"}
+	{Bone "d_a33"}
+	{Position 0.649302	0	-0.20465}
+}
+{Volume "d_a34"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a34"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a34"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a34"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a35"
+	{Polyhedron "d_a35.vol"}
+	{Bone "d_a35"}
+	{Position 0.653082	0.000442526	-0.200677}
+}
+{Volume "comp_d_a35"
+	{Polyhedron "comp_d_a35.vol"}
+	{Bone "d_a35"}
+	{Position 0.650281	0.00432194	-0.201713}
+}
+{Volume "d_a36"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a36"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a36"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a36"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a37"
+	{Polyhedron "d_a37.vol"}
+	{Bone "d_a37"}
+	{Position 0.652579	0.00161228	-0.201643}
+}
+{Volume "comp_d_a37"
+	{Polyhedron "comp_d_a37.vol"}
+	{Bone "d_a37"}
+	{Position 0.651621	-0.000314464	-0.203626}
+}
+{Volume "d_a39"
+	{Polyhedron "d_a39.vol"}
+	{Bone "d_a39"}
+	{Position 0.652748	-0.000557429	-0.206612}
+}
+{Volume "comp_d_a39"
+	{Polyhedron "comp_d_a39.vol"}
+	{Bone "d_a39"}
+	{Position 0.654197	0.00216398	-0.198614}
+}
+{Volume "d_a40"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a40"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a40"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a40"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a41"
+	{Polyhedron "d_a41.vol"}
+	{Bone "d_a41"}
+	{Position 0.649826	0.00151881	-0.199227}
+}
+{Volume "comp_d_a41"
+	{Polyhedron "comp_d_a41.vol"}
+	{Bone "d_a41"}
+	{Position 0.65122	-0.0023823	-0.20057}
+}
+{Volume "d_a42"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a42"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a42"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a42"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a43"
+	{Polyhedron "d_a43.vol"}
+	{Bone "d_a43"}
+	{Position 0.652241	0.00209208	-0.204517}
+}
+{Volume "comp_d_a43"
+	{Polyhedron "comp_d_a43.vol"}
+	{Bone "d_a43"}
+	{Position 0.653707	-0.00297445	-0.207352}
+}
+{Volume "d_a44"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a44"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a44"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a44"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a45"
+	{Polyhedron "d_a45.vol"}
+	{Bone "d_a45"}
+	{Position 0.651946	-0.00164247	-0.197836}
+}
+{Volume "comp_d_a45"
+	{Polyhedron "comp_d_a45.vol"}
+	{Bone "d_a45"}
+	{Position 0.652691	-0.000304737	-0.199637}
+}
+{Volume "d_a46"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a46"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a46"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a46"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a47"
+	{Polyhedron "d_a47.vol"}
+	{Bone "d_a47"}
+	{Position 0.650324	-0.00322623	-0.198545}
+}
+{Volume "comp_d_a47"
+	{Polyhedron "comp_d_a47.vol"}
+	{Bone "d_a47"}
+	{Position 0.653545	-0.00277246	-0.201461}
+}
+{Volume "d_a48"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a48"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a48"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a48"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a49"
+	{Polyhedron "d_a49.vol"}
+	{Bone "d_a49"}
+	{Position 0.653325	0.00306642	-0.200969}
+}
+{Volume "comp_d_a49"
+	{Polyhedron "comp_d_a49.vol"}
+	{Bone "d_a49"}
+	{Position 0.648396	-0.00250421	-0.201724}
+}
+{Volume "d_a50"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a50"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a50"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a50"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a1"
+	{Polyhedron "d_a1.vol"}
+	{Bone "d_a1"}
+	{Position 0.651438	0.00261784	-0.203514}
+}
+{Volume "comp_d_a1"
+	{Polyhedron "comp_d_a1.vol"}
+	{Bone "d_a1"}
+	{Position 0.649302	0	-0.20465}
+}
+{Volume "d_a2"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a2"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a2"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a2"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a3"
+	{Polyhedron "d_a3.vol"}
+	{Bone "d_a3"}
+	{Position 0.653082	0.000442526	-0.200677}
+}
+{Volume "comp_d_a3"
+	{Polyhedron "comp_d_a3.vol"}
+	{Bone "d_a3"}
+	{Position 0.650281	0.00432194	-0.201713}
+}
+{Volume "d_a4"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a4"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a4"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a4"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a5"
+	{Polyhedron "d_a5.vol"}
+	{Bone "d_a5"}
+	{Position 0.652579	0.00161228	-0.201643}
+}
+{Volume "comp_d_a5"
+	{Polyhedron "comp_d_a5.vol"}
+	{Bone "d_a5"}
+	{Position 0.651621	-0.000314464	-0.203626}
+}
+{Volume "d_a6"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a6"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a6"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a6"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a7"
+	{Polyhedron "d_a7.vol"}
+	{Bone "d_a7"}
+	{Position 0.652748	-0.000557429	-0.206612}
+}
+{Volume "comp_d_a7"
+	{Polyhedron "comp_d_a7.vol"}
+	{Bone "d_a7"}
+	{Position 0.654197	0.00216398	-0.198614}
+}
+{Volume "d_a8"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a8"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a8"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a8"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a9"
+	{Polyhedron "d_a9.vol"}
+	{Bone "d_a9"}
+	{Position 0.649826	0.00151881	-0.199227}
+}
+{Volume "comp_d_a9"
+	{Polyhedron "comp_d_a9.vol"}
+	{Bone "d_a9"}
+	{Position 0.65122	-0.0023823	-0.20057}
+}
+{Volume "d_a10"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a10"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a10"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a10"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a11"
+	{Polyhedron "d_a11.vol"}
+	{Bone "d_a11"}
+	{Position 0.652241	0.00209208	-0.204517}
+}
+{Volume "comp_d_a11"
+	{Polyhedron "comp_d_a11.vol"}
+	{Bone "d_a11"}
+	{Position 0.653707	-0.00297445	-0.207352}
+}
+{Volume "d_a12"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a12"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a12"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a12"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a13"
+	{Polyhedron "d_a13.vol"}
+	{Bone "d_a13"}
+	{Position 0.651946	-0.00164247	-0.197836}
+}
+{Volume "comp_d_a13"
+	{Polyhedron "comp_d_a13.vol"}
+	{Bone "d_a13"}
+	{Position 0.652691	-0.000304737	-0.199637}
+}
+{Volume "d_a14"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a14"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a14"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a14"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a15"
+	{Polyhedron "d_a15.vol"}
+	{Bone "d_a15"}
+	{Position 0.650324	-0.00322623	-0.198545}
+}
+{Volume "comp_d_a15"
+	{Polyhedron "comp_d_a15.vol"}
+	{Bone "d_a15"}
+	{Position 0.653545	-0.00277246	-0.201461}
+}
+{Volume "d_a16"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a16"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "comp_d_a16"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a16"}
+	{Matrix34
+		1	0	0
+		0	1	0
+		0	0	1
+		0	0	0
+	}
+}
+{Volume "d_a17"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a17"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a17"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a17"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "d_a18"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a18"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_d_a18"
+	{Box 1.37 2.71 5.29}
+	{Bone "d_a18"}
+	{Matrix34
+		0.999999	0	0
+		0	1	0
+		0	0	0.999999
+		0	0	0
+	}
+}
+{Volume "comp_armor_turret"
+	{Box 0.1 21.2151 6.8}
+	{Bone "turret_systems"}
+	{Matrix34
+		0.716471	0.697617	0
+		-0.697617	0.716471	0
+		0	0	1
+		15.4598	15.6371	-0.4
+	}
+}
+{Volume "comp_armor_turret1"
+	{Box 0.1 21.2151 6.8}
+	{Bone "turret_systems"}
+	{Matrix34
+		0.716471	-0.697617	0
+		0.697617	0.716471	0
+		0	0	1
+		15.4598	-15.6371	-0.4
+	}
+}
+{Volume "gunner_place"
+	{Box 9.8 10 20.8}
+	{Bone "turret_systems"}
+	{Position 3.9	11.8	-5.6}
+}
+{Volume "commander_place"
+	{Box 9.8 10 22}
+	{Bone "turret_systems"}
+	{Position -9.5	11.4	-5}
+}
+{Volume "charger_place"
+	{Box 10 10 22}
+	{Bone "turret_systems"}
+	{Position -7	-11.4	-5}
+}
+{Volume "commander_triplex"
+	{Box 6.8 9.6 2.8}
+	{Bone "turret_systems"}
+	{Position -6.6	11.2	10.6}
+}
+{Volume "turret_move_engine"
+	{Box 4 4 4}
+	{Bone "turret_systems"}
+	{Position 8.8	14	-2}
+}
+{Volume "ammo_storage_mgun"
+	{Box 4 4.8 4}
+	{Bone "turret_systems"}
+	{Position -17.6	-9.6	0}
+}
+{Volume "ammo_storage_mgun1"
+	{Box 4.8 4.4 4}
+	{Bone "turret_systems"}
+	{Position -5.6	-17.4	-1.2}
+}
+{Volume "turret_ring"
+	{Cylinder 19.2 1.2}
+	{Bone "turret_systems"}
+	{Position -1.8	0	-5}
+}
+{Volume "stabilizer"
+	{Box 19.4 8 6.4}
+	{Bone "gun_rot"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		-13.1	0.02	0
+	}
+}
+{Volume "mgun"
+	{Box 12.4 1.4 1.4}
+	{Bone "gun_rot"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		-3.8	1.62	6.84
+	}
+}
+{Volume "mgun2"
+	{Box 29.7897 2.8 3.6}
+	{Bone "mgun"}
+	{Position 0.753247	-0.6	1.1}
+}
+{Volume "ammo_mgun"
+	{Box 3.4 6.4 5}
+	{Bone "mgun_rot"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		5.68	0.58	-4.98
+	}
+}
+{Volume "fuel_tank_internal_c"
+	{Box 50 5.2 6}
+	{Bone "body_systems"}
+	{Position 4	17	3.4}
+}
+{Volume "fuel_tank_internal_d"
+	{Box 50 5.2 6}
+	{Bone "body_systems"}
+	{Position 4	-17	3.4}
+}

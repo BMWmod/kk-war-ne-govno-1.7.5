@@ -70,10 +70,12 @@
 {"2k12_kub"								"<c(FFFFFF)e(shadow)>2П25 КУБ</c>"}
 {"milan_stan_2"								"<c(FFFFFF)e(shadow)>MILAN-ER</c>"}
 {"t64-55"								"<c(FFFFFF)e(shadow)>Т-64-55</c>"}
+{"t64-55_v2"								"<c(FFFFFF)e(shadow)>Т-64-55</c>"}
 {"dozor-b_1"								"<c(FFFFFF)e(shadow)>Дозор-Б</c>"}
 {"brdm2grom"								"<c(FFFFFF)e(shadow)>БРДМ-2 С 2А28</c>"}
 {"brdm_zu"								"<c(FFFFFF)e(shadow)>БРДМ-2 С ЗУ-23</c>"}
 {"t-64b_ser"								"<c(FFFFFF)e(shadow)>T-64Б Сосна обр.1980</c>"}
+{"t-64b_ser_v2"								"<c(FFFFFF)e(shadow)>T-64Б Сосна обр.1980</c>"}
 {"9k33_osa_akm"						"<c(FFFFFF)e(shadow)>Оса</c>"}
 {"9k33_osa_akm_isis"						"<c(FFFFFF)e(shadow)>Оса</c>"}
 
@@ -1376,7 +1378,10 @@
 				{"t-64bv_ukr_v2"								"<c(FFFFFF)e(shadow)>T-64БВ Скиф</c>"}
 				{"t-64bv_v2"								"<c(FFFFFF)e(shadow)>T-64БВ Скиф</c>"}
 				{"t-64bm1"								"<c(FFFFFF)e(shadow)>T-64БМ1 Булат</c>"}
+				{"t-64bm1_ukr_v2"								"<c(FFFFFF)e(shadow)>T-64БМ1 Булат</c>"}
+				{"t-64bm1_v2"								"<c(FFFFFF)e(shadow)>T-64БМ1 Булат</c>"}
 				{"t-64bm2"								"<c(FFFFFF)e(shadow)>T-64БМ2 Булат</c>"}
+				{"t-64bm2_v2"								"<c(FFFFFF)e(shadow)>T-64БМ2 Булат</c>"}
 			;usa
 				;ags
 					{"ags"								"<c(FFFFFF)e(shadow)>TCM-AGS</c>"}
