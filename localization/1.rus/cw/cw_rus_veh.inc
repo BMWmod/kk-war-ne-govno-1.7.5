@@ -558,6 +558,7 @@
 				{"lars2"								"<c(FFFFFF)e(shadow)>LARS 2</c>"}
 				{"lars2_v2"								"<c(FFFFFF)e(shadow)>LARS 2</c>"}
 				{"pzh2000"								"<c(FFFFFF)e(shadow)>PzH 2000 A1</c>"}
+				{"pzh2000_ua"								"<c(FFFFFF)e(shadow)>PzH 2000 A1</c>"}
 			;rus
 				;9k72
 					{"9k72"								"<c(FFFFFF)e(shadow)>9К72 Эльбрус</c>"}
@@ -649,6 +650,7 @@
 					{"boxer_gun_noptur"					"<c(FFFFFF)e(shadow)>Boxer Block 1</c>"}
 				;fennek
 					{"fennek"							"<c(FFFFFF)e(shadow)>KWM Fennek ККП</c>"}
+					{"fennek_ukr"							"<c(FFFFFF)e(shadow)>KWM Fennek ККП</c>"}
 					{"fennek_gmg"						"<c(FFFFFF)e(shadow)>KWM Fennek АГС</c>"}
 				;tpz1a6
 					{"tpz1a6"							"<c(FFFFFF)e(shadow)>TpZ 1A6 Fuchs</c>"}
@@ -1268,6 +1270,7 @@
 					{"leopard_2a7plus"					"<c(FFFFFF)e(shadow)>Leopard 2A7+</c>"}
 					{"leopard_2a7plus_gmg"				"<c(FFFFFF)e(shadow)>Leopard 2A7+</c>"}
 				{"gepard"								"<c(FFFFFF)e(shadow)>Flakpanzer Gepard</c>"}
+				{"gepard_ua"								"<c(FFFFFF)e(shadow)>Flakpanzer Gepard</c>"}
 			;idf
 				;merkava_mk4
 					{"merkava_mk4"						"<c(FFFFFF)e(shadow)>Merkava Mk4</c>"}
