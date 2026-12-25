@@ -1740,6 +1740,7 @@
 {"boragh_irn" "<c(FFFFFF)e(shadow)>Boragh с ДШК</c>"}
 {"boragh_irn_v2" "<c(FFFFFF)e(shadow)>Boragh с ДШК</c>"}
 {"fajr5_irn" "<c(FFFFFF)e(shadow)>Fajr-5</c>"}
+{"fajr5_irn_v2" "<c(FFFFFF)e(shadow)>Fajr-5</c>"}
 {"ababil_t_irn" "<c(FFFFFF)e(shadow)>ПУ Ababil-T</c>"}
 {"hadid110_irn" "<c(FFFFFF)e(shadow)>ПУ Hadid-110 «Далаху»</c>"}
 {"ababil_t_irn_loaded" "<c(FFFFFF)e(shadow)>Ababil-T для направляющей</c>"}

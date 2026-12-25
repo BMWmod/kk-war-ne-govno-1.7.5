@@ -1856,6 +1856,7 @@
 {"boragh_irn_v2" "<c(FFFF00)e(shadow)>Гусеничный бронетранспортёр</c>"}
 {"boragh_irni" "<c(FFFF00)e(shadow)>БТР с отделением мотопехоты</c>"}
 {"fajr5_irn" "<c(FFFF00)e(shadow)>333-мм тяжёлая РСЗО</c>"}
+{"fajr5_irn_v2" "<c(FFFF00)e(shadow)>333-мм тяжёлая РСЗО</c>"}
 {"ababil_t_irn" "<c(FFFF00)e(shadow)>ПУ лёгкого БПЛА с тепловизором</c>"}
 {"hadid110_irn" "<c(FFFF00)e(shadow)>Наземная ПУ реактивного БПЛА</c>"}
 {"ababil_t_irn_air" "<c(FFFF00)e(shadow)>Лёгкий барражирующий боеприпас</c>"}
