@@ -1720,6 +1720,7 @@
 {"hm20_irn_v2" "<c(FFFFFF)e(shadow)>Hadid HM-20</c>"}
 {"mig29a_irn" "<c(FFFFFF)e(shadow)>МиГ-29А УРВВ</c>"}
 {"sam358_irn" "<c(FFFFFF)e(shadow)>Aras-2 · ЗРК 358</c>"}
+{"sam358_irn_v2" "<c(FFFFFF)e(shadow)>Aras-2 · ЗРК 358</c>"}
 {"sam358_irn_loaded" "<c(FFFFFF)e(shadow)>Перехватчик 358 с ускорителем</c>"}
 {"sam358_irn_air" "<c(FFFFFF)e(shadow)>Перехватчик 358</c>"}
 {"sam358_irn_carrier" "<c(FFFFFF)e(shadow)>ЗУР 358</c>"}
@@ -1801,6 +1802,7 @@
 {"t72s_irn" "<c(FFFFFF)e(shadow)>Т-72С</c>"}
 {"samavat_irn" "<c(FFFFFF)e(shadow)>Samavat 35 мм с тягачом</c>"}
 {"majid_aras_irn" "<c(FFFFFF)e(shadow)>Маджид на Aras-2</c>"}
+{"majid_aras_irn_v2" "<c(FFFFFF)e(shadow)>Маджид на Aras-2</c>"}
 {"tor_m1_irn" "<c(FFFFFF)e(shadow)>Тор-М1</c>"}
 {"ababil3_aa_irn" "<c(FFFFFF)e(shadow)>Ababil-3 Разведчик</c>"}
 {"qaem_irn" "<c(FFFFFF)e(shadow)>Qaem</c>"}

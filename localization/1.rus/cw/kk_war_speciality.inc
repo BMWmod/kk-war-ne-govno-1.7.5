@@ -1843,6 +1843,7 @@
 {"hm20_irn_v2" "<c(FFFF00)e(shadow)>122-мм РСЗО</c>"}
 {"mig29a_irn" "<c(FFFF00)e(shadow)>Истребитель ПВО</c>"}
 {"sam358_irn" "<c(FFFF00)e(shadow)>ЗРК с самонаведением ракет</c>"}
+{"sam358_irn_v2" "<c(FFFF00)e(shadow)>ЗРК с самонаведением ракет</c>"}
 {"sam358_irn_air" "<c(FFFF00)e(shadow)>Одноразовый перехватчик БПЛА</c>"}
 {"shahed136_rail_irn" "<c(FFFF00)e(shadow)>ПУ тяжёлого барражирующего боеприпаса</c>"}
 {"shahed136_rail_irn_air" "<c(FFFF00)e(shadow)>Барражирующий боеприпас</c>"}
@@ -1917,6 +1918,7 @@
 {"t72s_irn" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
 {"samavat_irn" "<c(FFFF00)e(shadow)>Спаренная буксируемая зенитная установка</c>"}
 {"majid_aras_irn" "<c(FFFF00)e(shadow)>ЗРК ближнего действия</c>"}
+{"majid_aras_irn_v2" "<c(FFFF00)e(shadow)>ЗРК ближнего действия</c>"}
 {"tor_m1_irn" "<c(FFFF00)e(shadow)>Зенитный ракетный комплекс</c>"}
 {"ababil3_aa_irn" "<c(FFFF00)e(shadow)>Разведчик с круговым обзором и бомбами Qaem</c>"}
 {"su22m4_irn" "<c(FFFF00)e(shadow)>Штурмовик</c>"}
