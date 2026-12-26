@@ -1,0 +1,87 @@
+{ArmoredCar
+    (include "/properties/tank.ext")
+    (include "/properties/shadow/tank.inc" scale(1.1))
+    (include "/properties/selection/vehicle.inc" scale(1.1))
+
+    {props "medium_M" "vision_lev03" "nso_ur77" "amphibia"}
+    {targetClass "light_tank"}
+    {PatherID "amphibia"}
+    ("armor_light" turret(12 12 12 10) body(15 12 10 8))
+    ("armor_engine" t(20))
+
+    ; Set the 2S1 armour defaults here as well for volume initialization, before AAS applies its settings.
+    {volume "body" {thickness 12 {front 15} {rear 10} {top 8} {bottom 8}}}
+    {volume "turret" {thickness 12 {top 10} {bottom 10}}}
+    {volume "driver_panel" {thickness 8}}
+    {volume "transmission" {thickness 8}}
+    {volume "panel_engine_connectors" {thickness 7}}
+    {volume "front_wheels" {thickness 15}}
+    {volume "front_wheels1" {thickness 15}}
+    {volume "ppu" {thickness 7}}
+    {volume "driver_triplex" {thickness 7}}
+    {volume "ammo_storage_main" {thickness 15}}
+    {volume "ammo_storage_main1" {thickness 15}}
+    {volume "fuel_tank_internal_a" {thickness 21}}
+    {volume "fuel_tank_internal_b" {thickness 21}}
+
+    {boarder
+        {anm "driver"
+            {forward {begin "board_pz4_driver"} {end "seat_gunner_stand"}}
+            {reverse {end "board_pz4_driver" -1}}
+        }
+        {anm "left"
+            {forward {begin "board_tank_right"} {end "seat_gunner_stand"}}
+            {reverse {end "emit_tank_2_hold"}}
+        }
+        {anm "right"
+            {forward {begin "board_tank_right"} {end "seat_gunner_stand"}}
+            {reverse {end "emit_tank_1_hold"}}
+        }
+        {door "emit0"}
+        {link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+    }
+    {placer
+        {place "driver" {group "crew"} {visor "driver"}}
+    }
+    ("crew_human" place(gunner) door1(emit1) visor(gunner))
+    {extender "inventory"
+        {box
+            {Size 8 7}
+            {weight 3000}
+            {item "ammo ur_83p_ammo" 1}
+        }
+    }
+    {Weaponry
+        {place "gun"
+            {weapon "weapon ur_83p_wp" filling "ammo ur_83p_ammo" 1}
+            {foresight "foresight1"}
+            {basic}
+            {Rotate}
+            {gunner "gunner"}
+            {charger "gunner"}
+        }
+    }
+    {brain {properties {fire_mode hold}}}
+    {sensor
+        {visor "gunner" {bone "visor1"} {vision "tank_gunner_optic_IR_2g"}}
+        {visor "driver" {bone "visor2"} {vision "tank_driver"}}
+    }
+
+    {mass 15700}
+    {props "gml_drive" "gml_v32"}
+    {Chassis
+        ("tank_trace" fx("tracks_sm") step(0.15) len(2.0))
+        {Locomotion
+            ("CW_track_moveparam" Mass(15.7) Width(3.25) Power(300) Realspeed(52) Gamespeed(32))
+            {RearGears 0.20 0.34}
+        }
+        ("CW_fuelbag" Range(500) Fuelvolume(830))
+        ("CW_speed_lev" Gamespeed(41))
+    }
+    {props "cwfs_fuel_800"}
+    ("CW_amphibia" Waterline(1.2))
+    ("two_headlights")
+    {Extension "nso_ur77.mdl"}
+    ("missile_aimpoint_tanksize")
+    ("cwts_buksir")
+}

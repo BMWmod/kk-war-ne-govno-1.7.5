@@ -1,0 +1,92 @@
+{entity
+	(include "/properties/cannon.ext")
+	(include "/properties/shadow/tank.inc" scale(0.5))
+	{props "vehicle" "cannon" "wheeled" "vision_lev04_can" "round_sandbag2"}
+	{PatherId "cannon.small"}
+	("armor_medium")
+
+	{volume "wheelleft1" {thickness 9} {tags "wheelleft"} {component "wheelleft"}}
+	{volume "standl" {thickness 4}}
+	{volume "shieldl" {thickness 5}}
+	{volume "wheelright1" {thickness 9} {tags "wheelright"} {component "wheelright"}}
+	{volume "standr" {thickness 4}}
+	{volume "shieldr" {thickness 5}}
+	{volume "body" {thickness 4} {tags "body"} {component "body"}}
+	{volume "turret" {thickness 3} {tags "turret"} {component "turret"}}
+	{volume "gun" {thickness 3} {tags "gun"} {component "gun"}}
+	{volume "gun2" {thickness 3} {tags "gun"} {component "gun"}}
+	{volume "gun_breech" {thickness 3} {tags "gun"} {component "gun"}}
+	{volume "body_disc" {thickness 4} {tags "body"} {component "body"}}
+
+	("wheel" args "wheelright")
+	("wheel" args "wheelleft")
+	("crew_wheeled_gun")
+	{boarder
+		{anm "gunner" {forward {end "pose_pak40_gunlayer" 10}}}
+		{anm "commander" {forward {end "pose_pak40_charger" 10}}}
+		{anm "driver1" {forward {end "cannon_pak40_pusher_left" 10}}}
+		{anm "driver2" {forward {end "cannon_pak40_pusher_right" 10}}}
+		{anm "seat1" {forward {end "pose_seat_cannon_left" 10}}}
+		{anm "seat2" {forward {end "pose_seat_cannon_right" 10}}}
+	}
+
+	{extender "inventory"
+		{box
+			{Size 8 10}
+			{weight 2200}
+			{item "ammo bullet120_RUS 120mm_nona fg" 13}
+			{item "ammo bullet120_RUS 120mm_nona rok" 5}
+			{item "ammo bullet120_RUS 120mm_nona tb" 2}
+			{item "ammo bullet120_RUS 120mm_nona cm" 3}
+			{item "sandbag_kit2"}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "120mm_nso_2b16" filling "ammo bullet120_RUS 120mm_nona fg" 1}
+			{RestoreIKAfterAim}
+			{Rotate}
+			("abm_howitzer_rt" rechargetime(7.5))
+		}
+		{place "gun2"
+			{basic}
+			{weapon "120mm_nso_2b16_direct" filling "ammo bullet120_RUS 120mm_nona cm" 1}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{RestoreIKAfterAim}
+			{Rotate}
+			("abm_field_gun")
+		}
+	}
+
+	{mass 1200}
+	{Extension "nso_2b16.mdl"}
+	("missile_aimpoint_wieselsize")
+	(include "/properties/selection/cannon.inc" scale(0.62))
+
+	{bone "basis" {limits} {speed 0.005}}
+	{bone "turret" {limits -30 30} {speed 0.004}}
+	{bone "gun_rot" {limits -7 85} {speed 0.004}}
+
+	{extender "cannon"
+		{animation
+			{switch "close"}
+			{move "cannon_pak40_pusher_left" "cannon_pak40_pusher_right"}
+			{aim "cannon_zis3_gunlayer" ""}
+			{fire "Cannon_gunlayer_fire-alert" "cannon_zis3_charger_fire 0.13"}
+			{reload "" "Cannon_zis3_charger"}
+		}
+		{move {obstacle "close"}}
+		{attack {obstacle "open"}}
+	}
+
+	{Chassis "track"
+		("car_trace" fx("tracewheel03") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("loco_medium")
+	}
+	{sensor
+		{visor "main" {vision "cannon_main-far"} {bone "visor"}}
+		{visor "commander" {vision "cannon_crew"} {bone "visor2"}}
+	}
+}

@@ -5562,3 +5562,4 @@
 (include "falaq2_irn.inc")
 (include "toyota_hilux_v2.inc")
 (include "toyota_hilux_v2_2.inc")
+(include "nso_ratel.inc")

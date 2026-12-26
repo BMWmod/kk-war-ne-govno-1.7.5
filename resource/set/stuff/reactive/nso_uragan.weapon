@@ -1,0 +1,25 @@
+{weapon_bullet
+    {tag "gun" "weapon" "skill_tankgun" "bullet"}
+    ("heavy_artillery")
+    {filling "ammo 9m27f" 16}
+    {fireSound "reactive/bm30_sound_fire"}
+    {burst {min 4} {short 4} {long 4} {noaiming}}
+    {Automatic}
+    {recoveryTime 1.0}
+    (mod "mp"
+        {burst {min 0} {short 1} {long 1} {noaiming}}
+    )
+    {range 400 400}
+    {aimRange 400}
+    {maxRange 400}
+    {rechargeTime 210}
+    ("CW_acc_artillery" mils(8))
+    {Spreading
+        {SpreadPower 1.70}
+        {SpreadXYRatio 1.6}
+    }
+    {gravity 0.89}
+    ("speed_mrls")
+    {cursor "cannon_on_fg_14"}
+    {cursorReloading "cannon_reload_fg_timer_210"}
+}

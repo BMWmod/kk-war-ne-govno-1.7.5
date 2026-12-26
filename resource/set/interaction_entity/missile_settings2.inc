@@ -750,6 +750,7 @@
 	}
 };ручное управление, нет запаса топлива на маневр во избежание фаршотов
 (include "shahed136_rail_irn_terminal.inc")
+(include "nso_nynja_terminal.inc")
 (include "shahed238_prr_irn_terminal.inc")
 (include "arash2_irn_terminal.inc")
 (include "qader_irn_flight.inc")

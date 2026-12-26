@@ -1,0 +1,35 @@
+{entity
+	(include "nso_patriot.inc")
+	{props "with_gun" "truck_mortar"}
+	{targetSelector "cannon_shell"}
+	("crew_human" place(charger) bone(seat01) door(emit3) animation(passenger1))
+	("crew_human" place(seat2) bone(seat02) door(emit4) animation(passenger2))
+	{placer
+		{place "charger" {group "crew"} {visor "driver"}}
+	}
+	{sensor
+		{visor "main" {bone "visor2"} {vision "cannon_crew"}}
+	}
+	{extender "inventory"
+		{box
+			{size 8 8}
+			{weight 5000}
+			{item "ammo 82mm of" 76}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "82mm_2B9" filling "ammo 82mm of" 4}
+			{gunner "gunner"}
+			{charger "charger"}
+			{foresight "foresight1"}
+			{barrels 1}
+			{basic}
+			{StationaryFiring}
+			{RestoreIKAfterAim}
+			("CW_stab_no_stabiliser")
+		}
+	}
+	{Extension "nso_pickup_2b9.mdl"}
+	("missile_aimpoint_tanksize")
+}

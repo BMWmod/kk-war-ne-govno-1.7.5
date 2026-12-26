@@ -5185,3 +5185,5 @@
 (include "khordad15_irn.inc")
 (include "safir74_irn.inc")
 (include "tiam_irn.inc")
+(include "nso_ur77.inc")
+(include "nso_2c23.inc")

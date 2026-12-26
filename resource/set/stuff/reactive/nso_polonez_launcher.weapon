@@ -1,0 +1,25 @@
+{weapon_bullet
+	{tag "gun" "weapon" "skill_tankgun" "bullet"}
+	("heavy_artillery")
+	{filling "ammo nso_a200 fg" 8}
+	{fillingVisible "rocket"}
+	{fireSound "reactive/bm30_sound_fire"}
+	{burst {min 0} {short 1} {long 1} {noaiming}}
+	{Automatic}
+	{recoveryTime 2.5}
+	{rechargeTime 240}
+	{range 655 655}
+	{gravity 0.87}
+	("speed_mrls")
+	{aimtype adaptive}
+	("CW_acc_guided" kvo_meters(5))
+	{Spreading {SpreadXYRatio 1.0}}
+	{cursor "cannon_on_fg_14"}
+	{cursorReloading "cannon_reload_fg_timer_240"}
+	{parameters "nso_a200"
+		{range 535 535}
+		("CW_acc_guided" kvo_meters(5))
+		{cursor "cannon_on_fg_14"}
+		{cursorReloading "cannon_reload_fg_timer_240"}
+	}
+}

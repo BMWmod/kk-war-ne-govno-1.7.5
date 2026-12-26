@@ -6,6 +6,11 @@
 	
 ;foldername
 	{"ammo"
+		{"9m33_rocket" "<c(FFAF00)>Зенитная ракета 9М33<c(FFFFFF)>"}
+		{"nso_ratel_blast" "<c(FFAF00)>Заряд НРТК «Ратель-С»<c(FFFFFF)>"}
+		{"9m27f" "<c(FFAF00)>220-мм осколочно-фугасная ракета 9М27Ф<c(FFFFFF)>"}
+		{"nso_a200 fg" "<c(FFAF00)>Ракета A200<c(FFFFFF)>"}
+		{"nso_a200" "<c(FFAF00)>Ракета A200<c(FFFFFF)>"}
 		{"ababil_t_irn base" "БПЛА Ababil-T"}
 		{"hadid110_irn base" "БПЛА Hadid-110 «Далаху»"}
 		{"ababil_t_irn_impactor" "Боевая часть Ababil-T"}
@@ -233,6 +238,17 @@
 		{"targeting_radar_kub"		"Радар наведения"}
 	}
 	{"weapon"
+		{"120mm_2a60" "<c(FFAF00)>120-мм 2А60 «Нона-СВК»<c(FFFFFF)>"}
+		{"9k33_osa_akm_lu" "<c(FFAF00)>ЗРК 9К33 «Оса-АКМ»<c(FFFFFF)>"}
+		{"nso_msbs_grot" "<c(FFAF00)>MSBS Grot с коллиматорным прицелом<c(FFFFFF)>"}
+		{"nso_maxim_quad" "<c(FFAF00)>Счетверённая 7,62-мм установка «Максим»<c(FFFFFF)>"}
+		{"100mm_nso_bs3" "<c(FFAF00)>100-мм БС-3<c(FFFFFF)>"}
+		{"120mm_nso_2b16" "<c(FFAF00)>120-мм 2Б16 «Нона-К» (навесной огонь)<c(FFFFFF)>"}
+		{"120mm_nso_2b16_direct" "<c(FFAF00)>120-мм 2Б16 «Нона-К» (прямая наводка)<c(FFFFFF)>"}
+		{"nso_nynja_mark" "<c(FFAF00)>Атака SkyRanger Nynja<c(FFFFFF)>"}
+		{"nso_r17_launcher" "<c(FFAF00)>9К72 «Эльбрус» с Р-17 (8Ф44)<c(FFFFFF)>"}
+		{"nso_polonez_launcher" "<c(FFAF00)>В-200 «Полонез»<c(FFFFFF)>"}
+		{"nso_uragan" "<c(FFAF00)>220-мм РСЗО 9К57 «Ураган»<c(FFFFFF)>"}
 		{"ababil_t_irn_cat" "Катапульта Ababil-T"}
 		{"hadid110_irn_cat" "Направляющая Hadid-110"}
 		{"arash2_irn_cat" "Пусковая установка Arash-2 ×5"}
@@ -371,6 +387,7 @@
 		{"bullseye_idf_launcher"		"ПУ <c(00FF00)>M270<c(FFFFFF)> с 2 ракетами<c(FFAF00)> Bullseye"}
 		{"kilshon_rail"		"<c(FFFFFF)>ПУ<c(00FF00)> «Килшон»<c(FFFFFF)> с ракетой<c(FFAF00)> AGM-45 Shrike<c(FFFFFF)>\n дальность - <c(FFAF00)>350<c(FFFFFF)> м.\n - только по работающим радарам - "}
 		{"predator_hawk_launcher"		"ПУ <c(00FF00)>PULS<c(FFFFFF)> с 4 ракетами<c(FFAF00)> Predator Hawk<c(FFFFFF)>\n дальность - <c(FFAF00)>600<c(FFFFFF)> м."}
+		{"nso_ratel_charge" "Заряд «Рателя-С»\n ПКМ по вражеской технике — подрыв при сближении."}
 		{"m113_robot_charge"		"Заряд взрывчатки\n подрыв по приказу атаковать не дальше <c(FFAF00)>7<c(FFFFFF)> м. от цели"}
 		{"switchblade600_cat"		"<c(FFAF00)>Switchblade 600<c(FFFFFF)>"}
 		{"switchblade600_mark"		"<c(FFAF00)>Switchblade 600<c(FFFFFF)> атака цели"}

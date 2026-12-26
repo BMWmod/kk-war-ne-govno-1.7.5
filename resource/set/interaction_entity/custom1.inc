@@ -51,6 +51,8 @@
 	}			
 }
 
+(include "nso_osa.inc")
+
 {"9k33_osa_akm_isis"		
 	("btr80_sound")	  
 
@@ -758,3 +760,50 @@
 (include "m2a2_bradley.inc")
 (include "m2a3_v2.inc")
 (include "roem_idf.inc")
+
+
+{"nso_2s5"
+    ("Shilka_sound")
+    {on spawn
+        {ani_wind "close" begin}
+        {set "nso_2s5_ready" 1}
+        {add_view "exhaust_dark" "engine_steam1" "fxsmoke1"}
+        {add_view "flash_cannon_medium" "nso_2s5_flash" "foresight1"}
+        {add_view "smoke_zenit" "nso_2s5_smoke" "foresight1"}
+    }
+    {on move on
+        {kill_delay "nso_2s5_wait"}
+        {set "nso_2s5_ready" 0}
+        {weapon_work "gun" 0}
+        {ani_play "close" +1 resume}
+    }
+    {on move off
+        {kill_delay "nso_2s5_wait"}
+        {set "nso_2s5_ready" 0}
+        {weapon_work "gun" 0}
+        {ani_play "close" -1 resume}
+        {delay 2.1 "nso_2s5_wait"
+            {set "nso_2s5_ready" 1}
+            {call "nso_2s5_check"}
+        }
+    }
+    {on operatable on {call "nso_2s5_check"}}
+    {on crew in {delay 0.1 {call "nso_2s5_check"}}}
+    {on "nso_2s5_check"
+        {if "nso_2s5_ready"
+            {if operatable {weapon_work "gun" 1}}
+         else {weapon_work "gun" 0}}
+    }
+    {on fire "gun"
+        {ani_wind "recoil" begin}
+        {ani_play "recoil"}
+        {spawn "canon_gaub_fire" "foresight1" x}
+        {spawn "dust_shot_big" "basis"}
+        {view start "nso_2s5_flash"}
+        {delay 0.16
+            {view pause "nso_2s5_flash"}
+            {view start "nso_2s5_smoke"}
+        }
+        {delay 2.16 {view pause "nso_2s5_smoke"}}
+    }
+}

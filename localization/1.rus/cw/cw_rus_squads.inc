@@ -470,36 +470,36 @@
 {"bmp2_newii"						"<c(FFFFFF)e(shadow)>Мотострелки Казахстана на БМП-2</c>"}
 {"bmpti"						"<c(FFFFFF)e(shadow)>БМПТ</c>"}
 ;Ополчение
-{"srbsk_non_mech_peha(srbsk)"						"<c(FFFFFF)e(shadow)>Пехота ополчения</c>"}
+{"srbsk_non_mech_peha(srbsk)"						"<c(FFFFFF)e(shadow)>Пехотное ополчение</c>"}
 {"srbsk_light_peha(srbsk)"						"<c(FFFFFF)e(shadow)>Гражданское ополчение</c>"}
 {"tankman(srbsk)"						"<c(FFFFFF)e(shadow)>Танкисты</c>"}
-{"vehicle_supporter(srbsk)"						"<c(FFFFFF)e(shadow)>Операторы воор./техн.</c>"}
+{"vehicle_supporter(srbsk)"						"<c(FFFFFF)e(shadow)>Операторы вооружения и техники</c>"}
 {"pilot(srbsk)"						"<c(FFFFFF)e(shadow)>Пилот</c>"}
 {"VDV_Z_NEBA_PRIVET(srbsk)"						"<c(FFFFFF)e(shadow)>Отделение ВДВ</c>"}
 {"srusich(srbsk)"						"<c(FFFFFF)e(shadow)>Отделение «Русич»</c>"}
 {"hagy_wagner(srbsk)"						"<c(FFFFFF)e(shadow)>Отделение ЧВК 'Хаги Вагнер групп'</c>"}
 {"geyskie_kazaki(srbsk)"						"<c(FFFFFF)e(shadow)>Казачий отряд</c>"}
 {"btr70i"						"<c(FFFFFF)e(shadow)>Ополченцы на БТР-70</c>"}
-{"btr80_2_newii"						"<c(FFFFFF)e(shadow)>Ополченцы на БТР-80</c>"}
-{"Strela_SERB"						"<c(FFFFFF)e(shadow)>9К35 Стрела-10М3</c>"}
+{"btr80_2_newii"						"<c(FFFFFF)e(shadow)>Пехотное ополчение на БТР-80</c>"}
+{"Strela_SERB"						"<c(FFFFFF)e(shadow)>9К35 «Стрела-10М3»</c>"}
 {"2K22"						"<c(FFFFFF)e(shadow)>2К22 «Тунгуска»</c>"}
-{"ural-4320_fuel_serb"						"<c(FFFFFF)e(shadow)>Топливозаправщик Урал-4320</c>"}
-{"Shilka_SERB"						"<c(FFFFFF)e(shadow)>ЗСУ-23-4 Шилка</c>"}
+{"ural-4320_fuel_serb"						"<c(FFFFFF)e(shadow)>Урал-4320, топливозаправщик</c>"}
+{"Shilka_SERB"						"<c(FFFFFF)e(shadow)>ЗСУ-23-4 «Шилка»</c>"}
 {"pzrk_serbs"						"<c(FFFFFF)e(shadow)>Мобильный отряд ПЗРК</c>"}
 {"uaz469_spg9_serb"						"<c(FFFFFF)e(shadow)>УАЗ-469 с СПГ-9</c>"}
 {"bmd1_inf"						"<c(FFFFFF)e(shadow)>Отделение ВДВ на БМД-1</c>"}
-{"brdm2_atgm_SERB"						"<c(FFFFFF)e(shadow)>9П148 Конкурс</c>"}
-{"bmp2_new2_2"						"<c(FFFFFF)e(shadow)>БМП-2</c>"}
+{"brdm2_atgm_SERB"						"<c(FFFFFF)e(shadow)>БРДМ-2 «Конкурс»</c>"}
+{"bmp2_new2_2"						"<c(FFFFFF)e(shadow)>Штурмовое отделение на БМП-2</c>"}
 {"toyota_hilux_transporti"						"<c(FFFFFF)e(shadow)>Иранские мотострелки на Toyota Hilux</c>"}
 {"toyota_hilux_transporti2"						"<c(FFFFFF)e(shadow)>Иранская ПТ-группа на Toyota Hilux</c>"}
 {"spotter"						"<c(FFFFFF)e(shadow)>Операторы FPV-дронов на Toyota Hilux</c>"}
-{"2c3_akaciyarus"						"<c(FFFFFF)e(shadow)>2С3 Акация</c>"}
-{"ural_grad_ser"						"<c(FFFFFF)e(shadow)>9К51 «Град»</c>"}
-{"2c4_tulpan_ser"						"<c(FFFFFF)e(shadow)>2С4 Тюльпан</c>"}
-{"su-25sm_support_light_ser"						"<c(FFFFFF)e(shadow)>Су-25СМ поддержки легкий</c>"}
-{"chekan_i"						"<c(FFFFFF)e(shadow)>Отделение «Русич» на «Чекане»</c>"}
+{"2c3_akaciyarus"						"<c(FFFFFF)e(shadow)>152-мм 2С3 «Акация»</c>"}
+{"ural_grad_ser"						"<c(FFFFFF)e(shadow)>БМ-21 «Град»</c>"}
+{"2c4_tulpan_ser"						"<c(FFFFFF)e(shadow)>2С4 «Тюльпан»</c>"}
+{"su-25sm_support_light_ser"						"<c(FFFFFF)e(shadow)>Су-25 ЧВК</c>"}
+{"chekan_i"						"<c(FFFFFF)e(shadow)>Российские наёмники на «Чекане»</c>"}
 {"kazachki"						"<c(FFFFFF)e(shadow)>Казаки на БТР-80</c>"}
-{"at_serbs"						"<c(FFFFFF)e(shadow)>ПТ-группа на УАЗ Патриот</c>"}
+{"at_serbs"						"<c(FFFFFF)e(shadow)>Истребители танков на пикапе</c>"}
 {"eleron_catapult_serb"						"<c(FFFFFF)e(shadow)>Элерон-3СВ</c>"}
 ; Iran
 {"ir_reserves(irn)" "<c(FFFFFF)e(shadow)>Резерв</c>"}
@@ -638,3 +638,15 @@
 {"soleiman402_irn" "<c(FFFFFF)e(shadow)>Soleiman-402</c>"}
 {"safir_m40_irn" "<c(FFFFFF)e(shadow)>Safir с M40</c>"}
 {"karrar_aa_irn" "<c(FFFFFF)e(shadow)>Karrar УРВВ</c>"}
+
+; NSO
+{"nso_igla(srbsk)" "<c(FFFFFF)e(shadow)>Отряд ПЗРК «Игла»</c>"}
+{"nso_assault(srbsk)" "<c(FFFFFF)e(shadow)>Штурмовое отделение</c>"}
+{"nso_mot(srbsk)" "<c(FFFFFF)e(shadow)>Мотострелки ополчения</c>"}
+{"nso_guard(srbsk)" "<c(FFFFFF)e(shadow)>Гвардия полевого командира</c>"}
+{"nso_rangers(srbsk)" "<c(FFFFFF)e(shadow)>Егеря</c>"}
+{"nso_ambush(srbsk)" "<c(FFFFFF)e(shadow)>Противотанковая засадная группа</c>"}
+{"nso_hunters(srbsk)" "<c(FFFFFF)e(shadow)>Охотничья снайперская тройка</c>"}
+{"nso_brotherhood(srbsk)" "<c(FFFFFF)e(shadow)>Пехота батальона «Братство»</c>"}
+{"nso_merc(srbsk)" "<c(FFFFFF)e(shadow)>Российские наёмники</c>"}
+{"nso_slav(srbsk)" "<c(FFFFFF)e(shadow)>Славянская бригада</c>"}

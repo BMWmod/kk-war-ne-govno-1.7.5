@@ -158,7 +158,7 @@
 {"leopard_2a4_dz"							"<c(FFFF00)>Основной боевой танк</c>"}
 {"t72a_ser"							"<c(FFFF00)>Основной боевой танк</c>"}
 {"t34-85_ser"							"<c(FFFF00)>Средний танк</c>"}
-{"m113a_ser"							"<c(FFFF00)>Бронетранспортёр</c>"}
+{"m113a_ser"							"<c(FFFF00)e(shadow)>Бронетранспортёр с десантом</c>"}
 {"m113a_ser_v2"							"<c(FFFF00)>Бронетранспортёр</c>"}
 
 {"hj8_stan_2"						"<c(FFFF00)>ПТРК</c>"}
@@ -1635,7 +1635,7 @@
 {"shershen_d_stan_4"						"<c(FFFF00)>Противотанковый ракетный комплекс</c>"}
 ;Сербия
 {"btr70i"						"<c(FFFF00)>Бронетранспортёр с пехотой</c>"}
-{"btr80_2_newii"						"<c(FFFF00)>Бронетранспортёр с пехотой</c>"}
+{"btr80_2_newii"						"<c(FFFF00)e(shadow)>Бронетранспортёр с десантом</c>"}
 {"Strela_SERB"						"<c(FFFF00)>Зенитный ракетный комплекс</c>"}
 {"2K22"						"<c(FFFF00)>Зенитный ракетно-пушечный комплекс</c>"}
 {"ural-4320_fuel_serb"						"<c(FFFF00)>Топливозаправщик</c>"}
@@ -1644,15 +1644,15 @@
 {"uaz469_spg9_serb"						"<c(FFFF00)>Автомобиль</c>"}
 {"bmd1_inf"						"<c(FFFF00)>Боевая машина десанта с пехотой</c>"}
 {"brdm2_atgm_SERB"						"<c(FFFF00)>Самоходный противотанковый ракетный комплекс</c>"}
-{"bmp2_new2_2"						"<c(FFFF00)>Боевая машина пехоты</c>"}
+{"bmp2_new2_2"						"<c(FFFF00)e(shadow)>БМП с десантом</c>"}
 {"2c3_akaciyarus"						"<c(FFFF00)>Самоходная артиллерийская установка</c>"}
 {"ural_grad_ser"						"<c(FFFF00)>Реактивная система залпового огня</c>"}
 {"2c4_tulpan_ser"						"<c(FFFF00)>Самоходный миномёт</c>"}
-{"su-25sm_support_light_ser"						"<c(FFFF00)>Штурмовик</c>"}
-{"chekan_i"						"<c(FFFF00)>Суррогатный бронетранспортёр с пехотой</c>"}
+{"su-25sm_support_light_ser"						"<c(FFFF00)e(shadow)>Штурмовик</c>"}
+{"chekan_i"						"<c(FFFF00)e(shadow)>Бронетранспортёр с десантом</c>"}
 {"Hagi_wagner_grup"						"<c(FFFF00)>Бронетранспортёр с пехотой</c>"}
 {"kazachki"						"<c(FFFF00)>Бронетранспортёр с пехотой</c>"}
-{"at_serbs"						"<c(FFFF00)>Внедорожник с расчётом ПТРК</c>"}
+{"at_serbs"						"<c(FFFF00)e(shadow)>Противотанковая группа</c>"}
 {"eleron_catapult_serb"						"<c(FFFF00)>Пусковая установка БПЛА</c>"}
 {"brdm2_shmel"						"<c(FFFF00)>Самоходный противотанковый ракетный комплекс</c>"}
 ;Китай, Иран
@@ -1944,3 +1944,62 @@
 {"soleiman402_irn_v2" "<c(FFFF00)e(shadow)>Модернизированный M60A1</c>"}
 {"safir_m40_irn" "<c(FFFF00)e(shadow)>106-мм безоткатное орудие</c>"}
 {"karrar_aa_irn" "<c(FFFF00)e(shadow)>Реактивный БПЛА-перехватчик</c>"}
+
+; NSO
+{"srbs_art_mp_flag" "<c(FFFF00)e(shadow)>Выбор группы</c>"}
+{"srbs_mot_mp_flag" "<c(FFFF00)e(shadow)>Выбор группы</c>"}
+{"srbs_vdv_mp_flag" "<c(FFFF00)e(shadow)>Выбор группы</c>"}
+{"srbs_part_mp_flag" "<c(FFFF00)e(shadow)>Выбор группы</c>"}
+{"srbs_pmc_mp_flag" "<c(FFFF00)e(shadow)>Выбор группы</c>"}
+{"nso_dshk" "<c(FFFF00)e(shadow)>Станковый пулемёт</c>"}
+{"nso_malyutka" "<c(FFFF00)e(shadow)>Противотанковый комплекс</c>"}
+{"nso_vasilek" "<c(FFFF00)e(shadow)>Автоматический миномёт</c>"}
+{"nso_bs3" "<c(FFFF00)e(shadow)>Полевая пушка</c>"}
+{"nso_ur77" "<c(FFFF00)e(shadow)>Установка разминирования</c>"}
+{"nso_t55am83" "<c(FFFF00)e(shadow)>Средний танк</c>"}
+{"nso_2b16" "<c(FFFF00)e(shadow)>Буксируемое орудие</c>"}
+{"nso_d30" "<c(FFFF00)e(shadow)>Буксируемая гаубица</c>"}
+{"nso_d20" "<c(FFFF00)e(shadow)>Пушка-гаубица</c>"}
+{"nso_2s5" "<c(FFFF00)e(shadow)>Самоходная пушка</c>"}
+{"nso_bm27" "<c(FFFF00)e(shadow)>РСЗО</c>"}
+{"nso_art_ammo" "<c(FFFF00)e(shadow)>Транспорт боеприпасов</c>"}
+{"nso_brm1k" "<c(FFFF00)e(shadow)>Разведывательная машина</c>"}
+{"nso_brm1k_scout" "<c(FFFF00)e(shadow)>Разведгруппа</c>"}
+{"nso_t55am_merida" "<c(FFFF00)e(shadow)>Средний танк</c>"}
+{"nso_t64a" "<c(FFFF00)e(shadow)>Основной танк</c>"}
+{"nso_t72b" "<c(FFFF00)e(shadow)>Основной танк</c>"}
+{"nso_bmp1p" "<c(FFFF00)e(shadow)>БМП с десантом</c>"}
+{"nso_btr70" "<c(FFFF00)e(shadow)>Бронетранспортёр с десантом</c>"}
+{"nso_t62a" "<c(FFFF00)e(shadow)>Средний танк</c>"}
+{"nso_osa" "<c(FFFF00)e(shadow)>Зенитный ракетный комплекс</c>"}
+{"nso_liaz" "<c(FFFF00)e(shadow)>Автобус с ополчением</c>"}
+{"nso_miners" "<c(FFFF00)e(shadow)>Инженерный отряд</c>"}
+{"nso_uaz452" "<c(FFFF00)e(shadow)>Микроавтобус с егерями</c>"}
+{"nso_quad" "<c(FFFF00)e(shadow)>Оператор FPV-дронов</c>"}
+{"nso_molniya" "<c(FFFF00)e(shadow)>Беспилотный комплекс</c>"}
+{"nso_pickup_2b9" "<c(FFFF00)e(shadow)>Самоходный миномёт</c>"}
+{"nso_patriot_aa" "<c(FFFF00)e(shadow)>Зенитная пулемётная установка</c>"}
+{"nso_hmmwv_mk19" "<c(FFFF00)e(shadow)>Бронеавтомобиль</c>"}
+{"nso_vab_dshk" "<c(FFFF00)e(shadow)>Бронетранспортёр с десантом</c>"}
+{"nso_maxxpro_tow" "<c(FFFF00)e(shadow)>Самоходный ПТРК</c>"}
+{"nso_bmp3" "<c(FFFF00)e(shadow)>Боевая машина пехоты</c>"}
+{"nso_rosomak" "<c(FFFF00)e(shadow)>Бронетранспортёр с десантом</c>"}
+{"nso_btr4e" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"nso_kozak2" "<c(FFFF00)e(shadow)>ПЗРК на бронеавтомобиле</c>"}
+{"nso_r17" "<c(FFFF00)e(shadow)>Оперативно-тактический комплекс</c>"}
+{"nso_polonez" "<c(FFFF00)e(shadow)>РСЗО</c>"}
+{"nso_heavy" "<c(FFFF00)e(shadow)>Штурмовое отделение</c>"}
+{"nso_t64bv22" "<c(FFFF00)e(shadow)>Основной танк</c>"}
+{"nso_t72bm2" "<c(FFFF00)e(shadow)>Основной танк</c>"}
+{"nso_mi24" "<c(FFFF00)e(shadow)>Вертолёт с десантом</c>"}
+{"nso_volat_v2" "<c(FFFF00)e(shadow)>Разведывательное отделение</c>"}
+{"nso_raiders" "<c(FFFF00)e(shadow)>Городской отряд</c>"}
+{"nso_ratel_team" "<c(FFFF00)e(shadow)>Наземные дроны</c>"}
+{"nso_nynja" "<c(FFFF00)e(shadow)>Беспилотный самолёт-камикадзе</c>"}
+{"nso_taifun_vdv" "<c(FFFF00)e(shadow)>Бронеавтомобиль с десантом</c>"}
+{"nso_pt91" "<c(FFFF00)e(shadow)>Основной танк</c>"}
+{"nso_ratel" "<c(FFFF00)e(shadow)>Наземный дрон-камикадзе</c>"}
+{"nso_nynja_carrier" "<c(FFFF00)e(shadow)>Беспилотный самолёт-камикадзе</c>"}
+{"nso_su25" "<c(FFFF00)e(shadow)>Штурмовик</c>"}
+{"nso_chekan" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"dshk_trenoga" "<c(FFFF00)e(shadow)>Станковый пулемёт</c>"}

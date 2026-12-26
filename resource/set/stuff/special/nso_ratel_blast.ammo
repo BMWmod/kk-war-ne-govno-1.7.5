@@ -1,0 +1,12 @@
+; Local effect for the uncrewed vehicle. Never placed in the resupply inventory.
+{bullet
+    {tag "ammo" "no_ricochet" "fg" "fragmentary" "size4" "he_8to30" "fx_upto15kg"}
+    {inventory {size 0 0} {weight 1}}
+    {entity "goliath_ammo"}
+    {mass 1}
+    {damage blastwave     {energy 1.8} {area 11 13}}
+    {damage add blastwave {energy 6.5} {area 7 9}}
+    {damage add blastwave {energy 15} {area 5 8}}
+    {damage add blastwave {energy 28} {area 3 6}}
+    {damage add blastwave {energy 45} {area 1.5 3}}
+}

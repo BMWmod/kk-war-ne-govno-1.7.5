@@ -1,0 +1,77 @@
+{game_entity
+    (include "/properties/tank.ext")
+    (include "/properties/shadow/tank.inc" scale(1.15))
+    (include "/properties/selection/vehicle.inc" scale(1.1))
+    {collider "tank.light"}
+    {props "Light_M" "vision_lev06" "turret_rotator" "has_autoloader" "cw_artillery" "nso_2s5"}
+    {targetClass "light_tank"}
+    {extension "crew.ext"}
+
+    {volume "body"    {component "body"}   {tags "body"}   {thickness 12}}
+    {volume "body2"   {component "body"}   {tags "body"}   {thickness 12}}
+    {volume "shavel"  {component "body"}   {tags "body"}   {thickness 12}}
+    {volume "turret"  {component "turret"} {tags "turret"} {thickness 8}}
+    {volume "shield"  {component "turret"} {tags "turret"} {thickness 8}}
+    {volume "turret_ring"          {thickness 8}}
+    {volume "transmission"         {thickness 5}}
+    {volume "autoloader"           {thickness 5}}
+    {volume "ppu"                  {thickness 3}}
+    {volume "gunner_panel"         {thickness 3}}
+    {volume "stabilizer"           {thickness 3}}
+    {volume "ammo_storage_main"    {thickness 5}}
+    {volume "ammo_storage_main1"   {thickness 5}}
+    {volume "fuel_tank_internal_a" {thickness 4}}
+    ("armor_light" turret(8 8 8 6) body(30 12 10 8))
+    ("armor_engine" t(20))
+    {volume "gun"     {component "gun"}    {tags "gun"}    {thickness 25}}
+    {volume "mantlet" {component "gun"}    {tags "gun"}    {thickness 25}}
+
+    {sensor
+        {visor "main" {vision "tank_main-l"} {bone "visor"}}
+        {visor "driver" {vision "tank_driver"} {bone "driver"}}
+    }
+    {extender "inventory"
+        {box
+            {Size 8 7}
+            {Weight 10000}
+            {item "ammo bullet152_RUS_h fg" 19}
+            {item "ammo bullet152_RUS_a fg" 6}
+            {item "ammo bullet152_RUS rok" 4}
+        }
+    }
+    {Weaponry
+        ("restore_ik_time")
+        {place "gun"
+            {weapon "152mm_2a37" filling "ammo bullet152_RUS_h fg" 1}
+            {foresight "foresight1"}
+            {basic}
+            {gunner "gunner"}
+            {charger "gunner"}
+            {StationaryFiring}
+            {RestoreIKAfterAim}
+            ("CW_stab_artillery_rt" rechargetime(8))
+        }
+    }
+    {brain {properties {fire_mode hold}}}
+    {mass 27500}
+    {props "gml_drive" "gml_v34"}
+    {Chassis
+        {DisableMoveWhileFiring}
+        ("tank_trace" fx("tracks_sm") step(0.15) len(2.0))
+        {Locomotion ("CW_track_moveparam"
+            Mass(27.5)
+            Width(3.25)
+            Power(520)
+            Realspeed(60)
+            Gamespeed(34)
+        )
+        {RearGears 0.20 0.34}}
+        ("CW_fuelbag" Range(500) Fuelvolume(830))
+        ("CW_speed_lev" Gamespeed(34))
+    }
+    {props "cwfs_fuel_800"}
+    {Extension "nso_2s5.mdl"}
+    ("cwts_buksir")
+    ("missile_aimpoint_tanksize")
+    ("two_headlights")
+}

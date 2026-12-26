@@ -19,17 +19,17 @@
 		}	
 	}
 	{Weaponry
-		{place "mgun_rot"
-			{LinkBone "mgun_rot"}
+		{place "mgun"
+			{LinkBone "mgun"}
 			{Rotate}
 		}
 	}
 {boarder
 	{anm "gunner"
-		{forward	{end "lie_fire_pistol"}}
+		{forward	{end "seat_m7_mgunner"}}
 	}
 	{anm "commander"
-		{forward	{end "lie_take_item_end"}}
+		{forward	{end "stand_idle_empty_1"}}
 	}
 	{anm "driver1"
 		{forward {end "mgun_browning_driver_r"}}
@@ -46,10 +46,7 @@
 		{move "mgun_browning_driver_r" "mgun_browning_driver_l"}
 		{aim "" ""}
 		{fire  "" ""}
-		{reload  "" "lie_take_small end lie_take_item_end"}
-	}
-	{animation
-		{switch close}
+		{reload  "" ""}
 	}
 	{attack {workers "gunner" "commander"}}
 }  	
@@ -68,7 +65,8 @@
 		{thickness 7}
 		{component "body"}
 	}
-	{sensor 
+	{sensor
+		{visor "main" {vision "cannon_mgun"} {bone "visor1"}}
 		{visor "commander"
 			{vision "cannon_crew"}
 			{bone "basis"}
@@ -79,7 +77,12 @@
 	}
 
 	{bone "mgun_rot"
-		{limits -10 10}
+		{limits -12 55}
+		{speed 0.02}
+	}
+	{bone "turret"
+		{limits}
+		{speed 0.015}
 	}
 	{bone "basis"
 		{limits}

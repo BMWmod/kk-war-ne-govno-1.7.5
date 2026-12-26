@@ -1106,3 +1106,20 @@
     }
     {mods {stand 1}}
 }
+
+; NSO pickup. The driver's ordinary ground vision is separate.
+{"nso_drone_watch"
+    {radius 42} {uncover 1} {h_fov 360} {v_fov 180}
+    {rules
+        ("human_invisible")
+        ("ground_veh_invisible")
+        ("proj_point_invisible")
+        ("missile_visible")
+        {glide_bomb 0.001} {bigship 0.001} {submarine 0.001}
+        {stealth_plane 0.001} {plane 0.001} {helicopter 0.001} {UAV 0.001}
+        {drone_UAV 3 {still 3}}
+        {small_UAV 3 {still 3}}
+        {hadid110_irn 2.1 {still 1.12}}
+    }
+    {mods {stand 1}}
+}

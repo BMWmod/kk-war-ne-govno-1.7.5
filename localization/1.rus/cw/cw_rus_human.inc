@@ -119,7 +119,7 @@
 				{"1st_smg2" "<c(FFFFFF)>Солдат<c(FFFFFF)>"}
 				{"1st_smg3" "<c(FFFFFF)>Солдат<c(FFFFFF)>"}
 				{"1st_smg4" "<c(FFFFFF)>Солдат<c(FFFFFF)>"}
-				{"1st_snuper" "<c(FFFFFF)>Солдат<c(FFFFFF)>"}
+				{"1st_snuper" "<c(FFFFFF)>Снайпер ополчения<c(FFFFFF)>"}
 				
 				{"civilian_guard_1" "<c(FFFFFF)>Солдат гражданского ополчения<c(FFFFFF)>"}
 				{"civilian_guard_2" "<c(FFFFFF)>Солдат гражданского ополчения<c(FFFFFF)>"}
@@ -138,6 +138,99 @@
 				{"pmc_zek" "<c(FFFFFF)>Солдат-зек ЧВК<c(FFFFFF)>"}
 				{"pmc_zek2" "<c(FFFFFF)>Солдат-зек ЧВК<c(FFFFFF)>"}
 				{"pmc_zek3" "<c(FFFFFF)>Солдат-зек ЧВК<c(FFFFFF)>"}
+				{"pzrk" "<c(FFFFFF)>Стрелок ПЗРК<c(FFFFFF)>"}
+				{"at2" "<c(FFFFFF)>Истребитель танков<c(FFFFFF)>"}
+				{"at2_2" "<c(FFFFFF)>Истребитель танков<c(FFFFFF)>"}
+				{"nso_assault_com" "<c(FFFFFF)>Командир штурмового отделения<c(FFFFFF)>"}
+				{"nso_assault_mg" "<c(FFFFFF)>Пулемётчик штурмового отделения<c(FFFFFF)>"}
+				{"nso_assault_rpg" "<c(FFFFFF)>Гранатомётчик штурмового отделения<c(FFFFFF)>"}
+				{"nso_assault_gl" "<c(FFFFFF)>Старший стрелок штурмового отделения<c(FFFFFF)>"}
+				{"nso_assault_smg" "<c(FFFFFF)>Стрелок штурмового отделения<c(FFFFFF)>"}
+				{"nso_mot_com" "<c(FFFFFF)>Командир мотострелков ополчения<c(FFFFFF)>"}
+				{"nso_mot_mg" "<c(FFFFFF)>Пулемётчик ополчения<c(FFFFFF)>"}
+				{"nso_mot_rpg" "<c(FFFFFF)>Гранатомётчик ополчения<c(FFFFFF)>"}
+				{"nso_mot_marksman" "<c(FFFFFF)>Меткий стрелок ополчения<c(FFFFFF)>"}
+				{"nso_mot_smg" "<c(FFFFFF)>Мотострелок ополчения<c(FFFFFF)>"}
+				{"nso_guard_com" "<c(FFFFFF)>Командир гвардии<c(FFFFFF)>"}
+				{"nso_guard_mg" "<c(FFFFFF)>Гвардеец-пулемётчик<c(FFFFFF)>"}
+				{"nso_guard_m4" "<c(FFFFFF)>Гвардеец-стрелок<c(FFFFFF)>"}
+				{"nso_guard_g36" "<c(FFFFFF)>Гвардеец-стрелок<c(FFFFFF)>"}
+				{"nso_guard_grot" "<c(FFFFFF)>Гвардеец-стрелок<c(FFFFFF)>"}
+				{"nso_guard_ak" "<c(FFFFFF)>Гвардеец-стрелок<c(FFFFFF)>"}
+				{"nso_miner_com" "<c(FFFFFF)>Командир минёров-подрывников<c(FFFFFF)>"}
+				{"nso_miner_at" "<c(FFFFFF)>Минёр противотанковых заграждений<c(FFFFFF)>"}
+				{"nso_miner_ap" "<c(FFFFFF)>Минёр противопехотных заграждений<c(FFFFFF)>"}
+				{"nso_miner_demo" "<c(FFFFFF)>Подрывник<c(FFFFFF)>"}
+				{"nso_miner_radio" "<c(FFFFFF)>Минёр-подрывник<c(FFFFFF)>"}
+				{"nso_ranger_com" "<c(FFFFFF)>Командир егерей<c(FFFFFF)>"}
+				{"nso_ranger_rifle" "<c(FFFFFF)>Егерь<c(FFFFFF)>"}
+				{"nso_ranger_sniper" "<c(FFFFFF)>Егерь-снайпер<c(FFFFFF)>"}
+				{"nso_ranger_rpg" "<c(FFFFFF)>Егерь-гранатомётчик<c(FFFFFF)>"}
+				{"nso_ranger_miner" "<c(FFFFFF)>Егерь-минёр<c(FFFFFF)>"}
+				{"nso_at_rpg7" "<c(FFFFFF)>Истребитель танков<c(FFFFFF)>"}
+				{"nso_at_m72" "<c(FFFFFF)>Истребитель танков<c(FFFFFF)>"}
+				{"nso_at_pzf3" "<c(FFFFFF)>Истребитель танков<c(FFFFFF)>"}
+				{"nso_at_nlaw" "<c(FFFFFF)>Истребитель танков<c(FFFFFF)>"}
+				{"nso_hunter_m82" "<c(FFFFFF)>Охотник-снайпер<c(FFFFFF)>"}
+				{"nso_hunter_sniper" "<c(FFFFFF)>Охотник-снайпер<c(FFFFFF)>"}
+				{"nso_hunter_spotter" "<c(FFFFFF)>Охотник-наблюдатель<c(FFFFFF)>"}
+				{"nso_fpv" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
+				{"nsp_br_com" "<c(FFFFFF)>Командир отделения «Братства»<c(FFFFFF)>"}
+				{"nsp_br_mg" "<c(FFFFFF)>Пулемётчик «Братства»<c(FFFFFF)>"}
+				{"nsp_br_rpg" "<c(FFFFFF)>Гранатомётчик «Братства»<c(FFFFFF)>"}
+				{"nsp_br_gren" "<c(FFFFFF)>Старший стрелок «Братства»<c(FFFFFF)>"}
+				{"nsp_br_rifle" "<c(FFFFFF)>Стрелок «Братства»<c(FFFFFF)>"}
+				{"nsp_br_marksman" "<c(FFFFFF)>Снайпер «Братства»<c(FFFFFF)>"}
+				{"nsp_merc_com" "<c(FFFFFF)>Командир российских наёмников<c(FFFFFF)>"}
+				{"nsp_merc_mg" "<c(FFFFFF)>Наёмник-пулемётчик<c(FFFFFF)>"}
+				{"nsp_merc_rpg" "<c(FFFFFF)>Наёмник-гранатомётчик<c(FFFFFF)>"}
+				{"nsp_merc_gren" "<c(FFFFFF)>Старший стрелок наёмников<c(FFFFFF)>"}
+				{"nsp_merc_rifle" "<c(FFFFFF)>Российский наёмник<c(FFFFFF)>"}
+				{"nsp_merc_marksman" "<c(FFFFFF)>Наёмник-снайпер<c(FFFFFF)>"}
+				{"nsp_slav_com" "<c(FFFFFF)>Командир отделения Славянской бригады<c(FFFFFF)>"}
+				{"nsp_slav_mg" "<c(FFFFFF)>Пулемётчик Славянской бригады<c(FFFFFF)>"}
+				{"nsp_slav_at" "<c(FFFFFF)>Гранатомётчик Славянской бригады<c(FFFFFF)>"}
+				{"nsp_slav_gren" "<c(FFFFFF)>Старший стрелок Славянской бригады<c(FFFFFF)>"}
+				{"nsp_slav_pl" "<c(FFFFFF)>Стрелок Славянской бригады<c(FFFFFF)>"}
+				{"nsp_slav_cz" "<c(FFFFFF)>Стрелок Славянской бригады<c(FFFFFF)>"}
+				{"nsp_slav_marksman" "<c(FFFFFF)>Снайпер Славянской бригады<c(FFFFFF)>"}
+				{"nsp_aa_com" "<c(FFFFFF)>Командир отряда ПЗРК<c(FFFFFF)>"}
+				{"nsp_aa_stinger" "<c(FFFFFF)>Оператор ПЗРК<c(FFFFFF)>"}
+				{"nsp_aa_igla" "<c(FFFFFF)>Оператор ПЗРК<c(FFFFFF)>"}
+				{"nsp_aa_fn6" "<c(FFFFFF)>Оператор ПЗРК<c(FFFFFF)>"}
+				{"nsp_aa_aid" "<c(FFFFFF)>Помощник оператора ПЗРК<c(FFFFFF)>"}
+				{"nsp_aa_cover" "<c(FFFFFF)>Пулемётчик прикрытия отряда ПЗРК<c(FFFFFF)>"}
+				{"nsp_hvy_com" "<c(FFFFFF)>Командир тяжёлых штурмовиков<c(FFFFFF)>"}
+				{"nsp_hvy_rifle" "<c(FFFFFF)>Тяжёлый штурмовик<c(FFFFFF)>"}
+				{"nsp_hvy_m4" "<c(FFFFFF)>Тяжёлый штурмовик<c(FFFFFF)>"}
+				{"nsp_hvy_saiga" "<c(FFFFFF)>Тяжёлый штурмовик<c(FFFFFF)>"}
+				{"nsp_hvy_rpo" "<c(FFFFFF)>Огнемётчик<c(FFFFFF)>"}
+				{"nsp_hvy_rg6" "<c(FFFFFF)>Гранатомётчик тяжёлого отделения<c(FFFFFF)>"}
+				{"vdv_com" "<c(FFFFFF)>Командир отделения ВДВ<c(FFFFFF)>"}
+				{"vdv_smg1" "<c(FFFFFF)>Десантник<c(FFFFFF)>"}
+				{"vdv_smg2" "<c(FFFFFF)>Десантник<c(FFFFFF)>"}
+				{"vdv_smg4" "<c(FFFFFF)>Десантник-огнемётчик<c(FFFFFF)>"}
+				{"nsp_vdv_mg" "<c(FFFFFF)>Пулемётчик ВДВ<c(FFFFFF)>"}
+				{"nsp_vdv_rpg" "<c(FFFFFF)>Гранатомётчик ВДВ<c(FFFFFF)>"}
+				{"nsp_vdv_marksman" "<c(FFFFFF)>Снайпер ВДВ<c(FFFFFF)>"}
+				{"nsp_scout_com" "<c(FFFFFF)>Командир отделения войсковой разведки<c(FFFFFF)>"}
+				{"nsp_scout_mg" "<c(FFFFFF)>Разведчик-пулемётчик<c(FFFFFF)>"}
+				{"nsp_scout_marksman" "<c(FFFFFF)>Разведчик-снайпер<c(FFFFFF)>"}
+				{"nsp_scout_at" "<c(FFFFFF)>Разведчик-гранатомётчик<c(FFFFFF)>"}
+				{"nsp_scout_gren" "<c(FFFFFF)>Старший разведчик<c(FFFFFF)>"}
+				{"nsp_scout_rifle" "<c(FFFFFF)>Войсковой разведчик<c(FFFFFF)>"}
+				{"nsp_raid_ak" "<c(FFFFFF)>Городской налётчик<c(FFFFFF)>"}
+				{"nsp_raid_com" "<c(FFFFFF)>Главарь налётчиков<c(FFFFFF)>"}
+				{"nsp_raid_bizon" "<c(FFFFFF)>Городской налётчик<c(FFFFFF)>"}
+				{"nsp_raid_mp5" "<c(FFFFFF)>Городской налётчик<c(FFFFFF)>"}
+				{"nsp_raid_vityaz" "<c(FFFFFF)>Городской налётчик<c(FFFFFF)>"}
+				{"nsp_raid_shot" "<c(FFFFFF)>Городской налётчик<c(FFFFFF)>"}
+				{"nsp_raid_spas" "<c(FFFFFF)>Городской налётчик<c(FFFFFF)>"}
+				{"nsp_pmc_com" "<c(FFFFFF)>Командир штурмовой группы ЧВК<c(FFFFFF)>"}
+				{"nsp_pmc_mg" "<c(FFFFFF)>Пулемётчик ЧВК<c(FFFFFF)>"}
+				{"nsp_pmc_at" "<c(FFFFFF)>Гранатомётчик ЧВК<c(FFFFFF)>"}
+				{"nsp_pmc_gren" "<c(FFFFFF)>Старший стрелок ЧВК<c(FFFFFF)>"}
+				{"nsp_pmc_rifle" "<c(FFFFFF)>Штурмовик ЧВК<c(FFFFFF)>"}
 			}
 			{"iregular"
 				{"khansa_a" "<c(FFFFFF)>Стрелок бригад аль-Хансы</c>"}

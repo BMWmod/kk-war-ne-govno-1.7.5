@@ -1,0 +1,24 @@
+{boarder
+    {anm "driver"
+        {forward {begin "board_tank_right"} {end "seat_driver_car"}}
+        {reverse {end "emit_tank_2_hold"}}
+    }
+    {anm "gunner"
+        {forward {begin "board_tank_left"} {end "seat_passenger"}}
+        {reverse {end "emit_tank_2_hold"}}
+    }
+    {door "emit1"}
+    {door "emit2"}
+    {link "emit2" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+    {link "emit1" "commander" {anm "gunner"} {forward putoff} {reverse puton}}
+    {link "emit1" "gunner" {anm "gunner"} {forward putoff} {reverse puton}}
+    {link "emit1" "loader1" {anm "gunner"} {forward putoff} {reverse puton}}
+    {link "emit2" "loader2" {anm "gunner"} {forward putoff} {reverse puton}}
+}
+{placer
+    {place "driver"    {LinkBone "driver"}    {group "crew"} {turnoff {shadow} {visible}} {visor "driver"}}
+    {place "commander" {LinkBone "commander"} {group "crew"} {turnoff {shadow} {visible}} {visor "main"}}
+    {place "gunner"    {LinkBone "gunner"}    {group "crew"} {turnoff {shadow} {visible}} {visor "main"}}
+    {place "loader1"   {LinkBone "loader1"}   {group "crew"} {turnoff {shadow} {visible}}}
+    {place "loader2"   {LinkBone "loader2"}   {group "crew"} {turnoff {shadow} {visible}}}
+}

@@ -1,0 +1,288 @@
+{Skeleton
+	{animation
+		{sequence "level_00" {Speed 1}}
+		{sequence "level_01" {Speed 1}}
+		{sequence "level_02" {Speed 1}}
+		{sequence "level_03" {Speed 1}}
+		{sequence "level_04" {Speed 1}}
+		{sequence "level_05" {Speed 1}}
+		{sequence "level_06" {Speed 1}}
+		{sequence "level_07" {Speed 1}}
+		{sequence "level_08" {Speed 1}}
+		{sequence "level_09" {Speed 1}}
+		{sequence "level_10" {Speed 1}}
+		{sequence "level_11" {Speed 1}}
+		{sequence "level_12" {Speed 1}}
+		{sequence "level_13" {Speed 1}}
+		{sequence "level_14" {Speed 1}}
+		{sequence "level_15" {Speed 1}}
+		{sequence "level_16" {Speed 1}}
+		{sequence "level_17" {Speed 1}}
+		{sequence "level_18" {Speed 1}}
+		{sequence "level_19" {Speed 1}}
+		{sequence "level_20" {Speed 1}}
+		{sequence "level_21" {Speed 1}}
+		{sequence "level_22" {Speed 1}}
+		{sequence "level_23" {Speed 1}}
+		{sequence "level_24" {Speed 1}}
+		{sequence "level_25" {Speed 1}}
+		{sequence "level_26" {Speed 1}}
+		{sequence "level_27" {Speed 1}}
+		{sequence "level_28" {Speed 1}}
+		{sequence "level_29" {Speed 1}}
+		{sequence "level_30" {Speed 1}}
+		{sequence "level_31" {Speed 1}}
+		{sequence "move" {Speed 1}}
+		{sequence "dive_bank" {Speed 1}}
+	}
+	{bone "basis"
+		{Parameters "SteerMax=20;Wheelradius=0.22;"}
+		{Orientation
+			1	0	0
+			0	0	1
+			0	1	0
+		}
+		{bone revolute "rudder_proj"
+			{Limits -20 20}
+			{Speed 0.04}
+			{bone revolute "elevator_proj"
+				{Limits -20 20}
+				{Speed 0.04}
+			}
+		}
+		{bone "pivot_front"
+			{Position 44.63 0 -25.4}
+			{bone "supportfront"
+				{Parameters "support;"}
+			}
+		}
+		{bone "pivot_back"
+			{Position 10.62 0 -25.4}
+			{bone "supportleft"
+				{Parameters "support;"}
+				{Position 0 18.3 0}
+			}
+			{bone "supportright"
+				{Parameters "support;"}
+				{Position 0 -18.3 0}
+			}
+		}
+		{bone "horizon"
+			{bone "body"
+				{Parameters "ID=body;"}
+				{VolumeView "body.ply"}
+				{bone "body_systems"}
+				{bone "windscreen" {Parameters "ID=body;"} {VolumeView "glass.ply"}}
+				{bone "ir_2gen_emitter"
+					{Position 42 0 -1.5}
+				}
+				{bone "ir_1gen_emitter"
+					{Position 42 0 -1.5}
+				}
+				{bone "visor_ols"
+					{Position 60.2 0 0}
+				}
+				{bone "aiming_mark"
+					{Position 60.2 0 0}
+				}
+				{bone revolute "foresight1_rot"
+					{Limits -85 85}
+					{Speed 1}
+					{Position 60.2 0 0}
+					{bone revolute "foresight1"
+						{Limits -82 65}
+						{Speed 1}
+						{Orientation
+							1	0	0
+							0	0	-1
+							0	1	0
+						}
+					}
+				}
+				{bone "foresight_spawn"}
+				{bone "part4"
+					{bone "fx_starter"}
+				}
+				{bone revolute "aileron2"
+					{Parameters "ID=body;"}
+					{Limits -15 15}
+					{Speed 0.27}
+				}
+				{bone revolute "elevator2"
+					{Parameters "ID=body;"}
+					{Limits -15 15}
+					{Speed 0.27}
+				}
+				{bone "steer_elevator2"
+					{Parameters "ID=body;"}
+				}
+				{bone "steer_aileron2"
+					{Parameters "ID=body;"}
+				}
+				{bone revolute "elevator1"
+					{Parameters "ID=body;"}
+					{Limits -15 15}
+					{Speed 0.27}
+				}
+				{bone revolute "aileron1"
+					{Parameters "ID=body;"}
+					{Limits -15 15}
+					{Speed 0.27}
+				}
+				{bone "steer_aileron1"
+					{Parameters "ID=body;"}
+				}
+				{bone "steer_elevator1"
+					{Parameters "ID=body;"}
+				}
+				{bone "part1"
+					{Parameters "ID=engine;"}
+					{Position 42 0 -1.5}
+					{VolumeView "part1.ply"}
+					{bone "kolpak"
+						{Parameters "ID=body;"}
+						{Position 13.2 0 1.5}
+						{bone "propeller"
+							{Parameters "ID=body;"}
+							{VolumeView "propeller.ply"}
+						}
+						{bone "propeller_work1"}
+					}
+				}
+				{bone "tail2"
+					{Parameters "ID=body;"}
+					{VolumeView "tail2.ply"}
+					{bone "enumerator"}
+				}
+				{bone "tail1"
+					{Parameters "ID=body;"}
+					{VolumeView "tail1.ply"}
+					{bone "enumerator1"}
+				}
+				{bone "wingl1"
+					{Parameters "ID=body;"}
+					{VolumeView "wingl1.ply"}
+				}
+				{bone "wingr1"
+					{Parameters "ID=body;"}
+					{VolumeView "wingr1.ply"}
+				}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 46 21 22}
+	{Bone "body"}
+	{Position 15 0 1}
+}
+{Volume "body1"
+	{Box 31 82 3.2}
+	{Bone "wingl1"}
+	{Position 12.6 -52 16}
+}
+{Volume "body2"
+	{Box 31 82 3.2}
+	{Bone "wingr1"}
+	{Position 12.6 52 16}
+}
+{Volume "body3"
+	{Box 25 14 14}
+	{Bone "body"}
+	{Position -20 0 2.7}
+}
+{Volume "body4"
+	{Box 23 7 8}
+	{Bone "body"}
+	{Position -44 0 5}
+}
+{Volume "tail1"
+	{Box 15 2 15}
+	{Bone "tail1"}
+	{Position -55 0 16.3}
+}
+{Volume "tail2"
+	{Box 17.5 52 1.7}
+	{Bone "tail2"}
+	{Position -54.5 0 9.2}
+}
+{Volume "engine"
+	{Box 20 16 13}
+	{Bone "part1"}
+	{Position 2 0 -0.5}
+}
+{Volume "ammo_storage_autocannon"
+	{Box 24 8 7}
+	{Bone "body_systems"}
+	{Position 12 0 -15}
+}
+{Volume "fuel_tank_internal_a"
+	{Box 15 6 5}
+	{Bone "body_systems"}
+	{Position 0 0 -4}
+}
+{Volume "electronics"
+	{Box 5 7 3}
+	{Bone "body_systems"}
+	{Position 29 0 1}
+}
+{Volume "pilot_panel"
+	{Box 4 13 3}
+	{Bone "body_systems"}
+	{Position 30 0 2}
+}
+{Volume "ppu"
+	{Box 2 2 2}
+	{Bone "body_systems"}
+	{Position 20 0 0}
+}
+{Volume "ptur"
+	{Box 3 3 2}
+	{Bone "body_systems"}
+	{Position 24 0 0}
+}
+{Volume "ptur1"
+	{Box 2 2 2}
+	{Bone "body_systems"}
+	{Position 25 0 0}
+}
+{Volume "ols"
+	{Box 3 3 3}
+	{Bone "body_systems"}
+	{Position 34 0 0}
+}
+{Volume "steering_eler_l"
+	{Box 5.2 37 1.2}
+	{Bone "body_systems"}
+	{Position -0.7 -70 15.6}
+}
+{Volume "steering_eler_r"
+	{Box 5.2 37 1.2}
+	{Bone "body_systems"}
+	{Position -0.7 70 15.6}
+}
+{Volume "steering_elev"
+	{Box 7 48 1}
+	{Bone "body_systems"}
+	{Position -60 0 9.2}
+}
+{Volume "steering_rudder"
+	{Box 6 1.4 18}
+	{Bone "body_systems"}
+	{Position -61 0 13}
+}
+{Volume "gear_front"
+	{Box 7 3.4 14}
+	{Bone "body_systems"}
+	{Position 44.6 0 -18.3}
+}
+{Volume "gear_left"
+	{Box 9.2 4.5 10}
+	{Bone "body_systems"}
+	{Position 10.62 -18.3 -20.5}
+}
+{Volume "gear_right"
+	{Box 9.2 4.5 10}
+	{Bone "body_systems"}
+	{Position 10.62 18.3 -20.5}
+}

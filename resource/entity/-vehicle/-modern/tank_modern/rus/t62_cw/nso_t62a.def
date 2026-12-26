@@ -1,0 +1,215 @@
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "medium_M" "turret_rotator" "vision_lev05" "t62" "cw_panorama"}
+
+	{volume "body"
+		{tags "body"}
+		{component "body"}
+	}
+
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "turret"
+		{tags "turret"}
+		{component "turret"}
+	}
+
+("armor_heavy" turret(218 150 65 23) body(102 80 45 25))
+
+	{volume "turret_ring" {thickness 100}}
+	{volume "turret_ring1" {thickness 100}}
+
+	{armor
+		{setting "turret_ring"
+			{thickness 100}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "turret_ring*"}
+		}
+	}
+
+	("shield_t-64a_1981")
+	{extender "shield"
+		{on}
+	}
+	{component "shieldl1" {tags "shield"}}
+ 	{component "shieldr1" {tags "shield"}}
+	{component "shieldl6" {tags "shield"}}
+	{component "shieldr6" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldr2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldr3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldr4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldr5" {tags "shield"}}
+	{component "shieldr7" {tags "shield"}}
+	{component "shieldl7" {tags "shield"}}
+	{component "shieldr8" {tags "shield"}}
+	{component "shieldl8" {tags "shield"}}
+	{component "shieldr9" {tags "shield"}}
+	{component "shieldl9" {tags "shield"}}
+	{component "shieldr10" {tags "shield"}}
+	{component "shieldl10" {tags "shield"}}
+
+	("crew_inside")
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_pz4_driver"} {end "seat_gunner_stand"} {base "open_driver"}}
+			{reverse 	{end	"board_pz4_driver" -1} {base "open_driver" -1}}
+		}
+		{anm "left"
+			{forward	{begin	"board_Is-2"} {end "t62_zpy"} {base "open2"}}
+			{reverse 	{end	"emit_tank_1_hold"} {base "open2" -1}}
+		}
+		{anm "left2"
+			{forward	{begin	"board_Is-2"} {end "t62_zpy"} {base "open2"}}
+			{reverse 	{end	"emit_tank_1_hold"} {base "open2" -1}}
+		}
+		{anm "right"
+			{forward	{begin	"board_Is-2"} {end "t62_zpy"}}
+			{reverse 	{end	"emit_tank_1_hold"}}
+		}
+
+		{anm "armor"
+			{forward	{begin	"board_highArmor"} 	{end "pose_seat_armor_1"}}
+			{reverse 	{end	"emit_tank_2"}}
+		}
+		{anm "armor1"
+			{forward	{begin	"board_lowArmor"} {end "pose_seat_armor_2"}}
+			{reverse 	{end	"emit_body"}}
+		}
+		{anm "armor2"
+			{forward	{begin	"board_lowArmor"} {end "pose_seat_armor_1"}}
+			{reverse 	{end	"emit_body"}}
+		}
+	}
+
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+
+("crew_human" place(driver)		door(emit0) group(crew)		    animation(driver))
+("crew_human" place(gunner)	        door(emit1) group(crew)	            animation(left))
+("crew_human" place(commander)	        door(emit1) group(crew)	            animation(left2))
+
+	{placer
+		{place "charger"
+			{group "crew"}
+			{linkbone "gunner2"}
+			{turnoff {sensor} {shadow}}
+			{visor "up"}
+			{openForCrush}
+			{useVision}
+		}
+	}
+	{boarder
+		{door "emit2"}
+		{link "emit2" "charger" {anm "right"} {forward putoff} {reverse puton}}
+	}
+
+ 	{placer
+		{place "driver"	{visor "driver"}}
+		{place "charger" {visor "charger"}}
+		{place "gunner"	{visor "main"}}
+		{place "commander"	{visor "commander"}}
+	}
+
+	{sensor
+		{visor "charger"
+			{vision "tank_main-l"}
+			{bone "Visor4"}
+		}
+
+		{visor "commander"
+			{bone "Visor3"}
+			{vision "tank_gunner_optic_IR_2g"}
+		}
+		{visor "main"
+			{vision "tank_gunner_optic_IR_2g"}
+
+			{bone "Visor1"}
+		}
+		{visor "gunner2"
+			{bone "Visor8"}
+			{vision "tank_gunner_optic_IR_2g"}
+
+		}
+        {visor "driver" {vision "moto"} {bone "Visor2"}}
+    }
+
+	{extender "inventory"
+
+		{box
+
+            {item "ammo bullet100_RUS apcr" 15}
+			{item "ammo bullet100_RUS cm" 8}
+			{item "ammo bullet100_RUS fg" 16}
+
+			{item "ammo PKM_ammo" 2750}
+
+		}
+	}
+
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "100mm_d54" filling "ammo bullet100_RUS apcr" 1}
+			{gunner "gunner"}
+			{charger "charger"}
+			("CW_stab_abm" abm(0.22))
+			("CW_stab_no_suo")
+
+		}
+
+		{place "mgun1"
+			{type "mgun_coaxial"}
+			{weapon  "PKT" filled}
+			{foresight "foresight5"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_abm" abm(0.41))
+			("CW_stab_no_suo")
+                }
+	}
+
+	{mass 37500}
+	{props "gml_drive" "gml_v34"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.3) len(1.5))
+		("CW_tracks"
+			Mass(37.5)
+			Width(3.59)
+			Power(580)
+			Realspeed(50)
+			Gamespeed(34)
+			Range(650)
+			Fuelvolume(960)
+		)
+	}
+	{props "cwfs_fuel_600" "cwfs_extfuel_800"}
+
+	("two_headlights")
+	{Extension "nso_t62a.mdl"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(16))
+	{texmod "green"}
+	{bone "gun_rot"	{speed 0.005} {limits -16 6}	}
+
+	{bone "mgun"	{speed 0.005} {limits -16 6}	}
+
+}

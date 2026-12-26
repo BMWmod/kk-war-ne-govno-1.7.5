@@ -1,0 +1,36 @@
+{game_entity
+    (include "/properties/moto.ext")
+    (include "/properties/selection/vehicle.inc" scale(0.58))
+    (include "/properties/shadow/tank.inc" scale(0.55))
+    {props "4_wheels" "explosion_throw_crew" "turn_over" "vision_lev02" "-tractor" "no_hatch_sound" "gml_drive" "gml_v61" "cwfs_fuel_10"}
+    {patherId "moto"}
+    {sensor
+        {visor "main" {vision "moto_crew"} {bone "visor"}}
+    }
+    {Volume "body" {tags "body"} {component "body"} {thickness 1}}
+    {Volume "body1" {tags "body"} {component "body"} {thickness 1}}
+    {Volume "engine" {tags "engine"} {component "engine"} {thickness 1}}
+    ("wheel" args "wheelleft1")
+    ("wheel" args "wheelright1")
+    ("wheel" args "wheelleft2")
+    ("wheel" args "wheelright2")
+    {placer
+        {place "driver" {group "crew"} {LinkBone "driver"} {visor "main"} {turnoff {targetable 0} {sensor} {shadow}}}
+    }
+    {boarder
+        {door "emit1"}
+        {door "emit2"}
+        {anm "driver" {forward {end "seat_driver_moto"}}}
+        {link "emit1" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+        {link "emit2" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+    }
+    {extender "inventory" {box {size 5 3} {weight 40}}}
+    {mass 280}
+    {Chassis
+        ("CW_wheels" Mass(0.28) Turnradius(3) Power(28) Realspeed(86) Gamespeed(61) Range(190) Fuelvolume(15))
+        {Track "w4" {Tracer {View "tracewheel03a"} {Bone "FXtrace4"} {Step 0.07}}}
+    }
+    ("two_headlights")
+    {Extension "nso_quad.mdl"}
+    ("missile_aimpoint_wieselsize")
+}

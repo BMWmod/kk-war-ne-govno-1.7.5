@@ -95,7 +95,7 @@
 {"kamaz_zu" "<c(FFFFFF)><e(shadow)>КАМАЗ ЗСУ-23-2</c>"}
 {"zil131_2s1"	"<c(FFFFFF)e(shadow)>2С1 Гвоздика на базе ЗИЛ</c>"}
 {"2c1"	"<c(FFFFFF)e(shadow)>2С1 Гвоздика</c>"}
-{"2c1_rus"	"<c(FFFFFF)e(shadow)>2С1 Гвоздика</c>"}
+{"2c1_rus"	"<c(FFFFFF)e(shadow)>122-мм 2С1 «Гвоздика»</c>"}
 {"2c1_isis"	"<c(FFFFFF)e(shadow)>2С1 Гвоздика</c>"}
 
 {"t-55_rus"	"<c(FFFFFF)e(shadow)>Т-55 Артиллерийский</c>"}
@@ -103,7 +103,7 @@
 
 {"mig-21bis_harm"		"<c(FFFFFF)e(shadow)>МИГ-21М противорадиолокационный</c>"}
 {"chekan"							"<c(FFFFFF)e(shadow)>Чекан</c>"}
-{"2c23"							"<c(FFFFFF)e(shadow)>2С23 НОНА-СВК</c>"}
+{"2c23"							"<c(FFFFFF)e(shadow)>2С23 «Нона-СВК»</c>"}
 
 
 
@@ -137,7 +137,7 @@
 {"su24m_strike"							"<c(FFFFFF)e(shadow)>Су-24 Ударный</c>"}
 {"t-55_c60"									"<c(FFFFFF)e(shadow)>T-55А с башней С60</c>"}
 {"hmmwv_knkrs"					"<c(FFFFFF)e(shadow)>HMMWV с ПТРК Конкурс</c>"}
-{"tochka_y"					"<c(FFFFFF)e(shadow)>Точка-у</c>"}
+{"tochka_y"					"<c(FFFFFF)e(shadow)>«Точка-У»</c>"}
 {"tochka_y_wagner"					"<c(FFFFFF)e(shadow)>Точка-у</c>"}
 {"mtlb_zu"					"<c(FFFFFF)e(shadow)>МТЛБ с ЗУ-23-2</c>"}
 {"grad_p"					"<c(FFFFFF)e(shadow)>9П132 Град-П («Партизан»)</c>"}
@@ -149,18 +149,18 @@
 {"t34-85_ser"						"<c(FFFFFF)e(shadow)>T-34-85</c>"}
 
 {"hj8_stan_2"						"<c(FFFFFF)e(shadow)>HJ-8</c>"}
-{"ptur_konkurs_2"						"<c(FFFFFF)e(shadow)>Конкурс</c>"}
+{"ptur_konkurs_2"						"<c(FFFFFF)e(shadow)>ПТРК «Конкурс»</c>"}
 {"mig-21bis_support_b8"						"<c(FFFFFF)e(shadow)>Миг-21 поддержки</c>"}
 
 {"mt12_with_mtlb"						"<c(FFFFFF)e(shadow)>МТЛБ с МТ-12 Рапира</c>"}
 {"2c4_tulpan"						"<c(FFFFFF)e(shadow)>2с4 Тюльпан</c>"}
 {"maz-537"						"<c(FFFFFF)e(shadow)>МАЗ-537</c>"}
-{"gaz_tigr_dz"							"<c(FFFFFF)e(shadow)>ГАЗ-233014 Тигр</c>"}
+{"gaz_tigr_dz"							"<c(FFFFFF)e(shadow)>ГАЗ «Тигр» НСО с экранами</c>"}
 {"gaz_tigr_dz_v2"							"<c(FFFFFF)e(shadow)>ГАЗ-233014 Тигр</c>"}
 
 {"mtlb_c60"								"<c(FFFFFF)e(shadow)>МТ-ЛБ с С-60</c>"}
-{"mtlb_vmk_ogon"						"<c(FFFFFF)e(shadow)>МТ-ЛБ с РСЗО А-22 Огонь</c>"}
-{"mtlb_c5_vasilek"						"<c(FFFFFF)e(shadow)>МТ-ЛБ с блоком С-5 и минометом Василек</c>"}
+{"mtlb_vmk_ogon"						"<c(FFFFFF)e(shadow)>МТ-ЛБ с А-22 «Огонь»</c>"}
+{"mtlb_c5_vasilek"						"<c(FFFFFF)e(shadow)>МТ-ЛБ с С-5 и «Васильком»</c>"}
 {"yaz_patrior"						"<c(FFFFFF)e(shadow)>УАЗ Патриот снабжения</c>"}
 {"ural-4320_long_tent_h"						"<c(FFFFFF)e(shadow)>Урал снабжения</c>"}
 {"ural-4320_long_tent_h_v2"						"<c(FFFFFF)e(shadow)>Урал снабжения</c>"}
@@ -171,7 +171,7 @@
 {"2121_atgm"						"<c(FFFFFF)e(shadow)>Нива с ПТРК Корнет</c>"}
 {"t-55_ser"						"<c(FFFFFF)e(shadow)>Т-55А</c>"}
 {"t62m_v2_ser"						"<c(FFFFFF)e(shadow)>Т-62М</c>"}
-{"m113a_ser"						"<c(FFFFFF)e(shadow)>М-113</c>"}
+{"m113a_ser"						"<c(FFFFFF)e(shadow)>Мотострелки ополчения на M113</c>"}
 {"m113a_ser_v2"						"<c(FFFFFF)e(shadow)>М-113</c>"}
 
 
@@ -1312,7 +1312,7 @@
 					;t72(era_k5)_all
 						{"t72b3"						"<c(FFFFFF)e(shadow)>T-72Б3 обр.2011</c>"}
 						{"t72b3_single"					"<c(FFFFFF)e(shadow)>T-72Б3 обр.2011</c>"}
-						{"t72b_1989year"				"<c(FFFFFF)e(shadow)>T-72Б обр.1989</c>"}
+						{"t72b_1989year"				"<c(FFFFFF)e(shadow)>Т-72Б обр. 1989 г.</c>"}
 						{"t72ba"						"<c(FFFFFF)e(shadow)>T-72БА обр.2003</c>"}
 					;t72a_all
 						{"t72_yral"						"<c(FFFFFF)e(shadow)>T-72 Урал</c>"}
@@ -1826,3 +1826,62 @@
 {"soleiman402_irn_v2" "<c(FFFFFF)e(shadow)>Soleiman-402</c>"}
 {"safir_m40_irn" "<c(FFFFFF)e(shadow)>Safir с M40</c>"}
 {"karrar_aa_irn" "<c(FFFFFF)e(shadow)>Karrar УРВВ</c>"}
+
+; NSO
+{"srbs_art_mp_flag" "<c(FFFFFF)e(shadow)>Артиллерийская группа</c>"}
+{"srbs_mot_mp_flag" "<c(FFFFFF)e(shadow)>Танковая группа</c>"}
+{"srbs_vdv_mp_flag" "<c(FFFFFF)e(shadow)>Механизированная группа</c>"}
+{"srbs_part_mp_flag" "<c(FFFFFF)e(shadow)>Партизанско-диверсионная группа</c>"}
+{"srbs_pmc_mp_flag" "<c(FFFFFF)e(shadow)>Сводная группа наёмников и дезертиров</c>"}
+{"nso_dshk" "<c(FFFFFF)e(shadow)>ДШК на треноге</c>"}
+{"nso_malyutka" "<c(FFFFFF)e(shadow)>ПТРК «Малютка»</c>"}
+{"nso_vasilek" "<c(FFFFFF)e(shadow)>82-мм 2Б9 «Василёк»</c>"}
+{"nso_bs3" "<c(FFFFFF)e(shadow)>100-мм БС-3</c>"}
+{"nso_ur77" "<c(FFFFFF)e(shadow)>УР-77 «Метеорит»</c>"}
+{"nso_t55am83" "<c(FFFFFF)e(shadow)>Т-55АМ обр. 1983 г. без экипажа</c>"}
+{"nso_2b16" "<c(FFFFFF)e(shadow)>120-мм 2Б16 «Нона-К»</c>"}
+{"nso_d30" "<c(FFFFFF)e(shadow)>122-мм Д-30</c>"}
+{"nso_d20" "<c(FFFFFF)e(shadow)>152-мм Д-20</c>"}
+{"nso_2s5" "<c(FFFFFF)e(shadow)>152-мм 2С5 «Гиацинт-С»</c>"}
+{"nso_bm27" "<c(FFFFFF)e(shadow)>БМ-27 «Ураган»</c>"}
+{"nso_art_ammo" "<c(FFFFFF)e(shadow)>Урал-4320 с боеприпасами для артиллерии и ПВО</c>"}
+{"nso_brm1k" "<c(FFFFFF)e(shadow)>БРМ-1К</c>"}
+{"nso_brm1k_scout" "<c(FFFFFF)e(shadow)>Разведгруппа на БРМ-1К</c>"}
+{"nso_t55am_merida" "<c(FFFFFF)e(shadow)>Т-55АМ Merida</c>"}
+{"nso_t64a" "<c(FFFFFF)e(shadow)>Т-64А</c>"}
+{"nso_t72b" "<c(FFFFFF)e(shadow)>Т-72Б</c>"}
+{"nso_bmp1p" "<c(FFFFFF)e(shadow)>Мотострелки ополчения на БМП-1П</c>"}
+{"nso_btr70" "<c(FFFFFF)e(shadow)>Гвардия на БТР-70 с экранами</c>"}
+{"nso_t62a" "<c(FFFFFF)e(shadow)>Т-62А</c>"}
+{"nso_osa" "<c(FFFFFF)e(shadow)>9К33 «Оса-АКМ»</c>"}
+{"nso_liaz" "<c(FFFFFF)e(shadow)>Гражданское ополчение на ЛиАЗе</c>"}
+{"nso_miners" "<c(FFFFFF)e(shadow)>Минёры-подрывники на УАЗе</c>"}
+{"nso_uaz452" "<c(FFFFFF)e(shadow)>Егеря на УАЗ-452</c>"}
+{"nso_quad" "<c(FFFFFF)e(shadow)>Оператор FPV на квадроцикле</c>"}
+{"nso_molniya" "<c(FFFFFF)e(shadow)>Расчёт БПЛА «Молния-1»</c>"}
+{"nso_pickup_2b9" "<c(FFFFFF)e(shadow)>Пикап с 82-мм «Васильком»</c>"}
+{"nso_patriot_aa" "<c(FFFFFF)e(shadow)>Антидроновый УАЗ «Патриот»</c>"}
+{"nso_hmmwv_mk19" "<c(FFFFFF)e(shadow)>Трофейный HMMWV с Mk 19</c>"}
+{"nso_vab_dshk" "<c(FFFFFF)e(shadow)>«Братство» на VAB с ДШК</c>"}
+{"nso_maxxpro_tow" "<c(FFFFFF)e(shadow)>MaxxPro с TOW</c>"}
+{"nso_bmp3" "<c(FFFFFF)e(shadow)>БМП-3</c>"}
+{"nso_rosomak" "<c(FFFFFF)e(shadow)>Славянская бригада на KTO Rosomak</c>"}
+{"nso_btr4e" "<c(FFFFFF)e(shadow)>БТР-4Е «Буцефал»</c>"}
+{"nso_kozak2" "<c(FFFFFF)e(shadow)>Тяжёлый отряд ПЗРК на «Козаке-2М1»</c>"}
+{"nso_r17" "<c(FFFFFF)e(shadow)>9К72 «Эльбрус» с Р-17</c>"}
+{"nso_polonez" "<c(FFFFFF)e(shadow)>В-200 «Полонез»</c>"}
+{"nso_heavy" "<c(FFFFFF)e(shadow)>Тяжёлые штурмовики на БТР-82А</c>"}
+{"nso_t64bv22" "<c(FFFFFF)e(shadow)>Т-64БВ обр. 2022 г.</c>"}
+{"nso_t72bm2" "<c(FFFFFF)e(shadow)>Т-72БМ2</c>"}
+{"nso_mi24" "<c(FFFFFF)e(shadow)>Десантный отряд на Ми-24В</c>"}
+{"nso_volat_v2" "<c(FFFFFF)e(shadow)>Войсковая разведка на Volat V2</c>"}
+{"nso_raiders" "<c(FFFFFF)e(shadow)>Городские налётчики на КамАЗе</c>"}
+{"nso_ratel_team" "<c(FFFFFF)e(shadow)>Звено НРТК «Ратель-С»</c>"}
+{"nso_nynja" "<c(FFFFFF)e(shadow)>SkyRanger Nynja</c>"}
+{"nso_taifun_vdv" "<c(FFFFFF)e(shadow)>Штурмовая группа ЧВК на «Тайфуне-ВДВ»</c>"}
+{"nso_pt91" "<c(FFFFFF)e(shadow)>PT-91 Twardy</c>"}
+{"nso_ratel" "<c(FFFFFF)e(shadow)>НРТК «Ратель-С»</c>"}
+{"nso_nynja_carrier" "<c(FFFFFF)e(shadow)>SkyRanger Nynja</c>"}
+{"nso_su25" "<c(FFFFFF)e(shadow)>Су-25 ЧВК</c>"}
+{"nso_chekan" "<c(FFFFFF)e(shadow)>БТР «Чекан»</c>"}
+{"dshk_trenoga" "<c(FFFFFF)e(shadow)>ДШК на треноге</c>"}

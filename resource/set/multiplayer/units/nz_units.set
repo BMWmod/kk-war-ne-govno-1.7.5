@@ -1,149 +1,117 @@
-; Name fore  Timer Cost Group Button Brigade Nation Crew_nat ù  CP Tags Replace tabs to spaces                    
+; NSO (srbsk). Each brigade has three purchases on the extra budget.
+(include "vehicles_srbsk.inc")
 
+; common
+{"srbsk_non_mech_peha(srbsk)" {charge 170} {content "mp2/srbsk/1st_com:1 mp2/srbsk/1st_mg:1 mp2/srbsk/1st_rpg2:1 mp2/srbsk/1st_smg:1 mp2/srbsk/1st_smg2:1 mp2/srbsk/1st_smg3:1 mp2/srbsk/1st_smg4:1 mp2/srbsk/1st_snuper:1"} {tags "frontline_cp squad srbsk all_nz infantry common"} {group "srbsk_non_mech_peha"} {button "common"} {icon 1} {cost 55} {fore 1} {info "srbsk_non_mech_peha(srbsk)"}}
+{"btr80_2_newii" {fore 1} ("v_explicit" c(360) sc(150) g(btr80_2_newii) b(common) brig(common) s(srbsk) i(2) cw(0) cp(15) t(all_nz infantry)) {content "btr80_2_new ( mp2/srbsk/tankman:3 mp2/srbsk/1st_com:1 mp2/srbsk/1st_mg:1 mp2/srbsk/1st_rpg2:1 mp2/srbsk/1st_smg:1 mp2/srbsk/1st_smg2:1 mp2/srbsk/1st_smg3:1 mp2/srbsk/1st_smg4:1 mp2/srbsk/1st_snuper:1 )"}}
+{"gaz_tigr_dz" {fore 1} ("v_explicit" c(420) sc(70) g(gaz_tigr_dz) b(common) brig(common) s(srbsk) i(3) cw(10) cp(10) t(all_nz recon)) {content "gaz_tigr_dz_v2 ( mp2/srbsk/vehicle_supporter:3 )"}}
+{"nso_igla(srbsk)" {charge 200} {content "mp2/srbsk/pzrk:3"} {tags "frontline_cp squad srbsk all_nz infantry antiair common"} {group "nso_igla"} {button "common"} {icon 4} {cost 55} {fore 1} {info "nso_igla(srbsk)"}}
+{"Strela_SERB" {fore 0} ("v_explicit" c(300) sc(150) g(strela_serb) b(common) brig(common) s(srbsk) i(5) cw(0) cp(15) t(all_nz aat antiair support_frontline)) {content "9k35_strela-10m3 ( mp2/srbsk/vehicle_supporter:3 )"}}
+{"nso_dshk" {fore 1} ("v_explicit" c(120) sc(30) g(nso_dshk) b(common) brig(common) s(srbsk) i(6) cw(0) cp(5) t(all_nz art support_frontline)) {content "dshk_trenoga ( mp2/srbsk/vehicle_supporter:2 )"}}
+{"nso_malyutka" {fore 1} ("v_explicit" c(180) sc(40) g(nso_malyutka) b(common) brig(common) s(srbsk) i(7) cw(0) cp(5) t(all_nz art support_frontline)) {content "malytka_stan ( mp2/srbsk/vehicle_supporter:1 )"}}
+{"ptur_konkurs_2" {fore 1} ("v_explicit" c(300) sc(55) g(ptur_konkurs_2) b(common) brig(common) s(srbsk) i(8) cw(0) cp(5) t(all_nz art support_frontline)) {content "ptur_konkurs_2 ( mp2/srbsk/vehicle_supporter:2 )"}}
+{"nso_vasilek" {fore 1} ("v_explicit" c(240) sc(70) g(nso_vasilek) b(common) brig(common) s(srbsk) i(9) cw(0) cp(10) t(all_nz art support_frontline)) {content "vasilek ( mp2/srbsk/vehicle_supporter:2 )"}}
+{"nso_bs3" {fore 1} ("v_explicit" c(300) sc(80) g(nso_bs3) b(common) brig(common) s(srbsk) i(10) cw(0) cp(10) t(all_nz art support_frontline)) {content "mtlb_new ( mp2/srbsk/vehicle_supporter:2 ) nso_bs3 ( mp2/srbsk/vehicle_supporter:2 )"}}
 
+; supl
+{"tankman(srbsk)" {charge 1} {content "mp2/srbsk/tankman:2"} {tags "frontline_cp squad srbsk all_nz infantry common"} {group "eng2"} {button "supl"} {icon 1} {cost 5} {fore 1} {info "tankman(srbsk)"}}
+{"vehicle_supporter(srbsk)" {charge 30} {content "mp2/srbsk/vehicle_supporter:4"} {tags "frontline_cp squad srbsk all_nz infantry common"} {group "support"} {button "supl"} {icon 2} {cost 5} {fore 1} {info "vehicle_supporter(srbsk)"}}
+{"pilot(srbsk)" {charge 50} {content "mp2/srbsk/pilot:1"} {tags "frontline_cp squad srbsk all_nz infantry common"} {group "eng"} {button "supl"} {icon 3} {cost 5} {fore 1} {info "pilot(srbsk)"}}
+{"yaz_patrior" {fore 1} ("v_explicit" c(100) sc(69) g(uaz_supl) b(supl) brig(common) s(srbsk) i(4) cw(0) cp(5) t(all_nz)) {content "yaz_patrior ( mp2/srbsk/tankman:2 )"}}
+{"ural-4320_long_tent_h" {fore 1} ("v_explicit" c(100) sc(69) g(ural_heavy) b(supl) brig(common) s(srbsk) i(5) cw(0) cp(5) t(all_nz)) {content "ural-4320_long_tent_h_v2 ( mp2/srbsk/tankman:2 )"}}
+{"ural-4320_fuel_serb" {fore 0} ("v_explicit" c(300) sc(96) g(fuel) b(supl) brig(common) s(srbsk) i(6) cw(0) cp(15) t(all_nz)) {content "ural-4320_fuel_v2 ( mp2/srbsk/tankman:1 )"}}
+{"yaz_patrior_zu23_2" {fore 1} ("v_explicit" c(100) sc(69) g(uaz25) b(supl) brig(common) s(srbsk) i(7) cw(0) cp(10) t(all_nz)) {content "yaz_patrior_zu23_2 ( mp2/srbsk/tankman:3 )"}}
+{"pzrk_serbs" {fore 1} ("v_explicit" c(500) sc(90) g(pzrk) b(supl) brig(common) s(srbsk) i(8) cw(0) cp(10) t(all_nz aat)) {content "yaz_patrior ( mp2/srbsk/vehicle_supporter:1 mp2/srbsk/pzrk:3 )"}}
+{"nso_ur77" {fore 0.5} ("v_explicit" c(450) sc(130) g(nso_ur77) b(supl) brig(common) s(srbsk) i(9) cw(0) cp(15) t(all_nz support_frontline nobot)) {content "nso_ur77 ( mp2/srbsk/tankman:2 )"}}
+{"nso_t55am83" {fore 1} ("v_explicit" c(300) sc(70) g(nso_t55am83) b(supl) brig(common) s(srbsk) i(10) cw(0) cp(10) t(all_nz nobot)) {content "nso_t55am83 (  )"}}
 
-;===============================ùùùù===========================================                                   
-;===============================Common===========================================                                   
-("squad_with11types_custom" side(srbsk) crew_nation(srbsk) name(srbsk_non_mech_peha) c(170) g(srbsk_non_mech_peha1) 
-  c1(1st_com) c2(1st_mg:1) c3(1st_rpg2:1) c4(1st_smg:1) c5(1st_smg2:1) c6(1st_smg3:1) c7(1st_smg4:1) c8(1st_snuper:1) 
-  b(common) brig(common) t(all_nz inf_irg) cost(55) f(1.0) 
-)
-("squad_with11types_custom" side(srbsk) crew_nation(srbsk) name(srbsk_light_peha) c(170) g(srbsk_non_mech_peha2) 
-  c1(civilian_guard_com) c2(civilian_guard_1:1) c3(civilian_guard_2:2) c4(civilian_guard_3:1) c5(civilian_guard_4:1) c6(civilian_guard_5:2) 
-  b(common) brig(common) t(all_nz inf_irg) cost(45) f(1.0) 
-)
- {"brdm2sr" {fore 1} ("vs" c(420) sc(45) g(reco) b(common) brig(common) s(srbsk)  i(12) cw(10) cp(10) t(all_nz recon   ) n(4)               ) }      
- {"t-55_c60" {fore 1} ("v_explicit" c(220) sc(130) g(s60tonk) b(common) brig(common) s(srbsk)   i(1) cw(0) cp(15) t(all_nz inf_irg infantry ) c1(t-55_c60) n(1) n1(tankman:4)   ) {content "t-55_c60 ( mp2/srbsk/tankman:4 )"} }
- {"mtlb_6ma" {fore 1} ("v_explicit" c(400) sc(100) g(inf_mech) b(common) brig(common) s(srbsk)  i(3) cw(0) cw(2) cp(15) t(all_nz inf_cn infantry ) c1(mtlb_6ma) n(1) n1(tankman:3) n2(1st_mg:1) n3(1st_rpg2:1) n4(1st_rpg:1) n5(1st_smg:1) n6(1st_smg2:2) n7(1st_smg4:2) n8(1st_com:1) n9(1st_snuper:1)     ) {content "mtlb_6ma ( mp2/srbsk/tankman:3 mp2/srbsk/1st_mg:1 mp2/srbsk/1st_rpg2:1 mp2/srbsk/1st_rpg:1 mp2/srbsk/1st_smg:1 mp2/srbsk/1st_smg2:2 mp2/srbsk/1st_smg4:2 mp2/srbsk/1st_com:1 mp2/srbsk/1st_snuper:1 )"} }
- {"btr70i" {fore 1} ("v_explicit" c(400) sc(155) g(inf_mech_cpec) b(common) brig(common) s(srbsk)  i(9) cw(0) cw(2) cp(15) t(all_nz inf_cn infantry ) c1(btr70_v2) n(1) n1(tankman:2) n2(dezertir_com:1) n3(dezertir_mg:1) n4(dezertir_rpg:1) n5(dezertir_snip:1) n6(dezert_shotgun:2) n7(1st_smg4:2) ) {content "btr70_v2 ( mp2/srbsk/tankman:2 mp2/srbsk/dezertir_com:1 mp2/srbsk/dezertir_mg:1 mp2/srbsk/dezertir_rpg:1 mp2/srbsk/dezertir_snip:1 mp2/srbsk/dezert_shotgun:2 mp2/srbsk/1st_smg4:2 )"} }
- {"btr80_2_newii" {fore 1} ("v_explicit" c(600) sc(170) g(inf_mech_cpec) b(common) brig(common) s(srbsk)  i(10) cw(0) cw(2) cp(15) t(all_nz inf_cn infantry ) c1(btr80_2_new) n(1) n1(tankman:2) n2(dezertir_com:1) n3(dezertir_mg:1) n4(dezertir_rpg:1) n5(dezertir_snip:1) n6(dezert_shotgun:2) n7(1st_smg4:2) ) {content "btr80_2_new ( mp2/srbsk/tankman:2 mp2/srbsk/dezertir_com:1 mp2/srbsk/dezertir_mg:1 mp2/srbsk/dezertir_rpg:1 mp2/srbsk/dezertir_snip:1 mp2/srbsk/dezert_shotgun:2 mp2/srbsk/1st_smg4:2 )"} }
- 
- {"gaz_tigr_dz" {fore 1} ("v_explicit" c(420) sc(70) g(443534) b(common) brig(common) s(srbsk)  i(122) cw(10) cp(10) t(all_nz recon   ) n(3)               ) {content "gaz_tigr_dz_v2 ( mp2/srbsk/vehicle_supporter:3 )"} } 
- 
+; srbs_art_hqcar
+{"nso_2b16" {fore 1} ("v_explicit" c(320) sc(95) g(nso_2b16) b(srbs_art_hqcar) brig(srbs_art) s(srbsk) i(1) cw(0) cp(15) t(all_nz art support_frontline)) {content "nso_2b16 ( mp2/srbsk/vehicle_supporter:2 )"}}
+{"nso_d30" {fore 0.5} ("v_explicit" c(400) sc(110) g(nso_d30) b(srbs_art_hqcar) brig(srbs_art) s(srbsk) i(2) cw(0) cp(20) t(all_nz art support_frontline)) {content "mtlb_new ( mp2/srbsk/vehicle_supporter:2 ) d30 ( mp2/srbsk/vehicle_supporter:2 )"}}
+{"nso_d20" {fore 0.5} ("v_explicit" c(480) sc(140) g(nso_d20) b(srbs_art_hqcar) brig(srbs_art) s(srbsk) i(3) cw(0) cp(25) t(all_nz art support_frontline)) {content "mtlb_new ( mp2/srbsk/vehicle_supporter:2 ) nso_d20 ( mp2/srbsk/vehicle_supporter:2 )"}}
+{"2c1_rus" {fore 0} ("v_explicit" c(450) sc(165) g(2c1_rus) b(srbs_art_hqcar) brig(srbs_art) s(srbsk) i(4) cw(0) cp(30) t(all_nz art support_frontline)) {content "2c1_rus ( mp2/srbsk/tankman:4 )"}}
+{"2c3_akaciyarus" {fore 0} ("v_explicit" c(800) sc(220) g(2c3_akaciyarus) b(srbs_art_hqcar) brig(srbs_art) s(srbsk) i(5) cw(0) cp(40) t(all_nz art support_frontline)) {content "2c3_akaciya ( mp2/srbsk/tankman:4 )"}}
+{"nso_2s5" {fore 0} ("v_explicit" c(850) sc(245) g(nso_2s5) b(srbs_art_hqcar) brig(srbs_art) s(srbsk) i(6) cw(0) cp(45) t(all_nz art support_frontline)) {content "nso_2s5 ( mp2/srbsk/tankman:5 )"}}
+{"ural_grad_ser" {fore 0} ("v_explicit" c(600) sc(200) g(ural_grad_ser) b(srbs_art_hqcar) brig(srbs_art) s(srbsk) i(7) cw(0) cp(45) t(all_nz art support_frontline)) {content "ural_grad_v2 ( mp2/srbsk/vehicle_supporter:2 )"}}
+{"nso_bm27" {fore 0} ("v_explicit" c(980) sc(285) g(nso_bm27) b(srbs_art_hqcar) brig(srbs_art) s(srbsk) i(8) cw(0) cp(50) t(all_nz art support_frontline)) {content "nso_bm27 ( mp2/srbsk/tankman:4 )"}}
+{"nso_art_ammo" {fore 1} ("v_explicit" c(300) sc(110) g(nso_art_ammo) b(srbs_art_hqcar) brig(srbs_art) s(srbsk) i(9) cw(0) cp(-2) t(all_nz supply support_frontline)) {content "nso_art_ammo ( mp2/srbsk/vehicle_supporter:2 )"}}
+{"tochka_y" {fore 0} ("v_explicit" c(1330) sc(350) g(tochka_y) b(srbs_art_hqcar) brig(srbs_art) s(srbsk) i(10) cw(0) cp(25) t(all_nz art support_frontline nobot)) {content "tochka_y ( mp2/srbsk/tankman:3 )"}}
 
- {"Strela_SERB" {fore 1} ("v_explicit" c(300) sc(150) g(pvo2)  b(common) brig(common) s(srbsk)  i(22) cw(0) cp(15) t(all_nz   ) c1(9k35_strela-10m3) n(1) n1(vehicle_supporter:3)      ) {content "9k35_strela-10m3 ( mp2/srbsk/vehicle_supporter:3 )"} }
- 
- {"hj8_stan_2" {fore 1} ("v" c(200) sc(50) g(no_art1) b(common) brig(common) s(srbsk) i(666) cw(0) cp(5) t(all_nz art  support_frontline) n(2)               ) }
- {"ptur_konkurs_2" {fore 1} ("v" c(300) sc(40) g(no_art2) b(common) brig(common) s(srbsk)  i(777) cw(0) cp(5) t(all_nz art  support_frontline) n(2)               ) }
+; srbs_mot_hqcar
+{"nso_assault(srbsk)" {charge 220} {content "mp2/srbsk/nso_assault_com:1 mp2/srbsk/nso_assault_mg:1 mp2/srbsk/nso_assault_rpg:1 mp2/srbsk/nso_assault_gl:1 mp2/srbsk/nso_assault_smg:3"} {tags "frontline_cp squad srbsk all_nz infantry srbs_mot"} {group "nso_assault"} {button "srbs_mot_hqcar"} {icon 1} {cost 85} {fore 1} {info "nso_assault(srbsk)"}}
+{"bmp2_new2_2" {fore 1} ("v_explicit" c(400) sc(165) g(bmp2_new2_2) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk) i(2) cw(0) cp(20) t(all_nz infantry)) {content "bmp2_new2 ( mp2/srbsk/tankman:3 mp2/srbsk/nso_assault_com:1 mp2/srbsk/nso_assault_mg:1 mp2/srbsk/nso_assault_rpg:1 mp2/srbsk/nso_assault_gl:1 mp2/srbsk/nso_assault_smg:3 )"}}
+{"nso_brm1k" {fore 1} ("v_explicit" c(320) sc(75) g(nso_brm1k) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk) i(3) cw(0) cp(12) t(all_nz recon)) {content "nso_brm1k ( mp2/srbsk/tankman:3 )"}}
+{"nso_brm1k_scout" {fore 1} ("v_explicit" c(320) sc(100) g(nso_brm1k) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk) i(4) cw(0) cp(12) t(all_nz recon infantry)) {content "nso_brm1k ( mp2/srbsk/tankman:3 mp2/srbsk/nsp_scout_com:1 mp2/srbsk/nsp_scout_marksman:1 mp2/srbsk/nsp_scout_rifle:1 )"}}
+{"nso_t55am_merida" {fore 1} ("v_explicit" c(300) sc(115) g(nso_t55am_merida) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk) i(5) cw(0) cp(15) t(all_nz tank)) {content "nso_t55am_merida ( mp2/srbsk/tankman:4 )"}}
+{"t62m_v2_ser" {fore 1} ("v_explicit" c(325) sc(125) g(t62m_v2_ser) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk) i(6) cw(0) cp(15) t(all_nz tank)) {content "t62m_v2_ser ( mp2/srbsk/tankman:4 )"}}
+{"nso_t64a" {fore 1} ("v_explicit" c(400) sc(140) g(nso_t64a) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk) i(7) cw(0) cp(20) t(all_nz tank)) {content "t64 ( mp2/srbsk/tankman:3 )"}}
+{"nso_t72b" {fore 0.5} ("v_explicit" c(500) sc(165) g(nso_t72b) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk) i(8) cw(0) cp(20) t(all_nz tank)) {content "t72b ( mp2/srbsk/tankman:3 )"}}
+{"Shilka_SERB" {fore 0} ("v_explicit" c(300) sc(150) g(shilka_serb) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk) i(9) cw(0) cp(15) t(all_nz aat antiair support_frontline)) {content "shilka ( mp2/srbsk/vehicle_supporter:4 )"}}
 
- {"2K22" {fore 0} ("v_explicit" c(269) sc(150) g(pvo2)  b(common) brig(common) s(srbsk)  i(798) cw(0) cp(15) t(all_nz   ) c1(tunguska) n(1) n1(tankman:4)      ) {content "tunguska ( mp2/srbsk/tankman:4 )"} }
- 
-;==================================ùùùùùù===================
+; srbs_vdv_hqcar
+{"nso_mot(srbsk)" {charge 200} {content "mp2/srbsk/nso_mot_com:1 mp2/srbsk/nso_mot_mg:1 mp2/srbsk/nso_mot_rpg:1 mp2/srbsk/nso_mot_marksman:1 mp2/srbsk/nso_mot_smg:3"} {tags "frontline_cp squad srbsk all_nz infantry srbs_vdv"} {group "nso_mot"} {button "srbs_vdv_hqcar"} {icon 1} {cost 75} {fore 1} {info "nso_mot(srbsk)"}}
+{"m113a_ser" {fore 1} ("v_explicit" c(300) sc(125) g(m113a_ser) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk) i(2) cw(0) cp(15) t(all_nz infantry)) {content "m113a_ser_v2 ( mp2/srbsk/tankman:2 mp2/srbsk/nso_mot_com:1 mp2/srbsk/nso_mot_mg:1 mp2/srbsk/nso_mot_rpg:1 mp2/srbsk/nso_mot_marksman:1 mp2/srbsk/nso_mot_smg:3 )"}}
+{"nso_bmp1p" {fore 1} ("v_explicit" c(360) sc(150) g(nso_bmp1p) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk) i(3) cw(0) cp(18) t(all_nz infantry)) {content "nso_bmp1p ( mp2/srbsk/tankman:3 mp2/srbsk/nso_mot_com:1 mp2/srbsk/nso_mot_mg:1 mp2/srbsk/nso_mot_rpg:1 mp2/srbsk/nso_mot_marksman:1 mp2/srbsk/nso_mot_smg:3 )"}}
+{"nso_guard(srbsk)" {charge 350} {content "mp2/srbsk/nso_guard_com:1 mp2/srbsk/nso_guard_mg:1 mp2/srbsk/nso_guard_m4:1 mp2/srbsk/nso_guard_g36:1 mp2/srbsk/nso_guard_grot:2 mp2/srbsk/nso_guard_ak:2"} {tags "frontline_cp squad srbsk all_nz infantry srbs_vdv"} {group "nso_guard"} {button "srbs_vdv_hqcar"} {icon 4} {cost 130} {fore 1} {info "nso_guard(srbsk)"}}
+{"nso_btr70" {fore 0.75} ("v_explicit" c(490) sc(205) g(nso_btr70) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk) i(5) cw(0) cp(22) t(all_nz infantry)) {content "nso_btr70 ( mp2/srbsk/tankman:2 mp2/srbsk/nso_guard_com:1 mp2/srbsk/nso_guard_mg:1 mp2/srbsk/nso_guard_m4:1 mp2/srbsk/nso_guard_g36:1 mp2/srbsk/nso_guard_grot:2 mp2/srbsk/nso_guard_ak:2 )"}}
+{"at_serbs" {fore 0.9} ("v_explicit" c(500) sc(111) g(at_serbs) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk) i(6) cw(0) cp(10) t(all_nz infantry)) {content "yaz_patrior ( mp2/srbsk/vehicle_supporter:1 mp2/srbsk/at2:2 mp2/srbsk/at2_2:2 )"}}
+{"brdm2sr" {fore 1} ("v_explicit" c(220) sc(60) g(brdm2sr) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk) i(7) cw(0) cp(10) t(all_nz recon)) {content "brdm2sr ( mp2/srbsk/tankman:4 )"}}
+{"brdm2_atgm_SERB" {fore 1} ("v_explicit" c(300) sc(90) g(brdm2_atgm_serb) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk) i(8) cw(0) cp(10) t(all_nz support_frontline)) {content "brdm2_atgm ( mp2/srbsk/vehicle_supporter:2 )"}}
+{"mtlb_vmk_ogon" {fore 0} ("v_explicit" c(650) sc(169) g(mtlb_vmk_ogon) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk) i(9) cw(0) cp(20) t(all_nz art support_frontline)) {content "mtlb_vmk_ogon ( mp2/srbsk/tankman:3 )"}}
+{"mtlb_c5_vasilek" {fore 0.5} ("v_explicit" c(360) sc(125) g(mtlb_c5_vasilek) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk) i(10) cw(0) cp(20) t(all_nz art support_frontline)) {content "mtlb_c5_vasilek ( mp2/srbsk/tankman:4 )"}}
+{"nso_t62a" {fore 0.5} ("v_explicit" c(350) sc(120) g(nso_t62a) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk) i(11) cw(0) cp(15) t(all_nz tank)) {content "nso_t62a ( mp2/srbsk/tankman:4 )"}}
+{"nso_osa" {fore 0} ("v_explicit" c(500) sc(190) g(nso_osa) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk) i(12) cw(0) cp(20) t(all_nz aat antiair support_frontline)) {content "nso_osa ( mp2/srbsk/vehicle_supporter:3 )"}}
 
-("squad_with2types" name(tankman) f(1)  c(1) cost(5) g(eng2) b(supl) brig(common) side(srbsk)     t(all_nz    ) info(tankman) c1(tankman:2)              ) 
-("squad_with1types" name(vehicle_supporter) f(1)  c(30) cost(5) g(support) b(supl) brig(common) side(srbsk)     t(all_nz    ) info(vehicle_supporter) c1(vehicle_supporter:4)              ) 
-("squad_with2types" name(pilot) f(1)  c(50) cost(5) g(eng) b(supl) brig(common) side(srbsk)     t(all_nz    ) info(pilot) c1(Pilot:1)              ) 
-{"yaz_patrior" {fore 1} ("v" c(100) sc(69) g(uaz_supl) b(supl) brig(common) s(srbsk)  i(1) cw(0) cp(5) t(all_nz   ) n(2)               ) }  
-{"ural-4320_long_tent_h" {fore 1} ("v_explicit" c(100) sc(69) g(ural_heavy) b(supl) brig(common) s(srbsk)  i(2) cw(0) cp(5) t(all_nz   ) n(2)               ) {content "ural-4320_long_tent_h_v2 ( mp2/srbsk/tankman:2 )"} } 
-{"ural-4320_fuel_serb" {fore 0} ("v_explicit" c(300) sc(96) g(fuel)   b(supl) brig(common)s(srbsk)  i(17) cw(0) cp(15) t(all_nz   ) c1(ural-4320_fuel_v2) n(1) n1(tankman:1)      ) {content "ural-4320_fuel_v2 ( mp2/srbsk/tankman:1 )"} }
+; srbs_part_hqcar
+{"srbsk_light_peha(srbsk)" {charge 150} {content "mp2/srbsk/civilian_guard_com:1 mp2/srbsk/civilian_guard_1:2 mp2/srbsk/civilian_guard_2:3 mp2/srbsk/civilian_guard_3:3 mp2/srbsk/civilian_guard_4:3 mp2/srbsk/civilian_guard_5:3"} {tags "frontline_cp squad srbsk all_nz infantry srbs_part"} {group "srbsk_light_peha"} {button "srbs_part_hqcar"} {icon 1} {cost 45} {fore 1} {info "srbsk_light_peha(srbsk)"}}
+{"nso_liaz" {fore 1} ("v_explicit" c(200) sc(70) g(nso_liaz) b(srbs_part_hqcar) brig(srbs_part) s(srbsk) i(2) cw(0) cp(16) t(all_nz infantry)) {content "bus_liaz ( mp2/srbsk/civilian_guard_com:1 mp2/srbsk/civilian_guard_1:2 mp2/srbsk/civilian_guard_2:3 mp2/srbsk/civilian_guard_3:3 mp2/srbsk/civilian_guard_4:3 mp2/srbsk/civilian_guard_5:3 )"}}
+{"nso_miners" {fore 1} ("v_explicit" c(250) sc(90) g(nso_miners) b(srbs_part_hqcar) brig(srbs_part) s(srbsk) i(3) cw(0) cp(10) t(all_nz infantry)) {content "uaz_car ( mp2/srbsk/nso_miner_com:1 mp2/srbsk/nso_miner_at:1 mp2/srbsk/nso_miner_ap:1 mp2/srbsk/nso_miner_demo:1 mp2/srbsk/nso_miner_radio:1 )"}}
+{"nso_rangers(srbsk)" {charge 390} {content "mp2/srbsk/nso_ranger_com:1 mp2/srbsk/nso_ranger_rifle:3 mp2/srbsk/nso_ranger_sniper:2 mp2/srbsk/nso_ranger_rpg:2 mp2/srbsk/nso_ranger_miner:1"} {tags "frontline_cp squad srbsk all_nz infantry recon srbs_part"} {group "nso_rangers"} {button "srbs_part_hqcar"} {icon 4} {cost 145} {fore 1} {info "nso_rangers(srbsk)"}}
+{"nso_uaz452" {fore 1} ("v_explicit" c(420) sc(165) g(nso_uaz452) b(srbs_part_hqcar) brig(srbs_part) s(srbsk) i(5) cw(0) cp(16) t(all_nz infantry recon)) {content "nso_uaz452 ( mp2/srbsk/nso_ranger_com:1 mp2/srbsk/nso_ranger_rifle:3 mp2/srbsk/nso_ranger_sniper:2 mp2/srbsk/nso_ranger_rpg:2 mp2/srbsk/nso_ranger_miner:1 )"}}
+{"nso_ambush(srbsk)" {charge 300} {content "mp2/srbsk/nso_at_rpg7:1 mp2/srbsk/nso_at_m72:1 mp2/srbsk/nso_at_pzf3:1 mp2/srbsk/nso_at_nlaw:1"} {tags "frontline_cp squad srbsk all_nz infantry srbs_part"} {group "nso_ambush"} {button "srbs_part_hqcar"} {icon 6} {cost 105} {fore 1} {info "nso_ambush(srbsk)"}}
+{"nso_hunters(srbsk)" {charge 290} {content "mp2/srbsk/nso_hunter_m82:1 mp2/srbsk/nso_hunter_sniper:1 mp2/srbsk/nso_hunter_spotter:1"} {tags "frontline_cp squad srbsk all_nz infantry recon srbs_part"} {group "nso_hunters"} {button "srbs_part_hqcar"} {icon 7} {cost 100} {fore 1} {info "nso_hunters(srbsk)"}}
+{"nso_quad" {fore 0.75} ("v_explicit" c(380) sc(145) g(nso_quad) b(srbs_part_hqcar) brig(srbs_part) s(srbsk) i(8) cw(0) cp(8) t(all_nz recon nobot)) {content "nso_quad ( mp2/srbsk/nso_fpv:1 )"}}
+{"nso_molniya" {fore 1} ("v_explicit" c(500) sc(100) g(nso_molniya) b(srbs_part_hqcar) brig(srbs_part) s(srbsk) i(9) cw(0) cp(20) t(all_nz art nobot)) {content "eleron_control ( mp2/srbsk/vehicle_supporter:1 ) molniya1_catapult ( mp2/srbsk/vehicle_supporter:1 )"}}
+{"nso_pickup_2b9" {fore 0.75} ("v_explicit" c(360) sc(105) g(nso_pickup_2b9) b(srbs_part_hqcar) brig(srbs_part) s(srbsk) i(10) cw(0) cp(15) t(all_nz art support_frontline)) {content "nso_pickup_2b9 ( mp2/srbsk/vehicle_supporter:3 )"}}
+{"nso_patriot_aa" {fore 1} ("v_explicit" c(300) sc(95) g(nso_patriot_aa) b(srbs_part_hqcar) brig(srbs_part) s(srbsk) i(11) cw(0) cp(10) t(all_nz aat antiair support_frontline)) {content "nso_patriot_aa ( mp2/srbsk/vehicle_supporter:2 )"}}
+{"nso_hmmwv_mk19" {fore 1} ("v_explicit" c(270) sc(85) g(nso_hmmwv_mk19) b(srbs_part_hqcar) brig(srbs_part) s(srbsk) i(12) cw(0) cp(10) t(all_nz support_frontline)) {content "nso_hmmwv_mk19 ( mp2/srbsk/vehicle_supporter:3 )"}}
 
- {"1s91_kub_radar" {fore 0.0} ("v" c(600) sc(140) g(kupol)  b(supl) brig(common) s(srbsk)  i(21) cw(0) cp(15) t(all_nz art support_frontline  ) n(3)               ) }
+; srbs_pmc_hqcar
+{"nso_brotherhood(srbsk)" {charge 300} {content "mp2/srbsk/nsp_br_com:1 mp2/srbsk/nsp_br_mg:1 mp2/srbsk/nsp_br_rpg:1 mp2/srbsk/nsp_br_gren:2 mp2/srbsk/nsp_br_rifle:4 mp2/srbsk/nsp_br_marksman:1"} {tags "frontline_cp squad srbsk all_nz infantry srbs_pmc"} {group "nso_brotherhood"} {button "srbs_pmc_hqcar"} {icon 1} {cost 105} {fore 1} {info "nso_brotherhood(srbsk)"}}
+{"nso_vab_dshk" {fore 1} ("v_explicit" c(400) sc(160) g(nso_vab_dshk) b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk) i(2) cw(0) cp(20) t(all_nz infantry)) {content "nso_vab_dshk ( mp2/srbsk/tankman:2 mp2/srbsk/nsp_br_com:1 mp2/srbsk/nsp_br_mg:1 mp2/srbsk/nsp_br_rpg:1 mp2/srbsk/nsp_br_gren:2 mp2/srbsk/nsp_br_rifle:4 mp2/srbsk/nsp_br_marksman:1 )"}}
+{"nso_maxxpro_tow" {fore 0.75} ("v_explicit" c(410) sc(140) g(nso_maxxpro_tow) b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk) i(3) cw(0) cp(15) t(all_nz support_frontline)) {content "nso_maxxpro_tow ( mp2/srbsk/vehicle_supporter:3 )"}}
+{"nso_merc(srbsk)" {charge 320} {content "mp2/srbsk/nsp_merc_com:1 mp2/srbsk/nsp_merc_mg:1 mp2/srbsk/nsp_merc_rpg:1 mp2/srbsk/nsp_merc_gren:1 mp2/srbsk/nsp_merc_rifle:3 mp2/srbsk/nsp_merc_marksman:1"} {tags "frontline_cp squad srbsk all_nz infantry srbs_pmc"} {group "nso_merc"} {button "srbs_pmc_hqcar"} {icon 4} {cost 110} {fore 1} {info "nso_merc(srbsk)"}}
+{"chekan_i" {fore 0.75} ("v_explicit" c(450) sc(175) g(chekan_i) b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk) i(5) cw(0) cp(20) t(all_nz infantry)) {content "nso_chekan ( mp2/srbsk/tankman:2 mp2/srbsk/nsp_merc_com:1 mp2/srbsk/nsp_merc_mg:1 mp2/srbsk/nsp_merc_rpg:1 mp2/srbsk/nsp_merc_gren:1 mp2/srbsk/nsp_merc_rifle:3 mp2/srbsk/nsp_merc_marksman:1 )"}}
+{"nso_bmp3" {fore 0.5} ("v_explicit" c(500) sc(175) g(nso_bmp3) b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk) i(6) cw(0) cp(20) t(all_nz support_frontline)) {content "bmp3 ( mp2/srbsk/tankman:5 )"}}
+{"nso_slav(srbsk)" {charge 350} {content "mp2/srbsk/nsp_slav_com:1 mp2/srbsk/nsp_slav_mg:1 mp2/srbsk/nsp_slav_at:1 mp2/srbsk/nsp_slav_gren:1 mp2/srbsk/nsp_slav_pl:1 mp2/srbsk/nsp_slav_cz:2 mp2/srbsk/nsp_slav_marksman:1"} {tags "frontline_cp squad srbsk all_nz infantry srbs_pmc"} {group "nso_slav"} {button "srbs_pmc_hqcar"} {icon 7} {cost 120} {fore 1} {info "nso_slav(srbsk)"}}
+{"nso_rosomak" {fore 0.5} ("v_explicit" c(520) sc(210) g(nso_rosomak) b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk) i(8) cw(0) cp(22) t(all_nz infantry)) {content "kto_rosomak ( mp2/srbsk/tankman:3 mp2/srbsk/nsp_slav_com:1 mp2/srbsk/nsp_slav_mg:1 mp2/srbsk/nsp_slav_at:1 mp2/srbsk/nsp_slav_gren:1 mp2/srbsk/nsp_slav_pl:1 mp2/srbsk/nsp_slav_cz:2 mp2/srbsk/nsp_slav_marksman:1 )"}}
+{"nso_btr4e" {fore 0.5} ("v_explicit" c(490) sc(170) g(nso_btr4e) b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk) i(9) cw(0) cp(18) t(all_nz support_frontline)) {content "btr4e1_ptur ( mp2/srbsk/tankman:3 )"}}
+{"nso_kozak2" {fore 0.5} ("v_explicit" c(560) sc(195) g(nso_kozak2) b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk) i(10) cw(0) cp(20) t(all_nz aat antiair support_frontline infantry)) {content "nso_kozak2 ( mp2/srbsk/tankman:2 mp2/srbsk/nsp_aa_com:1 mp2/srbsk/nsp_aa_stinger:2 mp2/srbsk/nsp_aa_igla:1 mp2/srbsk/nsp_aa_fn6:1 mp2/srbsk/nsp_aa_aid:2 mp2/srbsk/nsp_aa_cover:1 )"}}
+{"2K22" {fore 0} ("v_explicit" c(590) sc(220) g(2k22) b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk) i(11) cw(0) cp(20) t(all_nz aat antiair support_frontline)) {content "tunguska ( mp2/srbsk/tankman:4 )"}}
+{"2c23" {fore 0} ("v_explicit" c(540) sc(170) g(2c23) b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk) i(12) cw(0) cp(20) t(all_nz art support_frontline)) {content "2c23 ( mp2/srbsk/tankman:3 )"}}
 
- {"Shilka_SERB" {fore 0} ("v_explicit" c(300) sc(150) g(pvo2)  b(supl) brig(common) s(srbsk)  i(15) cw(0) cp(15) t(all_nz   ) c1(Shilka) n(1) n1(vehicle_supporter:4)      ) {content "Shilka ( mp2/srbsk/vehicle_supporter:4 )"} }
- {"yaz_patrior_zu23_2" {fore 1} ("v" c(100) sc(69) g(uaz25) b(supl) brig(common) s(srbsk)  i(4) cw(0) cp(10) t(all_nz   ) n(3)             ) }
-	
-{"pzrk_serbs" {fore 1} ("v_explicit" c(500) sc(90) g(pzrk)  b(supl) brig(common) s(srbsk)  i(55) cw(0) cp(10) t(all_nz aat  ) c1(yaz_patrior) n(2) n1(vehicle_supporter:1) n2(pzrk:3)  	) {content "yaz_patrior ( mp2/srbsk/vehicle_supporter:1 mp2/srbsk/pzrk:3 )"}}
+; extra / srbs_art
+{"2c4_tulpan_ser" {fore 0} ("v_explicit" c(720) sc(150) g(2c4_tulpan_ser) b(extra) brig(srbs_art) s(srbsk) i(1) cw(0) cp(35) t(all_nz art support_frontline nobot)) {content "2c4_tulpan ( mp2/srbsk/vehicle_supporter:2 )"}}
+{"nso_r17" {fore 0} ("v_explicit" c(1000) sc(300) g(nso_r17) b(extra) brig(srbs_art) s(srbsk) i(2) cw(0) cp(25) t(all_nz art support_frontline nobot 9k72)) {content "nso_r17 ( mp2/srbsk/vehicle_supporter:6 )"}}
+{"nso_polonez" {fore 0} ("v_explicit" c(1100) sc(300) g(nso_polonez) b(extra) brig(srbs_art) s(srbsk) i(3) cw(0) cp(45) t(all_nz art support_frontline nobot)) {content "nso_polonez ( mp2/srbsk/tankman:4 )"}}
 
-;==================================ùùùùùùùùùùù===================
+; extra / srbs_mot
+{"nso_heavy" {fore 0.5} ("v_explicit" c(460) sc(130) g(nso_heavy) b(extra) brig(srbs_mot) s(srbsk) i(4) cw(0) cp(25) t(all_nz infantry)) {content "btr82a ( mp2/srbsk/tankman:3 mp2/srbsk/nsp_hvy_com:1 mp2/srbsk/nsp_hvy_rifle:2 mp2/srbsk/nsp_hvy_m4:1 mp2/srbsk/nsp_hvy_saiga:2 mp2/srbsk/nsp_hvy_rpo:1 mp2/srbsk/nsp_hvy_rg6:1 )"}}
+{"nso_t64bv22" {fore 0} ("v_explicit" c(650) sc(175) g(nso_t64bv22) b(extra) brig(srbs_mot) s(srbsk) i(5) cw(0) cp(25) t(all_nz tank)) {content "nso_t64bv22 ( mp2/srbsk/tankman:3 )"}}
+{"nso_t72bm2" {fore 0} ("v_explicit" c(750) sc(200) g(nso_t72bm2) b(extra) brig(srbs_mot) s(srbsk) i(6) cw(0) cp(25) t(all_nz tank)) {content "nso_t72bm2 ( mp2/srbsk/tankman:3 )"}}
 
-{"yaz_patrior_kornet" {fore 1} ("v" c(150) sc(100) g(uaz234) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk)  i(2) cw(0) cp(15) t(all_nz   ) n(2)               ) }
-{"2121_atgm" {fore 1} ("v" c(150) sc(100) g(uaz234) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk)  i(222) cw(0) cp(15) t(all_nz   ) n(2)               ) }
- {"uaz469_spg9_serb" {fore 1} ("v_explicit" c(500) sc(50) g(uaZik)  b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk)  i(54) cw(0) cp(10) t(all_nz aat  ) c1(uaz469_spg9) n(2) n1(vehicle_supporter:4)  	) {content "uaz469_spg9 ( mp2/srbsk/vehicle_supporter:4 )"}}
- 
+; extra / srbs_vdv
+; 480 s * (1 - 0.9375) = 30 s at the standard charge factor.
+{"nso_mi24" {fore 0.9375} ("v_explicit" c(480) sc(150) g(nso_mi24) b(extra) brig(srbs_vdv) s(srbsk) i(7) cw(0) cp(30) t(all_nz aircraft infantry nobot)) {content "mi-24v ( mp2/srbsk/pilot:2 mp2/srbsk/vdv_com:1 mp2/srbsk/nsp_vdv_mg:1 mp2/srbsk/nsp_vdv_rpg:1 mp2/srbsk/vdv_smg1:2 mp2/srbsk/vdv_smg2:1 mp2/srbsk/vdv_smg4:1 mp2/srbsk/nsp_vdv_marksman:1 )"}}
+{"nso_volat_v2" {fore 0.5} ("v_explicit" c(480) sc(160) g(nso_volat_v2) b(extra) brig(srbs_vdv) s(srbsk) i(8) cw(0) cp(22) t(all_nz infantry recon)) {content "nso_volat_v2 ( mp2/srbsk/tankman:3 mp2/srbsk/nsp_scout_com:1 mp2/srbsk/nsp_scout_mg:1 mp2/srbsk/nsp_scout_marksman:1 mp2/srbsk/nsp_scout_at:1 mp2/srbsk/nsp_scout_gren:1 mp2/srbsk/nsp_scout_rifle:3 )"}}
+{"t72b_1989year" {fore 0} ("v_explicit" c(500) sc(170) g(t72b_1989year) b(extra) brig(srbs_vdv) s(srbsk) i(9) cw(0) cp(20) t(all_nz tank)) {content "t72b_1989year ( mp2/srbsk/tankman:3 )"}}
 
-{"t64-55" {fore 1} ("v_explicit" c(125) sc(69) g(tonk3) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk)  i(8) cw(0) cp(10) t(all_nz   ) n(4)               ) {content "t64-55_v2 ( mp2/srbsk/tankman:4 )"} }
-{"t62m_v2_ser" {fore 1} ("v" c(125) sc(125) g(tonk1) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk)  i(9) cw(0) cp(15) t(all_nz   ) n(4)               ) }
-{"t-64b_ser" {fore 1} ("v_explicit" c(400) sc(140) g(tonk2) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk)  i(11) cw(0) cp(20) t(all_nz   ) n(3)               ) {content "t-64b_ser_v2 ( mp2/srbsk/tankman:3 )"} }
-{"t72a_ser" {fore 1} ("v" c(400) sc(140) g(tonk23) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk)  i(10) cw(0) cp(20) t(all_nz   ) n(3)               ) }
-{"t72b_1989year" {fore 0} ("v" c(500) sc(170) g(tonk911) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk)  i(12) cw(0) cp(20) t(all_nz   ) n(3)               ) }
-{"t-64bm2" {fore 0} ("v_explicit" c(569) sc(199) g(tonk69) b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk)  i(13) cw(0) cp(20) t(all_nz   ) n(3)               ) {content "t-64bm2_v2 ( mp2/srbsk/tankman:3 )"} }
+; extra / srbs_part
+{"nso_raiders" {fore 1} ("v_explicit" c(400) sc(110) g(nso_raiders) b(extra) brig(srbs_part) s(srbsk) i(10) cw(0) cp(24) t(all_nz infantry)) {content "kamaz-6350 ( mp2/srbsk/nsp_raid_ak:6 mp2/srbsk/nsp_raid_com:1 mp2/srbsk/nsp_raid_bizon:3 mp2/srbsk/nsp_raid_mp5:3 mp2/srbsk/nsp_raid_vityaz:3 mp2/srbsk/nsp_raid_shot:2 mp2/srbsk/nsp_raid_spas:2 )"}}
+{"nso_ratel_team" {fore 0.5} ("v_explicit" c(420) sc(120) g(nso_ratel_team) b(extra) brig(srbs_part) s(srbsk) i(11) cw(0) cp(12) t(all_nz nobot)) {content "nso_ratel ( ) nso_ratel ( ) nso_ratel ( )"}}
+{"nso_nynja" {fore 0} ("v_explicit" c(650) sc(180) g(nso_nynja) b(extra) brig(srbs_part) s(srbsk) i(12) cw(0) cp(15) t(all_nz additional aircraft aat nobot)) {content "nso_nynja (  )"}}
 
- {"brem-1_s" {fore 1} ("v" c(220) sc(100) g(NEtonk3)  b(srbs_mot_hqcar) brig(srbs_mot) s(srbsk)  i(8888) cw(0) cp(10) t(all_nz   ) n(4)               ) }
-
-
-;==================ùùùùùùùùù ùùùùùùù==========================
- 
- 
-	("squad_with11types" side(srbsk) name(VDV_Z_NEBA_PRIVET) c(280) g(inf) 
-	  c1(vdv_com:1) c2(vdv_mg:1) c3(vdv_smg1:2) c4(vdv_rpg:1) c5(vdv_smg2:1) c6(vdv_smg3:2) c7(vdv_smg4:2)
-	  b(srbs_vdv_hqcar) brig(srbs_vdv) t(all_nz infantry) cost(110) f(0) info(mor_flame)
-	)
- 
- {"m113a_ser" {fore 1} ("v_explicit" c(500) sc(155) g(inf_mech_cpec_2) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk)  i(3) cw(0) cw(2) cp(15) t(all_nz inf_cn infantry ) c1(m113a_ser_v2) n(1) n1(vehicle_supporter:2) n2(vdv_mg:1) n3(vdv_rpg:1) n4(vdv_com:1) n5(vdv_smg1:1) n6(vdv_smg2:1) n7(vdv_smg3:1) n8(vdv_smg4:1)  ) {content "m113a_ser_v2 ( mp2/srbsk/vehicle_supporter:2 mp2/srbsk/vdv_mg:1 mp2/srbsk/vdv_rpg:1 mp2/srbsk/vdv_com:1 mp2/srbsk/vdv_smg1:1 mp2/srbsk/vdv_smg2:1 mp2/srbsk/vdv_smg3:1 mp2/srbsk/vdv_smg4:1 )"} }
-
- {"bmd1" {fore 1} ("v_explicit" c(333) sc(30) g(bmd1) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk)  i(235) cw(0) cw(2) cp(15) t(all_nz inf_cn infantry ) c1(bmd1) n(1) n1(vehicle_supporter:2)   ) {content "bmd1 ( mp2/srbsk/vehicle_supporter:2 )"} }
- {"bmd1_inf" {fore 1} ("v_explicit" c(600) sc(130) g(inf_mech_cpec_3) b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk)  i(5) cw(0) cw(2) cp(15) t(all_nz inf_cn infantry ) c1(bmd1) n(1) n1(vehicle_supporter:2) n2(vdv_mg:1) n3(vdv_rpg:1) n4(vdv_com:1) n5(vdv_smg1:1) n6(vdv_smg2:1) n7(vdv_smg3:1) n8(vdv_smg4:1)  ) {content "bmd1 ( mp2/srbsk/vehicle_supporter:2 mp2/srbsk/vdv_mg:1 mp2/srbsk/vdv_rpg:1 mp2/srbsk/vdv_com:1 mp2/srbsk/vdv_smg1:1 mp2/srbsk/vdv_smg2:1 mp2/srbsk/vdv_smg3:1 mp2/srbsk/vdv_smg4:1 )"} }
- {"brdm2_atgm_SERB" {fore 0} ("v_explicit" c(300) sc(69) g(at_huita)  b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk)  i(7) cw(0) cp(15) t(all_nz   ) c1(brdm2_atgm) n(1) n1(vehicle_supporter:2)      ) {content "brdm2_atgm ( mp2/srbsk/vehicle_supporter:2 )"} }
-
-
- {"bmp2_new2_2" {fore 1} ("v_explicit" c(300) sc(50) g(bmp2)  b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk)  i(9) cw(0) cp(15) t(all_nz   ) c1(bmp2_new2) n(1) n1(tankman:3)      ) {content "bmp2_new2 ( mp2/srbsk/tankman:3 )"} }
- {"bmp1_new" {fore 1} ("v_explicit" c(300) sc(50) g(bmp1)  b(srbs_vdv_hqcar) brig(srbs_vdv) s(srbsk)  i(10) cw(0) cp(15) t(all_nz   ) c1(bmp1_new_v2) n(1) n1(tankman:3)      ) {content "bmp1_new_v2 ( mp2/srbsk/tankman:3 )"} }
- 
-
-;========== ùùùùù	ùùùùù    
- 
-{"furgon" {fore 1} ("v_explicit" c(550) sc(200) g(FPV_OPERATOR)  b(srbs_art_hqcar) brig(srbs_art) s(srbsk)   i(119) cw(0) cp(10) t(all_nz supply ) n(2) c1(furgon) n1(1st_com:1) n2(spotter:1)     ) {content "furgon ( mp2/srbsk/1st_com:1 mp2/srbsk/spotter:1 )"} }
-
- {"uaz469_ub32" {fore 1} ("v" c(300) sc(69) g(pizdec_kakoyto) b(srbs_art_hqcar) brig(srbs_art) s(srbsk)  i(8) cw(0) cp(25) t(all_nz art aat support_frontline  ) n(4)               ) }
- {"2c1_rus" {fore 0} ("v_explicit" c(450) sc(200) g(med_art)  b(srbs_art_hqcar) brig(srbs_art) s(srbsk)   i(4) cw(0) cp(35) t(all_nz inf_irg infantry ) c1(2c1_rus) n(1) n1(tankman:3)   ) {content "2c1_rus ( mp2/srbsk/tankman:3 )"} }
- {"2c3_akaciyarus" {fore 0} ("v_explicit" c(800) sc(220) g(mcacatiya)  b(srbs_art_hqcar) brig(srbs_art) s(srbsk)   i(44) cw(0) cp(45) t(all_nz inf_irg infantry ) c1(2c3_akaciya) n(1) n1(tankman:4)   ) {content "2c3_akaciya ( mp2/srbsk/tankman:4 )"} }
- 
- {"mtlb_c5_vasilek" {fore 1} ("v" c(250) sc(125) g(mtlbvasilek) b(srbs_art_hqcar) brig(srbs_art) s(srbsk)  i(512) cw(0) cp(20) t(all_nz   ) n(4)               ) }
- {"t-55_rus" {fore 0} ("v_explicit" c(300) sc(100) g(art_heavy2)  b(srbs_art_hqcar) brig(srbs_art) s(srbsk)   i(2) cw(0) cp(25) t(all_nz inf_irg infantry ) c1(t-55_rus) n(1) n1(tankman:4)   ) {content "t-55_rus ( mp2/srbsk/tankman:4 )"} }
- {"ural_grad_ser" {fore 0} ("v_explicit" c(600) sc(200) g(art_heavy)  b(srbs_art_hqcar) brig(srbs_art) s(srbsk)   i(3) cw(0) cp(50) t(all_nz inf_irg infantry ) c1(ural_grad_v2) n(1) n1(vehicle_supporter:2)   ) {content "ural_grad_v2 ( mp2/srbsk/vehicle_supporter:2 )"} }
- {"2c4_tulpan_ser" {fore 0} ("v_explicit" c(230) sc(150) g(2s4)  b(srbs_art_hqcar) brig(srbs_art) s(srbsk)   i(333) cw(0) cp(25) t(all_nz inf_irg infantry ) c1(2c4_tulpan) n(1) n1(vehicle_supporter:2)   ) {content "2c4_tulpan ( mp2/srbsk/vehicle_supporter:2 )"} }
- 
- 
- 
- {"mtlb_vmk_ogon" {fore 1} ("v" c(1000) sc(169) g(mtlbogn)  b(srbs_art_hqcar) brig(srbs_art) s(srbsk)  i(1) cw(0) cp(20) t(all_nz   ) n(3)               ) }
- {"2c23" {fore 0} ("v" c(540) sc(170) g(nonasvk) b(srbs_art_hqcar) brig(srbs_art) s(srbsk)  i(15) cw(0) cp(20) t(all_nz art   ) n(2)               ) }
- {"tochka_y" {fore 0.0} ("v" c(1330) sc(350) g(otrk)  b(srbs_art_hqcar) brig(srbs_art) s(srbsk)  i(7) cw(0) cp(25) t(all_nz art aat support_frontline  ) n(3)               ) }
- 
- {"2k12_kub" {fore 0.0} ("v" c(600) sc(160) g(buk)  b(srbs_art_hqcar) brig(srbs_art) s(srbsk)  i(20) cw(0) cp(15) t(all_nz art aat support_frontline  ) n(3)               ) }
- 
- ;{"l39_serb" {fore 0.4} ("p" c(700) sc(150) g(susem) b(srbs_art_hqcar) brig(srbs_vdv) s(srbsk)  i(8791) cw(0) cp(25) t(all_nz aircraft   ) n(2)               ) }
- {"su-25sm_support_light_ser" {fore 0} ("v_explicit" c(600) sc(100) g(su25) b(extra) brig(srbs_vdv) s(srbsk)  i(3393) cw(0) cw(2) cp(15) t(all_nz aircraft ) c1(su-25sm_support_light) n(1) n1(pilot:1)  ) {content "su-25sm_support_light ( mp2/srbsk/pilot:1 )"} }
- {"mi-24v" {fore 0.4} ("p" c(900) sc(150) g(mi24) b(srbs_art_hqcar) brig(srbs_vdv) s(srbsk)  i(666) cw(0) cp(25) t(all_nz aircraft   ) n(2)               ) }
- 
-;==================ùùùùùùùùùùù ùùùùùùù ====
-
-
- {"uh_1h_serb" {fore 1} ("v_explicit" c(669) sc(155) g(inf_mech_cpec_78) b(srbs_pmc_hqcar) brig(srbs_vdv) s(srbsk)  i(48988) cw(0) cw(2) cp(15) t(all_nz inf_cn infantry ) c1(uh_1h_serb) n(1) n1(pilot:2) n2(vdv_mg:1) n3(vdv_rpg:1) n4(vdv_com:1) n5(vdv_smg3:1) n6(vdv_smg4:1)  ) {content "uh_1h_serb ( mp2/srbsk/pilot:2 mp2/srbsk/vdv_mg:1 mp2/srbsk/vdv_rpg:1 mp2/srbsk/vdv_com:1 mp2/srbsk/vdv_smg3:1 mp2/srbsk/vdv_smg4:1 )"} }
-
- {"chekan" {fore 1} ("v_explicit" c(300) sc(50) g(chekan)  b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk)  i(113) cw(0) cw(2) cp(15) t(all_nz inf_cn infantry ) c1(chekan) n(1) n1(ruchich_smg:2)   ) {content "chekan ( mp2/srbsk/ruchich_smg:2 )"} }
-
- {"chekan_i" {fore 1} ("v_explicit" c(750) sc(135) g(pmc)  b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk)  i(1) cw(0) cw(2) cp(15) t(all_nz inf_cn infantry ) c1(chekan) n(1) n1(ruchich_smg:2) n2(ruchich_com:1) n3(ruchich_mg:1) n4(ruchich_rpg:1) n5(ruchich_saper:2) n6(ruchich_smg:1) n7(ruchich_smg2:1) n8(ruchich_sniper:1) ) {content "chekan ( mp2/srbsk/ruchich_smg:2 mp2/srbsk/ruchich_com:1 mp2/srbsk/ruchich_mg:1 mp2/srbsk/ruchich_rpg:1 mp2/srbsk/ruchich_saper:2 mp2/srbsk/ruchich_smg:1 mp2/srbsk/ruchich_smg2:1 mp2/srbsk/ruchich_sniper:1 )"} }
- {"Hagi_wagner_grup" {fore 1} ("v_explicit" c(750) sc(125) g(pmc)  b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk)  i(2) cw(0) cp(5) t(all_nz inf_rus   ) c1(mtlb_vmk) n(1) n1(vehicle_supporter:2) n2(pmc_com:1) n3(pmc_mgun:2) n4(pmc_rpg:2) n5(pmc_zek:5) n6(pmc_zek2:3)n7(pmc_zek3:2)    ) {content "mtlb_vmk ( mp2/srbsk/vehicle_supporter:2 mp2/srbsk/pmc_com:1 mp2/srbsk/pmc_mgun:2 mp2/srbsk/pmc_rpg:2 mp2/srbsk/pmc_zek:5 mp2/srbsk/pmc_zek2:3 mp2/srbsk/pmc_zek3:2 )"} }
- {"kazachki" {fore 1} ("v_explicit" c(750) sc(120) g(pmc)  b(srbs_pmc_hqcar) brig(srbs_pmc) s(srbsk)  i(3) cw(0) cp(5) t(all_nz inf_rus   ) c1(btr80_2_new) n(1) n1(vehicle_supporter:2) n2(kaz_ataman:1) n3(kaz_mg:1) n4(kaz_rpg:1) n5(kaz_rpg_help:1) n6(kaz_smg1:2)n7(kaz_smg2:2)n8(kaz_smg3:2)n9(kaz_sniper:1)     ) {content "btr80_2_new ( mp2/srbsk/vehicle_supporter:2 mp2/srbsk/kaz_ataman:1 mp2/srbsk/kaz_mg:1 mp2/srbsk/kaz_rpg:1 mp2/srbsk/kaz_rpg_help:1 mp2/srbsk/kaz_smg1:2 mp2/srbsk/kaz_smg2:2 mp2/srbsk/kaz_smg3:2 mp2/srbsk/kaz_sniper:1 )"} }
- 
- ("squad_with11types" side(srbsk) name(srusich) c(320) g(inf_3) 
-	c1(ruchich_com:1) c2(ruchich_smg:1) c3(ruchich_mg:1) c4(ruchich_rpg:1) c5(ruchich_saper:1) c6(ruchich_smg:1) c7(ruchich_smg2:1) c8(ruchich_sniper:1)
-	b(srbs_pmc_hqcar) brig(srbs_pmc) t(all_nz infantry) cost(110) f(1) 
- )
- ("squad_with11types" side(srbsk) name(hagy_wagner) c(320) g(inf_3) 
-	c1(pmc_com:1) c2(pmc_mgun:1) c3(pmc_rpg:1) c4(pmc_zek:1) c5(pmc_zek2:2) c6(pmc_zek3:2) 
-	b(srbs_pmc_hqcar) brig(srbs_pmc) t(all_nz infantry) cost(100) f(1) 
- )
- ("squad_with11types" side(srbsk) name(geyskie_kazaki) c(320) g(inf_3) 
-	c1(kaz_ataman:1) c2(kaz_mg:1) c3(kaz_rpg:1) c4(kaz_rpg_help:1) c5(kaz_smg1:1) c6(kaz_smg2:1) c7(kaz_smg3:1) c8(kaz_sniper:1)
-	b(srbs_pmc_hqcar) brig(srbs_pmc) t(all_nz infantry) cost(90) f(1) 
- )
-
- {"at_serbs" {fore 0.9} ("v_explicit" c(500) sc(111) g(atat)  b(srbs_pmc_hqcar) brig(srbs_pmc)s(srbsk)  i(55) cw(0) cp(10) t(all_nz aat  ) c1(yaz_patrior) n(2) n1(vehicle_supporter:1) n2(at2:2) n3(at2_2:2) 	) {content "yaz_patrior ( mp2/srbsk/vehicle_supporter:1 mp2/srbsk/at2:2 mp2/srbsk/at2_2:2 )"}}
-
- ;================ ùùùù ùùùù ùùùùù
- 
- 
- {"ka50" {fore 0.4} ("p" c(900) sc(250) g(mi24) b(extra) brig(srbs_vdv) s(srbsk)  i(1) m(1) cw(0) cp(25) t(all_nz aircraft   ) n(1)               ) }
- {"eleron_catapult_serb" {fore 0.6} ("vart" c(500) sc(50) g(bpla) b(extra) brig(srbs_pmc) s(srbsk)  i(3) m(3) cw(0) cp(5) t(all_nz art   ) c1(eleron_control) c2(eleron_catapult)  n1(vehicle_supporter:1)            ) } 
- ;{"an-12bk" {fore 0} ("vdv_d" c(969) sc(200) g(air) b(extra) brig(srbs_pmc) s(srbsk)  i(4) m(4) cw(0) cp(50) t(all_nz  no_frontline  ) c1(an-12bk) c2(bmd2) n(5) n1(pilot:5) n2(vdv_mg:2) n3(vdv_rpg:1) n4(vdv_com:1) n5(vdv_smg1:2) n6(vdv_smg2:2) n7(vdv_smg3:2) n8(vdv_smg4:1) a1(tankman:2)  ) }
-
- {"bmp1_kliver" {fore 1} ("v_explicit" c1(bmp1_kliver_v2) c(900) sc(50) g(extrabmpklrtg) b(extra) brig(srbs_vdv) s(srbsk)  i(6) m(1) cw(0) cp(15) t(all_nz aircraft   ) n(3)               ) {content "bmp1_kliver_v2 ( mp2/srbsk/pilot:3)"} }
- {"brdm_zu" {fore 1} ("p" c(900) sc(25) g(extrabmpklrtg2) b(extra) brig(srbs_vdv) s(srbsk)  i(5) m(1) cw(0) cp(15) t(all_nz aircraft   ) n(3)               ) }
- 
- {"brdm2_shmel" {fore 0.5} ("p" c(300) sc(50) g(air2) b(extra) brig(srbs_vdv) s(srbsk)  i(69) m(1) cw(0) cp(45) t(all_nz aircraft   ) n(2)               ) }
- 
- {"9k72" {fore 0} ("p" c(1000) sc(300) g(9K72434) b(extra)  brig(srbs_vdv) s(srbsk) i(69) m(2) cw(0) cp(25) t(all_nz aircraft support_frontline  ) n(6)               ) }
- 
-
-
+; extra / srbs_pmc
+{"nso_taifun_vdv" {fore 0.5} ("v_explicit" c(450) sc(145) g(nso_taifun_vdv) b(extra) brig(srbs_pmc) s(srbsk) i(13) cw(0) cp(20) t(all_nz infantry)) {content "nso_taifun_vdv ( mp2/srbsk/tankman:2 mp2/srbsk/nsp_pmc_com:1 mp2/srbsk/nsp_pmc_mg:1 mp2/srbsk/nsp_pmc_at:1 mp2/srbsk/nsp_pmc_gren:1 mp2/srbsk/nsp_pmc_rifle:2 )"}}
+{"nso_pt91" {fore 0} ("v_explicit" c(600) sc(170) g(nso_pt91) b(extra) brig(srbs_pmc) s(srbsk) i(14) cw(0) cp(25) t(all_nz tank)) {content "pt-91 ( mp2/srbsk/tankman:3 )"}}
+{"su-25sm_support_light_ser" {fore 0} ("v_explicit" c(680) sc(175) g(su-25sm_support_light_ser) b(extra) brig(srbs_pmc) s(srbsk) i(15) cw(0) cp(25) t(all_nz aircraft nobot)) {content "nso_su25 ( mp2/srbsk/pilot:1 )"}}

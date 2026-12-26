@@ -1,0 +1,38 @@
+{from "pattern mgun"
+	{tag "reliability_medium not_for_human link_mmg"}
+	{entity "maxim_quad_inv"}
+	{filling "ammo PKM_ammo" 250}
+	{curve "762x54rus_100"}
+	{fireSound "mgun/maxim_burst/"}
+	{reloadSound "chn/PKM_reload"}
+	{inventory {size 6 2} {handle_bone "handle"}}
+	{cursor "cannon_on_ap_4"}
+	{cursorReloading "cannon_reload_ap"}
+	{mass 94}
+	{automatic}
+	{burst
+		{min 1}
+		{short 5 1}
+		{long 12 2}
+		{rangeKoef 0.75}
+	}
+	{range 100 100}
+	{aimRange 100}
+	{maxRange 100}
+	{rechargeTime 6}
+	{recoveryTime 0.025}
+	{speed 300}
+	{aimingTolerance 2}
+	{healthDamage 103}
+	{projectileDamage 7}
+	{projectileDamageTable {18 6} {38 5} {57 4} {63 3} {71 1}}
+	{calibre 7}
+	("accuracy_optic_sight" moa(1.85))
+	{spreading
+		{BurstAccuracy 100 95 92 88}
+		{BurstRecoveryTime 0.65}
+		{burstSpreadCount 3}
+	}
+	{SpreadTolerance 0.14}
+	{RelaxationTime 0.35}
+}

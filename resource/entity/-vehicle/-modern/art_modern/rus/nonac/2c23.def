@@ -4,37 +4,70 @@
 	(include "/properties/armoredcar_amph.ext")
 	(include "/properties/shadow/tank.inc"  scale(1.0))
 	(include "/properties/selection/vehicle.inc"  scale(1.0))
-	{props "light_M" "turret_rotator" "vision_lev04_spa" "can_paradrop_il-76td" "can_paradrop_an-12" "has_autoloader" "cw_artillery"}
+	{props "light_M" "turret_rotator" "vision_lev04_spa" "can_paradrop_il-76td" "can_paradrop_an-12" "has_autoloader" "cw_artillery" "3_barrels_smoke"}
 	{targetClass "light_tank"}
 	{PatherID "amphibia"}
 
-
-	{extender "enumerator"}
+	{volume "body4" {tags "body"} {component "body"}}
 	{extension "crew.ext"}
 
-("armor_light_btr" turret(7 7 7 7) body(10 8 6 6))	
+("armor_light_btr" turret(7 7 7 7) body(10 8 6 6))
 
 	{extender "inventory"
+		{weapon "mgun" {mask "weapon mgun"}}
 		{box
 			{Size 8 8}
 			{weight 1500}
-			{item "ammo bullet120_RUS fg" 15}
-			{item "ammo bullet120_RUS rok" 5}
+			{item "ammo PKM_ammo" 1000}
+			{item "ammo bullet120_RUS 120mm_nona fg" 15}
+			{item "ammo bullet120_RUS 120mm_nona rok" 5}
 		}
 	}
 	{Weaponry
 		{place "gun"
-			{weapon "120mm_2A51" filling "ammo bullet120_RUS fg" 1}
+			{weapon "120mm_2A60" filling "ammo bullet120_RUS 120mm_nona fg" 1}
+			{foresight "foresight1"}
 			{gunner "gunner"}
 			{charger "gunner"}
 			("CW_stab_artillery_rt" rechargetime(6))
 			{Rotate}
 		}
-	}	
+		{place "mgun"
+			("abm_mgun_auto")
+			{type "mgun_aa"}
+			{gunner "commander"}
+			{charger "commander"}
+			{weapon  "PKT" filled}
+			{foresight "foresight3"}
+			{Rotate}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun18"
+			{type "mgun_left"}
+			{weapon "3xsmokegun_bmp2" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight20"}
+			{shooter "smoke_l"}
+			{barrels 3}
+		}
+		{place "mgun19"
+			{type "mgun_right"}
+			{weapon "3xsmokegun_bmp2" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{shooter "smoke_r"}
+			{barrels 3}
+		}
+	}
 	{sensor
 		{visor "main"
+			{bone "visor1"}
 			{vision "tank_gunner_optic_1g"}
 		}
+		{visor "driver" {bone "visor2"} {vision "moto"}}
+		{visor "gunner" {bone "visor1"} {vision "tank_gunner_optic_1g"}}
 	}
 
 	("wheel" args "wheelright1")
@@ -56,7 +89,7 @@
 			Turnradius(13.5)
 			Power(260)
 			Realspeed(80)
-			Gamespeed(47) 
+			Gamespeed(47)
 			Range(600)
 			Fuelvolume(420)
 		)
@@ -70,16 +103,17 @@
 
 	("cwts_buksir")
 	{bone "turret"
-		{limits -45 45}
+		{limits -35 35}
 	}
+	{bone "turret_mgun" {terminator}}
 	{bone "gun_rot"
 		{speed 0.01}
-		{limits 0 45}
+		{limits -4 80}
 	}
 	("CW_turr_speed" deg_per_s(30))
 	{bone "suspension_l1"
 		{limits -0.15 0.08}
-		{speed2 0.5}		
+		{speed2 0.5}
 	}
 	{bone "suspension_l2"
 		{limits -0.15 0.08}
@@ -112,4 +146,3 @@
 	}
 
 }
-

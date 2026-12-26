@@ -67,6 +67,13 @@
 	}
 )
 
+; NSO uses three voices in the same order for every event.
+(define "nso_phrases"
+	("phrase_voice" args human nso 1 %0)
+	("phrase_voice" args human nso 2 %0)
+	("phrase_voice" args human nso 3 %0)
+)
+
 (define "human_phrases"
 	("phrases" args human %0)
 	("khansa_voice" args kha 2 %0)
@@ -88,39 +95,47 @@
 ;// human
 
 {talk "selection"
+	("nso_phrases" args selection_of_units)
 	("human_phrases" args selection_of_units)
 }
 
 {talk "executing_order"
+	("nso_phrases" args executing_an_order)
 	("human_phrases" args executing_an_order)
 	("human_phrases" args selection_of_units)
 }
 
 {talk "injuring"
+	("nso_phrases" args scream_of_pain)
 	("human_phrases" args scream_of_pain)
 	{freq 0.2}
 }
 
 {talk "things_look_blue"
+	("nso_phrases" args things_look_blue)
 	("human_phrases" args things_look_blue)
 	("human_phrases" args retreat)
 }
 
 {talk "aimed_shot"
+	("nso_phrases" args shot_from_a_sniper_rifle)
 	("human_phrases" args shot_from_a_sniper_rifle)
 }
 
 {talk "bazooka_shot"
+	("nso_phrases" args shot_from_a_bazooka)
 	("human_phrases" args shot_from_a_bazooka)
 }
 
 {talk "throwing_grenade"
+	("nso_phrases" args throwing_a_grenade)
 	("human_phrases" args throwing_a_grenade)
 	("human_phrases" args cover_fire)
 	("human_phrases" args attack)
 }
 
 {talk "in_action"
+	("nso_phrases" args in_action)
 	("human_phrases" args in_action)
 	("human_phrases" args cries_in_battle)
 	("human_phrases" args attack)
@@ -128,33 +143,40 @@
 }
 
 {talk "death_cry"
+	("nso_phrases" args death_cry)
 	("human_phrases" args death_cry)
 }
 
 {talk "ill_take_ammo"
+	("nso_phrases" args ill_take_ammo)
 	("human_phrases" args ill_take_ammo)
 	{freq 0.2}
 }
 
 {talk "ill_take_grenades"
+	("nso_phrases" args ill_take_grenades)
 	("human_phrases" args ill_take_grenades)
 	{freq 0.2}
 }
 
 {talk "repair_end"
+	("nso_phrases" args maintenance_is_finished)
 	("human_phrases" args maintenance_is_finished)
 }
 
 {talk "kill_enemy"
+	("nso_phrases" args enemy_is_destroyed)
 	("human_phrases" args enemy_is_destroyed)
 	("human_phrases" args jubilation)
 }
 
 {talk "attack"
+	("nso_phrases" args attack)
 	("human_phrases" args attack)
 }
 
 {talk "idle"
+	("nso_phrases" args amazement)
 	("human_phrases" args amazement)
 	{freq 0.2}
 }
@@ -162,36 +184,44 @@
 ;// tanks
 
 {talk "tank_executing_order"
+	("nso_phrases" args executing_an_order)
 	("tank_phrases" args executing_an_order)
 }
 
 {talk "tank_in_action"
+	("nso_phrases" args in_action)
 	("tank_phrases" args in_action)
 }
 
 {talk "tank_burning"
+	("nso_phrases" args things_look_blue)
 	("tank_phrases" args burning)
 }
 
 {talk "tank_attack"
+	("nso_phrases" args attack)
 	("tank_phrases" args executing_an_order)
 }
 
 ;// cannons
 
 {talk "cannon_executing_order"
+	("nso_phrases" args executing_an_order)
 	("cannon_phrases" args executing_an_order)
 }
 
 {talk "cannon_in_action"
+	("nso_phrases" args in_action)
 	("cannon_phrases" args in_action)
 }
 
 {talk "cannon_leave"
+	("nso_phrases" args things_look_blue)
 	("cannon_phrases" args leave)
 }
 
 {talk "cannon_attack"
+	("nso_phrases" args attack)
 	("cannon_phrases" args executing_an_order)
 }
 
@@ -199,9 +229,9 @@
 ;// talks for missions designers
 ;////////////////////////////////////////////////
 
-{talk "alert"		("human_phrases" args alert)}
-{talk "amazement"	("human_phrases" args amazement)}
+{talk "alert"		("human_phrases" args alert) ("nso_phrases" args alert)}
+{talk "amazement"	("human_phrases" args amazement) ("nso_phrases" args amazement)}
 {talk "attack"		("human_phrases" args attack)}
-{talk "jubilation"	("human_phrases" args jubilation)}
+{talk "jubilation"	("human_phrases" args jubilation) ("nso_phrases" args jubilation)}
 
 }

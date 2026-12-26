@@ -310,3 +310,4 @@
 (include "samavat_irn.inc")
 (include "bullseye_idf_missile.inc")
 (include "kilshon_seeker.inc")
+(include "nso_patriot_aa.inc")
