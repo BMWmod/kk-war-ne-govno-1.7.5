@@ -1109,7 +1109,7 @@
 
 ; NSO pickup. The driver's ordinary ground vision is separate.
 {"nso_drone_watch"
-    {radius 42} {uncover 1} {h_fov 360} {v_fov 180}
+    {radius 60} {uncover 5} {h_fov 360} {v_fov 180}
     {rules
         ("human_invisible")
         ("ground_veh_invisible")
