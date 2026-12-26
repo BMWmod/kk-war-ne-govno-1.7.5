@@ -1383,9 +1383,9 @@
 				{"t-64bv_kmt6"								"<c(FFFFFF)e(shadow)>Т-64БВ с КМТ-6</c>"}
 				{"t-64bv_ukr_v2"								"<c(FFFFFF)e(shadow)>T-64БВ Скиф</c>"}
 				{"t-64bv_v2"								"<c(FFFFFF)e(shadow)>T-64БВ Скиф</c>"}
-				{"t-64bm1"								"<c(FFFFFF)e(shadow)>T-64БМ1 Булат</c>"}
-				{"t-64bm1_ukr_v2"								"<c(FFFFFF)e(shadow)>T-64БМ1 Булат</c>"}
-				{"t-64bm1_v2"								"<c(FFFFFF)e(shadow)>T-64БМ1 Булат</c>"}
+				{"t-64bm1"								"<c(FFFFFF)e(shadow)>БМ Булат</c>"}
+				{"t-64bm1_ukr_v2"								"<c(FFFFFF)e(shadow)>БМ Булат</c>"}
+				{"t-64bm1_v2"								"<c(FFFFFF)e(shadow)>БМ Булат</c>"}
 				{"t-64bm2"								"<c(FFFFFF)e(shadow)>T-64БМ2 Булат</c>"}
 				{"t-64bm2_v2"								"<c(FFFFFF)e(shadow)>T-64БМ2 Булат</c>"}
 			;usa
