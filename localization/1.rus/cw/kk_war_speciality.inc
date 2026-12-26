@@ -2040,3 +2040,26 @@
 {"nso_su25" "<c(FFFF00)e(shadow)>Штурмовик</c>"}
 {"nso_chekan" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
 {"dshk_trenoga" "<c(FFFF00)e(shadow)>Станковый пулемёт</c>"}
+
+; Отряды с транспортом
+{"nso_bmp1p_i" "<c(FFFF00)e(shadow)>Боевая машина пехоты</c>"}
+{"nso_vab_dshk_i" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"nso_btr70_i" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"nso_uaz452_i" "<c(FFFF00)e(shadow)>Микроавтобус</c>"}
+{"nso_kozak2_i" "<c(FFFF00)e(shadow)>Бронеавтомобиль</c>"}
+{"nso_quad_i" "<c(FFFF00)e(shadow)>Лёгкое транспортное средство</c>"}
+{"nso_volat_v2_i" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"nso_taifun_vdv_i" "<c(FFFF00)e(shadow)>Бронеавтомобиль</c>"}
+{"mi17_un_i" "<c(FFFF00)e(shadow)>Многоцелевой вертолёт</c>"}
+{"bell214a_irn_i" "<c(FFFF00)e(shadow)>Десантный вертолёт</c>"}
+{"mi17_iran_i" "<c(FFFF00)e(shadow)>Многоцелевой вертолёт</c>"}
+{"ir_proxy_btr80_i" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"mi8amtsh1_mgun_i" "<c(FFFF00)e(shadow)>Многоцелевой вертолёт</c>"}
+{"mi8amtsh1_mgnar_i" "<c(FFFF00)e(shadow)>Многоцелевой вертолёт</c>"}
+{"uh60_i" "<c(FFFF00)e(shadow)>Многоцелевой вертолёт</c>"}
+{"nh90_i" "<c(FFFF00)e(shadow)>Многоцелевой вертолёт</c>"}
+{"btr82a_mgun_i" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"mv22_i" "<c(FFFF00)e(shadow)>Транспортный конвертоплан</c>"}
+{"uaz_car_konkurs_i" "<c(FFFF00)e(shadow)>Автомобиль</c>"}
+{"basij_moto_irn_i" "<c(FFFF00)e(shadow)>Разведывательный мотоцикл КСИР</c>"}
+{"m113a_ser_i"							"<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}

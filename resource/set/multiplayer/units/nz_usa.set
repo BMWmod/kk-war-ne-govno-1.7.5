@@ -80,7 +80,8 @@
 							   
 ;===============================USAF===========================================                                   
 
- {"uh60" {fore 0} ("v_explicit" c(420) sc(150) g(sso) b(usaf_hqcar) brig(usaf) s(usa)  i(20) cw(0) cp(2) t(all_nz  support_frontline  ) n(3) c1(uh60) n1(vertpilot:4) n2(delta_com_sso:1) n3(delta_marksman_sso:1) n4(delta_mgun_sso:1) n5(delta_smg_sso:1) n6(delta_smg2_sso:2) n7(delta_bazooker_sso:2) n8(delta_mgun:1)  n9(delta_smg_sso:2)    ) {content "uh60 ( mp2/usa/vertpilot:4 mp2/usa/delta_com_sso:1 mp2/usa/delta_marksman_sso:1 mp2/usa/delta_mgun_sso:1 mp2/usa/delta_smg_sso:1 mp2/usa/delta_smg2_sso:2 mp2/usa/delta_bazooker_sso:2 mp2/usa/delta_mgun:1 mp2/usa/delta_smg_sso:2 )"} }
+ {"uh60" {basic} {not_for_sale} {cost 150} {cp 2} {score 1} {cw 0}}
+ {"uh60_i" {fore 0} ("v_explicit" c(420) sc(150) g(sso) b(usaf_hqcar) brig(usaf) s(usa)  i(20) cw(0) cp(2) t(all_nz  support_frontline  ) n(3) c1(uh60) n1(vertpilot:4) n2(delta_com_sso:1) n3(delta_marksman_sso:1) n4(delta_mgun_sso:1) n5(delta_smg_sso:1) n6(delta_smg2_sso:2) n7(delta_bazooker_sso:2) n8(delta_mgun:1)  n9(delta_smg_sso:2)    ) {content "uh60 ( mp2/usa/vertpilot:4 mp2/usa/delta_com_sso:1 mp2/usa/delta_marksman_sso:1 mp2/usa/delta_mgun_sso:1 mp2/usa/delta_smg_sso:1 mp2/usa/delta_smg2_sso:2 mp2/usa/delta_bazooker_sso:2 mp2/usa/delta_mgun:1 mp2/usa/delta_smg_sso:2 )"} }
  {"Apache" {fore 0} ("v_cust" c(420) sc(155) g(heli) b(usaf_hqcar) brig(usaf) s(usa) crew(usa/vertpilot_apache) i(4) cw(0) cp(20) t(all_nz aircraft support_frontline  ) n(2)               ) }                                  
  {"Apache_spike"            ("v_cust" c(1200) brig(usaf) t(all_nz duel_heli heli nobot) s(usa) n(2) crew(usa/vertpilot_viper) g(extra128)  sc(450) b(usaf_hqcar) i(16) cw(0) cp(80))  {fore 0.0}}
 
@@ -184,7 +185,8 @@
 }
 {"aavp7i"		("v_explicit" c(300) c1(aavp7_v2)brig(usmc) t(all_nz inf_usa infantry) s(usa) n(3) n1(tankman:3) n2(usmc_com:1) n3(usmc_zamcom:6) n4(usmc_light_mgun:2) n5(usmc_smg:1) n6(usmc_marksman:1) n7(usmc_bazooker:1) g(bmp1mi)  sc(180) b(usmc_hqcar) i(4) cw(0) cp(15)) {content "aavp7_v2 ( mp2/usa/tankman:3 mp2/usa/usmc_com:1 mp2/usa/usmc_zamcom:6 mp2/usa/usmc_light_mgun:2 mp2/usa/usmc_smg:1 mp2/usa/usmc_marksman:1 mp2/usa/usmc_bazooker:1 )"}  {fore 0}}
 {"lav25i"		("v_explicit" c(300) c1(lav25)brig(usmc) t(all_nz inf_usa infantry) s(usa) n(3) n1(tankman:3) n2(usmc_com:1) n3(usmc_light_mgun:1) n4(usmc_zamcom:1) n5(usmc_marksman:1) n6(usmc_bazooker:1) n7(usmc_smg2:1) g(bmp2mi)  sc(120) b(usmc_hqcar) i(5) cw(0) cp(15)) {content "lav25 ( mp2/usa/tankman:3 mp2/usa/usmc_com:1 mp2/usa/usmc_light_mgun:1 mp2/usa/usmc_zamcom:1 mp2/usa/usmc_marksman:1 mp2/usa/usmc_bazooker:1 mp2/usa/usmc_smg2:1 )"}  {fore 1}}
-{"mv22"            ("v_explicit" c(240) c1(mv22) brig(usmc) t(all_nz inf_usa nobot) s(usa) n(2) n1(vertpilot:2) n2(usmc_com:1) n3(usmc_zamcom:3) n4(usmc_light_mgun:2) n5(usmc_smg2:1) n6(usmc_marksman:1) g(bmp)  sc(160) b(usmc_hqcar) i(13) cw(0) cp(5)) {content "mv22 ( mp2/usa/vertpilot:2 mp2/usa/usmc_com:1 mp2/usa/usmc_zamcom:3 mp2/usa/usmc_light_mgun:2 mp2/usa/usmc_smg2:1 mp2/usa/usmc_marksman:1 )"}  {fore 1}}
+{"mv22" {basic} {not_for_sale} {cost 160} {cp 5} {score 1} {cw 0}}
+{"mv22_i"            ("v_explicit" c(240) c1(mv22) brig(usmc) t(all_nz inf_usa nobot) s(usa) n(2) n1(vertpilot:2) n2(usmc_com:1) n3(usmc_zamcom:3) n4(usmc_light_mgun:2) n5(usmc_smg2:1) n6(usmc_marksman:1) g(bmp)  sc(160) b(usmc_hqcar) i(13) cw(0) cp(5)) {content "mv22 ( mp2/usa/vertpilot:2 mp2/usa/usmc_com:1 mp2/usa/usmc_zamcom:3 mp2/usa/usmc_light_mgun:2 mp2/usa/usmc_smg2:1 mp2/usa/usmc_marksman:1 )"}  {fore 1}}
 
 
 ("squad_with11types" name(usmc_sturm) side(usa) c(180) g(suppinf1) c1(usmc_bazooker:2) c2(usmc_saper:2) b(usmc_hqcar) brig(usmc) t(all_nz infantry) cost(47) f(9) info(usmc_sturm))

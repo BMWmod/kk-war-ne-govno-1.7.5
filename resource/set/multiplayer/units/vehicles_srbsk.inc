@@ -10,3 +10,11 @@
 {"nso_ratel" {basic} {not_for_sale} {cost 40} {cp 4} {score 1} {cw 0}}
 {"pt-91" {basic} {not_for_sale} {cost 140} {cp 25} {score 1} {cw 0}}
 {"nso_su25" {basic} {not_for_sale} {cost 165} {cp 25} {score 1} {cw 0}}
+{"nso_bmp1p" {basic} {not_for_sale} {cost 115} {cp 18} {score 1} {cw 0}}
+{"nso_vab_dshk" {basic} {not_for_sale} {cost 160} {cp 20} {score 1} {cw 0}}
+{"nso_btr70" {basic} {not_for_sale} {cost 165} {cp 22} {score 1} {cw 0}}
+{"nso_uaz452" {basic} {not_for_sale} {cost 135} {cp 16} {score 1} {cw 0}}
+{"nso_kozak2" {basic} {not_for_sale} {cost 195} {cp 20} {score 1} {cw 0}}
+{"nso_quad" {basic} {not_for_sale} {cost 145} {cp 8} {score 1} {cw 0}}
+{"nso_volat_v2" {basic} {not_for_sale} {cost 160} {cp 22} {score 1} {cw 0}}
+{"nso_taifun_vdv" {basic} {not_for_sale} {cost 125} {cp 20} {score 1} {cw 0}}
