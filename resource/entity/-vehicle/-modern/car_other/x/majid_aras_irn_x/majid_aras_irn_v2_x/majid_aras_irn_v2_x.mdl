@@ -1,0 +1,441 @@
+;majid_aras_irn_v2: Majid (AD-08) on the Aras-2, second model (2026-12-25) after photographs; written by Aras-2 v2/_game_build/stage.py
+{Skeleton
+	{bone revolute "basis"
+		{parameters "Wheelradius=0.415;SteerMax=28;"}
+		{limits 0 0}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "emit1"
+			{Matrix34
+				0	-1	0
+				1	0	0
+				0	0	1
+				6	26	0
+			}
+		}
+		{bone "emit2"
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				6	-26	0
+			}
+		}
+		{bone "pivot_front"
+			{Position 31.7	0	8.3}
+		}
+		{bone "pivot_back"
+			{Position -31.6	0	8.3}
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position 0	0	12}
+			{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/body.ply"}
+			{bone "deck"
+				{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/deck.ply"}
+			}
+			{bone "glass"
+				{parameters "ID=glass;"}
+				{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/glass.ply"}
+			}
+			{bone "doorl"
+				{parameters "ID=body;"}
+				{Position 15.44	18.6	6}
+				{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/doorl.ply"}
+				{bone "glass_l"
+					{parameters "ID=glass;"}
+					{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/glass_l.ply"}
+				}
+			}
+			{bone "doorr"
+				{parameters "ID=body;"}
+				{Position 15.44	-18.6	6}
+				{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/doorr.ply"}
+				{bone "glass_r"
+					{parameters "ID=glass;"}
+					{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/glass_r.ply"}
+				}
+			}
+			{bone "engine"
+				{parameters "ID=engine;"}
+				{Position 30	0	9}
+			}
+			{bone "driver"
+				{Position 1.3	9	-3.4}
+			}
+			{bone "gunner"
+				{Position 1.3	-9	-3.4}
+			}
+			{bone "visor1"
+				{Position 21	9	25}
+			}
+			{bone "fxfire1"
+				{Position 31	0	16.8}
+			}
+			{bone "fxfire2"
+				{Position -16	12	-0.8}
+			}
+			{bone "fxsteam"
+				{Position 39	0	14.6}
+			}
+			{bone "fxlight"
+				{Position 46	0	9.5}
+			}
+			{bone "headlightl"
+				{Position 44	12.42	9.52}
+			}
+			{bone "headlightr"
+				{Position 44	-12.42	9.52}
+			}
+			{bone "fxstop1"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-55.5	-16.6	4.26
+				}
+			}
+			{bone "fxstop2"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-55.5	16.6	4.26
+				}
+			}
+			{bone "fxsmoke1"
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-56	-14.74	-1.78
+				}
+			}
+			{bone "jacks"
+				{bone "jack_fl"
+					{parameters "ID=body;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						51.5	10.4	2.3
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/jack_f.ply"}
+					{bone "foot_fl"
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/foot_f.ply"}
+					}
+				}
+				{bone "jack_fr"
+					{parameters "ID=body;"}
+					{Matrix34
+						-1	0	0
+						0	0	1
+						0	1	0
+						51.5	-10.4	2.3
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/jack_f.ply"}
+					{bone "foot_fr"
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/foot_f.ply"}
+					}
+				}
+				{bone "jack_rl"
+					{parameters "ID=body;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						-59.8	12	1.3
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/jack_r.ply"}
+					{bone "foot_rl"
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/foot_r.ply"}
+					}
+				}
+				{bone "jack_rr"
+					{parameters "ID=body;"}
+					{Matrix34
+						-1	0	0
+						0	0	1
+						0	1	0
+						-59.8	-12	1.3
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/jack_r.ply"}
+					{bone "foot_rr"
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/foot_r.ply"}
+					}
+				}
+			}
+			{bone revolute "turret"
+				{parameters "ID=turret;"}
+				{speed 0.02}
+				{Position -51.4	0	30.66}
+				{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/turret.ply"}
+				{bone "optic"
+					{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/optic.ply"}
+					{bone "visor2"
+						{Position 7.4	-0.8	28.3}
+					}
+				}
+				{bone revolute "gun"
+					{parameters "ID=gun;"}
+					{limits 0 57}
+					{speed 0.02}
+					{Matrix34
+						0.981627	0	0.190809
+						-0.190809	0	0.981627
+						0	-1	0
+						0	0	0
+					}
+					{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/launcher.ply"}
+					{bone "foresight"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							36	0	0
+						}
+					}
+					{bone "tube00"
+						{parameters "ID=gun;"}
+						{Position 0	0	-10.96}
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/tube.ply"}
+					}
+					{bone "rocket00"
+						{Position 0	0	-10.96}
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/lid.ply"}
+					}
+					{bone "muzzle00"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							34.36	-0.56	-11
+						}
+					}
+					{bone "shooter00"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							52	0	-11
+						}
+					}
+					{bone "tail00"
+						{Matrix34
+							-1	0	0
+							0	0	1
+							0	1	0
+							-23.74	-0.56	-11
+						}
+					}
+					{bone "tube01"
+						{parameters "ID=gun;"}
+						{Position 0	0	10.96}
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/tube.ply"}
+					}
+					{bone "rocket01"
+						{Position 0	0	10.96}
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/lid.ply"}
+					}
+					{bone "muzzle01"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							34.36	-0.56	11
+						}
+					}
+					{bone "shooter01"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							52	0	11
+						}
+					}
+					{bone "tail01"
+						{Matrix34
+							-1	0	0
+							0	0	1
+							0	1	0
+							-23.74	-0.56	11
+						}
+					}
+					{bone "tube02"
+						{parameters "ID=gun;"}
+						{Position 0	0	-16}
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/tube.ply"}
+					}
+					{bone "rocket02"
+						{Position 0	0	-16}
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/lid.ply"}
+					}
+					{bone "muzzle02"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							34.36	-0.56	-16.3
+						}
+					}
+					{bone "shooter02"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							52	0	-16.3
+						}
+					}
+					{bone "tail02"
+						{Matrix34
+							-1	0	0
+							0	0	1
+							0	1	0
+							-23.74	-0.56	-16.3
+						}
+					}
+					{bone "tube03"
+						{parameters "ID=gun;"}
+						{Position 0	0	16}
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/tube.ply"}
+					}
+					{bone "rocket03"
+						{Position 0	0	16}
+						{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/lid.ply"}
+					}
+					{bone "muzzle03"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							34.36	-0.56	16.3
+						}
+					}
+					{bone "shooter03"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							52	0	16.3
+						}
+					}
+					{bone "tail03"
+						{Matrix34
+							-1	0	0
+							0	0	1
+							0	1	0
+							-23.74	-0.56	16.3
+						}
+					}
+				}
+			}
+		}
+		{bone revolute "steer_l1"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				31.7	16.9	8.3
+			}
+			{bone revolute "wheell1"
+				{parameters "ID=wheelleft1;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					0	0	0
+				}
+				{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/wheel_l.ply"}
+			}
+		}
+		{bone revolute "wheell2"
+			{parameters "ID=wheelleft2;"}
+			{Matrix34
+				1	0	0
+				0	0	-1
+				0	1	0
+				-31.6	16.9	8.3
+			}
+			{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/wheel_l.ply"}
+		}
+		{bone "fxtracel1"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-31.6	16.9	0.02
+			}
+		}
+		{bone "fxtracel2"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				31.7	16.9	0.02
+			}
+		}
+		{bone "fxtracel3"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-31.6	16.9	0.02
+			}
+		}
+		{bone revolute "steer_r1"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				31.7	-16.9	8.3
+			}
+			{bone revolute "wheelr1"
+				{parameters "ID=wheelright1;"}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					0	0	0
+				}
+				{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/wheel_r.ply"}
+			}
+		}
+		{bone revolute "wheelr2"
+			{parameters "ID=wheelright2;"}
+			{Matrix34
+				1	0	0
+				0	0	-1
+				0	1	0
+				-31.6	-16.9	8.3
+			}
+			{VolumeView "/entity/-vehicle/-modern/car_other/majid_aras_irn/majid_aras_irn_v2/wheel_r.ply"}
+		}
+		{bone "fxtracer1"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-31.6	-16.9	0.02
+			}
+		}
+		{bone "fxtracer2"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				31.7	-16.9	0.02
+			}
+		}
+		{bone "fxtracer3"
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-31.6	-16.9	0.02
+			}
+		}
+	}
+}

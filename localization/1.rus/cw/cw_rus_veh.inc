@@ -1260,6 +1260,7 @@
 					{"leopard_1a5"						"<c(FFFFFF)e(shadow)>Leopard 1A5</c>"}
 					{"leopard_c1"						"<c(FFFFFF)e(shadow)>Leopard C1</c>"}
 					{"leopard_1a5_ukr"						"<c(FFFFFF)e(shadow)>Leopard 1A5 с ДЗ</c>"}
+					{"leopard_1a5_ukr_v2"						"<c(FFFFFF)e(shadow)>Leopard 1A5 с ДЗ</c>"}
 				;leopard_2a0_2a4
 					{"leopard_2a0"						"<c(FFFFFF)e(shadow)>Leopard 2</c>"}
 					{"leopard_2a4"						"<c(FFFFFF)e(shadow)>Leopard 2A4</c>"}
@@ -1274,7 +1275,9 @@
 			;idf
 				;merkava_mk4
 					{"merkava_mk4"						"<c(FFFFFF)e(shadow)>Merkava Mk4</c>"}
-					{"merkava_trophy"					"<c(FFFFFF)e(shadow)>Merkava Mk4M Windbreaker</c>"}	
+					{"merkava_mk4_v2"						"<c(FFFFFF)e(shadow)>Merkava Mk4</c>"}
+					{"merkava_trophy"					"<c(FFFFFF)e(shadow)>Merkava Mk4M Windbreaker</c>"}
+					{"merkava_trophy_v2"					"<c(FFFFFF)e(shadow)>Merkava Mk4M Windbreaker</c>"}	
 					{"merkava_mk3d_raam_segol"			"<c(FFFFFF)e(shadow)>Merkava Mk.3D «Ra'am Segol»</c>"}
 					{"merkava_mk3d"						"<c(FFFFFF)e(shadow)>Merkava Mk.3D</c>"}
 				{"magach7"								"<c(FFFFFF)e(shadow)>Magach 7C</c>"}
@@ -1380,9 +1383,9 @@
 				{"t-64bv_kmt6"								"<c(FFFFFF)e(shadow)>Т-64БВ с КМТ-6</c>"}
 				{"t-64bv_ukr_v2"								"<c(FFFFFF)e(shadow)>T-64БВ Скиф</c>"}
 				{"t-64bv_v2"								"<c(FFFFFF)e(shadow)>T-64БВ Скиф</c>"}
-				{"t-64bm1"								"<c(FFFFFF)e(shadow)>T-64БМ1 Булат</c>"}
-				{"t-64bm1_ukr_v2"								"<c(FFFFFF)e(shadow)>T-64БМ1 Булат</c>"}
-				{"t-64bm1_v2"								"<c(FFFFFF)e(shadow)>T-64БМ1 Булат</c>"}
+				{"t-64bm1"								"<c(FFFFFF)e(shadow)>БМ Булат</c>"}
+				{"t-64bm1_ukr_v2"								"<c(FFFFFF)e(shadow)>БМ Булат</c>"}
+				{"t-64bm1_v2"								"<c(FFFFFF)e(shadow)>БМ Булат</c>"}
 				{"t-64bm2"								"<c(FFFFFF)e(shadow)>T-64БМ2 Булат</c>"}
 				{"t-64bm2_v2"								"<c(FFFFFF)e(shadow)>T-64БМ2 Булат</c>"}
 			;usa
@@ -1611,6 +1614,8 @@
 {"t72b_un"						"<c(FFFFFF)e(shadow)>Т-72Б ООН</c>"}
 {"m101_KK_WAR"						"<c(FFFFFF)e(shadow)>M101 (105 мм)</c>"}
 {"leopard_1a4_un"						"<c(FFFFFF)e(shadow)>Leopard 1A4 ООН</c>"}
+{"leopard_1a4_v2"						"<c(FFFFFF)e(shadow)>Leopard 1A4</c>"}
+{"leopard_1a4_un_v2"						"<c(FFFFFF)e(shadow)>Leopard 1A4 ООН</c>"}
 {"leclerc_un"						"<c(FFFFFF)e(shadow)>Leclerc ООН</c>"}
 {"mi17_un"						"<c(FFFFFF)e(shadow)>Миротворцы на Ми-17</c>"}
 {"btr60_un"						"<c(FFFFFF)e(shadow)>БТР-60 ООН</c>"}
@@ -1715,6 +1720,7 @@
 {"hm20_irn_v2" "<c(FFFFFF)e(shadow)>Hadid HM-20</c>"}
 {"mig29a_irn" "<c(FFFFFF)e(shadow)>МиГ-29А УРВВ</c>"}
 {"sam358_irn" "<c(FFFFFF)e(shadow)>Aras-2 · ЗРК 358</c>"}
+{"sam358_irn_v2" "<c(FFFFFF)e(shadow)>Aras-2 · ЗРК 358</c>"}
 {"sam358_irn_loaded" "<c(FFFFFF)e(shadow)>Перехватчик 358 с ускорителем</c>"}
 {"sam358_irn_air" "<c(FFFFFF)e(shadow)>Перехватчик 358</c>"}
 {"sam358_irn_carrier" "<c(FFFFFF)e(shadow)>ЗУР 358</c>"}
@@ -1736,6 +1742,7 @@
 {"boragh_irn" "<c(FFFFFF)e(shadow)>Boragh с ДШК</c>"}
 {"boragh_irn_v2" "<c(FFFFFF)e(shadow)>Boragh с ДШК</c>"}
 {"fajr5_irn" "<c(FFFFFF)e(shadow)>Fajr-5</c>"}
+{"fajr5_irn_v2" "<c(FFFFFF)e(shadow)>Fajr-5</c>"}
 {"ababil_t_irn" "<c(FFFFFF)e(shadow)>ПУ Ababil-T</c>"}
 {"hadid110_irn" "<c(FFFFFF)e(shadow)>ПУ Hadid-110 «Далаху»</c>"}
 {"ababil_t_irn_loaded" "<c(FFFFFF)e(shadow)>Ababil-T для направляющей</c>"}
@@ -1795,6 +1802,7 @@
 {"t72s_irn" "<c(FFFFFF)e(shadow)>Т-72С</c>"}
 {"samavat_irn" "<c(FFFFFF)e(shadow)>Samavat 35 мм с тягачом</c>"}
 {"majid_aras_irn" "<c(FFFFFF)e(shadow)>Маджид на Aras-2</c>"}
+{"majid_aras_irn_v2" "<c(FFFFFF)e(shadow)>Маджид на Aras-2</c>"}
 {"tor_m1_irn" "<c(FFFFFF)e(shadow)>Тор-М1</c>"}
 {"ababil3_aa_irn" "<c(FFFFFF)e(shadow)>Ababil-3 Разведчик</c>"}
 {"qaem_irn" "<c(FFFFFF)e(shadow)>Qaem</c>"}
@@ -1814,6 +1822,7 @@
 {"aras3_rezvan_irn_air_loaded" "<c(FFFFFF)e(shadow)>Rezvan в контейнере</c>"}
 {"dezful_irn" "<c(FFFFFF)e(shadow)>Dezful Кассетный</c>"}
 {"falaq2_irn" "<c(FFFFFF)e(shadow)>Falaq-2</c>"}
+{"falaq2_irn_v2" "<c(FFFFFF)e(shadow)>Falaq-2</c>"}
 {"qader_irn" "<c(FFFFFF)e(shadow)>Qader</c>"}
 {"soumar_irn" "<c(FFFFFF)e(shadow)>Soumar</c>"}
 {"arash2_irn_air" "<c(FFFFFF)e(shadow)>Arash-2</c>"}

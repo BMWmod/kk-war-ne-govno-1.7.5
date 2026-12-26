@@ -1068,6 +1068,7 @@
 					{"leopard_1a5"						"<c(FFFF00)>Основной боевой танк</c>"}
 					{"leopard_c1"						"<c(FFFF00)>Основной боевой танк</c>"}
 					{"leopard_1a5_ukr"						"<c(FFFF00)>Основной боевой танк</c>"}
+					{"leopard_1a5_ukr_v2"						"<c(FFFF00)>Основной боевой танк</c>"}
 				;leopard_2a0_2a4
 					{"leopard_2a0"						"<c(FFFF00)>Основной боевой танк</c>"}
 					{"leopard_2a4"						"<c(FFFF00)>Основной боевой танк</c>"}
@@ -1082,7 +1083,9 @@
 			;idf
 				;merkava_mk4
 					{"merkava_mk4"						"<c(FFFF00)>Основной боевой танк</c>"}
-					{"merkava_trophy"					"<c(FFFF00)>Основной боевой танк</c>"}	
+					{"merkava_mk4_v2"						"<c(FFFF00)>Основной боевой танк</c>"}
+					{"merkava_trophy"					"<c(FFFF00)>Основной боевой танк</c>"}
+					{"merkava_trophy_v2"					"<c(FFFF00)>Основной боевой танк</c>"}	
 					{"merkava_mk3d_raam_segol"			"<c(FFFF00)>Основной боевой танк</c>"}
 					{"merkava_mk3d"						"<c(FFFF00)>Основной боевой танк</c>"}
 				{"magach7"								"<c(FFFF00)>Основной боевой танк</c>"}
@@ -1758,6 +1761,8 @@
 {"bmp2_un_i"						"<c(FFFF00)>Боевая машина пехоты с пехотой</c>"}
 {"t72b_un"						"<c(FFFF00)>Основной боевой танк</c>"}
 {"leopard_1a4_un"						"<c(FFFF00)>Основной боевой танк</c>"}
+{"leopard_1a4_v2"						"<c(FFFF00)>Основной боевой танк</c>"}
+{"leopard_1a4_un_v2"						"<c(FFFF00)>Основной боевой танк</c>"}
 {"leclerc_un"						"<c(FFFF00)>Основной боевой танк</c>"}
 {"mi17_un"						"<c(FFFF00)>Многоцелевой вертолёт</c>"}
 {"f-15e_support"						"<c(FFFF00)>Ударный истребитель</c>"}
@@ -1838,6 +1843,7 @@
 {"hm20_irn_v2" "<c(FFFF00)e(shadow)>122-мм РСЗО</c>"}
 {"mig29a_irn" "<c(FFFF00)e(shadow)>Истребитель ПВО</c>"}
 {"sam358_irn" "<c(FFFF00)e(shadow)>ЗРК с самонаведением ракет</c>"}
+{"sam358_irn_v2" "<c(FFFF00)e(shadow)>ЗРК с самонаведением ракет</c>"}
 {"sam358_irn_air" "<c(FFFF00)e(shadow)>Одноразовый перехватчик БПЛА</c>"}
 {"shahed136_rail_irn" "<c(FFFF00)e(shadow)>ПУ тяжёлого барражирующего боеприпаса</c>"}
 {"shahed136_rail_irn_air" "<c(FFFF00)e(shadow)>Барражирующий боеприпас</c>"}
@@ -1852,6 +1858,7 @@
 {"boragh_irn_v2" "<c(FFFF00)e(shadow)>Гусеничный бронетранспортёр</c>"}
 {"boragh_irni" "<c(FFFF00)e(shadow)>БТР с отделением мотопехоты</c>"}
 {"fajr5_irn" "<c(FFFF00)e(shadow)>333-мм тяжёлая РСЗО</c>"}
+{"fajr5_irn_v2" "<c(FFFF00)e(shadow)>333-мм тяжёлая РСЗО</c>"}
 {"ababil_t_irn" "<c(FFFF00)e(shadow)>ПУ лёгкого БПЛА с тепловизором</c>"}
 {"hadid110_irn" "<c(FFFF00)e(shadow)>Наземная ПУ реактивного БПЛА</c>"}
 {"ababil_t_irn_air" "<c(FFFF00)e(shadow)>Лёгкий барражирующий боеприпас</c>"}
@@ -1911,6 +1918,7 @@
 {"t72s_irn" "<c(FFFF00)e(shadow)>Основной боевой танк</c>"}
 {"samavat_irn" "<c(FFFF00)e(shadow)>Спаренная буксируемая зенитная установка</c>"}
 {"majid_aras_irn" "<c(FFFF00)e(shadow)>ЗРК ближнего действия</c>"}
+{"majid_aras_irn_v2" "<c(FFFF00)e(shadow)>ЗРК ближнего действия</c>"}
 {"tor_m1_irn" "<c(FFFF00)e(shadow)>Зенитный ракетный комплекс</c>"}
 {"ababil3_aa_irn" "<c(FFFF00)e(shadow)>Разведчик с круговым обзором и бомбами Qaem</c>"}
 {"su22m4_irn" "<c(FFFF00)e(shadow)>Штурмовик</c>"}
@@ -1932,6 +1940,7 @@
 {"aras3_rezvan_irn_air_loaded" "<c(FFFF00)e(shadow)>Боеприпас пусковой установки</c>"}
 {"dezful_irn" "<c(FFFF00)e(shadow)>Тактический ракетный комплекс</c>"}
 {"falaq2_irn" "<c(FFFF00)e(shadow)>Реактивная система ближней поддержки</c>"}
+{"falaq2_irn_v2" "<c(FFFF00)e(shadow)>Реактивная система ближней поддержки</c>"}
 {"qader_irn" "<c(FFFF00)e(shadow)>Наземная пусковая установка крылатых ракет</c>"}
 {"soumar_irn" "<c(FFFF00)e(shadow)>Наземная пусковая установка крылатых ракет</c>"}
 {"arash2_irn_air" "<c(FFFF00)e(shadow)>Arash-2</c>"}
