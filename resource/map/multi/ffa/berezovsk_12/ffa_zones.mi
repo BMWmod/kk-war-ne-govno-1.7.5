@@ -1,0 +1,105 @@
+{mission
+    (include "/map/common_mp_scripts.inc")
+    {Entity "map_point" 0xf001
+        {Position -12100 -10800} {xform zl 45}
+        {Extender "map_point" {name a1} {team a} {phase 0} {order 1} {visor SpawnPoint}}
+        {Player 0} {MID 1}
+    }
+    {Entity "map_point" 0xf002
+        {Position -11420 -10800} {xform zl 45}
+        {Extender "map_point" {name a2} {team a} {phase 0} {order 2} {visor SpawnPoint}}
+        {Player 0} {MID 2}
+    }
+    {Entity "map_point" 0xf003
+        {Position 12100 10800} {xform zl -135}
+        {Extender "map_point" {name b1} {team b} {phase 0} {order 1} {visor SpawnPoint}}
+        {Player 0} {MID 3}
+    }
+    {Entity "map_point" 0xf004
+        {Position 11420 10800} {xform zl -135}
+        {Extender "map_point" {name b2} {team b} {phase 0} {order 2} {visor SpawnPoint}}
+        {Player 0} {MID 4}
+    }
+    {Entity "map_point" 0xf005
+        {Position 13200 -11200} {xform zl 135}
+        {Extender "map_point" {name c1} {team c} {phase 0} {order 1} {visor SpawnPoint}}
+        {Player 0} {MID 5}
+    }
+    {Entity "map_point" 0xf006
+        {Position 12520 -11200} {xform zl 135}
+        {Extender "map_point" {name c2} {team c} {phase 0} {order 2} {visor SpawnPoint}}
+        {Player 0} {MID 6}
+    }
+    {Entity "map_point" 0xf007
+        {Position -13200 11200} {xform zl -45}
+        {Extender "map_point" {name d1} {team d} {phase 0} {order 1} {visor SpawnPoint}}
+        {Player 0} {MID 7}
+    }
+    {Entity "map_point" 0xf008
+        {Position -12520 11200} {xform zl -45}
+        {Extender "map_point" {name d2} {team d} {phase 0} {order 2} {visor SpawnPoint}}
+        {Player 0} {MID 8}
+    }
+    {Entity "flag_point_1" 0xf009
+        {Position -8500 -8570}
+        {Extender "map_point"
+            {name f1} {zoneA 25} {zoneB 25} {phase 0} {order 2}
+            {show All} {visor MapPoint}
+            {allow {capture "a" "b" "c" "d"} {enableCapture}
+                   {release "a" "b" "c" "d"} {enableRelease}}
+        }
+        {Player 0} {MID 9}
+    }
+    {Entity "flag_point_2" 0xf00a
+        {Position 8540 8640}
+        {Extender "map_point"
+            {name f2} {zoneA 25} {zoneB 25} {phase 0} {order 3}
+            {show All} {visor MapPoint}
+            {allow {capture "a" "b" "c" "d"} {enableCapture}
+                   {release "a" "b" "c" "d"} {enableRelease}}
+        }
+        {Player 0} {MID 10}
+    }
+    {Entity "flag_point_3" 0xf00b
+        {Position 9480 -9280}
+        {Extender "map_point"
+            {name f3} {zoneA 25} {zoneB 25} {phase 0} {order 4}
+            {show All} {visor MapPoint}
+            {allow {capture "a" "b" "c" "d"} {enableCapture}
+                   {release "a" "b" "c" "d"} {enableRelease}}
+        }
+        {Player 0} {MID 11}
+    }
+    {Entity "flag_point_4" 0xf00c
+        {Position -9440 9240}
+        {Extender "map_point"
+            {name f4} {zoneA 25} {zoneB 25} {phase 0} {order 5}
+            {show All} {visor MapPoint}
+            {allow {capture "a" "b" "c" "d"} {enableCapture}
+                   {release "a" "b" "c" "d"} {enableRelease}}
+        }
+        {Player 0} {MID 12}
+    }
+    {Entity "flag_point_5" 0xf00d
+        {Position -2600 1240}
+        {Extender "map_point"
+            {name f5} {zoneA 32} {zoneB 32} {phase 0} {order 0}
+            {show All} {visor MapPoint}
+            {allow {capture "a" "b" "c" "d"} {enableCapture}
+                   {release "a" "b" "c" "d"} {enableRelease}}
+        }
+        {Player 0} {MID 13}
+    }
+    {Entity "flag_point_6" 0xf00e
+        {Position 2660 -1240}
+        {Extender "map_point"
+            {name f6} {zoneA 32} {zoneB 32} {phase 0} {order 1}
+            {show All} {visor MapPoint}
+            {allow {capture "a" "b" "c" "d"} {enableCapture}
+                   {release "a" "b" "c" "d"} {enableRelease}}
+        }
+        {Player 0} {MID 14}
+    }
+    {Environment "multi/multi_01"}
+    {Fog 1}
+}
