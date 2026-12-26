@@ -42,7 +42,14 @@
     {mass 120}
     {props "gml_drive" "gml_v24" "cwfs_fuel_10"}
     {Chassis
-        ("CW_wheels" Mass(0.12) Turnradius(1.7) Power(7) Realspeed(24) Gamespeed(24) Range(100) Fuelvolume(10))
+        {Locomotion ("CW_wheels_moveparam" Mass(0.12) Turnradius(1.7) Power(7) Realspeed(24) Gamespeed(24))}
+        {FuelBag
+            {volume 5}
+            {rate 0}
+            {remain 4.2}
+            {fuel "fuel"}
+        }
+        ("CW_speed_lev" Gamespeed(24))
         ("car_trace" fx("tracewheel01a") step(0.08) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
         ("car_trace" fx("tracewheel01a") step(0.08) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
     }
