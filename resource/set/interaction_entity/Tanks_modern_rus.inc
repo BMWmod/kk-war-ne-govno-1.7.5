@@ -33,7 +33,7 @@
 	}
 	("cw_check_shooting" weap_id(mgun1))
 }
-)	(define "bmp2"
+)	(define "bmp2_turret"
 {
 	on spawn
 	{
@@ -43,7 +43,6 @@
 		add_view	 	"BMP2_canon_fire"	"flashbarrel1"		"Foresight1"
 	}
 }
-("bmp1_sound")
 {
 	on fire "mgun" overload
 	{
@@ -51,7 +50,13 @@
 	}
 	("cw_check_shooting" weap_id(mgun))
 }
-("atgm_single_launcher" weapon(gun2) foresight(foresight6) tail(tail))		("30mm_2a42")	)	(define "bmd"
+("atgm_single_launcher" weapon(gun2) foresight(foresight6) tail(tail))		("30mm_2a42")
+)
+(define "bmp2"
+	("bmp1_sound")
+	("bmp2_turret")
+)
+(define "bmd"
 {
 	on spawn
 	{
@@ -2244,6 +2249,11 @@
 }
 {
 	"btr82a"		("btr80_sound")			("30mm_2a72")		("smokegun_nospread" smokegun(mgun17))		("smokegun_nospread" smokegun(mgun18))
+}
+{
+	"nso_volat_v2"
+	("btr80_sound")
+	("bmp2_turret")
 }
 {
 	"btr90"

@@ -398,6 +398,17 @@
 				{ignore_captured_by_user 0}
 				{group
 					{select {tag {tag gml_speed_pending}}}
+					{include {prop {prop gml_v65}}}
+				}
+			}
+			{movement {speed_kph 130} {max_speed_kph 130}}
+		}
+		{"actor_state"
+			{selector
+				{source advanced}
+				{ignore_captured_by_user 0}
+				{group
+					{select {tag {tag gml_speed_pending}}}
 					{include {prop {prop gml_v68}}}
 				}
 			}
