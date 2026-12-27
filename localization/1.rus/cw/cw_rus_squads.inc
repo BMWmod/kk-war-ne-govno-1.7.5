@@ -641,6 +641,7 @@
 
 ; NSO
 {"nso_igla(srbsk)" "<c(FFFFFF)e(shadow)>Отряд ПЗРК «Игла»</c>"}
+{"nso_uav_team(srbsk)" "<c(FFFFFF)e(shadow)>Расчёт разведдрона</c>"}
 {"nso_assault(srbsk)" "<c(FFFFFF)e(shadow)>Штурмовое отделение</c>"}
 {"nso_mot(srbsk)" "<c(FFFFFF)e(shadow)>Мотострелки ополчения</c>"}
 {"nso_guard(srbsk)" "<c(FFFFFF)e(shadow)>Гвардия полевого командира</c>"}

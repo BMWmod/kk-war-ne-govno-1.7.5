@@ -49,6 +49,8 @@
 ("soldier" breed(nso_ranger_rifle) side(srbsk) brig(srbs_part) sc(10) cp(4) cw(1) c(5) tags())
 ("soldier" breed(nso_ranger_rpg) side(srbsk) brig(srbs_part) sc(10) cp(4) cw(1) c(5) tags())
 ("soldier" breed(nso_ranger_sniper) side(srbsk) brig(srbs_part) sc(10) cp(4) cw(1) c(5) tags())
+("soldier" breed(nso_spotter) side(srbsk) brig(common) sc(10) cp(4) cw(1) c(5) tags())
+("soldier" breed(nso_uav) side(srbsk) brig(common) sc(10) cp(4) cw(1) c(5) tags())
 ("soldier" breed(nsp_aa_aid) side(srbsk) brig(srbs_pmc) sc(10) cp(4) cw(1) c(5) tags())
 ("soldier" breed(nsp_aa_com) side(srbsk) brig(srbs_pmc) sc(10) cp(4) cw(1) c(5) tags())
 ("soldier" breed(nsp_aa_cover) side(srbsk) brig(srbs_pmc) sc(10) cp(4) cw(1) c(5) tags())

@@ -1988,6 +1988,7 @@
 {"srbs_vdv_mp_flag" "<c(FFFF00)e(shadow)>Выбор группы</c>"}
 {"srbs_part_mp_flag" "<c(FFFF00)e(shadow)>Выбор группы</c>"}
 {"srbs_pmc_mp_flag" "<c(FFFF00)e(shadow)>Выбор группы</c>"}
+{"nso_uav_team(srbsk)" "<c(FFFF00)e(shadow)>Воздушная разведка</c>"}
 {"nso_dshk" "<c(FFFF00)e(shadow)>Станковый пулемёт</c>"}
 {"nso_malyutka" "<c(FFFF00)e(shadow)>Противотанковый комплекс</c>"}
 {"nso_vasilek" "<c(FFFF00)e(shadow)>Автоматический миномёт</c>"}

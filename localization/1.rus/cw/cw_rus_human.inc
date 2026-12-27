@@ -282,6 +282,8 @@
 				{"nso_hunter_sniper" "<c(FFFFFF)>Охотник-снайпер<c(FFFFFF)>"}
 				{"nso_hunter_spotter" "<c(FFFFFF)>Охотник-наблюдатель<c(FFFFFF)>"}
 				{"nso_fpv" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
+				{"nso_uav" "<c(FFFFFF)>Оператор разведывательного БПЛА</c>"}
+				{"nso_spotter" "<c(FFFFFF)>Наблюдатель</c>"}
 				{"nsp_br_com" "<c(FFFFFF)>Командир отделения «Братства»<c(FFFFFF)>"}
 				{"nsp_br_mg" "<c(FFFFFF)>Пулемётчик «Братства»<c(FFFFFF)>"}
 				{"nsp_br_rpg" "<c(FFFFFF)>Гранатомётчик «Братства»<c(FFFFFF)>"}
