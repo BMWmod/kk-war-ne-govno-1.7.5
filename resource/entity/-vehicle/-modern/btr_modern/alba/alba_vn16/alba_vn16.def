@@ -1,0 +1,126 @@
+;Created by Pheonix
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "amphibia" "vision_lev04" "with_open_zpu"}
+	{PatherID "amphibia"}
+    {targetClass "light_tank"}
+
+	{extension "crew.ext"}
+
+	("armor_IFV" turret(35 20 10 6) body(35 20 10 6))
+	{volume "apploque_front"	{Thickness 15}}
+	{volume "apploque_side1"	{Thickness 4}}
+	{volume "apploque_side2"	{Thickness 4}}
+	{armor
+		{setting "apploque_front"
+			{thickness 15}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "apploque_front*"}
+		}
+		{setting "apploque_side"
+			{thickness 4}
+			{durability {blast {value 100}} {pierce {koef 999}}}
+			{threshold {blast {koef 2} {value 50}}}
+			{volumes "apploque_side*"}
+		}
+	}
+
+
+	{extender "shield"
+		{on}
+	}
+	{component "shieldl1" {tags "shield"}}
+    {component "shieldr1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldr2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldr3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldr4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldr5" {tags "shield"}}
+
+	("shield_t-64a_1981")
+
+	{extender "inventory"
+		{box
+			{item "ammo Hcb_ammo" 400}
+			{item "ammo pkm_ammo" 1900} 
+			{item "ammo bullet105_cn apcr_h" 10}
+			{item "ammo bullet105_cn cm" 5}
+			{item "ammo bullet105_cn fg" 15}
+			{item "ammo bullet105_cn rok" 6}
+			;{item "ammo smoke_shtora" 16}	
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{charger "gunner"}
+			{gunner "gunner"}
+			{RestoreIKAfterAim}
+			{weapon "105mm_zpl98a" filling "ammo bullet105_cn apcr_h" 1}
+			("CW_stab_abm" abm(0.29))
+			("CW_stab_ldwind_suo")
+		}
+		{place "mgun"
+			{RestoreIKAfterAim}
+			{type "mgun_coaxial"}
+			{foresight "foresight3"}
+			{charger "gunner"}
+			{gunner "gunner"}
+			{weapon "PKT" filled}
+			{basic}
+			("CW_stab_abm" abm(0.78)) ;estimated
+			("CW_stab_ldwind_suo")
+		}
+		{place "mgun2"
+			{type "mgun_aa"}
+			{weapon "qjz-89" filled}
+            {foresight "foresight5"}
+            {LinkAnimation "off"}
+			{gunner "gunner2"}
+			{charger "gunner2"}
+			{basic}
+			("CW_stab_abm" abm(0.89))
+			("CW_stab_no_stabiliser")
+		}
+	}
+	{sensor
+		{visor "driver" {vision "tank_driver"} {bone "visor2"}}
+		{visor "main" {vision "tank_gunner_optic_IR_2g"} {bone "visor1"}}
+		{visor "panorama" {vision "tank_gunner_optic_2g"} {bone "visor4"}}
+		{visor "up" {vision "vehicle_top_mgun"} {bone "mgun3"}}
+	}
+
+	{mass 25000}	;It is said that ZBD-04A is about 25t, but volume measurements give valuse about 20-22t max.
+	{props "gml_drive" "gml_v41"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(0.45))
+		{Locomotion ("CW_track_moveparam"
+			Mass(25)
+			Width(3.2)
+			Power(590)
+			Realspeed(65)
+			Gamespeed(41)
+		)}
+		("CW_fuelbag" Range(500) Fuelvolume(600))
+		("CW_speed_lev" Gamespeed(41))
+	}
+	{props "cwfs_fuel_600"}
+
+	("CW_amphibia" Waterline(1.45) )
+	("two_headlights")
+	{texmod "fanbmar"}
+	{Extension "alba_vn16.mdl"}
+	("missile_aimpoint_tanksize")
+	
+
+	("cwts_buksir")
+	("CW_turr_speed" deg_per_s(24))
+}

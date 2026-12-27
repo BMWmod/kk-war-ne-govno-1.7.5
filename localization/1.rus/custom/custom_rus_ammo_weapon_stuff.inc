@@ -6,6 +6,11 @@
 	
 ;foldername
 	{"ammo"
+		{"alba_quad_ammo" "Разведывательный квадрокоптер"}
+		{"alba_shahed_rail base" "Shahed-136"}
+		{"alba_eleron3sv" "Элерон-3СВ"}
+		{"alba_p15m_impactor" "П-15М"}
+		{"alba_p15m_round" "Крылатая ракета П-15М"}
 		{"9m33_rocket" "<c(FFAF00)>Зенитная ракета 9М33<c(FFFFFF)>"}
 		{"nso_ratel_blast" "<c(FFAF00)>Заряд НРТК «Ратель-С»<c(FFFFFF)>"}
 		{"9m27f" "<c(FFAF00)>220-мм осколочно-фугасная ракета 9М27Ф<c(FFFFFF)>"}
@@ -213,6 +218,9 @@
 		{"example_item"													"Example name"}
 	}
 	{"stuff"
+		{"alba_eleron_control" "Пульт управления «Элерон-3СВ»"}
+		{"alba_eleron_launch" "Катапульта «Элерон-3СВ»"}
+		{"alba_quad_pack" "Разведывательный квадрокоптер"}
         {"meraj521_pack" "Meraj-521 • Одноразовый пуск"}
         {"dideban_irn_pack" "Dideban • Кейс разведывательного БПЛА"}
 		{"fpv_control_lr"												"<c(00FF00)>Усиленный пульт FPV<c(FFFFFF)>\n связь с FPV-дронами - <c(FFAF00)>250<c(FFFFFF)> м от оператора"}
@@ -238,6 +246,18 @@
 		{"targeting_radar_kub"		"Радар наведения"}
 	}
 	{"weapon"
+		{"alba_quad_pack" "Разведывательный квадрокоптер"}
+		{"alba_shahed_rail_cat" "Пусковая Shahed-136"}
+		{"alba_eleron_cat" "Катапульта «Элерон-3СВ»"}
+		{"alba_gbu10x2" "GBU-10 Paveway II ×2"}
+		{"alba_agm65dx2" "AGM-65D Maverick ×2"}
+		{"alba_x31x4" "Х-31П ×4"}
+		{"alba_p15m_impactor" "П-15М"}
+		{"alba_p15m_launcher" "Пусковая установка П-15М"}
+		{"alba_grad_kamaz_pu" "БМ-21 на КамАЗе"}
+		{"alba_grad_marti_pu" "БМ-21 дивизиона «Фарабундо Марти»"}
+		{"alba_ks19" "100-мм КС-19"}
+		{"sks" "Самозарядный карабин СКС"}
 		{"120mm_2a60" "<c(FFAF00)>120-мм 2А60 «Нона-СВК»<c(FFFFFF)>"}
 		{"9k33_osa_akm_lu" "<c(FFAF00)>ЗРК 9К33 «Оса-АКМ»<c(FFFFFF)>"}
 		{"nso_msbs_grot" "<c(FFAF00)>MSBS Grot с коллиматорным прицелом<c(FFFFFF)>"}

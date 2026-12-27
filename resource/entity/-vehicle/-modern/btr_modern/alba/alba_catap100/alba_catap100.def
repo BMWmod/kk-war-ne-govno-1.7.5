@@ -1,0 +1,99 @@
+{ArmoredCar
+	(include "/properties/tank_amph.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "amphibia" "vision_lev04" "bmp1"}
+	{PatherID "amphibia"}
+        {targetClass "light_tank"}
+
+	{extension "crew.ext"}
+	
+
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body3"
+		{tags "body"}
+		{component "body"}
+	}
+
+
+	("armor_IFV" turret(25 19 13 6) body(19 17 16 6))
+	("armor_engine"  t(16))
+
+
+
+	("shield" args 10)
+
+	{extender "shield"
+		{on}
+	}
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldl6" {tags "shield"}}
+
+
+
+
+	{extender "inventory"
+  {box
+   {item "ammo bullet100_rus_rapira apcr" 11}
+   {item "ammo bullet100_rus_rapira cm" 7}
+   {item "ammo bullet100_rus_rapira fg" 9}
+  }
+ }
+	{Weaponry
+  {place "gun"
+   {weapon "100mm_2a29" filling "ammo bullet100_rus_rapira apcr" 1}
+   {gunner "gunner"} {charger "commander"}
+   ("CW_stab_no_stabiliser")
+  }
+ }
+	{sensor
+		{visor "main" {vision "tank_gunner_optic_2g"} {bone "visor1"}}
+		{visor "driver" {vision "moto"} {bone "visor2"}}
+	}
+        
+        
+	{mass 13200}
+	{props "gml_drive" "gml_v41"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(0.7052))
+		("CW_tracks"
+			Mass(13.2)
+			Width(2.94)
+			Power(300)
+			Realspeed(65)
+			Gamespeed(41)
+			Range(600)
+			Fuelvolume(462)
+		)
+	}
+	{props "cwfs_fuel_300" "cwfs_extfuel_400"}
+
+	("CW_amphibia" Waterline(1.5) )
+	("two_headlights")
+	
+	{Extension "alba_catap100.mdl"}
+	{texmod "fararmor"}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+
+	{bone "turret" {speed 0.003} {limits -7 7}}
+
+
+ {Volume "turret1" {tags "turret"} {component "turret"} {thickness 10}}
+ {Volume "turret2" {tags "turret"} {component "turret"} {thickness 10}}
+ {Volume "turret3" {tags "turret"} {component "turret"} {thickness 10}}
+ {Volume "turret4" {tags "turret"} {component "turret"} {thickness 10}}
+}

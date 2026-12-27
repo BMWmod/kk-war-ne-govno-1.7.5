@@ -1,0 +1,156 @@
+{Skeleton
+ {Animation
+  {Sequence "start"}
+  {Sequence "stop"}
+ }
+ {Bone revolute "basis"
+  {Limits 0 0}
+  {Parameters "Wheelradius=0.43;SteerMax=32;"}
+  {Orientation 1 0 0  0 -1 0  0 0 1}
+  {Bone "emit1" {Matrix34 0 -1 0  1 0 0  0 0 1  1 25 0}}
+  {Bone "emit2" {Matrix34 0 1 0  -1 0 0  0 0 1  1 -25 0}}
+  {Bone "emit3" {Position -32 25 0}}
+  {Bone "emit4" {Position -32 -25 0}}
+  {Bone "body"
+   {Parameters "ID=body;"}
+   {Position 0 0 12}
+   {VolumeView "tiuna_shell.ply"}
+   {Bone "frame" {VolumeView "tiuna_frame.ply"}}
+   {Bone "cabin" {VolumeView "cabin.ply"}}
+   {Bone "windscreen" {VolumeView "windscreen.ply"}}
+   {Bone "glass" {Parameters "ID=glass;"} {VolumeView "glass.ply"}}
+   {Bone "spare" {VolumeView "tiuna_spare.ply"}}
+   {Bone "engine" {Parameters "ID=engine;"} {Position 23 0 5}}
+   {Bone "driver" {Position 0.3 7.35 -3.4}}
+   {Bone "commander" {Position -1 -7.35 -1}}
+   {Bone "visor1" {Position 8 7.35 19.5}}
+   {Bone "visor" {Position 9 0 20}}
+   {Bone "fxfire1" {Position 23 0 11.6}}
+   {Bone "fxfire2" {Position 3 -6 -2.7}}
+   {Bone "fxsteam" {Position 29 0 10.8}}
+   {Bone "fxlight" {Position 44 0 5.65}}
+   {Bone "headlightl" {Position 44.45 14.3 5.65}}
+   {Bone "headlightr" {Position 44.45 -14.3 5.65}}
+   {Bone "fxstop1" {Matrix34 -1 0 0  0 -1 0  0 0 1  -43.9 -15.4 3.5}}
+   {Bone "fxstop2" {Matrix34 -1 0 0  0 -1 0  0 0 1  -43.9 15.4 3.5}}
+   {Bone "fxsmoke1" {Matrix34 -1 0 0  0 -1 0  0 0 1  -36.2 -9 -4}}
+   {Bone "pedestal" {VolumeView "tiuna_tow_post.ply"}
+{bone revolute "gun_rot"
+				{parameters "ID=gun;"}
+				{limits -130 130}
+				{Position -20.2 0 23.28}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/-car/toyota_hilux_tow/toyota_hilux_tow_v2/gun_rot.ply"}
+				{bone revolute "gun"
+					{parameters "ID=gun;"}
+					{limits -5 7}
+					{speed 0.01}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	0	8.58
+					}
+					{VolumeView "/entity/-vehicle/-modern/gantrak/-car/toyota_hilux_tow/toyota_hilux_tow_v2/gun.ply"}
+					{bone "rocket"
+						{parameters "ID=gun;"}
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							-5.72	-0.02	0.68
+						}
+						{VolumeView "/entity/-vehicle/-modern/gantrak/-car/toyota_hilux_tow/toyota_hilux_tow_v2/rocket.ply"}
+					}
+					{bone "foresight1"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							22.48	-0.02	0.68
+						}
+					}
+					{bone "tail"
+						{Matrix34
+							-1	0	0
+							0	0	1
+							0	1	0
+							-12.26	-0.02	0.68
+						}
+					}
+					{bone "visor_tow"
+						{Matrix34
+							1	0	0
+							0	0	-1
+							0	1	0
+							4.08	6.22	-5.84
+						}
+					}
+				}
+				{bone "gunner"
+					{Position -9.32	5.24	-22.45}
+				}
+				{bone "commander01"
+					{Position -8.83	-7.2	-22.45}
+				}
+			}
+}
+  }
+  {Bone revolute "steer_l1"
+   {Matrix34 1 0 0  0 -1 0  0 0 -1  30.5 16.25 8.606}
+   {Bone revolute "wheell1"
+    {Parameters "ID=wheelleft1;"}
+    {Orientation 1 0 0  0 0 1  0 -1 0}
+    {VolumeView "tiuna_wheel_l.ply"}
+   }
+  }
+  {Bone revolute "wheell2"
+   {Parameters "ID=wheelleft2;"}
+   {Matrix34 1 0 0  0 0 -1  0 1 0  -28 16.25 8.606}
+   {VolumeView "tiuna_wheel_l.ply"}
+  }
+  {Bone "fxtracel1" {Matrix34 1 0 0  0 -1 0  0 0 -1  -28 16.25 0.02}}
+  {Bone "fxtracel2" {Matrix34 1 0 0  0 -1 0  0 0 -1  30.5 16.25 0.02}}
+  {Bone "fxtracel3" {Matrix34 1 0 0  0 -1 0  0 0 -1  -28 16.25 0.02}}
+  {Bone revolute "steer_r1"
+   {Matrix34 1 0 0  0 -1 0  0 0 -1  30.5 -16.25 8.606}
+   {Bone revolute "wheelr1"
+    {Parameters "ID=wheelright1;"}
+    {Orientation 1 0 0  0 0 1  0 -1 0}
+    {VolumeView "tiuna_wheel_r.ply"}
+   }
+  }
+  {Bone revolute "wheelr2"
+   {Parameters "ID=wheelright2;"}
+   {Matrix34 1 0 0  0 0 -1  0 1 0  -28 -16.25 8.606}
+   {VolumeView "tiuna_wheel_r.ply"}
+  }
+  {Bone "fxtracer1" {Matrix34 1 0 0  0 -1 0  0 0 -1  -28 -16.25 0.02}}
+  {Bone "fxtracer2" {Matrix34 1 0 0  0 -1 0  0 0 -1  30.5 -16.25 0.02}}
+  {Bone "fxtracer3" {Matrix34 1 0 0  0 -1 0  0 0 -1  -28 -16.25 0.02}}
+ }
+}
+{Volume "body" {Box 85 22.8 3.4} {Bone "body"} {Position 0 0 -1.5}}
+{Volume "bodyback" {Box 2.1 34.4 12.3} {Bone "body"} {Position -41.75 0 6.36}}
+{Volume "body5" {Box 5.7 14.7 14.7} {Bone "body"} {Position -46.2 0 7.35}}
+{Volume "body1" {Box 26.5 6.8 5} {Bone "body"} {Position -29.4 15.3 9.5}}
+{Volume "body2" {Box 26.5 6.8 5} {Bone "body"} {Position -29.4 -15.3 9.5}}
+{Volume "body3" {Box 32.6 2.7 4.5} {Bone "body"} {Position 0 18.15 0}}
+{Volume "body4" {Box 32.6 2.7 4.5} {Bone "body"} {Position 0 -18.15 0}}
+{Volume "cabin" {Box 4 35.3 12} {Bone "body"} {Position 11.3 0 6}}
+{Volume "engine" {Box 30.6 22.8 11.6} {Bone "engine"} {Position 4.75 0 0.5}}
+{Volume "fuel" {Box 14 7 3} {Bone "body"} {Position 3 -6 -2.7}}
+{Volume "glass" {Box 0.42 27.5 7.08} {Bone "glass"} {Matrix34 0.973 0 0.234  0 1 0  -0.234 0 0.973  9.61 0 17.46}}
+{Volume "gun"
+	{Box 32.6 3.7 4.2}
+	{Bone "gun"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		5.18	-0.08	0.35
+	}
+}
+{Volume "wheelleft1" {Cylinder 8.61 6.7} {Bone "wheell1"} {Position 0 0 0}}
+{Volume "wheelleft2" {Cylinder 8.61 6.7} {Bone "wheell2"} {Position 0 0 0}}
+{Volume "wheelright1" {Cylinder 8.61 6.7} {Bone "wheelr1"} {Position 0 0 0}}
+{Volume "wheelright2" {Cylinder 8.61 6.7} {Bone "wheelr2"} {Position 0 0 0}}

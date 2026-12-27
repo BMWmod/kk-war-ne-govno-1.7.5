@@ -205,6 +205,8 @@
 	}
 }
 
+(include "alba_quad.inc")
+
 {"cvadropoter"
 
 {on "specability"

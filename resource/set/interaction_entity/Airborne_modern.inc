@@ -8228,6 +8228,7 @@
  {on "underground_detonate" overload {inherited} {stuff_detonate}}
 }
 (include "shahed136_rail_irn_air.inc")
+(include "alba_drones_air.inc")
 (include "nso_nynja_air.inc")
 (include "nso_su25_air.inc")
 (include "shahed238_prr_irn_air.inc")
@@ -8250,3 +8251,5 @@
 (include "shahed129_irn.inc")
 
 (include "irn_guided_release.inc")
+
+(include "alba_ve_air.inc")

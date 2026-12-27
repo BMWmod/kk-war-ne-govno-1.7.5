@@ -1,0 +1,318 @@
+{entity
+	(include "/properties/cannon.ext")
+	(include "/properties/shadow/tank.inc"  scale(0.9))
+	{props "vehicle" "cannon" "heavy" "wheeled" "vision_lev05_can" "round_sandbag2" "sam_radar" "p-37"}
+	{PatherId "cannon.large"}
+	("armor_mortar")	;изменил, т. к. у остальных броня миллиметров 10, что явно не для радара.
+
+ 
+
+
+
+
+
+	{placer
+		{place "commander" {group "crew"} {linkbone "commander"} {turnoff {sensor} {shadow}}}
+		{place "gunner" {group "crew"} {linkbone "gunner"} {turnoff {sensor} {shadow}}}
+		{place "gunner2" {group "crew"} {linkbone "gunner2"} {turnoff {sensor} {shadow}}}
+		{place "gunner3" {group "crew"} {linkbone "gunner3"} {turnoff {sensor} {shadow}}}
+	}
+	{boarder
+		{anm "crewman"
+			{forward	{begin	"board_big-midcar"} {end "seat_passenger"} {base "doorleft"}}
+			{reverse 	{end	"board_big-midcar" -1} {base "doorleft" -1}}
+		}
+		{anm "walk"
+			{forward {speed 3}}
+			{reverse {speed 3}}
+		}
+		{door "emit1"}
+		{door "emit2"}
+		{node "node1"}
+		{link "emit1"	"node1"	{anm "[fsm]"}}
+		{link "emit2"	"node1"		{anm "[fsm]"}}
+		{link "node1" "commander" {anm "crewman"} {forward putoff} {reverse puton}}
+		{link "node1" "gunner" {anm "crewman"} {forward putoff} {reverse puton}}
+		{link "node1" "gunner2" {anm "crewman"} {forward putoff} {reverse puton}}
+		{link "node1" "gunner3" {anm "crewman"} {forward putoff} {reverse puton}}
+	}
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+
+	{sensor
+		{visor "main"
+			{vision "radar_sharp_p37"}	;это - радар.
+			{bone "visor1"}
+		}
+		{visor "radar"
+			{vision "radar_sharp_p37"}
+			{bone "visor2"}
+		}
+	}
+	("sam_radar" type(rus_large))
+
+	{extender "inventory"
+		{box
+			{Size 6 4}
+			{weight 500}
+			{item "sandbag_kit2"}
+			{item "repair_kit"}
+		}
+	}
+
+	{mass 3200}
+
+	{Chassis "track"
+		("car_trace" fx("tracewheel04") step(0.08) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel04") step(0.08) wheell("wlr") wheelr("wrr") bonel("FXtraceL2") boner("FXtraceR2"))
+		("loco_big")
+    }
+
+	{Extension "p-37.mdl"}
+	{texmod "albafaraa"}
+	("missile_aimpoint_trucksize")
+
+	{Volume "body_1"
+		{tags "body"}
+		{component "body"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "body"
+		{tags "body"}
+		{component "body"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_10"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_11"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_12"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_13"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_14"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_1"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_2"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_3"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_4"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_5"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_6"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_7"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_8"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_bottom_9"
+		{tags "radar_bottom"}
+		{component "radar_bottom"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_10"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_11"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_12"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_13"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_14"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_1"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_2"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_3"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_4"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_5"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_6"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_7"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_8"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "radar_top_9"
+		{tags "radar_top"}
+		{component "radar_top"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "turret_1"
+		{tags "turret"}
+		{component "turret"}
+		{thickness 7}
+	}
+	{Volume "turret"
+		{tags "turret"}
+		{component "turret"}
+		{thickness 7}
+		{able {obstacle 1}}
+	}
+	{Volume "wheelleft1"
+		{able {obstacle 1}}
+	}
+	{Volume "wheelleft2"
+		{able {obstacle 1}}
+	}
+	{Volume "wheelright1"
+		{able {obstacle 1}}
+	}
+	{Volume "wheelright2"
+		{able {obstacle 1}}
+	}
+	{Volume "visor1"
+		{tags "visor1"}
+		{component "visor1"}
+		{thickness 7}
+		{able {obstacle 0}}
+	}
+	{Volume "visor2"
+		{tags "visor2"}
+		{component "visor2"}
+		{thickness 7}
+		{able {obstacle 0}}
+	}
+	{component "radar_bottom" {RepairTime 20} {tags "repair_lev3"}}
+	{component "radar_top" {RepairTime 20} {tags "repair_lev3"}}
+	{component "visor1"}
+	{component "visor2"}
+
+	{extender "cannon"
+		{animation
+			{switch "close"}
+		}
+		{move {obstacle "close"}}
+		{attack {obstacle "open"}}
+	}
+}

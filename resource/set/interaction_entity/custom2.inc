@@ -747,3 +747,9 @@
 	}
 	{on overlap begin ("ahead35_sense")}
 }
+
+
+; ALBA TOW launch effect. Keep the vehicle paint selected in its definition.
+{"alba_tow_launcher"
+	("atgm_single_launcher" weapon(gun) foresight(foresight1) tail(tail))
+}

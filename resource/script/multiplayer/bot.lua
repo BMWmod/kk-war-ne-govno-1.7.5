@@ -44,6 +44,7 @@ end
 
 function readUnitsRaw(fname, units, army) 								-- Credit for parser goes to the maker of AggroAi.
 	--if verbose then print("reading ", fname , " for ", army) end		-- You can enable prints for debug purposes.
+	local faction = army:lower()
 	local f=io.open(fname, "r")
 	if f~=nil then 
 		while true do
@@ -68,7 +69,7 @@ function readUnitsRaw(fname, units, army) 								-- Credit for parser goes to t
 				cost = cost:gsub( ".*cost[(]", "")
 				cost = cost:gsub( "[})].*", "")
 				cost = tonumber(cost)
-				if not cost and army:lower() == "irn" then cost = tonumber(line:match(" sc%((%d+)%)")) end
+				if not cost and (faction == "irn" or faction == "alba") then cost = tonumber(line:match(" sc%((%d+)%)")) end
 				
 				local fcost = cost
 				if(cost == nil) then cost = 197 end
@@ -88,6 +89,17 @@ function readUnitsRaw(fname, units, army) 								-- Credit for parser goes to t
 				for uc in line:gmatch(" g[(]([^)]*)[)]") do group = uc 
 				end
 				
+				if faction == "alba" then
+					-- The ALBA roster declares foot squads directly, without squad macros.
+					local id = line:match('^{"([^"]+)%(alba%)"')
+					if id then
+						unit = id
+						charge = tonumber(line:match("{charge (%d+)}")) or charge
+						group = line:match('{group "([^"]+)"}') or group
+						for n in line:gmatch(":(%d+)") do count = count + tonumber(n) end
+					end
+					fore = tonumber(line:match("{fore (%-?[%d.]+)}")) or fore
+				end
 				fore=1-fore
 				wait_at_quant=charge*fore*50+1
 				if line:find('squad') then 
@@ -131,7 +143,7 @@ function readUnitsRaw(fname, units, army) 								-- Credit for parser goes to t
 						elseif line:find("heavy") then 
 							units[units.count].class = UnitClass.HeavyTank
 							units[units.count].priority = 1
-						elseif line:find("b[(]v4[)]") then 
+						elseif line:find("b[(]v4[)]") or (faction == "alba" and (line:find(" tank[ )]") or line:find(" tanks_only[ )]"))) then
 								-- if verbose then print(unit, " read as tank, p:",cost) end
 								units[units.count].class = UnitClass.Tank
 								units[units.count].priority = 1

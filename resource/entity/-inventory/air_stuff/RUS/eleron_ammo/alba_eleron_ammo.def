@@ -1,0 +1,15 @@
+{game_entity
+	(include "/properties/stuff_small.ext")
+	(include "/properties/shadow/round.inc")
+	{body {proper body sensible} {permit body}}
+	{extender "stuff"
+		{item "alba_eleron3sv ammo"}
+	}
+	{Extension "eleron_ammo.mdl"}
+	{texmod "alba_cu"}
+	{Volume "body"
+		{Tags  "body" "select"}
+		{Thickness 2}
+	}
+	{lodclass "vehicle_small"}
+}

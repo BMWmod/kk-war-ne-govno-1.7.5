@@ -1,0 +1,358 @@
+{Skeleton
+	{animation
+		{sequence "start"}
+		{sequence "stop"}
+		{sequence "fire00" {speed 1.4}}
+		{sequence "fire01" {speed 1.4}}
+		{sequence "hit"}
+		{sequence "open_left" {Resume}}
+		{sequence "open_right" {Resume}}
+		{sequence "open_back" {Resume}}
+	}
+	{bone "basis"
+		{parameters "Wheelradius=0.545;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "emit1"
+			{visibility 0}
+			{Matrix34
+				0	-1	0
+				1	0	0
+				0	0	1
+				10.9	30.9	0
+			}
+		}
+		{bone "emit2"
+			{visibility 0}
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				10.96	-31.5	0
+			}
+		}
+		{bone "emit3"
+			{visibility 0}
+			{Position -71.4	0	0}
+		}
+		{bone "emit4" {Matrix34 0 1 0 -1 0 0 0 0 1 -29 -34 0}}
+		{bone "body"
+			{parameters "ID=body;"}
+			{animation {sequence "repair" {file "body_r.anm"}}}
+			{Position 0	0	13.8}
+			{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/body.ply"}
+			{bone "anten"
+				{parameters "ID=body;"}
+				{Position 29.84	-18.1	13.54}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/anten.ply"}
+			}
+			{bone "engine"
+				{parameters "ID=body;"}
+				{Position 31.2	0	17.7}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/engine.ply"}
+			}
+			{bone "door_right"
+				{parameters "ID=body;"}
+				{Position 25.16	-17.3509	10.5}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/door_right.ply"}
+			}
+			{bone "door_left"
+				{parameters "ID=body;"}
+				{Position 25.16	17.3509	10.5}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/door_left.ply"}
+			}
+			{bone "door_back1"
+				{parameters "ID=body;"}
+				{Position -60.84	9.04	16.5}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/door_back1.ply"}
+				{bone "spare_wheel"
+					{parameters "ID=body;"}
+					{Position -4.04	-9.44	0.3}
+					{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/spare_wheel.ply"}
+				}
+			}
+			{bone "door_back2"
+				{parameters "ID=body;"}
+				{Position -60.84	-9.04	16.5}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/door_back2.ply"}
+			}
+			{bone "fxfire2"
+				{Position 44	0	11.4}
+			}
+			{bone "fxsmoke2"
+				{Matrix34
+					-0.249963	-0.929861	0.26996
+					0.965716	-0.259601	0
+					0.0700818	0.260704	0.962872
+					-12	-21.8	7.8
+				}
+			}
+			{bone "fxsmoke1"
+				{Matrix34
+					-0.249963	-0.929861	0.26996
+					0.965716	-0.259601	0
+					0.0700818	0.260704	0.962872
+					-12	-21.8	7.8
+				}
+			}
+			{bone "link2"
+				{visibility 0}
+				{Matrix34
+					-1	0	0
+					0	-1	0
+					0	0	1
+					-64	-0.4	1.4
+				}
+			}
+			{bone "visor1"
+				{Position 26	8.4	21.4}
+			}
+			{bone "pedestal" {parameters "ID=body;"} {Position -30 0 29.42} {VolumeView "pedestal.ply"}}
+			{Bone revolute "turret"
+    {Parameters "ID=turret;"}
+    {Position -30 0 29.42}
+    {Speed 0.015}
+    {VolumeView "/entity/-vehicle/-modern/car_other/zu23_truck_irn/turret.ply"}
+    {Bone "screen" {Parameters "ID=turret;"} {VolumeView "screen.ply"}}
+    {Bone "controls" {VolumeView "/entity/-vehicle/-modern/car_other/zu23_truck_irn/controls.ply"}}
+    {Bone "gunner" {Position -8.28 8.15 2.52}}
+    {Bone "charger" {Position -8.28 -8.15 2.52}}
+    {Bone "visor2" {Position -5 9 16.4}}
+    {Bone "visor3" {Position -5 -10 15}}
+    {Bone revolute "gun"
+     {Parameters "ID=gun;"}
+     {Speed 0.006}
+     {Limits -2 72}
+     {Matrix34 1 0 0  0 0 1  0 -1 0  7.96541 0 8.71615}
+     {VolumeView "/entity/-vehicle/-modern/car_other/zu23_truck_irn/gun.ply"}
+     {Bone "slide00" {VolumeView "/entity/-vehicle/-modern/car_other/zu23_truck_irn/slide00.ply"}
+      {Bone "muzzle00" {Matrix34 1 0 0  0 0 -1  0 1 0  43.8 0.72147 2.09046}}
+     }
+     {Bone "slide01" {VolumeView "/entity/-vehicle/-modern/car_other/zu23_truck_irn/slide01.ply"}
+      {Bone "muzzle01" {Matrix34 1 0 0  0 0 -1  0 1 0  43.8 0.72147 -2.09046}}
+     }
+     {Bone "foresight1" {Matrix34 1 0 0  0 0 -1  0 1 0  49.9 0.72147 0}}
+     {Bone "shooter00" {Matrix34 1 0 0  0 0 -1  0 1 0  49.5 0.72147 2.09046}}
+     {Bone "shooter01" {Matrix34 1 0 0  0 0 -1  0 1 0  49.5 0.72147 -2.09046}}
+     {Bone "fxshell00" {Matrix34 0 0 1  1 0 0  0 1 0  6.43 -4.97 3.51}}
+     {Bone "fxshell01" {Matrix34 0 0 -1  -1 0 0  0 1 0  6.43 -5.02 -3.39}}
+    }
+   }
+		}
+		{bone "pivot_front"
+			{parameters "ID=body;"}
+			{Position 47.44	0	10.9}
+			{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/pivot_front.ply"}
+			{bone revolute "steer_r1"
+				{Matrix34
+					1	0	0
+					0	-1	0
+					0	0	-1
+					0	-12.8	0
+				}
+				{bone revolute "wheelr1"
+					{parameters "ID=wheelright1;"}
+					{Matrix34
+						-1	0	0
+						0	0	-1
+						0	-1	0
+						0	4.64	0
+					}
+					{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/wheelr1.ply"}
+				}
+				{bone "fxtracer1"
+					{Matrix34
+						-1	0	0
+						0	1	0
+						0	0	-1
+						0	4.64	7.1
+					}
+				}
+			}
+			{bone revolute "steer_l1"
+				{Matrix34
+					1	0	0
+					0	-1	0
+					0	0	-1
+					0	12.8	0
+				}
+				{bone revolute "wheell1"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34
+						1	0	0
+						0	0	1
+						0	-1	0
+						0	-4.64	0
+					}
+					{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/wheell1.ply"}
+				}
+				{bone "fxtracel1"
+					{Matrix34
+						-1	0	0
+						0	1	0
+						0	0	-1
+						0	-4.64	7.1
+					}
+				}
+			}
+		}
+		{bone "pivot_back"
+			{parameters "ID=body;"}
+			{Position -18.56	0	10.9}
+			{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/pivot_back.ply"}
+			{bone revolute "wheelr2"
+				{parameters "ID=wheelright2;"}
+				{Matrix34
+					-1	0	0
+					0	0	1
+					0	1	0
+					0	-17.44	0
+				}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/wheelr1.ply"}
+			}
+			{bone revolute "wheell2"
+				{parameters "ID=wheelleft2;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					0	17.44	0
+				}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/wheell1.ply"}
+			}
+			{bone "fxtracel2"
+				{Matrix34
+					-0.965926	0	0.258819
+					0	-1	0
+					0.258819	0	0.965926
+					0	17.44	-8.5
+				}
+			}
+			{bone "fxtracer2"
+				{Matrix34
+					-0.965926	0	0.258819
+					0	-1	0
+					0.258819	0	0.965926
+					0	-17.44	-8.5
+				}
+			}
+			{bone revolute "wheelr3"
+				{parameters "ID=wheelright3;"}
+				{Matrix34
+					-1	0	0
+					0	0	1
+					0	1	0
+					-22.6	-17.44	0
+				}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/wheelr1.ply"}
+			}
+			{bone revolute "wheell3"
+				{parameters "ID=wheelleft3;"}
+				{Matrix34
+					1	0	0
+					0	0	-1
+					0	1	0
+					-22.6	17.44	0
+				}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/-btr/btr152_163/btr152_163_v2/wheell1.ply"}
+			}
+		}
+	}
+}
+{Volume "body1"
+	{Polyhedron "body1.vol"}
+	{Bone "body"}
+	{Position -15.5259	0	17.9328}
+}
+{Volume "body2"
+	{Polyhedron "body2.vol"}
+	{Bone "body"}
+	{Position 14.3184	0	8.51176}
+}
+{Volume "crew"
+	{Box 29.8 21.6 11.6}
+	{Bone "body"}
+	{Position 3.5	0	16.8}
+}
+{Volume "engine"
+	{Box 23.6 14.4 14}
+	{Bone "body"}
+	{Position 44.2	0	6.4}
+}
+{Volume "inventory"
+	{Box 14.6 28.4 15.6}
+	{Bone "body"}
+	{Position -17.3	0	18}
+}
+{Volume "wheelleft1"
+	{Cylinder 10.9 7}
+	{Bone "wheell1"}
+	{Matrix34
+		1	0	0
+		0	-1	0
+		0	0	-1
+		0	0	0
+	}
+}
+{Volume "wheelleft2"
+	{Cylinder 10.9 7}
+	{Bone "wheell2"}
+	{Matrix34
+		1	0	0
+		0	-1	0
+		0	0	-1
+		0	0	0
+	}
+}
+{Volume "wheelleft3"
+	{Cylinder 10.9 7}
+	{Bone "wheell3"}
+	{Matrix34
+		1	0	0
+		0	-1	0
+		0	0	-1
+		0	0	0
+	}
+}
+{Volume "wheelright1"
+	{Cylinder 10.9 7}
+	{Bone "wheelr1"}
+	{Matrix34
+		-1	0	0
+		0	1	0
+		0	0	-1
+		0	0	0
+	}
+}
+{Volume "wheelright2"
+	{Cylinder 10.9 7}
+	{Bone "wheelr2"}
+	{Matrix34
+		-1	0	0
+		0	1	0
+		0	0	-1
+		0	0	0
+	}
+}
+{Volume "wheelright3"
+	{Cylinder 10.9 7}
+	{Bone "wheelr3"}
+	{Matrix34
+		-1	0	0
+		0	1	0
+		0	0	-1
+		0	0	0
+	}
+}
+{Volume "turret" {Cylinder 10.7 2.3} {Bone "turret"} {Position 0 0 -0.55}}
+{Volume "turret1" {Box 10 10.2 6} {Bone "turret"} {Position 5 0 4}}
+{Volume "gun" {Box 18.5 7.3 7.6} {Bone "gun"} {Position 4 -1.67853 0}}
+{Volume "gun1" {Box 35.6 1.7 1.7} {Bone "gun"} {Position 25.8 0.72147 2.09046}}
+{Volume "gun2" {Box 35.6 1.7 1.7} {Bone "gun"} {Position 25.8 0.72147 -2.09046}}
+{Volume "gun3" {Box 6.4 5.7 9.4} {Bone "gun"} {Position 1 2.28147 10}}
+{Volume "gun4" {Box 6.4 5.7 9.4} {Bone "gun"} {Position 1 2.28147 -10}}
+{Volume "turret2" {Box 0.52 31.7 15.35} {Bone "turret"} {Matrix34 0.987 0 0.159 0 1 0 -0.159 0 0.987 -13.2 0 8.7}}
+{Volume "turret_ring" {Cylinder 14 2.2} {Bone "turret"} {Position 0 0 -1}}

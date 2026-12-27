@@ -1,0 +1,25 @@
+; Duplex BTR-37. The Cold War stuff list does not load the stock gun folder.
+{from "pattern gun"
+    {filling "bullet37 zenite ammo" 5}
+    {fireSound "gun/35mm_shot"}
+    {reloadSound "flak38"}
+    {RecoveryTime 0.35}
+    {RechargeTime 2}
+    {Automatic}
+    {burst {min 1} {short 2 1} {long 5 2}}
+    {traceFreq 1}
+    {range 150 150}
+    {maxRange 150}
+    {aimRange 190}
+    ("speed" s(880))
+    ("37-57caliber")
+    {calibre 37}
+    {RelaxationTime 0}
+    {AimingTolerance 10}
+    {SpreadTolerance 0.3}
+    ("damage4" a(55) b(40) c(32) d(26) e(18))
+    {projectileDamage 55}
+    ("CW_acc_common" mils(0.54))
+    {cursor "cannon_on_fg_13"}
+    {cursorReloading "cannon_reload_fg"}
+}

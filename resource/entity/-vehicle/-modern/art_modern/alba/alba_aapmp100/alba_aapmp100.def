@@ -1,0 +1,93 @@
+{Entity
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.2))
+	(include "/properties/selection/vehicle.inc"  scale(1.2))
+	{props "medium_M" "turret_rotator" "vision_lev05"}
+	("armor_heavy" turret(7 5 5 5) body(45 45 60 20))
+	{placer
+		{place "driver" {group "crew"} {visor "driver"}}
+		{place "gunner" {group "crew"} {linkbone "gunner"} {visor "main"} {turnoff {targetable 0}} {openForCrush}}
+		{place "charger" {group "crew"} {linkbone "charger"} {visor "charger"} {turnoff {targetable 0}} {openForCrush}}
+		{place "commander" {group "crew"} {linkbone "commander"} {visor "add"} {turnoff {targetable 0}} {openForCrush}}
+		{place "commander1" {group "crew"} {linkbone "commander1"} {turnoff {targetable 0}} {openForCrush}}
+	}
+	{boarder
+		{door "emit0"}
+		{link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+		{anm "driver"
+			{forward {begin "board_t34_driver"} {end "seat_gunner_stand"} {base "open_driver"}}
+			{reverse {end "emit_t34_hold"} {base "open_driver" -1}}
+		}
+		{door "emit1"}
+		{link "emit1" "gunner" {anm "platform"} {forward putoff} {reverse puton}}
+		{door "emit2"}
+		{link "emit2" "charger" {anm "platform"} {forward putoff} {reverse puton}}
+		{door "emit3"}
+		{link "emit3" "commander" {anm "platform"} {forward putoff} {reverse puton}}
+		{door "emit5"}
+		{link "emit5" "commander1" {anm "platform"} {forward putoff} {reverse puton}}
+		{anm "platform"
+			{forward {begin "board_HighArmor"} {end "seat_isu3" 10}}
+			{reverse {end "emit_tank_2"}}
+		}
+	}
+	{sensor
+		{visor "main" {vision "tank_gunner_optic_1g"} {bone "visor1"}}
+		{visor "driver" {bone "visor2"}}
+		{visor "add" {vision "vehicle_main"} {bone "visor3"}}
+		{visor "charger" {vision "vehicle_main"} {bone "visor4"}}
+	}
+	{extender "inventory"
+		{box
+			{Size 16 14}
+			{weight 20000}
+			{item "ammo PKM_ammo" 750}
+			{item "ammo bullet100_RUS ap" 11}
+			{item "ammo bullet100_RUS fg" 12}
+		}
+	}
+	{Weaponry
+		("restore_ik_time")
+		{place "gun"
+			{RestoreIKAfterAim}
+			{weapon "alba_ks19" filling "ammo bullet100_RUS ap" 1}
+			{foresight "foresight1"}
+			{gunner "gunner"}
+			{charger "charger"}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun"
+			("abm_mgun_auto")
+			{type "mgun_aa"}
+			{gunner "commander"}
+			{charger "commander"}
+			{weapon "PKT" filled}
+			{foresight "foresight3"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+	}
+	{mass 32000}
+	{props "gml_drive" "gml_v36"}
+	{Chassis
+		("tank_trace" fx("tracks_mid") step(0.52) len(0.3))
+		("CW_tracks"
+			Mass(32)
+			Width(3.0)
+			Power(500)
+			Realspeed(55)
+			Gamespeed(36)
+			Range(350)
+			Fuelvolume(545)
+		)
+	}
+	{props "cwfs_fuel_500"}
+	("cw_headlightl")
+	{Extension "alba_aapmp100.mdl"}
+	{bone "turret_mgun" {terminator}}
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+	("recoil_side_common")
+	("CW_turr_speed" deg_per_s(15))
+
+}

@@ -1,6 +1,7 @@
 			{"red"
 				{title "mp/alliance/red"}
 				{armies "irn"}
+				{armies "alba"}
 				{armies "cn"}
 				{armies "rus"}
 				{icon "/interface/pages/multi/flag_b"}

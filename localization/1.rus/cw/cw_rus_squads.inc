@@ -700,3 +700,142 @@
 {"pzrk2_rus" "<c(FFFFFF)e(shadow)>Отряд ПЗРК на МТ-ЛБ</c>"}
 {"toyota_hilux_dshkm_ukr1" "<c(FFFFFF)e(shadow)>Отряд ПЗРК на Toyota Hilux с ДШКМ</c>"}
 {"pzrk2_usa" "<c(FFFFFF)e(shadow)>Отряд ПЗРК на HMMWV M998</c>"}
+
+; ALBA 2025
+{"alba_mtt(alba)" "<c(FFFFFF)e(shadow)>Ополчение MTT</c>"}
+{"alba_reservists(alba)" "<c(FFFFFF)e(shadow)>Резервисты FAR</c>"}
+{"alba_gaz66_mtt" "<c(FFFFFF)e(shadow)>ГАЗ-66 с ополчением</c>"}
+{"alba_btr60" "<c(FFFFFF)e(shadow)>БТР-60ПБ</c>"}
+{"alba_btr60_reserve" "<c(FFFFFF)e(shadow)>БТР-60ПБ с резервистами</c>"}
+{"alba_mtt_patrol" "<c(FFFFFF)e(shadow)>Патруль MTT</c>"}
+{"alba_brdm2" "<c(FFFFFF)e(shadow)>Разведывательный БРДМ-2</c>"}
+{"alba_rpg_team(alba)" "<c(FFFFFF)e(shadow)>Гранатомётчики</c>"}
+{"alba_dshkm" "<c(FFFFFF)e(shadow)>ДШКМ</c>"}
+{"alba_malyutka" "<c(FFFFFF)e(shadow)>ПТРК «Малютка»</c>"}
+{"alba_strela3(alba)" "<c(FFFFFF)e(shadow)>ПЗРК «Стрела-3»</c>"}
+{"alba_podnos" "<c(FFFFFF)e(shadow)>Миномёт 82 мм</c>"}
+{"alba_rapira" "<c(FFFFFF)e(shadow)>CATAP-100</c>"}
+{"alba_konkurs" "<c(FFFFFF)e(shadow)>ПТРК «Конкурс»</c>"}
+{"alba_yatare23" "<c(FFFFFF)e(shadow)>Yatare-23</c>"}
+{"alba_tankman(alba)" "<c(FFFFFF)e(shadow)>Резервный танкист</c>"}
+{"alba_operators(alba)" "<c(FFFFFF)e(shadow)>Сменный расчёт</c>"}
+{"alba_pilot(alba)" "<c(FFFFFF)e(shadow)>Лётчик ДААФАР</c>"}
+{"alba_truck" "<c(FFFFFF)e(shadow)>ГАЗ-66 с водителем</c>"}
+{"alba_fuel" "<c(FFFFFF)e(shadow)>Топливозаправщик</c>"}
+{"alba_sappers(alba)" "<c(FFFFFF)e(shadow)>Сапёры FAR</c>"}
+{"alba_workshop" "<c(FFFFFF)e(shadow)>Мастерская BPD</c>"}
+{"alba_ammo" "<c(FFFFFF)e(shadow)>Урал с боеприпасами</c>"}
+{"alba_uav_team(alba)" "<c(FFFFFF)e(shadow)>Расчёт квадрокоптера</c>"}
+{"alba_reserve_t55" "<c(FFFFFF)e(shadow)>Резервный Т-55</c>"}
+{"alba_far(alba)" "<c(FFFFFF)e(shadow)>Мотопехота FAR</c>"}
+{"alba_guardabosques(alba)" "<c(FFFFFF)e(shadow)>Лесники Гуамуая</c>"}
+{"alba_alejandro(alba)" "<c(FFFFFF)e(shadow)>Снайперы с Alejandro</c>"}
+{"alba_mambi(alba)" "<c(FFFFFF)e(shadow)>Расчёт Mambi</c>"}
+{"alba_btr50pk" "<c(FFFFFF)e(shadow)>БТР-50ПК</c>"}
+{"alba_far_mountain" "<c(FFFFFF)e(shadow)>БТР-50ПК с мотопехотой FAR</c>"}
+{"alba_far_bmp1" "<c(FFFFFF)e(shadow)>БМП-1</c>"}
+{"alba_far_bmp1_i" "<c(FFFFFF)e(shadow)>БМП-1 с мотопехотой</c>"}
+{"alba_cbi73m" "<c(FFFFFF)e(shadow)>CBI-73M</c>"}
+{"alba_cbi73m_i" "<c(FFFFFF)e(shadow)>CBI-73M с мотопехотой</c>"}
+{"alba_far_t55" "<c(FFFFFF)e(shadow)>Т-55</c>"}
+{"alba_far_t62" "<c(FFFFFF)e(shadow)>Т-62</c>"}
+{"alba_cbaf100" "<c(FFFFFF)e(shadow)>CBAF-100</c>"}
+{"alba_duplex37" "<c(FFFFFF)e(shadow)>Duplex BTR-37</c>"}
+{"alba_brdm120" "<c(FFFFFF)e(shadow)>M-AP-CBE-120</c>"}
+{"alba_avispas(alba)" "<c(FFFFFF)e(shadow)>«Чёрные осы»</c>"}
+{"alba_cbaf115" "<c(FFFFFF)e(shadow)>CBAF-115</c>"}
+{"alba_far_t62m" "<c(FFFFFF)e(shadow)>Т-62М</c>"}
+{"alba_fanb(alba)" "<c(FFFFFF)e(shadow)>Армейские стрелки</c>"}
+{"alba_marines(alba)" "<c(FFFFFF)e(shadow)>Морская пехота</c>"}
+{"alba_ve_patrol" "<c(FFFFFF)e(shadow)>Tiuna с ДШКМ</c>"}
+{"alba_ve_tow" "<c(FFFFFF)e(shadow)>Tiuna с ПТРК TOW</c>"}
+{"alba_ve_btr80a" "<c(FFFFFF)e(shadow)>БТР-80А</c>"}
+{"alba_ve_btr80a_i" "<c(FFFFFF)e(shadow)>БТР-80А со стрелками</c>"}
+{"alba_ve_vn1" "<c(FFFFFF)e(shadow)>VN1</c>"}
+{"alba_ve_vn1_i" "<c(FFFFFF)e(shadow)>VN1 с морпехами</c>"}
+{"alba_ve_zbd" "<c(FFFFFF)e(shadow)>VN18</c>"}
+{"alba_ve_zbd_i" "<c(FFFFFF)e(shadow)>VN18 с морпехами</c>"}
+{"alba_ve_ptl02" "<c(FFFFFF)e(shadow)>VN16</c>"}
+{"alba_scorpion90" "<c(FFFFFF)e(shadow)>Scorpion 90</c>"}
+{"alba_ve_t72m1" "<c(FFFFFF)e(shadow)>Т-72М1</c>"}
+{"alba_ve_pll05" "<c(FFFFFF)e(shadow)>PLL-05</c>"}
+{"alba_ve_igla(alba)" "<c(FFFFFF)e(shadow)>Расчёт ПЗРК «Игла»</c>"}
+{"alba_miranda(alba)" "<c(FFFFFF)e(shadow)>Comandos de Mar</c>"}
+{"alba_ve_bmp3" "<c(FFFFFF)e(shadow)>БМП-3 с гвардией</c>"}
+{"alba_ve_t72b1" "<c(FFFFFF)e(shadow)>Т-72Б1В</c>"}
+{"alba_colindres(alba)" "<c(FFFFFF)e(shadow)>Мотопехота «Колиндрес»</c>"}
+{"alba_yucapuca(alba)" "<c(FFFFFF)e(shadow)>Мотопехота «Юкапука»</c>"}
+{"alba_tijerino(alba)" "<c(FFFFFF)e(shadow)>Разведчики «Тихерино»</c>"}
+{"alba_diriangen(alba)" "<c(FFFFFF)e(shadow)>Группа «Дирианхен»</c>"}
+{"alba_ni_btr70" "<c(FFFFFF)e(shadow)>БТР-70М</c>"}
+{"alba_ni_btr70_i" "<c(FFFFFF)e(shadow)>БТР-70М «Колиндрес»</c>"}
+{"alba_ni_bmp1" "<c(FFFFFF)e(shadow)>БМП-1 «Юкапука»</c>"}
+{"alba_ni_bmp1_i" "<c(FFFFFF)e(shadow)>БМП-1 с «Юкапукой»</c>"}
+{"alba_ni_brdm" "<c(FFFFFF)e(shadow)>БРДМ-2 «Тихерино»</c>"}
+{"alba_brdm_scout" "<c(FFFFFF)e(shadow)>БРДМ-2 с разведгруппой</c>"}
+{"alba_ni_spg9" "<c(FFFFFF)e(shadow)>УАЗ-469 со СПГ-9</c>"}
+{"alba_btr60zu" "<c(FFFFFF)e(shadow)>БТР-60ПБ с ЗУ-23-2</c>"}
+{"alba_lopez" "<c(FFFFFF)e(shadow)>РСЗО «Нестор Лопес»</c>"}
+{"alba_t72b1ms" "<c(FFFFFF)e(shadow)>Т-72Б1МС «Белый орёл»</c>"}
+{"alba_ni_ural" "<c(FFFFFF)e(shadow)>Урал с «Дирианхеном»</c>"}
+{"alba_altamirano(alba)" "<c(FFFFFF)e(shadow)>COE «Педро Альтамирано»</c>"}
+{"alba_ni_mi17" "<c(FFFFFF)e(shadow)>Ми-17 «Сандино»</c>"}
+{"alba_ni_grad" "<c(FFFFFF)e(shadow)>БМ-21 «Фарабундо Марти»</c>"}
+{"alba_nuestra(alba)" "<c(FFFFFF)e(shadow)>Колонна «Наша Америка»</c>"}
+{"alba_chiapas(alba)" "<c(FFFFFF)e(shadow)>Дозор Чьяпаса</c>"}
+{"alba_ezln(alba)" "<c(FFFFFF)e(shadow)>Сапатисты из Чьяпаса</c>"}
+{"alba_chiapas_medics(alba)" "<c(FFFFFF)e(shadow)>Сапёры Чьяпаса</c>"}
+{"alba_eln(alba)" "<c(FFFFFF)e(shadow)>Колумбийская группа ELN</c>"}
+{"alba_eln_mg(alba)" "<c(FFFFFF)e(shadow)>Пулемётчики ELN</c>"}
+{"alba_salvador(alba)" "<c(FFFFFF)e(shadow)>Ветераны Сальвадора</c>"}
+{"alba_couriers" "<c(FFFFFF)e(shadow)>Мотоциклы Falat</c>"}
+{"alba_hilux_dshkm" "<c(FFFFFF)e(shadow)>Пикап с ДШКМ</c>"}
+{"alba_hilux_eln" "<c(FFFFFF)e(shadow)>Пикап с группой ELN</c>"}
+{"alba_spg9" "<c(FFFFFF)e(shadow)>УАЗ-469 со СПГ-9</c>"}
+{"alba_inter_truck" "<c(FFFFFF)e(shadow)>Бригадный грузовик</c>"}
+{"alba_julio" "<c(FFFFFF)e(shadow)>Мастерская «26 июля»</c>"}
+{"alba_inter_mortar" "<c(FFFFFF)e(shadow)>Миномётный пикап</c>"}
+{"alba_inter_fpv(alba)" "<c(FFFFFF)e(shadow)>Операторы FPV «Аякучо»</c>"}
+{"alba_torres(alba)" "<c(FFFFFF)e(shadow)>Отряд «Камило Торрес»</c>"}
+{"alba_maestra" "<c(FFFFFF)e(shadow)>Колонна «Сьерра-Маэстра»</c>"}
+{"alba_lav25" "<c(FFFFFF)e(shadow)>Трофейный LAV-25</c>"}
+{"alba_observers(alba)" "<c(FFFFFF)e(shadow)>Наблюдатели FAR</c>"}
+{"alba_command_brdm" "<c(FFFFFF)e(shadow)>БРДМ-2 с наблюдателями FAR</c>"}
+{"alba_how_d30" "<c(FFFFFF)e(shadow)>Д-30</c>"}
+{"alba_how_d20" "<c(FFFFFF)e(shadow)>Д-20 «Флоренсио Сатруч»</c>"}
+{"alba_gun_m46" "<c(FFFFFF)e(shadow)>AAPMP-100</c>"}
+{"alba_gvozdika" "<c(FFFFFF)e(shadow)>C-AP-BMP-122</c>"}
+{"alba_jupiter" "<c(FFFFFF)e(shadow)>Jupiter 130 на КрАЗе</c>"}
+{"alba_hilux_s5" "<c(FFFFFF)e(shadow)>Hilux с блоком С-5</c>"}
+{"alba_grad_ural" "<c(FFFFFF)e(shadow)>БМ-21 «Град» на Урале</c>"}
+{"alba_grad_kamaz" "<c(FFFFFF)e(shadow)>БМ-21 «Град» на КамАЗе</c>"}
+{"alba_art_ammo" "<c(FFFFFF)e(shadow)>Артиллерийское снабжение</c>"}
+{"alba_naval_wasps(alba)" "<c(FFFFFF)e(shadow)>«Морские осы»</c>"}
+{"alba_ogon" "<c(FFFFFF)e(shadow)>Frontera на КрАЗе</c>"}
+{"alba_sopka" "<c(FFFFFF)e(shadow)>4К51 «Рубеж»</c>"}
+{"alba_avia_ammo" "<c(FFFFFF)e(shadow)>Аэродромный Урал</c>"}
+{"alba_eleron" "<c(FFFFFF)e(shadow)>Комплекс «Элерон-3СВ»</c>"}
+{"alba_mi8_far" "<c(FFFFFF)e(shadow)>Ми-8АМТШ с пехотой FAR</c>"}
+{"alba_mi17_nar" "<c(FFFFFF)e(shadow)>Ми-17 с НАР</c>"}
+{"alba_mohajer" "<c(FFFFFF)e(shadow)>Mohajer-6 с Qaem</c>"}
+{"alba_l39" "<c(FFFFFF)e(shadow)>L-39 «Альбатрос»</c>"}
+{"alba_mig21_support" "<c(FFFFFF)e(shadow)>МиГ-21бис с НАР С-8</c>"}
+{"alba_mi24" "<c(FFFFFF)e(shadow)>Ми-24В</c>"}
+{"alba_mig21_bomber" "<c(FFFFFF)e(shadow)>МиГ-21бис с ФАБ-250</c>"}
+{"alba_shahed" "<c(FFFFFF)e(shadow)>Shahed-136 с пусковой рампой</c>"}
+{"alba_mi17_guamuhaya" "<c(FFFFFF)e(shadow)>Ми-17 «Гуамуая»</c>"}
+{"alba_f16_strike" "<c(FFFFFF)e(shadow)>F-16 с AGM-65D</c>"}
+{"alba_su30" "<c(FFFFFF)e(shadow)>Су-30МК2В с Х-31П и Х-59МЭ</c>"}
+{"alba_zu23" "<c(FFFFFF)e(shadow)>ЗУ-23-2</c>"}
+{"alba_ural_zu" "<c(FFFFFF)e(shadow)>Урал-4320 с ЗУ-23-2</c>"}
+{"alba_shilka" "<c(FFFFFF)e(shadow)>ЗСУ-23-4 «Шилка»</c>"}
+{"alba_strela10" "<c(FFFFFF)e(shadow)>«Стрела-10М3»</c>"}
+{"alba_osa" "<c(FFFFFF)e(shadow)>9К33 «Оса-АКМ»</c>"}
+{"alba_kub_radar" "<c(FFFFFF)e(shadow)>Станция наведения 1С91</c>"}
+{"alba_kub_launcher" "<c(FFFFFF)e(shadow)>2П25 «Куб»</c>"}
+{"alba_p37" "<c(FFFFFF)e(shadow)>Обзорная РЛС П-37</c>"}
+{"alba_mig21_aa" "<c(FFFFFF)e(shadow)>МиГ-21бис ПВО</c>"}
+{"alba_pvo_ammo" "<c(FFFFFF)e(shadow)>Снабжение ПВО</c>"}
+{"alba_buk" "<c(FFFFFF)e(shadow)>Венесуэльский «Бук-М2»</c>"}
+{"alba_mig29" "<c(FFFFFF)e(shadow)>МиГ-29С</c>"}
+{"alba_krug" "<c(FFFFFF)e(shadow)>С-125 на Т-55</c>"}

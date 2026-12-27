@@ -509,3 +509,13 @@
     {"usa_gps cwps2" {volume "target"}}
     {"usa_gps cwps2" {ground}}
 }
+
+{proj_alba_p15m_gps
+    {"usa_gps cwps2" {volume "target"}}
+    {"usa_gps cwps2" {ground}}
+}
+
+{proj_alba_p15m_01_gps
+    {"usa_gps cwps2" {volume "target"}}
+    {"usa_gps cwps2" {ground}}
+}

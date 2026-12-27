@@ -27,7 +27,15 @@
  {extender "inventory" {box {Size 5 3} {weight 40}}}
  {mass 135}
  {chassis
-  ("CW_wheels" Mass(0.135) Turnradius(3.2) Power(14) Realspeed(105) Gamespeed(160) Range(260) Fuelvolume(8))
+  {Locomotion
+   ("CW_wheels_moveparam" Mass(0.135) Turnradius(3.2) Power(14) Realspeed(105) Gamespeed(160))
+   {StartTime 1.701}
+   {Gears 0.30 0.50 0.70 0.85 1}
+   {GearSwitchDelay 0.2}
+   {maxSpeedAtMaxTurn 120}
+  }
+  {speed {Slow 80} {Normal 128} {Fast 160}}
+  ("CW_fuelbag" Range(2600) Fuelvolume(8))
  }
  {Extension "basij_moto_irn.mdl"}
  ("missile_aimpoint_wieselsize")

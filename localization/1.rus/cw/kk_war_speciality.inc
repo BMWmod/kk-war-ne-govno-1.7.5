@@ -2063,3 +2063,221 @@
 {"uaz_car_konkurs_i" "<c(FFFF00)e(shadow)>Автомобиль</c>"}
 {"basij_moto_irn_i" "<c(FFFF00)e(shadow)>Разведывательный мотоцикл КСИР</c>"}
 {"m113a_ser_i"							"<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+
+; ALBA 2025
+{"alba_p15m_01_carrier" "<c(FFFF00)e(shadow)>Крылатая ракета</c>"}
+{"alba_p15m_carrier" "<c(FFFF00)e(shadow)>Крылатая ракета</c>"}
+{"alba_shahed_rail_carrier" "<c(FFFF00)e(shadow)>Барражирующий боеприпас</c>"}
+{"alba_shahed_rail_air" "<c(FFFF00)e(shadow)>Барражирующий боеприпас</c>"}
+{"alba_eleron_air" "<c(FFFF00)e(shadow)>Разведывательный БПЛА</c>"}
+{"alba_quad_air" "<c(FFFF00)e(shadow)>Разведывательный БПЛА</c>"}
+{"alba_rubezh" "<c(FFFF00)e(shadow)>Береговой ракетный комплекс</c>"}
+{"alba_grad_marti" "<c(FFFF00)e(shadow)>Реактивная артиллерия</c>"}
+{"alba_btr60pb" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"alba_catap100" "<c(FFFF00)e(shadow)>Самоходная противотанковая пушка</c>"}
+{"alba_ural_fuel" "<c(FFFF00)e(shadow)>Подвоз топлива</c>"}
+{"alba_t55" "<c(FFFF00)e(shadow)>Средний танк</c>"}
+{"alba_bmp1" "<c(FFFF00)e(shadow)>Боевая машина пехоты</c>"}
+{"alba_t62" "<c(FFFF00)e(shadow)>Средний танк</c>"}
+{"alba_t62m" "<c(FFFF00)e(shadow)>Модернизированный танк</c>"}
+{"alba_tiuna" "<c(FFFF00)e(shadow)>Патрульная машина</c>"}
+{"alba_tiuna_tow" "<c(FFFF00)e(shadow)>Мобильный ПТРК</c>"}
+{"alba_btr80a" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"alba_vn1" "<c(FFFF00)e(shadow)>Колёсная БМП</c>"}
+{"alba_vn18" "<c(FFFF00)e(shadow)>Гусеничная БМП</c>"}
+{"alba_vn16" "<c(FFFF00)e(shadow)>Лёгкий танк</c>"}
+{"alba_t72m1" "<c(FFFF00)e(shadow)>Основной танк</c>"}
+{"alba_pll05" "<c(FFFF00)e(shadow)>Самоходное орудие</c>"}
+{"alba_bmp3" "<c(FFFF00)e(shadow)>Боевая машина пехоты</c>"}
+{"alba_t72b1v" "<c(FFFF00)e(shadow)>Танковый резерв FANB</c>"}
+{"alba_btr70m" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"alba_uaz_spg9" "<c(FFFF00)e(shadow)>Самоходный гранатомёт</c>"}
+{"alba_ural" "<c(FFFF00)e(shadow)>Грузовик</c>"}
+{"alba_mi17_ni" "<c(FFFF00)e(shadow)>Транспортный вертолёт</c>"}
+{"alba_ural_grad" "<c(FFFF00)e(shadow)>Реактивная артиллерия</c>"}
+{"alba_moto" "<c(FFFF00)e(shadow)>Мотоцикл</c>"}
+{"alba_hilux_transport" "<c(FFFF00)e(shadow)>Пикап</c>"}
+{"alba_aapmp100" "<c(FFFF00)e(shadow)>Самоходная пушка</c>"}
+{"alba_bmp122" "<c(FFFF00)e(shadow)>Самоходная гаубица</c>"}
+{"alba_hilux_nurs" "<c(FFFF00)e(shadow)>Лёгкая РСЗО</c>"}
+{"alba_kamaz_grad" "<c(FFFF00)e(shadow)>Реактивная артиллерия</c>"}
+{"alba_frontera" "<c(FFFF00)e(shadow)>Реактивная установка</c>"}
+{"alba_kamaz" "<c(FFFF00)e(shadow)>Тягач</c>"}
+{"alba_s2_cu" "<c(FFFF00)e(shadow)>Береговой ракетный комплекс</c>"}
+{"alba_eleron_control" "<c(FFFF00)e(shadow)>Пункт управления БПЛА</c>"}
+{"alba_eleron_launch" "<c(FFFF00)e(shadow)>Пусковая установка БПЛА</c>"}
+{"alba_mi8_cu" "<c(FFFF00)e(shadow)>Транспортно-боевой вертолёт</c>"}
+{"alba_mi17_armed_ni" "<c(FFFF00)e(shadow)>Вертолёт огневой поддержки</c>"}
+{"alba_mohajer6_ve" "<c(FFFF00)e(shadow)>Разведывательно-ударный БПЛА</c>"}
+{"alba_mig21_b8" "<c(FFFF00)e(shadow)>Истребитель-бомбардировщик</c>"}
+{"alba_mi24v_cu" "<c(FFFF00)e(shadow)>Ударный вертолёт</c>"}
+{"alba_mig21_fab" "<c(FFFF00)e(shadow)>Истребитель-бомбардировщик</c>"}
+{"alba_shahed_rail" "<c(FFFF00)e(shadow)>Пусковая установка БПЛА</c>"}
+{"alba_mi17_cu" "<c(FFFF00)e(shadow)>Транспортный вертолёт</c>"}
+{"alba_zsu23" "<c(FFFF00)e(shadow)>Зенитная самоходная установка</c>"}
+{"alba_9k35" "<c(FFFF00)e(shadow)>ЗРК ближнего действия</c>"}
+{"alba_9k33" "<c(FFFF00)e(shadow)>Самоходный ЗРК</c>"}
+{"alba_1s91" "<c(FFFF00)e(shadow)>Станция разведки и наведения</c>"}
+{"alba_2k12" "<c(FFFF00)e(shadow)>Пусковая установка ЗРК</c>"}
+{"alba_radar37" "<c(FFFF00)e(shadow)>Радиолокационная станция</c>"}
+{"alba_mig21_cap" "<c(FFFF00)e(shadow)>Истребитель ПВО</c>"}
+{"alba_buk_m2e" "<c(FFFF00)e(shadow)>Самоходный ЗРК</c>"}
+{"alba_mig29s_cu" "<c(FFFF00)e(shadow)>Истребитель ПВО</c>"}
+{"alba_s125" "<c(FFFF00)e(shadow)>Самоходная пусковая установка ЗРК</c>"}
+{"alba_mtt(alba)" "<c(FFFF00)e(shadow)>Территориальное ополчение</c>"}
+{"alba_reservists(alba)" "<c(FFFF00)e(shadow)>Армейский резерв</c>"}
+{"alba_gaz66_mtt" "<c(FFFF00)e(shadow)>Моторизованное ополчение</c>"}
+{"alba_gaz66" "<c(FFFF00)e(shadow)>Транспортный грузовик</c>"}
+{"alba_btr60" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"alba_btr60_reserve" "<c(FFFF00)e(shadow)>Моторизованный резерв</c>"}
+{"alba_mtt_patrol" "<c(FFFF00)e(shadow)>Патруль ополчения</c>"}
+{"alba_uaz_car" "<c(FFFF00)e(shadow)>Лёгкий автомобиль</c>"}
+{"alba_brdm2" "<c(FFFF00)e(shadow)>Бронированная разведка</c>"}
+{"alba_rpg_team(alba)" "<c(FFFF00)e(shadow)>Противотанковый расчёт</c>"}
+{"alba_dshkm" "<c(FFFF00)e(shadow)>Крупнокалиберный пулемёт</c>"}
+{"alba_malyutka" "<c(FFFF00)e(shadow)>Противотанковый комплекс</c>"}
+{"alba_strela3(alba)" "<c(FFFF00)e(shadow)>Переносной ЗРК</c>"}
+{"alba_podnos" "<c(FFFF00)e(shadow)>Ротный миномёт</c>"}
+{"alba_rapira" "<c(FFFF00)e(shadow)>Самоходная противотанковая пушка</c>"}
+{"alba_konkurs" "<c(FFFF00)e(shadow)>Противотанковый комплекс</c>"}
+{"alba_yatare23" "<c(FFFF00)e(shadow)>Зенитная самоходная установка</c>"}
+{"alba_yatare" "<c(FFFF00)e(shadow)>Зенитная самоходная установка</c>"}
+{"alba_tankman(alba)" "<c(FFFF00)e(shadow)>Пополнение экипажа</c>"}
+{"alba_operators(alba)" "<c(FFFF00)e(shadow)>Сменный экипаж</c>"}
+{"alba_pilot(alba)" "<c(FFFF00)e(shadow)>Пополнение лётного состава</c>"}
+{"alba_truck" "<c(FFFF00)e(shadow)>Транспортный грузовик</c>"}
+{"alba_fuel" "<c(FFFF00)e(shadow)>Подвоз топлива</c>"}
+{"alba_sappers(alba)" "<c(FFFF00)e(shadow)>Инженерная группа</c>"}
+{"alba_workshop" "<c(FFFF00)e(shadow)>Полевая мастерская</c>"}
+{"alba_bpd" "<c(FFFF00)e(shadow)>Полевая мастерская</c>"}
+{"alba_ammo" "<c(FFFF00)e(shadow)>Машина снабжения</c>"}
+{"alba_supply" "<c(FFFF00)e(shadow)>Машина снабжения</c>"}
+{"alba_uav_team(alba)" "<c(FFFF00)e(shadow)>Воздушная разведка</c>"}
+{"alba_reserve_t55" "<c(FFFF00)e(shadow)>Танковый резерв</c>"}
+{"alba_far(alba)" "<c(FFFF00)e(shadow)>Мотопехота</c>"}
+{"alba_guardabosques(alba)" "<c(FFFF00)e(shadow)>Горная разведка</c>"}
+{"alba_alejandro(alba)" "<c(FFFF00)e(shadow)>Снайперская пара</c>"}
+{"alba_mambi(alba)" "<c(FFFF00)e(shadow)>Крупнокалиберная винтовка</c>"}
+{"alba_btr50pk" "<c(FFFF00)e(shadow)>Гусеничный бронетранспортёр</c>"}
+{"alba_far_mountain" "<c(FFFF00)e(shadow)>Мотопехота на БТР</c>"}
+{"alba_far_bmp1" "<c(FFFF00)e(shadow)>Боевая машина пехоты</c>"}
+{"alba_far_bmp1_i" "<c(FFFF00)e(shadow)>Мотопехота на БМП</c>"}
+{"alba_cbi73m" "<c(FFFF00)e(shadow)>Колёсная БМП</c>"}
+{"alba_cbi73m_i" "<c(FFFF00)e(shadow)>Мотопехота на колёсной БМП</c>"}
+{"alba_far_t55" "<c(FFFF00)e(shadow)>Средний танк</c>"}
+{"alba_far_t62" "<c(FFFF00)e(shadow)>Средний танк</c>"}
+{"alba_cbaf100" "<c(FFFF00)e(shadow)>Колёсная машина огневой поддержки</c>"}
+{"alba_duplex37" "<c(FFFF00)e(shadow)>Зенитная самоходная установка</c>"}
+{"alba_brdm120" "<c(FFFF00)e(shadow)>Самоходный миномёт</c>"}
+{"alba_avispas(alba)" "<c(FFFF00)e(shadow)>Спецназ FAR</c>"}
+{"alba_cbaf115" "<c(FFFF00)e(shadow)>Колёсная машина огневой поддержки</c>"}
+{"alba_far_t62m" "<c(FFFF00)e(shadow)>Модернизированный танк</c>"}
+{"alba_fanb(alba)" "<c(FFFF00)e(shadow)>Мотопехота Венесуэлы</c>"}
+{"alba_marines(alba)" "<c(FFFF00)e(shadow)>Морская пехота Венесуэлы</c>"}
+{"alba_ve_patrol" "<c(FFFF00)e(shadow)>Патрульная машина</c>"}
+{"alba_ve_tow" "<c(FFFF00)e(shadow)>Мобильный ПТРК</c>"}
+{"alba_ve_btr80a" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"alba_ve_btr80a_i" "<c(FFFF00)e(shadow)>Мотопехота на БТР</c>"}
+{"alba_ve_vn1" "<c(FFFF00)e(shadow)>Колёсная БМП</c>"}
+{"alba_ve_vn1_i" "<c(FFFF00)e(shadow)>Морская пехота на колёсной БМП</c>"}
+{"alba_ve_zbd" "<c(FFFF00)e(shadow)>Гусеничная БМП</c>"}
+{"alba_ve_zbd_i" "<c(FFFF00)e(shadow)>Морская пехота на БМП</c>"}
+{"alba_ve_ptl02" "<c(FFFF00)e(shadow)>Лёгкий танк</c>"}
+{"alba_scorpion90" "<c(FFFF00)e(shadow)>Лёгкий танк</c>"}
+{"alba_ve_t72m1" "<c(FFFF00)e(shadow)>Основной танк</c>"}
+{"alba_ve_pll05" "<c(FFFF00)e(shadow)>Самоходное орудие</c>"}
+{"alba_ve_igla(alba)" "<c(FFFF00)e(shadow)>Переносной ЗРК</c>"}
+{"alba_miranda(alba)" "<c(FFFF00)e(shadow)>Морской спецназ</c>"}
+{"alba_ve_bmp3" "<c(FFFF00)e(shadow)>Гвардия на БМП</c>"}
+{"alba_ve_t72b1" "<c(FFFF00)e(shadow)>Танковый резерв FANB</c>"}
+{"alba_colindres(alba)" "<c(FFFF00)e(shadow)>Мотопехота Никарагуа</c>"}
+{"alba_yucapuca(alba)" "<c(FFFF00)e(shadow)>Мотопехота Никарагуа</c>"}
+{"alba_tijerino(alba)" "<c(FFFF00)e(shadow)>Пешая разведка</c>"}
+{"alba_diriangen(alba)" "<c(FFFF00)e(shadow)>Группа быстрого реагирования</c>"}
+{"alba_ni_btr70" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
+{"alba_ni_btr70_i" "<c(FFFF00)e(shadow)>Мотопехота на БТР</c>"}
+{"alba_ni_bmp1" "<c(FFFF00)e(shadow)>Боевая машина пехоты</c>"}
+{"alba_ni_bmp1_i" "<c(FFFF00)e(shadow)>Мотопехота на БМП</c>"}
+{"alba_ni_brdm" "<c(FFFF00)e(shadow)>Бронированная разведка</c>"}
+{"alba_brdm_scout" "<c(FFFF00)e(shadow)>Усиленная разведка</c>"}
+{"alba_ni_spg9" "<c(FFFF00)e(shadow)>Самоходный гранатомёт</c>"}
+{"alba_btr60zu" "<c(FFFF00)e(shadow)>Зенитная самоходная установка</c>"}
+{"alba_lopez" "<c(FFFF00)e(shadow)>Буксируемая РСЗО</c>"}
+{"alba_t72b1ms" "<c(FFFF00)e(shadow)>Модернизированный танк</c>"}
+{"alba_ni_ural" "<c(FFFF00)e(shadow)>Моторизованная группа</c>"}
+{"alba_altamirano(alba)" "<c(FFFF00)e(shadow)>Спецназ Никарагуа</c>"}
+{"alba_ni_mi17" "<c(FFFF00)e(shadow)>Вертолётный десант</c>"}
+{"alba_ni_grad" "<c(FFFF00)e(shadow)>Реактивная артиллерия</c>"}
+{"alba_nuestra(alba)" "<c(FFFF00)e(shadow)>Добровольческая пехота</c>"}
+{"alba_chiapas(alba)" "<c(FFFF00)e(shadow)>Пешая разведка</c>"}
+{"alba_ezln(alba)" "<c(FFFF00)e(shadow)>Лёгкая пехота</c>"}
+{"alba_chiapas_medics(alba)" "<c(FFFF00)e(shadow)>Инженерная группа</c>"}
+{"alba_eln(alba)" "<c(FFFF00)e(shadow)>Колумбийская пехота</c>"}
+{"alba_eln_mg(alba)" "<c(FFFF00)e(shadow)>Пулемётная группа</c>"}
+{"alba_salvador(alba)" "<c(FFFF00)e(shadow)>Ветераны интербригады</c>"}
+{"alba_couriers" "<c(FFFF00)e(shadow)>Мотоциклетный дозор</c>"}
+{"alba_hilux_dshkm" "<c(FFFF00)e(shadow)>Пулемётный пикап</c>"}
+{"alba_hilux_eln" "<c(FFFF00)e(shadow)>Моторизованная пехота</c>"}
+{"alba_spg9" "<c(FFFF00)e(shadow)>Самоходный гранатомёт</c>"}
+{"alba_inter_truck" "<c(FFFF00)e(shadow)>Моторизованная пехота</c>"}
+{"alba_julio" "<c(FFFF00)e(shadow)>Усиленная мастерская</c>"}
+{"alba_bpd_julio" "<c(FFFF00)e(shadow)>Усиленная мастерская</c>"}
+{"alba_inter_mortar" "<c(FFFF00)e(shadow)>Самоходный миномёт</c>"}
+{"alba_pickup_2b9" "<c(FFFF00)e(shadow)>Самоходный миномёт</c>"}
+{"alba_inter_fpv(alba)" "<c(FFFF00)e(shadow)>Расчёт FPV</c>"}
+{"alba_torres(alba)" "<c(FFFF00)e(shadow)>Сводный отряд ветеранов</c>"}
+{"alba_maestra" "<c(FFFF00)e(shadow)>Моторизованная колонна</c>"}
+{"alba_lav25" "<c(FFFF00)e(shadow)>Трофейная бронемашина</c>"}
+{"alba_observers(alba)" "<c(FFFF00)e(shadow)>Артиллерийская разведка</c>"}
+{"alba_command_brdm" "<c(FFFF00)e(shadow)>Бронированная разведка</c>"}
+{"alba_how_d30" "<c(FFFF00)e(shadow)>Буксируемая гаубица</c>"}
+{"alba_how_d20" "<c(FFFF00)e(shadow)>Буксируемая гаубица</c>"}
+{"alba_gun_m46" "<c(FFFF00)e(shadow)>Самоходная пушка</c>"}
+{"alba_gvozdika" "<c(FFFF00)e(shadow)>Самоходная гаубица</c>"}
+{"alba_jupiter" "<c(FFFF00)e(shadow)>Колёсная САУ</c>"}
+{"alba_jupiter_130" "<c(FFFF00)e(shadow)>Колёсная САУ</c>"}
+{"alba_hilux_s5" "<c(FFFF00)e(shadow)>Лёгкая РСЗО</c>"}
+{"alba_grad_ural" "<c(FFFF00)e(shadow)>Реактивная артиллерия</c>"}
+{"alba_grad_kamaz" "<c(FFFF00)e(shadow)>Реактивная артиллерия</c>"}
+{"alba_art_ammo" "<c(FFFF00)e(shadow)>Машина снабжения</c>"}
+{"alba_art_supply" "<c(FFFF00)e(shadow)>Машина снабжения</c>"}
+{"alba_naval_wasps(alba)" "<c(FFFF00)e(shadow)>Морская разведка</c>"}
+{"alba_ogon" "<c(FFFF00)e(shadow)>Реактивная установка</c>"}
+{"alba_sopka" "<c(FFFF00)e(shadow)>Береговой ракетный комплекс</c>"}
+{"alba_avia_ammo" "<c(FFFF00)e(shadow)>Авиационное снабжение</c>"}
+{"alba_avia_supply" "<c(FFFF00)e(shadow)>Авиационное снабжение</c>"}
+{"alba_eleron" "<c(FFFF00)e(shadow)>Разведывательный БПЛА</c>"}
+{"alba_mi8_far" "<c(FFFF00)e(shadow)>Транспортно-боевой вертолёт</c>"}
+{"alba_mi17_nar" "<c(FFFF00)e(shadow)>Вертолёт огневой поддержки</c>"}
+{"alba_mohajer" "<c(FFFF00)e(shadow)>Разведывательно-ударный БПЛА</c>"}
+{"alba_l39" "<c(FFFF00)e(shadow)>Учебно-боевой самолёт</c>"}
+{"alba_mig21_support" "<c(FFFF00)e(shadow)>Истребитель-бомбардировщик</c>"}
+{"alba_mi24" "<c(FFFF00)e(shadow)>Ударный вертолёт</c>"}
+{"alba_mig21_bomber" "<c(FFFF00)e(shadow)>Истребитель-бомбардировщик</c>"}
+{"alba_shahed" "<c(FFFF00)e(shadow)>Пусковая установка БПЛА</c>"}
+{"alba_mi17_guamuhaya" "<c(FFFF00)e(shadow)>Горный десант</c>"}
+{"alba_f16_strike" "<c(FFFF00)e(shadow)>Ударный самолёт</c>"}
+{"alba_f16c_ve" "<c(FFFF00)e(shadow)>Ударный самолёт</c>"}
+{"alba_su30" "<c(FFFF00)e(shadow)>Ударный самолёт</c>"}
+{"alba_zu23" "<c(FFFF00)e(shadow)>Буксируемая зенитная установка</c>"}
+{"alba_ural_zu" "<c(FFFF00)e(shadow)>Мобильная зенитная установка</c>"}
+{"alba_shilka" "<c(FFFF00)e(shadow)>Зенитная самоходная установка</c>"}
+{"alba_strela10" "<c(FFFF00)e(shadow)>ЗРК ближнего действия</c>"}
+{"alba_osa" "<c(FFFF00)e(shadow)>Самоходный ЗРК</c>"}
+{"alba_kub_radar" "<c(FFFF00)e(shadow)>Станция разведки и наведения</c>"}
+{"alba_kub_launcher" "<c(FFFF00)e(shadow)>Пусковая установка ЗРК</c>"}
+{"alba_p37" "<c(FFFF00)e(shadow)>Радиолокационная станция</c>"}
+{"alba_mig21_aa" "<c(FFFF00)e(shadow)>Истребитель ПВО</c>"}
+{"alba_pvo_ammo" "<c(FFFF00)e(shadow)>Машина снабжения ПВО</c>"}
+{"alba_pvo_supply" "<c(FFFF00)e(shadow)>Машина снабжения ПВО</c>"}
+{"alba_buk" "<c(FFFF00)e(shadow)>Самоходный ЗРК</c>"}
+{"alba_mig29" "<c(FFFF00)e(shadow)>Истребитель ПВО</c>"}
+{"alba_krug" "<c(FFFF00)e(shadow)>Самоходная пусковая установка ЗРК</c>"}
+{"far_cu_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"fanb_ve_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"sandino_ni_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"inter_cu_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"art_cu_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"avia_cu_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"pvo_cu_mp_flag" "<c(FFFF00)e(shadow)>Выбор бригады</c>"}
+{"persistent_marker_alba" "<c(FFFF00)e(shadow)>Тактическая метка</c>"}

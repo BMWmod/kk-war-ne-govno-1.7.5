@@ -33,6 +33,113 @@
 		{"ir_proxy_lbn_at" "<c(FFFFFF)>Ливанский гранатомётчик с РПГ-29</c>"}
 		{"ir_proxy_lbn_loader" "<c(FFFFFF)>Помощник гранатомётчика (Ливан)</c>"}
 		{"mp2"
+			{"alba"
+				{"cu_crew" "<c(FFFFFF)>Танкист FAR</c>"}
+				{"cu_driver" "<c(FFFFFF)>Оператор техники FAR</c>"}
+				{"cu_pilot" "<c(FFFFFF)>Лётчик ДААФАР</c>"}
+				{"cu_lead" "<c(FFFFFF)>Командир отделения FAR</c>"}
+				{"cu_rifle" "<c(FFFFFF)>Мотопехотинец FAR</c>"}
+				{"cu_mg" "<c(FFFFFF)>Пулемётчик FAR</c>"}
+				{"cu_assist" "<c(FFFFFF)>Помощник пулемётчика FAR</c>"}
+				{"cu_rpg" "<c(FFFFFF)>Гранатомётчик FAR</c>"}
+				{"cu_rpg_assist" "<c(FFFFFF)>Помощник гранатомётчика FAR</c>"}
+				{"cu_marks" "<c(FFFFFF)>Меткий стрелок FAR</c>"}
+				{"cu_mtt" "<c(FFFFFF)>Ополченец MTT</c>"}
+				{"cu_mtt_lead" "<c(FFFFFF)>Командир ополчения MTT</c>"}
+				{"cu_mtt_sks" "<c(FFFFFF)>Ополченец MTT с карабином</c>"}
+				{"cu_mtt_mg" "<c(FFFFFF)>Пулемётчик MTT</c>"}
+				{"cu_reserve" "<c(FFFFFF)>Резервист FAR</c>"}
+				{"cu_reserve_lead" "<c(FFFFFF)>Командир отделения резерва</c>"}
+				{"cu_reserve_mg" "<c(FFFFFF)>Пулемётчик резерва</c>"}
+				{"cu_reserve_assist" "<c(FFFFFF)>Помощник пулемётчика резерва</c>"}
+				{"cu_reserve_rpg" "<c(FFFFFF)>Гранатомётчик резерва</c>"}
+				{"cu_sapper" "<c(FFFFFF)>Сапёр FAR</c>"}
+				{"cu_engineer" "<c(FFFFFF)>Механик бригады BPD</c>"}
+				{"cu_spotter" "<c(FFFFFF)>Наблюдатель FAR</c>"}
+				{"cu_scout" "<c(FFFFFF)>Разведчик лесной охраны Гуамуая</c>"}
+				{"cu_sniper" "<c(FFFFFF)>Снайпер FAR с Alejandro</c>"}
+				{"cu_mambi" "<c(FFFFFF)>Стрелок FAR с Mambi</c>"}
+				{"cu_mountain" "<c(FFFFFF)>Горный стрелок FAR</c>"}
+				{"cu_mountain_mg" "<c(FFFFFF)>Пулемётчик горной пехоты</c>"}
+				{"cu_naval" "<c(FFFFFF)>Разведчик «Морских ос»</c>"}
+				{"cu_naval_sapper" "<c(FFFFFF)>Сапёр «Морских ос»</c>"}
+				{"cu_pzrk" "<c(FFFFFF)>Стрелок-зенитчик FAR</c>"}
+				{"cu_pzrk_assist" "<c(FFFFFF)>Помощник стрелка-зенитчика FAR</c>"}
+				{"cu_uav" "<c(FFFFFF)>Оператор БПЛА FAR</c>"}
+				{"cu_spec" "<c(FFFFFF)>Боец «Чёрных ос»</c>"}
+				{"cu_spec_lead" "<c(FFFFFF)>Командир «Чёрных ос»</c>"}
+				{"cu_spec_mg" "<c(FFFFFF)>Пулемётчик «Чёрных ос»</c>"}
+				{"cu_spec_rpg" "<c(FFFFFF)>Гранатомётчик «Чёрных ос»</c>"}
+				{"cu_spec_marks" "<c(FFFFFF)>Меткий стрелок «Чёрных ос»</c>"}
+				{"cu_spec_medic" "<c(FFFFFF)>Санитар «Чёрных ос»</c>"}
+				{"ve_crew" "<c(FFFFFF)>Танкист Венесуэлы</c>"}
+				{"ve_driver" "<c(FFFFFF)>Оператор техники FANB</c>"}
+				{"ve_pilot" "<c(FFFFFF)>Лётчик Венесуэлы</c>"}
+				{"ve_lead" "<c(FFFFFF)>Командир отделения FANB</c>"}
+				{"ve_rifle" "<c(FFFFFF)>Стрелок FANB</c>"}
+				{"ve_mg" "<c(FFFFFF)>Пулемётчик FANB</c>"}
+				{"ve_assist" "<c(FFFFFF)>Помощник пулемётчика FANB</c>"}
+				{"ve_rpg" "<c(FFFFFF)>Гранатомётчик FANB</c>"}
+				{"ve_rpg_assist" "<c(FFFFFF)>Помощник гранатомётчика FANB</c>"}
+				{"ve_marks" "<c(FFFFFF)>Меткий стрелок FANB</c>"}
+				{"ve_medic" "<c(FFFFFF)>Санитар морской пехоты Венесуэлы</c>"}
+				{"ve_marine" "<c(FFFFFF)>Морской пехотинец Венесуэлы</c>"}
+				{"ve_marine_lead" "<c(FFFFFF)>Командир морской пехоты Венесуэлы</c>"}
+				{"ve_marine_mg" "<c(FFFFFF)>Пулемётчик морской пехоты Венесуэлы</c>"}
+				{"ve_marine_rpg" "<c(FFFFFF)>Гранатомётчик морской пехоты Венесуэлы</c>"}
+				{"ve_pzrk" "<c(FFFFFF)>Стрелок-зенитчик FANB</c>"}
+				{"ve_pzrk_assist" "<c(FFFFFF)>Помощник стрелка-зенитчика FANB</c>"}
+				{"ve_spec" "<c(FFFFFF)>Боец Comandos de Mar</c>"}
+				{"ve_spec_lead" "<c(FFFFFF)>Командир Comandos de Mar</c>"}
+				{"ve_spec_mg" "<c(FFFFFF)>Пулемётчик Comandos de Mar</c>"}
+				{"ve_spec_sapper" "<c(FFFFFF)>Сапёр Comandos de Mar</c>"}
+				{"ni_crew" "<c(FFFFFF)>Танкист Никарагуа</c>"}
+				{"ni_driver" "<c(FFFFFF)>Оператор техники бригады Сандино</c>"}
+				{"ni_pilot" "<c(FFFFFF)>Лётчик Никарагуа</c>"}
+				{"ni_lead" "<c(FFFFFF)>Командир отделения бригады Сандино</c>"}
+				{"ni_rifle" "<c(FFFFFF)>Мотопехотинец бригады Сандино</c>"}
+				{"ni_mg" "<c(FFFFFF)>Пулемётчик батальона «Юкапука»</c>"}
+				{"ni_rpk" "<c(FFFFFF)>Пулемётчик батальона «Колиндрес»</c>"}
+				{"ni_assist" "<c(FFFFFF)>Помощник пулемётчика бригады Сандино</c>"}
+				{"ni_rpg" "<c(FFFFFF)>Гранатомётчик бригады Сандино</c>"}
+				{"ni_rpg_assist" "<c(FFFFFF)>Помощник гранатомётчика бригады Сандино</c>"}
+				{"ni_marks" "<c(FFFFFF)>Меткий стрелок бригады Сандино</c>"}
+				{"ni_scout" "<c(FFFFFF)>Разведчик батальона «Тихерино»</c>"}
+				{"ni_rapid" "<c(FFFFFF)>Боец батальона «Дирианхен»</c>"}
+				{"ni_rapid_mg" "<c(FFFFFF)>Пулемётчик батальона «Дирианхен»</c>"}
+				{"ni_spec" "<c(FFFFFF)>Боец COE «Педро Альтамирано»</c>"}
+				{"ni_spec_lead" "<c(FFFFFF)>Командир COE «Педро Альтамирано»</c>"}
+				{"ni_spec_rpg" "<c(FFFFFF)>Гранатомётчик COE «Педро Альтамирано»</c>"}
+				{"ni_spec_marks" "<c(FFFFFF)>Меткий стрелок COE «Педро Альтамирано»</c>"}
+				{"ni_spec_sapper" "<c(FFFFFF)>Сапёр COE «Педро Альтамирано»</c>"}
+				{"int_crew" "<c(FFFFFF)>Член экипажа интербригады</c>"}
+				{"int_driver" "<c(FFFFFF)>Водитель интербригады</c>"}
+				{"int_lead" "<c(FFFFFF)>Командир интернационалистов</c>"}
+				{"int_rifle" "<c(FFFFFF)>Доброволец «Нашей Америки»</c>"}
+				{"int_fal" "<c(FFFFFF)>Доброволец с FN FAL</c>"}
+				{"int_mg" "<c(FFFFFF)>Пулемётчик интербригады</c>"}
+				{"int_assist" "<c(FFFFFF)>Помощник пулемётчика ELN</c>"}
+				{"int_rpg" "<c(FFFFFF)>Гранатомётчик интербригады</c>"}
+				{"int_marks" "<c(FFFFFF)>Меткий стрелок интербригады</c>"}
+				{"int_eln" "<c(FFFFFF)>Боец ELN</c>"}
+				{"int_eln_lead" "<c(FFFFFF)>Командир группы ELN</c>"}
+				{"int_eln_mg" "<c(FFFFFF)>Пулемётчик ELN с ПКМ</c>"}
+				{"int_eln_mag" "<c(FFFFFF)>Пулемётчик ELN с FN MAG</c>"}
+				{"int_eln_mag_assist" "<c(FFFFFF)>Помощник пулемётчика ELN с FN MAG</c>"}
+				{"int_eln_rpg" "<c(FFFFFF)>Гранатомётчик ELN</c>"}
+				{"int_ezln" "<c(FFFFFF)>Доброволец из Чьяпаса</c>"}
+				{"int_ezln_lead" "<c(FFFFFF)>Командир отряда из Чьяпаса</c>"}
+				{"int_ezln_scout" "<c(FFFFFF)>Дозорный из Чьяпаса</c>"}
+				{"int_medic" "<c(FFFFFF)>Сапёр из Чьяпаса</c>"}
+				{"int_salvador" "<c(FFFFFF)>Ветеран из Сальвадора</c>"}
+				{"int_salvador_mg" "<c(FFFFFF)>Пулемётчик из Сальвадора</c>"}
+				{"int_fpv" "<c(FFFFFF)>Оператор FPV интербригады</c>"}
+				{"int_spec" "<c(FFFFFF)>Ветеран «Камило Торрес»</c>"}
+				{"int_spec_lead" "<c(FFFFFF)>Командир «Камило Торрес»</c>"}
+				{"int_spec_mg" "<c(FFFFFF)>Пулемётчик «Камило Торрес»</c>"}
+				{"int_spec_marks" "<c(FFFFFF)>Меткий стрелок «Камило Торрес»</c>"}
+				{"int_rpg_assist" "<c(FFFFFF)>Помощник гранатомётчика интербригады</c>"}
+			}
 			{"irn"
 				{"ir_reserve" "<c(FFFFFF)>Стрелок резерва</c>"}
 				{"ir_reserve_mg" "<c(FFFFFF)>Пулемётчик резерва</c>"}

@@ -1,0 +1,37 @@
+{weapon_bullet
+    {tag "gun" "weapon" "skill_tankgun" "bullet"}
+    ("heavy_artillery")
+    {filling "ammo grad" 40}
+    {fillingVisible "rocket"}
+    {fireSound "reactive/grad_burst"}
+    {burst {min 10} {short 10} {long 10} {noaiming}}
+    {Automatic}
+    {recoveryTime 0.5}
+    (mod "mp"
+        {recoveryTime 0.35}
+        {burst {min 0} {short 1} {long 1} {noaiming}}
+    )
+    ("relaxationtime" rt(3))
+    {range 300 300}
+    {aimRange 290}
+    {maxRange 290}
+    {rechargeTime 210}
+    ("CW_acc_artillery" mils(10))
+    {Spreading {SpreadPower 1.70} {SpreadXYRatio 2.0}}
+    {speed 40}
+    {gravity 0.41}
+    {cursor "cannon_on_fg_14"}
+    {cursorReloading "cannon_reload_fg_timer_210"}
+    {parameters "rok"
+        {gravity 0.41}
+        {range 400 400}
+        {cursor "cannon_on_fg_14"}
+        {cursorReloading "cannon_reload_fg_timer_210"}
+    }
+    {parameters "cl"
+        (mod "mp" {recoveryTime 0.5})
+        {range 370 370}
+        {cursor "cannon_on_heat_10"}
+        {cursorReloading "cannon_reload_heat_timer_210"}
+    }
+}

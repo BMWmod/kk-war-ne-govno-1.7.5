@@ -1,0 +1,69 @@
+; ALBA C-AP-BMP-122 | BMP-1 / D-30A
+{ArmoredCar
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "vision_lev04" "alba_bmp122"}
+        {targetClass "light_tank"}
+	{extension "crew.ext"}
+	{volume "body1"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body2"
+		{tags "body"}
+		{component "body"}
+	}
+	{volume "body3"
+		{tags "body"}
+		{component "body"}
+	}
+	("armor_IFV" turret(10 8 8 6) body(19 17 16 6))
+	("armor_engine"  t(16))
+	("shield" args 10)
+	{extender "shield"
+		{on}
+	}
+	{component "shieldl1" {tags "shield"}}
+	{component "shieldl2" {tags "shield"}}
+	{component "shieldl3" {tags "shield"}}
+	{component "shieldl4" {tags "shield"}}
+	{component "shieldl5" {tags "shield"}}
+	{component "shieldl6" {tags "shield"}}
+	{extender "inventory"
+  {box {Size 10 8} {weight 1200}
+   {item "ammo bullet122_RUS rok" 17}
+  }
+ }
+ {Weaponry
+  {place "gun"
+   {weapon "122mm_2A18" filling "ammo bullet122_RUS rok" 1}
+   {foresight "foresight1"} {shooter "shooter"} {Barrels 1}
+   {gunner "gunner"} {charger "charger"}
+   {basic} {RestoreIKAfterAim} {StationaryFiring}
+   ("CW_stab_no_stabiliser")
+  }
+ }
+ {sensor
+  {visor "main" {vision "vehicle_main"} {bone "visor1"}}
+  {visor "driver" {vision "moto"} {bone "visor2"}}
+ }
+ {volume "cupola_top" {tags "turret"} {component "turret"} {thickness 7}}
+ {mass 14800}
+ {props "gml_drive" "gml_v41" "cw_artillery"}
+ {Chassis
+  ("tank_trace" fx("tracks_sm") step(0.15) len(0.7052))
+  ("CW_tracks" Mass(14.8) Width(2.94) Power(300) Realspeed(55) Gamespeed(41) Range(500) Fuelvolume(462))
+  {DisableMoveWhileFiring}
+ }
+ {props "cwfs_fuel_300"}
+ ("two_headlights")
+ ("cw_headlightt")
+ {Extension "alba_bmp122.mdl"}
+ {texmod "far122"}
+ ("missile_aimpoint_tanksize")
+ ("cwts_buksir")
+ ("CW_turr_speed" deg_per_s(12))
+ ("CW_gun_rot_speed" deg_per_s(13))
+}

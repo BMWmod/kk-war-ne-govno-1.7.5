@@ -311,3 +311,17 @@
 (include "bullseye_idf_missile.inc")
 (include "kilshon_seeker.inc")
 (include "nso_patriot_aa.inc")
+
+{selector
+    {type "alba_p15m"}
+    {group
+        {sort {in_range 5000} {class proj_alba_p15m_gps} distance}
+    }
+}
+
+{selector
+    {type "alba_p15m_01"}
+    {group
+        {sort {in_range 5000} {class proj_alba_p15m_01_gps} distance}
+    }
+}

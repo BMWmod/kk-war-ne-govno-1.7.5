@@ -1,0 +1,31 @@
+{placer
+    {place "driver" {group "crew"} {visor "driver"}}
+    {place "gunner" {group "crew"} {visor "main"} {linkbone "gunner"} {turnoff {targetable 0}} {openForCrush}}
+    {place "charger" {group "crew"} {visor "bok2"}}
+    {place "commander" {group "crew"} {visor "bok"}}
+}
+{boarder
+    {door "emit0"}
+    {link "emit0" "driver" {anm "driver"} {forward putoff} {reverse puton}}
+    {anm "driver"
+        {forward {begin "board_tank_left"} {base "openl"}}
+        {reverse {end "emit_tank_1_hold"} {base "openl" -1}}
+    }
+    {door "emit1"}
+    {link "emit1" "gunner" {anm "gunner"} {forward putoff} {reverse puton}}
+    {anm "gunner"
+        {forward {begin "board_HighArmor"} {end "seat_tankturret_gunner_2"}}
+        {reverse {end "emit_tank_2"}}
+    }
+    {door "emit2"}
+    {link "emit2" "charger" {anm "charger"} {forward putoff} {reverse puton}}
+    {anm "charger"
+        {forward {begin "board_tank_right"} {base "openr"}}
+        {reverse {end "emit_tank_1_hold"} {base "openr" -1}}
+    }
+    {link "emit2" "commander" {anm "commander"} {forward putoff} {reverse puton}}
+    {anm "commander"
+        {forward {begin "board_tank_right"} {base "openr"}}
+        {reverse {end "emit_tank_1_hold"} {base "openr" -1}}
+    }
+}

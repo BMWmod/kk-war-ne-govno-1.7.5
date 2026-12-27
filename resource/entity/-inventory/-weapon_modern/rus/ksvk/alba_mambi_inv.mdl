@@ -1,0 +1,61 @@
+{Skeleton
+	{bone "ksvk"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "alba_mambi_inv.ply"}
+		{bone "foresight3"
+			{Position 21.2896	1.92303	0.0673178}
+		}
+		{bone "fxshell"
+			{Matrix34
+				0	0	1
+				0	1	0
+				1	0	0
+				0.0526	2.03242	0.280772
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 32.3 5.18 1.66}
+	{Bone "ksvk"}
+	{Position 5.24	1.51271	0.0302755}
+}
+{Volume "select"
+	{Box 32.3 5.18 1.66}
+	{Bone "ksvk"}
+	{Position 5.24	1.51271	0.0302755}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin 5.24	-1.05024	12.3}
+			{lookat 5.24	-1.14715	-0.809686}
+			{fov 115.605}
+			{horizon 18}
+		}
+		{lights
+			{"0"
+				{type directional}
+				{direction 0.00251894	0	-0.499994}
+			}
+		}
+	}
+	{"Stuff_primary"
+		{camera
+			{origin 5.24	-1.04078	12.28}
+			{lookat 5.24	-1.13769	-0.809763}
+			{fov 110.296}
+			{horizon 0.999951}
+		}
+		{lights
+			{"0"
+				{type directional}
+				{direction 0.00251894	0	-0.499994}
+			}
+		}
+	}
+}

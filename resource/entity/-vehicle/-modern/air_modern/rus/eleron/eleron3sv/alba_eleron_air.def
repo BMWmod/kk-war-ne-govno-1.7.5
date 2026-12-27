@@ -1,0 +1,80 @@
+{game_entity
+	(include "/properties/airborne_M.ext")
+	{PatherID  "airborne"}
+	(include "/properties/shadow/airborn.inc" scale(1.1))
+	(include "/properties/selection/airborne.inc" scale(3.0))
+	(include "/properties/car_crew.ext")
+	{props "airborne_M" "fighter" "vision_lev_small_UAV" "small_UAV" "smalluav_rus" "altmax_40m" "-radar_spo" "-IR_spo" "cw_autotakeoff"}	
+	{props "ecm_vulnerable_rus" "eleron3sv"}
+	{Extension "eleron3sv.mdl"}
+	{texmod "alba_cu"}
+	("missile_aimpoint_custom" height(0) front(0) side(0))
+	{collider "particle.big"}
+	{targetClass 	"small_UAV"}
+	{targetSelector "cannon_bullet"}
+	{mass 4}
+	{armor
+		("small_UAV_armor")
+	}
+	{extender "inventory"
+		{box
+			{clear}
+		}
+	}
+	{extender "vision_mode"
+		{timer_object
+			{tag		"thermal"}
+			{active_time	   36000}
+			{recharge_rate	  0.5}
+			{type	     "recharge"}
+	    }
+	}
+("Chassis_parameters" 
+	Speed(23) TurnRadius(25) 
+	Fuel(5.5) Fuel_remain(5.5) Fuel_rate(0.007) 
+	Acc_hor(5) Maneuvrability_hor(5)
+	Acc_ver(5) Maneuvrability_ver(5)
+)
+ {Chassis "wheel"
+	{locomotion ("locomotion")
+		{MaxSpeed 1} 
+		{StartTime 		1  } 
+		{BrakeTime 		0.01  } 
+		{StopTime		0.01  }    
+	}
+ }
+	{Sensor
+		{Visor "OLS"
+			{vision "aircraft_optic_3g_wide"}
+			{bone "visor_ols"}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "rus_las_designator" filled}
+			{foresight "foresight1"}
+			{charger "driver"}
+			{gunner "driver"}
+			{SequentialAim 0}
+			{barrels 4}
+			{basic}
+		}
+	}
+	{brain
+		{properties
+			{fire_mode hold}
+			{control user}
+		}
+	}
+	{Chassis "airborne"
+			{Altitude 25}
+		}
+	{ChassisManager
+			{Current "airborne"}
+	}
+       {autooperatable 1}
+       {placer
+          {crew 0}
+          {place "driver" remove}
+       }
+}

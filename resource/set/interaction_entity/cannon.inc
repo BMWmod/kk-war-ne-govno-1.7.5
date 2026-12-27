@@ -930,6 +930,7 @@
 }
 (include "sam358_irn.inc")
 (include "shahed136_rail_irn.inc")
+(include "alba_drones_ground.inc")
 (include "shahed238_prr_irn.inc")
 {
 	"lancet3m_catapult"

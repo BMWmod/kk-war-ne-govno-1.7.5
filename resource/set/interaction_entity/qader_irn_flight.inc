@@ -35,7 +35,7 @@
 	on "spawn_missile"
 	; Handoff to a free projectile. Its contact or ground_hit event triggers the blast.
 	{
-		spawn "qader_irn_impactor" "missile_point" x
+		spawn "%impactor" "missile_point" x
 		{
 			impulse up 3 forward 50 com
 		}
@@ -44,7 +44,7 @@
 {
 	on "spawn_missile_ground"
 	{
-		spawn "qader_irn_impactor" "missile_point" x
+		spawn "%impactor" "missile_point" x
 		{
 			bone hide "root"
 		}
@@ -148,7 +148,7 @@
 }
 {on "spawn_second_stage" {delete}}
 )
-{("qader_cruise" missilename(qader_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range80plus(40) tail(proj_jet) eng_time(5))
+{("qader_cruise" impactor(qader_irn_impactor) missilename(qader_irn) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range80plus(40) tail(proj_jet) eng_time(5))
     ; Keep the model on one carrier during the dive.
     ("speed_normal" coeff(0.65))
     {on "launch_procedures"
@@ -165,7 +165,7 @@
 
 
 
-{("qader_cruise" missilename(qader_irn_01) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range80plus(40) tail(proj_jet) eng_time(5))
+{("qader_cruise" impactor(qader_irn_impactor) missilename(qader_irn_01) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range80plus(40) tail(proj_jet) eng_time(5))
     ; Keep the model on one carrier during the dive.
     ("speed_normal" coeff(0.65))
     {on "launch_procedures"
