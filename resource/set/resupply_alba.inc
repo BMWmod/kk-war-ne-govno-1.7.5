@@ -103,7 +103,7 @@
     ("supply_decal")
 )
 
-; Replenish the Frontera reserve up to 12 rounds. No field reloads for Bandera.
+; Frontera and Rubezh draw their reserve rounds from the artillery truck.
 (define "mp_cwr_alba_art"
     {extender "supply_zone"
         {resupply
@@ -121,6 +121,7 @@
             {item "c5 fg ammo" 8 {max 64} {value 14}}
             {item "grad rok ammo" 8 {max 40} {value 100}}
             {item "212mm_rbu ammo" 2 {max 12} {value 70}}
+            {item "alba_p15m_round ammo" 1 {max 2} {value 200}}
         }
         {radius 10}
         {resupplyPeriod 8}
@@ -165,6 +166,7 @@
         {resupply
             ("alba_interceptors")
             {item "alba_eleron3sv ammo" 1 {max 5} {value 15}}
+            {item "alba_shahed_rail base ammo" 1 {max 2} {value 70}}
             {item "pkm_ammo ammo" 100 {max 600} {value 4}}
             {item "Hcb_ammo ammo" 50 {max 450} {value 1}}
             {item "M61ammo vulcan20mm ammo" 20 {max 500} {value 2}}

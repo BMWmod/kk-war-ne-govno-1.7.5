@@ -66,6 +66,8 @@
   {box {size 9 6} {weight 3500} {item "netting_kit" 1}}
  }
  {Weaponry
+        ; Keep spot first for resupply after both loaded rounds have been spent.
+        {place "gun1" {weapon "spot" filled}}
         {place "gun"
             {weapon "alba_p15m_launcher" filling "ammo alba_p15m_round" 2}
             {foresight "foresight"}
@@ -75,9 +77,9 @@
             {charger "gunner"}
             {gunner "gunner"}
             {StationaryFiring}
+            {basic}
             ("abm_howitzer")
         }
-        {place "gun1" {weapon "spot" filled}}
     }
  {brain {properties {fire_mode hold}}}
  {extender "cannon"

@@ -406,6 +406,43 @@ def check_equipment(errors):
                 errors.append(f"{name} missing exposed commander pose")
 
 
+def check_launcher_supply(errors):
+    """Check that the trucks deliver the launchers' actual ammunition variants."""
+    root = ROOT / "resource"
+    modern = root / "entity/-vehicle/-modern"
+    trucks = modern / "car_modern/rus/ural-4320_all/ural-4320_v2"
+    rubezh = modern / "art_modern/rus/bm-30_tornado_s/alba_rubezh.def"
+    shahed = modern / "air_modern/ir/shahed136/shahed136_rail_irn/alba_shahed_rail.def"
+
+    def active(path):
+        return " ".join(re.sub(r";[^\n]*", "", read(path)).split())
+
+    supply = active(root / "set/resupply_alba.inc")
+    for branch, vehicle, ammo, loaded in (("avia", shahed, "alba_shahed_rail base", 1),
+                                           ("art", rubezh, "alba_p15m_round", 2)):
+        macro = f"mp_cwr_alba_{branch}"
+        truck = active(trucks / f"alba_{branch}_supply.def")
+        if '(include "/set/resupply_alba.inc")' not in truck or f'("{macro}")' not in truck:
+            errors.append(f"{branch} truck does not use {macro}")
+        if f'filling "ammo {ammo}" {loaded}' not in active(vehicle):
+            errors.append(f"{vehicle.name} does not accept {ammo}")
+        block = supply.partition(f'(define "{macro}"')[2].partition("(define ")[0]
+        entries = re.findall(r'\{item "([^"]+)" (\d+) \{max (\d+)\} \{value (\d+)\}\}', block)
+        matches = [(qty, cap, cost) for name, qty, cap, cost in entries if name == ammo + " ammo"]
+        if len(matches) != 1 or matches[0][:2] != ("1", "2"):
+            errors.append(f"{macro} must supply {ammo} one at a time up to two")
+        elif not 0 < 2 * int(matches[0][2]) <= int(field(block, r'\{limit (\d+)\}')):
+            errors.append(f"{macro} cannot fund two {ammo} from full stock")
+
+    guns = active(rubezh).partition("{Weaponry")[2].partition("{brain")[0]
+    if not re.search(r'"spot" filled.*?\{place "gun" .*?"alba_p15m_launcher".*?\{basic\}', guns):
+        errors.append("Rubezh must keep spot first and its launcher primary for empty resupply")
+    event = active(root / "set/interaction_entity/alba_rubezh.inc")
+    launcher = active(root / "set/stuff/reactive/alba_p15m_launcher.weapon")
+    if '{fillingVisible "rocket"}' not in launcher or re.search(r'\{bone (hide|show) "rocket0[01]"', event):
+        errors.append("Rubezh missile visibility must follow actual reloads")
+
+
 def check_materials(errors, vehicles):
     root = ROOT / "resource"
     entity = root / "entity/-vehicle/-modern"
@@ -526,6 +563,7 @@ def main():
             check_icons(errors, cards | LAUNCHED, args.cold_war)
         check_drones(errors)
         check_equipment(errors)
+        check_launcher_supply(errors)
         check_materials(errors, vehicles | LAUNCHED)
     except (OSError, ValueError, IndexError, struct.error, zipfile.BadZipFile) as exc:
         errors.append(str(exc))
