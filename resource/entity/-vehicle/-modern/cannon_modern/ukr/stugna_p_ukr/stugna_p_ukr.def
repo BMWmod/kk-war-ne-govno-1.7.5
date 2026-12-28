@@ -1,0 +1,84 @@
+; Stugna-P tripod launcher (Ukraine), carried as an item by one man. It aims and fires by itself (no gunner): the player commands the launcher
+; itself, but only while a manned control panel stugna_pdu_ukr of the same player stands within 20 m (map triggers service/stugna/link*,
+; /map/fpv_operators.inc, send "stugna_link_on" / "stugna_link_off", scripts in set/interaction_entity/stugna_p_ukr.inc).
+; Its box holds no missiles: the loader carries them. While a man sits in the place "loader" the triggers service/stugna/load* move one
+; missile from his pack into the box, then the engine loads it. The bone "rocket" (the container) is hidden while the tube is empty.
+{actor
+	(include "/properties/cannon_mgun_mod.ext")
+	(include "/properties/shadow/tank.inc"  scale(0.3))
+	{props "-mg_stan" "collectable" "ATGM" "vision_lev03_can" "stugna_launcher"}
+	("cw_armor_atgm")
+	{targetClass "cannon_atgm" "atgm"}
+	{extender "stuff"
+		{item "stugna_p_ukr"}
+	}
+	{extender "inventory"
+		{box
+			{Size 6 6}
+			{weight 300}
+		}
+	}
+	{Weaponry
+		{place "gun"
+			{weapon "stugna_p_l" filling "ammo p2c cm" 1}
+			{foresight "foresight1"}
+			{barrels 1}
+			{gunner "loader"}
+			{charger "loader"}
+			{basic}
+		}
+	}
+	{sensor
+		{visor "main"
+			{vision "tank_gunner_optic_IR_3g"}	; day TV and thermal channel of the sight
+			{bone "visor"}
+		}
+	}
+	{brain
+		{properties
+			{control user}	; a player's launcher: reloads use up the missiles in its box (an AI one would reload from nothing)
+		}
+	}
+	{autooperatable 1}
+	{placer
+		{crew 0}	; fires without a man (remote control); a man only carries it and reloads it
+		{place "gunner" remove}
+		{place "commander" remove}
+		{place "driver1" remove}
+		{place "driver2" remove}
+	}
+	("crew_human" place(loader) bone(loader) door(emit1) animation(loader))
+	{boarder
+		{anm "loader"
+			{forward	{end "lie_take_item_end"}}
+		}
+	}
+	{extender "cannon"
+		{animation
+			{switch "close"}
+			{aim ""}
+			{fire ""}
+			{reload "lie_take_small end lie_take_item_end"}
+		}
+		{animation
+			{switch close}
+		}
+		{attack {workers "loader"}}
+	}
+	{mass 30}
+
+	{Extension "stugna_p_ukr.mdl"}
+	("missile_aimpoint_stansize")
+
+	{bone "basis"
+		{limits}
+		{speed 0.007}
+	}
+	{Volume "rocket"	; the missile container
+		{thickness 2}
+		{component "gun"}
+	}
+	{Volume "select"
+		{able{obstacle 0} {Bullet 0} {Contact 0} {Select 1} {Blast 0} {Overlap 0} {Touch 1} {Contact_ground 0}}
+	}
+}

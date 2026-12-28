@@ -12102,5 +12102,5635 @@
 				{"trigger" {name "service/fpv_operator/far24"}}
 			}
 		}
+;STUGNA-P BEGIN: remote control of the Stugna-P launcher (panel within 20 m) and reloading only by the man in it. Written by
+;Desktop\Blender KK\Stugna-P\_build\stugna_triggers.py; scripts of the launcher: set/interaction_entity/stugna_p_ukr.inc
+		{"service/stugna/link0"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "0"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "0"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "0"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link0"}}
+			}
+		}
+		{"service/stugna/round0"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "0"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "0"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "0"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "0"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round0"}}
+			}
+		}
+		{"service/stugna/load0"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "0"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "0"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "0"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "0"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "0"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "0"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load0"}}
+			}
+		}
+		{"service/stugna/link1"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "1"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "1"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "1"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link1"}}
+			}
+		}
+		{"service/stugna/round1"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "1"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "1"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "1"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "1"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round1"}}
+			}
+		}
+		{"service/stugna/load1"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "1"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "1"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "1"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "1"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "1"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "1"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load1"}}
+			}
+		}
+		{"service/stugna/link2"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "2"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "2"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "2"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link2"}}
+			}
+		}
+		{"service/stugna/round2"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "2"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "2"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "2"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "2"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round2"}}
+			}
+		}
+		{"service/stugna/load2"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "2"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "2"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "2"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "2"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "2"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "2"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load2"}}
+			}
+		}
+		{"service/stugna/link3"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "3"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "3"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "3"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link3"}}
+			}
+		}
+		{"service/stugna/round3"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "3"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "3"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "3"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "3"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round3"}}
+			}
+		}
+		{"service/stugna/load3"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "3"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "3"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "3"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "3"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "3"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "3"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load3"}}
+			}
+		}
+		{"service/stugna/link4"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "4"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "4"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "4"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link4"}}
+			}
+		}
+		{"service/stugna/round4"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "4"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "4"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "4"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "4"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round4"}}
+			}
+		}
+		{"service/stugna/load4"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "4"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "4"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "4"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "4"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "4"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "4"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load4"}}
+			}
+		}
+		{"service/stugna/link5"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "5"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "5"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "5"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link5"}}
+			}
+		}
+		{"service/stugna/round5"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "5"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "5"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "5"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "5"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round5"}}
+			}
+		}
+		{"service/stugna/load5"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "5"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "5"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "5"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "5"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "5"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "5"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load5"}}
+			}
+		}
+		{"service/stugna/link6"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "6"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "6"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "6"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link6"}}
+			}
+		}
+		{"service/stugna/round6"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "6"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "6"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "6"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "6"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round6"}}
+			}
+		}
+		{"service/stugna/load6"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "6"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "6"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "6"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "6"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "6"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "6"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load6"}}
+			}
+		}
+		{"service/stugna/link7"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "7"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "7"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "7"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link7"}}
+			}
+		}
+		{"service/stugna/round7"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "7"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "7"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "7"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "7"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round7"}}
+			}
+		}
+		{"service/stugna/load7"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "7"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "7"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "7"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "7"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "7"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "7"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load7"}}
+			}
+		}
+		{"service/stugna/link8"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "8"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "8"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "8"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link8"}}
+			}
+		}
+		{"service/stugna/round8"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "8"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "8"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "8"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "8"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round8"}}
+			}
+		}
+		{"service/stugna/load8"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "8"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "8"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "8"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "8"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "8"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "8"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load8"}}
+			}
+		}
+		{"service/stugna/link9"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "9"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "9"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "9"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link9"}}
+			}
+		}
+		{"service/stugna/round9"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "9"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "9"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "9"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "9"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round9"}}
+			}
+		}
+		{"service/stugna/load9"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "9"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "9"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "9"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "9"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "9"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "9"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load9"}}
+			}
+		}
+		{"service/stugna/link10"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "10"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "10"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "10"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link10"}}
+			}
+		}
+		{"service/stugna/round10"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "10"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "10"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "10"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "10"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round10"}}
+			}
+		}
+		{"service/stugna/load10"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "10"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "10"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "10"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "10"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "10"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "10"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load10"}}
+			}
+		}
+		{"service/stugna/link11"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "11"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "11"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "11"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link11"}}
+			}
+		}
+		{"service/stugna/round11"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "11"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "11"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "11"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "11"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round11"}}
+			}
+		}
+		{"service/stugna/load11"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "11"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "11"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "11"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "11"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "11"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "11"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load11"}}
+			}
+		}
+		{"service/stugna/link12"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "12"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "12"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "12"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link12"}}
+			}
+		}
+		{"service/stugna/round12"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "12"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "12"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "12"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "12"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round12"}}
+			}
+		}
+		{"service/stugna/load12"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "12"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "12"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "12"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "12"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "12"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "12"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load12"}}
+			}
+		}
+		{"service/stugna/link13"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "13"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "13"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "13"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link13"}}
+			}
+		}
+		{"service/stugna/round13"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "13"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "13"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "13"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "13"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round13"}}
+			}
+		}
+		{"service/stugna/load13"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "13"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "13"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "13"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "13"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "13"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "13"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load13"}}
+			}
+		}
+		{"service/stugna/link14"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "14"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "14"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "14"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link14"}}
+			}
+		}
+		{"service/stugna/round14"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "14"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "14"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "14"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "14"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round14"}}
+			}
+		}
+		{"service/stugna/load14"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "14"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "14"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "14"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "14"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "14"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "14"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load14"}}
+			}
+		}
+		{"service/stugna/link15"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "15"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "15"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "15"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link15"}}
+			}
+		}
+		{"service/stugna/round15"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "15"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "15"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "15"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "15"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round15"}}
+			}
+		}
+		{"service/stugna/load15"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "15"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "15"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "15"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "15"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "15"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "15"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load15"}}
+			}
+		}
+		{"service/stugna/link16"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "16"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "16"}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_cur}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop stugna_pdu}} {state {state operatable}} {player {player "16"}}}
+								}
+							}
+							{distance 19}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_on}
+						}
+					}
+					{"default"
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_cur}}}
+								}
+							}
+							{effect stugna_link_off}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_cur}}}
+						}
+					}
+					{tag_add stg_seen}
+					{tag_remove stg_cur}
+				}
+				{"delay" {time 0.05}}
+				{"trigger" {name "service/stugna/link16"}}
+			}
+		}
+		{"service/stugna/round16"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "16"}} {tag {tag stg_seen}}}
+								{exclude {tag {tag destroyed}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "16"}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_seen}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 0.5}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "16"}} {tag {tag stg_seen}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_seen}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "16"}} {tag {tag stg_nomis}}}
+							{exclude {tag {tag destroyed}}}
+						}
+					}
+					{tag_remove stg_nomis}
+				}
+				{"trigger" {name "service/stugna/round16"}}
+			}
+		}
+		{"service/stugna/load16"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop stugna_launcher}} {player {player "16"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+								{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop stugna_launcher}} {player {player "16"}} {tag {tag stg_manned}} {tag {tag stg_empty}}}
+							{exclude {tag {tag destroyed}} {tag {tag stg_nomis}} {with_item {type existance} {item p2c}}}
+						}
+						{amount 1}
+					}
+					{tag_add stg_ld}
+				}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "16"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "16"}} {with_item {type existance} {item p2c cm}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "cm" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "16"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+							}
+							{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{distance 1}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {player {player "16"}} {with_item {type existance} {item p2c fg}}}
+									{exclude {prop {prop vehicle}}}
+								}
+								{sort
+									{type entity}
+									{entity
+										{source advanced}
+										{ignore_captured_by_user 0}
+										{group
+											{select {tag {tag stg_ld}}}
+										}
+									}
+								}
+								{amount 1}
+							}
+							{action remove}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{action add}
+							{item "p2c" "fg" "ammo"}
+						}
+						{"effect"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{effect stugna_fed}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag stg_ld}}}
+								}
+							}
+							{tag_add stg_nomis}
+						}
+					}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag stg_ld}}}
+						}
+					}
+					{tag_remove stg_ld}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/stugna/load16"}}
+			}
+		}
+;STUGNA-P END
 	}
 }

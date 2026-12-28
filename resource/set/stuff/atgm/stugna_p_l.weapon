@@ -1,0 +1,27 @@
+; Stugna-P launcher: one RK-2S / RK-2OF container (ammo p2c), the same missiles and guidance chain as the Barrier (barier_x2_l).
+; The container bone "rocket" is shown only while a missile is loaded. Reload time = a new container put in by the loader.
+{from "pattern proj_weapon_ground"	; ground pattern like the Konkurs (skill_atgm_launcher)
+	{tag "gun"}
+	{fillingVisible "rocket"}
+	{filling "ammo p2c" 1}
+	{fireSound "reactive/konkurs_launch"}
+	{reloadSound "chn/Metis_reload"}
+	{mass 7}
+	{recoveryTime 3}
+	{rechargeTime 20}
+	{inventory {noView}}
+	{cursor "Mi24"}
+	{cursorReloading "zenite_reload"}
+	("damage" a(1) b(1) c(1) d(1) e(1))
+	{projectileDamage 0}
+	{maxRange 240}
+	{aimRange 240}
+	{parameters "ammo p2c cm"
+		{maxRange 240}
+		{aimRange 240}
+	}
+	{parameters "ammo p2c fg"
+		{maxRange 240}
+		{aimRange 240}
+	}
+}

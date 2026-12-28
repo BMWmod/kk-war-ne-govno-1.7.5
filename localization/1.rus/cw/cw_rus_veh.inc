@@ -247,6 +247,8 @@
    {"hmmwv_m998_fpv" "<c(FFFFFF)e(shadow)>HMMWV M998 расчёта FPV</c>"}
    {"uaz_car_fpv" "<c(FFFFFF)e(shadow)>УАЗ-469 расчёта FPV</c>"}
    {"drone_station_fpv" "<c(FFFFFF)e(shadow)>Станция управления FPV-дронами</c>"}
+   {"stugna_p_ukr" "<c(FFFFFF)e(shadow)>ПТРК Стугна-П</c>"}
+   {"stugna_pdu_ukr" "<c(FFFFFF)e(shadow)>Пульт ПТРК Стугна-П</c>"}
    {"drone_antenna_fpv_ukr" "<c(FFFFFF)e(shadow)>Направленная антенна ударных FPV</c>"}
    {"mig-29s_r73_ukr" "<c(FFFFFF)e(shadow)>МиГ-29 «Антидрон»</c>"}
    {"mig-29s_aasm_ukr" "<c(FFFFFF)e(shadow)>МиГ-29 с AASM HAMMER</c>"}

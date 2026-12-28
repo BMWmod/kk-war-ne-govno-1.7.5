@@ -256,6 +256,8 @@
 				{"azov_sniper" "<c(FFFFFF)>Снайпер «Азова»</c>"}
 				{"azov_officer" "<c(FFFFFF)>Наводчик «Азова»</c>"}
 				{"ukr_terminator" "<c(FFFFFF)>Оператор Javelin</c>"}
+				{"stugna_loader" "<c(FFFFFF)>Заряжающий ПТРК Стугна-П</c>"}
+				{"stugna_operator" "<c(FFFFFF)>Оператор ПТРК Стугна-П</c>"}
 				{"ukr_javhelp" "<c(FFFFFF)>Помощник оператора Javelin</c>"}
 				{"sso_com" "<c(FFFFFF)>Командир группы ССО</c>"}
 				{"sso_smg" "<c(FFFFFF)>Оператор ССО</c>"}
