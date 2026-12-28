@@ -1,0 +1,22 @@
+; Elbrus warhead in its last fall (2026-12-28): appears high (map ceiling, about 233 m) over the end point of the launcher's invisible round
+; and falls; only Iron Dome engages it, through tbm_proj_point (class ballistic_tamir), as the Tochka-U warhead tochka_bm
+{actor
+	(include "/properties/projectile_impulse.ext")
+	{Extension "elbrus_bm.mdl"}
+	{props "elbrus_bm" "vision_lev_glide_bomb"}
+	{targetClass "ballistic_boost"}	; a class no weapon list names
+	{Placer
+		{place "cwps_proj_point"
+			{entity "tbm_proj_point"}
+			{Linkbone "cwps3_place"}
+			{handlebone "Basis"}
+			{obstacle disable}
+		}
+	}
+	{extender "stuff"
+		{item "elbrus_bm_warhead"}
+	}
+	{volume "body"
+		{able {visible} {bullet} {contact_ground} {contact} {blast} {select 0} {touch 0}}
+	}
+}

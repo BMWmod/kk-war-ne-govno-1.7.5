@@ -811,3 +811,4 @@
     }
 }
 (include "tochka_bm.inc")
+(include "elbrus_bm.inc")

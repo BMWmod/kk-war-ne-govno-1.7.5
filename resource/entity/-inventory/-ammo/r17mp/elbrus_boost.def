@@ -1,0 +1,13 @@
+; Elbrus leaving the launcher (2026-12-28): only the look of the launch, rises about 6 s and is deleted; nobody aims at it
+{actor
+	(include "/properties/projectile_impulse.ext")
+	{Extension "elbrus_boost.mdl"}
+	{props "elbrus_boost"}
+	{targetClass "ballistic_boost"}
+	{extender "stuff"
+		{item "empty_stuff"}
+	}
+	{volume "body"
+		{able {visible} {select 0} {touch 0}}	; no {bullet}: the launcher's own round would hit it; no ground contact: it starts with its tail at the ground
+	}
+}
