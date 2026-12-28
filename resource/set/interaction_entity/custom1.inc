@@ -611,7 +611,7 @@
 		(define "fire_barrel"
 			name "%0"
 			{spawn "startsmoke" "shooter%0" x}
-			{delay 0.1 {spawn "tamir_carrier" "gun_rot" x}}
+			{delay 0.1 {spawn "tamir_carrier" "gun" x}}
 			{view start "shooter%0"}
 			{spawn "dust_shot_big_2" "basis"}
 			{delay 0.42 {view pause "shooter%0"}}

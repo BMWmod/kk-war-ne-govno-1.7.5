@@ -600,9 +600,6 @@
 				{bone revolute "turret"
 					{speed 2.5}
 					{Position -13.5	0	100.8}
-					{bone "launch_point"
-						{Position 0	0	89.4}
-					}
 					{bone revolute "gun_rot"
 						{limits -10 88}
 						{speed 2.5}
@@ -610,7 +607,15 @@
 							1	0	0
 							0	0	1
 							0	-1	0
-							3	0	0
+							0	0	89.4
+						}
+						{bone "launch_point"
+							{Matrix34
+								1	0	0
+								0	0	-1
+								0	1	0
+								0	0	0
+							}
 						}
 						{bone "foresight1"
 							{Matrix34
