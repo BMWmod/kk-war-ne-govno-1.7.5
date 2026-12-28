@@ -1,0 +1,13 @@
+; Tochka-U leaving the rail (2026-12-28): only the look of the launch, rises about 6 s and is deleted; nobody aims at it
+{actor
+	(include "/properties/projectile_impulse.ext")
+	{Extension "tochka_boost.mdl"}
+	{props "tochka_boost"}
+	{targetClass "ballistic_boost"}
+	{extender "stuff"
+		{item "empty_stuff"}
+	}
+	{volume "body"
+		{able {visible} {contact_ground} {select 0} {touch 0}}	; no {bullet}: the launcher's own round would hit it
+	}
+}

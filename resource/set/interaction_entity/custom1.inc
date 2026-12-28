@@ -810,3 +810,4 @@
         {delay 2.16 {view pause "nso_2s5_smoke"}}
     }
 }
+(include "tochka_bm.inc")

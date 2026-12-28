@@ -1,0 +1,28 @@
+{Skeleton
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{Matrix34
+				0	0	-1
+				0	1	0
+				1	0	0
+				0	0	0
+			}
+			{VolumeView "body.ply"}
+		}
+		{bone "cwps3_place"
+		}
+	}
+}
+{Volume "body"
+	{Box 110 15 15}
+	{Bone "body"}
+}
+{Volume "select"
+	{Box 110 15 15}
+	{Bone "body"}
+}

@@ -519,3 +519,9 @@
     {"usa_gps cwps2" {volume "target"}}
     {"usa_gps cwps2" {ground}}
 }
+; only Iron Dome: the launcher by the Tamir's own tag, the Tamir in flight by its seeker (2026-12-28, Tochka-U warhead tochka_bm)
+{ballistic_tamir
+	{"anti_ballistic_tamir" {volume "target_usa_radpassive"}}
+	{"usa_active_asm cwps2" {volume "target_usa_active"}}
+	{"usa_active_asm_aj cwps2" {volume "target_usa_active"}}
+}

@@ -1,0 +1,22 @@
+; Tochka-U warhead in its last fall (2026-12-28): appears 250 m (the map ceiling, about 233 m) over the end point of the launcher's invisible round
+; and falls; only Iron Dome engages it, through its own point tbm_proj_point (class ballistic_tamir, set/target/missile_targets.inc)
+{actor
+	(include "/properties/projectile_impulse.ext")
+	{Extension "tochka_bm.mdl"}
+	{props "tochka_bm" "vision_lev_glide_bomb"}
+	{targetClass "ballistic_boost"}	; a class no weapon list names: guns and other SAMs leave the body alone
+	{Placer
+		{place "cwps_proj_point"
+			{entity "tbm_proj_point"}
+			{Linkbone "cwps3_place"}
+			{handlebone "Basis"}
+			{obstacle disable}
+		}
+	}
+	{extender "stuff"
+		{item "tochka_bm_warhead"}
+	}
+	{volume "body"
+		{able {visible} {bullet} {contact_ground} {contact} {blast} {select 0} {touch 0}}
+	}
+}
