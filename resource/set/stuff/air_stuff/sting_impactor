@@ -1,0 +1,10 @@
+{from "pattern proj_impactor"
+	{entity "sting_impactor"}
+	{inventory {weight 100} {size 5 1}}
+	{tag "big" "size2" "75to76" "AA_missile" "-ap" "-rocketlauncher" "-low_speed" "fx_45_89"}
+	;half a kilogram of explosive: kills drones, only damages a plane or a helicopter
+	{damage blastwave {energy 0.7} {area 5 5.8}}
+	{damage add blastwave {energy 1.2} {area 3.8 4.4}}
+	{damage add blastwave {energy 2.5} {area 2 2.3}}
+	{damage add blastwave {energy 6.5} {area 0.8 0.9}}
+}

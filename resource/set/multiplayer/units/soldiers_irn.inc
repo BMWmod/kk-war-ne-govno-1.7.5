@@ -56,6 +56,7 @@
 ("ir_proxy_soldier" id(ir_proxy_lbn_mt_dmr))
 ("ir_proxy_soldier" id(ir_proxy_lbn_mt_rifle))
 ("ir_proxy_soldier" id(ir_proxy_lbn_fpv))
+("ir_proxy_soldier" id(ir_proxy_lbn_fpv_spotter))
 ("ir_proxy_soldier" id(ir_proxy_lbn_at))
 ("ir_proxy_soldier" id(ir_proxy_lbn_loader))
 ("ir_proxy_crew" id(ir_proxy_irq_crew))

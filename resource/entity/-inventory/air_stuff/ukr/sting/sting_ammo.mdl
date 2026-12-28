@@ -1,0 +1,69 @@
+{Skeleton
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{Matrix34
+				0	0	1
+				0	1	0
+				-1	0	0
+				0	0	6.15
+			}
+			{VolumeView "sting_body.ply"}
+			{bone "propeller_work"
+				{parameters "id=body;"}
+				{Position -3.888	3.9902	-3.9902}
+				{VolumeView "sting_prop.ply"}
+			}
+			{bone "propeller_work002"
+				{parameters "id=body;"}
+				{Position -3.888	3.9902	3.9902}
+				{VolumeView "sting_prop.ply"}
+			}
+			{bone "propeller_work003"
+				{parameters "id=body;"}
+				{Position -3.888	-3.9902	3.9902}
+				{VolumeView "sting_prop.ply"}
+			}
+			{bone "propeller_work004"
+				{parameters "id=body;"}
+				{Position -3.888	-3.9902	-3.9902}
+				{VolumeView "sting_prop.ply"}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 3 3 13}
+	{Bone "body"}
+	{Matrix34
+		0	0	-1
+		0	1	0
+		1	0	0
+		0	0	0
+	}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin 34 -22 17}
+			{lookat 0 0 6.2}
+			{fov 25}
+		}
+		{lights
+			{"0"
+				{type point}
+				{diffuse 0x383838}
+				{position 60 -70 60}
+			}
+			{"1"
+				{type directional}
+				{diffuse 0x5c5c5c}
+				{direction -0.45 0.5 -0.4}
+			}
+		}
+	}
+}

@@ -76,7 +76,7 @@
 			{"tzanhanim(isr)"						"<c(FFFFFF)e(shadow)>Парашютисты «Цанханим»</c>"}
 			{"maglan(isr)"						"<c(FFFFFF)e(shadow)>ПТ-группа «Маглан»</c>"}
 			{"spec_sniper(isr)"						"<c(FFFFFF)e(shadow)>Снайперская группа спецназа</c>"}
-			{"idf_fpv(isr)"						"<c(FFFFFF)e(shadow)>Оператор FPV-дронов</c>"}
+			{"idf_fpv(isr)"						"<c(FFFFFF)e(shadow)>Расчёт FPV-дронов</c>"}
 			{"hmmwv_palsar7"						"<c(FFFFFF)e(shadow)>Разведчики «Палсар 7» на HMMWV</c>"}
 			{"nameri_arm"						"<c(FFFFFF)e(shadow)>Мотопехота 7-й бригады на Namer</c>"}
 			{"m939i_givati"						"<c(FFFFFF)e(shadow)>Пехота на M939</c>"}
@@ -264,10 +264,10 @@
 			{"vehicle_supporter(usa)"				"<c(FFFFFF)e(shadow)>Оператор воор./техн.</c>"}
 			{"operator_bpla(usa)"					"<c(FFFFFF)e(shadow)>RQ-11 Raven БПЛА</c>"}
 	;fpv
-			{"fpv_operator_(rus)"					"<c(FFFFFF)e(shadow)>Оператор FPV-дронов</c>"}
-			{"fpv_operator_(cn)"					"<c(FFFFFF)e(shadow)>Оператор FPV-дронов</c>"}
-			{"fpv_operator_(nato)"					"<c(FFFFFF)e(shadow)>Оператор FPV-дронов</c>"}
-			{"fpv(usa)"							"<c(FFFFFF)e(shadow)>Оператор FPV-дронов</c>"}
+			{"fpv_operator_(rus)"					"<c(FFFFFF)e(shadow)>Расчёт FPV-дронов</c>"}
+			{"fpv_operator_(cn)"					"<c(FFFFFF)e(shadow)>Расчёт FPV-дронов</c>"}
+			{"fpv_operator_(nato)"					"<c(FFFFFF)e(shadow)>Расчёт FPV-дронов</c>"}
+			{"fpv(usa)"							"<c(FFFFFF)e(shadow)>Расчёт FPV-дронов</c>"}
 			{"pilot(usa)"							"<c(FFFFFF)e(shadow)>Пилот</c>"}
 	;ввс сша (usaf)
 			{"sso_usa"								"<c(FFFFFF)e(shadow)>MH-6 Little Bird</c>"}
@@ -538,7 +538,7 @@
 {"ir_proxy_gl(irn)" "<c(FFFFFF)e(shadow)>Иракские гренадеры</c>"}
 {"ir_proxy_scout(irn)" "<c(FFFFFF)e(shadow)>Ливанская разведгруппа</c>"}
 		{"ir_proxy_mountain(irn)" "<c(FFFFFF)e(shadow)>Горный спецназ «Хезболлы»</c>"}
-{"ir_proxy_fpv(irn)" "<c(FFFFFF)e(shadow)>Оператор FPV «Хезболлы»</c>"}
+{"ir_proxy_fpv(irn)" "<c(FFFFFF)e(shadow)>Расчёт FPV «Хезболлы»</c>"}
 {"ir_proxy_at(irn)" "<c(FFFFFF)e(shadow)>Ливанская противотанковая группа</c>"}
 {"mi17_iran" "<c(FFFFFF)e(shadow)>Ми-17 Десантный</c>"}
 {"btr50_irn" "<c(FFFFFF)e(shadow)>БТР-50ПК с ДШК</c>"}

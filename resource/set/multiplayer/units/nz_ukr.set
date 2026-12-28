@@ -63,7 +63,7 @@
   b(supl) brig(common) t(all_nz inf_irg) cost(60) f(0.6) )
 
  ;Корректировщики
- {"spotter" {fore 1} ("v_explicit" c(600) sc(90) g(FPV) b(supl) brig(common) s(ukr)  i(232) cw(0) cp(2) t(all_nz supply ) n(2) c1(toyota_hilux_ammo_ukr_v2) n1(vehicle_supporter:1)  n2(spotter:2)     ) {content "toyota_hilux_ammo_ukr_v2 ( mp2/ukr/vehicle_supporter:1 mp2/ukr/spotter:2 )"} }
+ {"spotter" {fore 1} ("v_explicit" c(600) sc(90) g(FPV) b(supl) brig(common) s(ukr)  i(232) cw(0) cp(2) t(all_nz supply ) n(2) c1(toyota_hilux_ammo_ukr_v2) n1(vehicle_supporter:1)  n2(spotter:1)     ) {content "toyota_hilux_ammo_ukr_v2 ( mp2/ukr/vehicle_supporter:1 mp2/ukr/spotter:1 mp2/ukr/fpv_spotter:1 )"} }
 
  ;FV107 Scimitar с 14,5-мм КПВТ (без экипажа), последним в поддержке
  {"fv107_kpvt_ukr" {fore 1} ("v_explicit" c(420) sc(25) g(pystiy_ukr) b(supl) brig(common) s(ukr)  i(1703) cw(1) cp(10) t(all_nz)  c1(fv107_kpvt_ukr) ) {content "fv107_kpvt_ukr ( )"} }
@@ -74,29 +74,27 @@
 
 ;=========================================ВВС=================================
 
- ;Ф-16 с противорадиолокационными ракетами
- {"f-16c_antirad_ukr" {fore -1} ("v_explicit" c(600) sc(250) g(air_F-16ukr) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1076) cw(0) cp(30) t(all_nz) c1(f-16c_antirad) n(1) n1(pilot:1) ) {content "f-16c_antirad ( mp2/ukr/pilot:1 )"} }
+ ;Ф-16АМ с противорадиолокационными ракетами
+ {"f-16am_harm_ukr" {fore -1} ("v_explicit" c(600) sc(250) g(air_F-16ukr) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1076) cw(0) cp(30) t(all_nz) c1(f-16am_harm_ukr) n(1) n1(pilot:1) ) {content "f-16am_harm_ukr ( mp2/ukr/pilot:1 )"} }
 
- ;МиГ-29 противовоздушный
- {"mig-29s_aa_ukr" {fore -1.4} ("v_explicit" c(400) sc(230) g(air_mig-29s_aa_ua) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1077) cw(0) cp(40) t(all_nz) c1(mig-29s_aa) n(1) n1(pilot:1) ) {content "mig-29s_aa ( mp2/ukr/pilot:1 )"} }
+ ;МиГ-29 с AASM
+ {"mig-29s_aasm_ukr" {fore 0} ("v_explicit" c(600) sc(250) g(air_mig29_aasm_ua) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1077) cw(0) cp(40) t(all_nz) c1(mig-29s_aasm_ukr) n(1) n1(pilot:1) ) {content "mig-29s_aasm_ukr ( mp2/ukr/pilot:1 )"} }
 
- ;Су-25СМ ударный
- {"su-25sm_support_light_ukr" {fore 0} ("v_explicit" c(720) sc(300) g(air_mig-29s_aa_ua) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1082) cw(0) cp(20) t(all_nz) c1(su-25sm_support_light) n(1) n1(pilot:1) ) {content "su-25sm_support_light ( mp2/ukr/pilot:1 )"} }
+ ;Су-25М1 ударный
+ {"su-25m1_ukr" {fore 0} ("v_explicit" c(720) sc(300) g(air_su25_ua) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1082) cw(0) cp(20) t(all_nz) c1(su-25m1_ukr) n(1) n1(pilot:1) ) {content "su-25m1_ukr ( mp2/ukr/pilot:1 )"} }
 
- ;Ми-17
- {"mi17_ukr" {fore 0} ("v_explicit" c(420) sc(200) g(mi17_ua88) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1079) cw(0) cp(20) t(all_nz) c1(mi17) n(1) n1(pilot:2) ) {content "mi17 ( mp2/ukr/pilot:2 )"} }
+ ;Ми-17 с шестью блоками Б-8
+ {"mi17_b8_ukr" {fore 0} ("v_explicit" c(420) sc(200) g(mi17_ua88) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1079) cw(0) cp(20) t(all_nz) c1(mi17_b8_ukr) n(1) n1(pilot:2) ) {content "mi17_b8_ukr ( mp2/ukr/pilot:2 )"} }
 
- ;Ми-24
- {"mi-24v_ukr" {fore 0} ("v_explicit" c(420) sc(220) g(mi-24v_ua88) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1078) cw(0) cp(30) t(all_nz) c1(mi-24v) n(1) n1(pilot:2) ) {content "mi-24v ( mp2/ukr/pilot:2 )"} }
+ ;Ми-24П
+ {"mi-24p_ukr" {fore 0} ("v_explicit" c(420) sc(230) g(mi-24v_ua88) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1078) cw(0) cp(30) t(all_nz) c1(mi-24p_ukr) n(1) n1(pilot:2) ) {content "mi-24p_ukr ( mp2/ukr/pilot:2 )"} }
 
- ;Ф-16 каб
- ;{"f-16c_sdb_ukr" {fore 0} ("v3" c(600) sc(280) g(f-16c_sdb_ua) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(108200) cw(0) cp(69) t(all_nz) c1(f-16c_sdb) n(1) n1(pilot:1) ) }
+ ;Ф-16АМ с GBU-39
+ {"f-16am_sdb_ukr" {fore 0} ("v_explicit" c(600) sc(280) g(f-16c_sdb_ua) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1087) cw(0) cp(50) t(all_nz) c1(f-16am_sdb_ukr) n(1) n1(pilot:1) ) {content "f-16am_sdb_ukr ( mp2/ukr/pilot:1 )"} }
 
  ;Байрактар
- {"bayraktar_tb2_maml_ukr" {fore -0.33} ("v_explicit" c(450) sc(200) g(bayraktar) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1081) cw(0) cp(5) t(all_nz) c1(bayraktar_tb2_maml) n(1)) {content "bayraktar_tb2_maml ( )"} }
+ {"bayraktar_tb2_ukr" {fore -0.33} ("v_explicit" c(450) sc(200) g(bayraktar) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1081) cw(0) cp(5) t(all_nz) c1(bayraktar_tb2_ukr) n(1) ) {content "bayraktar_tb2_ukr ( )"} }
 
- ;Мираж 2000-5 (6 AASM)
- {"mirage2000_5" {fore 0} ("v_explicit" c(600) sc(350) g(air_mirage_ua) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1085) cw(0) cp(50) t(all_nz) c1(mirage2000_5) n(1) n1(pilot:1) ) {content "mirage2000_5 ( mp2/ukr/pilot:1 )"} }
 
  ;КрАЗ-6322 з авіаційними боєприпасами
  {"kraz_6322_avi_ukr" {fore 1} ("v_explicit" c(28) sc(35) g(kraz_avi_ukr) b(avia_ua_hqcar) brig(avia_ua) s(ukr)  i(1086) cw(0) cp(-2) t(all_nz supply ) n(2) c1(kraz_6322_avi_ukr_v2) n1(vehicle_supporter:2) ) {content "kraz_6322_avi_ukr_v2 ( mp2/ukr/vehicle_supporter:2 )"} }
@@ -121,6 +119,15 @@
 
  ;Бук-М1
  {"buk_m1_ukr" {fore -0.11} ("v_explicit" c(900) sc(270) g(buk) b(ppo_ua_hqcar) brig(ppo_ua) s(ukr)  i(9676) cw(0) cp(45) t(all_nz) c1(buk_m1) n(2)  n1(tankman:3)  ) {content "buk_m1 ( mp2/ukr/tankman:3 )"} }
+
+ ;Стинг: два оператора, станция управления и антенна
+ {"sting_ukr" {fore 1} ("v_explicit" c(500) sc(90) g(sting_ukr) b(ppo_ua_hqcar) brig(ppo_ua) s(ukr)  i(9681) cw(0) cp(5) t(all_nz nobot) c1(drone_station_ukr) n(2) n1(sting_operator:2) ) {content "drone_station_ukr ( mp2/ukr/sting_operator:1 ) drone_antenna_ukr ( mp2/ukr/sting_operator:1 )"} }
+
+ ;МиГ-29 против дронов, шесть Р-73
+ {"mig-29s_r73_ukr" {fore -1.4} ("v_explicit" c(400) sc(230) g(air_mig29_ppo_ua) b(ppo_ua_hqcar) brig(ppo_ua) s(ukr)  i(9679) cw(0) cp(40) t(all_nz) c1(mig-29s_r73_ukr) n(1) n1(pilot:1) ) {content "mig-29s_r73_ukr ( mp2/ukr/pilot:1 )"} }
+
+ ;Су-27П
+ {"su-27p_ukr" {fore 0} ("v_explicit" c(700) sc(280) g(air_su27_ppo_ua) b(ppo_ua_hqcar) brig(ppo_ua) s(ukr)  i(9680) cw(0) cp(45) t(all_nz) c1(su-27p_ukr) n(1) n1(pilot:1) ) {content "su-27p_ukr ( mp2/ukr/pilot:1 )"} }
 
  ;HAWK
  {"hawk_cwar_ukr" {fore -1} ("v_explicit" c(300) sc(40) g(radar)  b(ppo_ua_hqcar) brig(ppo_ua) s(ukr)  i(264) cw(0) cp(5) t(all_nz) c1(hawk_cwar) n(2)  ) {content "hawk_cwar ( )"} }
@@ -350,6 +357,9 @@
 
  ;Су-24М со Storm Shadow
  {"f-16c_strike_ukr88" {fore 0.0} ("v_explicit" c(1500) sc(200) g(air_su22ukr) b(extra) brig(avia_ua) s(ukr)  i(1075) cw(0) cp(75) t(all_nz) c1(su24m_storm_ukr) n(2) n1(pilot:2) ) {content "su24m_storm_ukr ( mp2/ukr/pilot:2 )"} }
+
+ ;Мираж 2000-5 (6 AASM), спецочки
+ {"mirage2000_5" {fore 0} ("v_explicit" c(600) sc(250) g(air_mirage_ua) b(extra) brig(avia_ua) s(ukr)  i(1085) cw(0) cp(50) t(all_nz) c1(mirage2000_5) n(1) n1(pilot:1) ) {content "mirage2000_5 ( mp2/ukr/pilot:1 )"} }
 
  ;Ту-141
  {"tu141_base"	("p" c(5) brig(avia_ua) t(all_nz additional aircraft aat nobot tu141) s(ukr) n(0) g(extra01)  sc(20) b(extra) i(1083) cw(0) cp(2))  {fore -90.0}}

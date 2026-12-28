@@ -8133,6 +8133,17 @@
   {if not burned ("burn_engine" engine(1) engine1(0) engine2(0) enginea(0) engineb(0) enginec(0) engined(0))}
  }
 }
+;Ukrainian MiG-29: the common "mig29" block knows four R-73 only
+{"mig-29s_r73"
+ {on spawn
+  {add_view "flash_cannon_big" "shooter_r73rvvsd_04" "shooter_r73rvvsd_04"}
+  {add_view "flash_cannon_big" "shooter_r73rvvsd_05" "shooter_r73rvvsd_05"}
+ }
+}
+{"mig-29s_aasm_ukr"
+ ("air_multibomb_launcher" weapon(bomber1) shooter(aasm_shooter_) missile(aasm_guided))
+ {on "u_w_electronics_damaged" {weapon_work "bomber1" 0}}
+}
 {"mirage2000_5"
  ; no landing/taxi lights on this airframe
  {on "lights_on" overload}

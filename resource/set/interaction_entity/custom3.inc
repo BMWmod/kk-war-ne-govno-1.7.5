@@ -171,6 +171,76 @@
 				
 	}				
 }
+{"sting_ukr"
+	{on "add_movement_sound" overload
+		{link_sound "engine_start"		"vehicle/airborne/small_UAV/small_UAV_start"}
+		{link_sound "engine_work"		"vehicle/airborne/small_UAV/small_UAV_work"}
+		{link_sound "engine_stop"		"vehicle/airborne/small_UAV/small_UAV_stop"}
+	}
+	{on "link_flare_fx" overload}
+	{on "engine_on"
+		{if not "engine_started"
+			{set "engine_started" 1}
+			{play_sound "engine_start"}
+			{ani_play "engine_start" callback}
+		}
+	}
+	{on animation_end "engine_start"
+		{ani_play "engine_work" loop}
+		{play_sound "engine_work" 1}
+	}
+	;the marking round has left, the drone goes on as a guided one
+	{on fire "attack"
+		{volumes disable all}
+		{spawn "sting_carrier" "basis" x}
+		{bone hide "basis"}
+		{delete}
+	}
+	{on "specability"
+		{if chassis "wheel"
+			{spawn "sting_ammo" "basis" x}
+			{delete}
+		}
+	}
+}
+{"drone_antenna_fpv_ukr"	;the link point lives and dies with the aerial, and is off while the aerial is carried or lies in a car
+	{on spawn {call "aerial_check"}}
+	{on "aerial_check"
+		{if linked {with_linked_entity "beam" {auto_operatable 0}}
+			else operatable {with_linked_entity "beam" {auto_operatable 1}}
+		}
+		{delay 0.7 {call "aerial_check"}}
+	}
+	{on operatable off {with_linked_entity "beam" {auto_operatable 0}}}
+}
+{"drone_antenna_ukr"	;no link while it is carried or lies in a car
+	{on spawn {call "aerial_check"}}
+	{on "aerial_check"
+		{if linked {auto_operatable 0} else tagged "destroyed" {auto_operatable 0} else {auto_operatable 1}}
+		{delay 0.7 {call "aerial_check"}}
+	}
+}
+{"fpv_drone"	;flies only with an operator at the station, see /map/fpv_operators.inc
+	{on spawn
+		{tags add "fpv_new"}
+		{call "fpv_check"}
+	}
+	{on "fpv_check"
+		{if tagged "fpv_refused" {spawn "fpv_drone_ammo" "basis" x {impulse up 0.3 com}} {delete}}
+		{delay 1 {call "fpv_check"}}
+	}
+}
+{"fpv_drone120"	;flies only with an operator at the station, see /map/fpv_operators.inc
+	{on spawn
+		{tags add "fpv_new"}
+		{call "fpv_check"}
+	}
+	{on "fpv_check"
+		{if tagged "fpv_refused" {spawn "fpv_drone120_ammo" "basis" x {impulse up 0.3 com}} {delete}}
+		{delay 1 {call "fpv_check"}}
+	}
+}
+{"sting_ammo"				{on "onThrow"	        {spawn "sting_ukr" 		"root" dir_velocity no_normal}					{delete}	    }	}
 {"fpv_drone120"		
 	{on "add_movement_sound" overload			
 		{link_sound "engine_start"		"vehicle/airborne/small_UAV/small_UAV_start"		}			

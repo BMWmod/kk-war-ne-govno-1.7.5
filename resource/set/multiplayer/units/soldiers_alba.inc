@@ -105,6 +105,7 @@
 ("soldier" breed(int_salvador) side(alba) brig(inter_cu) sc(10) cp(5) cw(1) c(5) tags())
 ("soldier" breed(int_salvador_mg) side(alba) brig(inter_cu) sc(10) cp(5) cw(1) c(5) tags())
 ("soldier" breed(int_fpv) side(alba) brig(inter_cu) sc(10) cp(5) cw(1) c(5) tags())
+("soldier" breed(int_fpv_spotter) side(alba) brig(inter_cu) sc(10) cp(5) cw(1) c(5) tags())
 ("soldier" breed(int_spec) side(alba) brig(inter_cu) sc(10) cp(5) cw(1) c(5) tags())
 ("soldier" breed(int_spec_lead) side(alba) brig(inter_cu) sc(10) cp(5) cw(1) c(5) tags())
 ("soldier" breed(int_spec_mg) side(alba) brig(inter_cu) sc(10) cp(5) cw(1) c(5) tags())

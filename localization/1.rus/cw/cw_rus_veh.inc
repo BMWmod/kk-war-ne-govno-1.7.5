@@ -233,6 +233,28 @@
    ;Авиация
    {"su24m_ukr88"								    "<c(FFFFFF)e(shadow)>Су-24М с дальнобойными ракетами</c>"}
    {"f-16c_antirad_ukr"								    "<c(FFFFFF)e(shadow)>Ф-16 ПРР</c>"}
+   {"sting_ukr" "<c(FFFFFF)e(shadow)>Дрон-перехватчик «Стинг»</c>"}
+   {"sting_carrier" "<c(FFFFFF)e(shadow)>Дрон-перехватчик «Стинг»</c>"}
+   {"drone_station_ukr" "<c(FFFFFF)e(shadow)>Станция управления дронами</c>"}
+   {"drone_antenna_ukr" "<c(FFFFFF)e(shadow)>Антенна управления дронами</c>"}
+   {"alba_hilux_fpv" "<c(FFFFFF)e(shadow)>Toyota Hilux расчёта FPV</c>"}
+   {"toyota_hilux_fpv_irn" "<c(FFFFFF)e(shadow)>Toyota Hilux расчёта FPV</c>"}
+   {"land_rover_snatch_fpv" "<c(FFFFFF)e(shadow)>Land Rover Wolf расчёта FPV</c>"}
+   {"beijing_bj2022_fpv" "<c(FFFFFF)e(shadow)>Beijing BJ2022 расчёта FPV</c>"}
+   {"hmmwv_m998_idf_fpv" "<c(FFFFFF)e(shadow)>HMMWV M998 расчёта FPV</c>"}
+   {"hmmwv_m998_fpv" "<c(FFFFFF)e(shadow)>HMMWV M998 расчёта FPV</c>"}
+   {"uaz_car_fpv" "<c(FFFFFF)e(shadow)>УАЗ-469 расчёта FPV</c>"}
+   {"drone_station_fpv" "<c(FFFFFF)e(shadow)>Станция управления FPV-дронами</c>"}
+   {"drone_antenna_fpv_ukr" "<c(FFFFFF)e(shadow)>Направленная антенна ударных FPV</c>"}
+   {"mig-29s_r73_ukr" "<c(FFFFFF)e(shadow)>МиГ-29 «Антидрон»</c>"}
+   {"mig-29s_aasm_ukr" "<c(FFFFFF)e(shadow)>МиГ-29 с AASM HAMMER</c>"}
+   {"su-27p_ukr" "<c(FFFFFF)e(shadow)>Су-27П</c>"}
+   {"mi-24p_ukr" "<c(FFFFFF)e(shadow)>Ми-24П</c>"}
+   {"mi17_b8_ukr" "<c(FFFFFF)e(shadow)>Ми-17 с НАР С-8</c>"}
+   {"su-25m1_ukr" "<c(FFFFFF)e(shadow)>Су-25М1</c>"}
+   {"f-16am_harm_ukr" "<c(FFFFFF)e(shadow)>Ф-16АМ с AGM-88 HARM</c>"}
+   {"f-16am_sdb_ukr" "<c(FFFFFF)e(shadow)>Ф-16АМ с GBU-39</c>"}
+   {"bayraktar_tb2_ukr" "<c(FFFFFF)e(shadow)>Байрактар TB2 (MAM-L)</c>"}
    {"mig-29s_aa_ukr"								    "<c(FFFFFF)e(shadow)>МиГ-29 УРВВ</c>"}
    {"mi17_ukr"								    "<c(FFFFFF)e(shadow)>Ми-17 с НАРами</c>"}
    {"mi-24v_ukr"								    "<c(FFFFFF)e(shadow)>Ми-24В</c>"}

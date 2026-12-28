@@ -135,8 +135,10 @@
 		{"3m8_krug_impactor" "3М8: боевая часть"}
 		{"magic2_ammo" "Matra R.550 Magic 2"}
 		{"gbu28" "GBU-28"}
-		{"fpv_drone"													"<c(00FF00)>FPV-дрон<c(FFFFFF)> с кумулятивной БЧ ПГ-7\n бронебойность - <c(FF1F00)>600<c(FFFFFF)> мм\n связь - <c(FFAF00)>200<c(FFFFFF)> м от оператора"}
-		{"fpv_drone120"												"<c(00FF00)>FPV-дрон<c(FFFFFF)> с фугасной БЧ (120-мм мина)\n против пехоты и лёгкой техники\n связь - <c(FFAF00)>200<c(FFFFFF)> м от оператора"}
+		{"fpv_drone"													"<c(00FF00)>FPV-дрон<c(FFFFFF)> с кумулятивной БЧ ПГ-7\n бронебойность - <c(FF1F00)>600<c(FFFFFF)> мм\n связь - через станцию управления или антенну"}
+		{"sting_drone"		"<c(00FF00)>Дрон-перехватчик «Стинг»<c(FFFFFF)>\n против ударных и разведывательных беспилотников\n связь - <c(FFAF00)>390<c(FFFFFF)> м от станции управления или антенны"}
+		{"sting"		"<c(00FF00)>«Стинг»<c(FFFFFF)>"}
+		{"fpv_drone120"												"<c(00FF00)>FPV-дрон<c(FFFFFF)> с фугасной БЧ (120-мм мина)\n против пехоты и лёгкой техники\n связь - через станцию управления или антенну"}
 		{"cvadropoter_drone"											"<c(00FF00)>Разведывательный квадрокоптер<c(FFFFFF)>\n лазерный целеуказатель"}
 		{"geran5_launch" "Герань-5"}
 		{"example_item"													"Example name"}
@@ -211,6 +213,7 @@
 		{"tu141_base_impactor_direct_hit fg"		"Ту-141: боевая часть"}
 		{"fpv_attack_ammo"		"FPV-дрон: атака цели"}
 		{"fpv_drone_impactor_direct_hit"		"FPV-дрон: боевая часть ПГ-7"}
+		{"sting_impactor"		"«Стинг»: боевая часть, 0,5 кг взрывчатки"}
 		{"fpv_drone120_impactor_direct_hit"		"FPV-дрон: боевая часть, 120-мм мина"}
 		{"matador_as_tb"		"граната <c(00FF00)>Matador-AS<c(FFFFFF)>, термобарическая"}
 	}
@@ -226,8 +229,10 @@
 		{"fpv_control_lr"												"<c(00FF00)>Усиленный пульт FPV<c(FFFFFF)>\n связь с FPV-дронами - <c(FFAF00)>250<c(FFFFFF)> м от оператора"}
 		{"ptur_almas_lbn" "Переносная установка Almas"}
 		{"lbn_mt_helmet" "Шлем Ops-Core с гарнитурой и ПНВ"}
-		{"fpv_drone"													"<c(00FF00)>FPV-дрон<c(FFFFFF)> с кумулятивной БЧ ПГ-7\n бронебойность - <c(FF1F00)>600<c(FFFFFF)> мм\n связь - <c(FFAF00)>200<c(FFFFFF)> м от оператора"}
-		{"fpv_drone120"												"<c(00FF00)>FPV-дрон<c(FFFFFF)> с фугасной БЧ (120-мм мина)\n против пехоты и лёгкой техники\n связь - <c(FFAF00)>200<c(FFFFFF)> м от оператора"}
+		{"fpv_drone"													"<c(00FF00)>FPV-дрон<c(FFFFFF)> с кумулятивной БЧ ПГ-7\n бронебойность - <c(FF1F00)>600<c(FFFFFF)> мм\n связь - через станцию управления или антенну"}
+		{"sting_drone"		"<c(00FF00)>Дрон-перехватчик «Стинг»<c(FFFFFF)>\n против ударных и разведывательных беспилотников\n связь - <c(FFAF00)>390<c(FFFFFF)> м от станции управления или антенны"}
+		{"sting"		"<c(00FF00)>«Стинг»<c(FFFFFF)>"}
+		{"fpv_drone120"												"<c(00FF00)>FPV-дрон<c(FFFFFF)> с фугасной БЧ (120-мм мина)\n против пехоты и лёгкой техники\n связь - через станцию управления или антенну"}
 		{"cvadropoter_drone"											"<c(00FF00)>Разведывательный квадрокоптер<c(FFFFFF)>\n лазерный целеуказатель"}
 		{"example_item"													"Example name"}
 		{"usa_las_designator_veh"		"Лазерный целеуказатель"}
@@ -238,6 +243,10 @@
 		{"molniya1_catapult"		"Катапульта - служит для запуска БПЛА Молния-1"}
 		{"molniya1_catapult_ukr"		"Катапульта - служит для запуска БПЛА Блискавка"}
 		{"eleron_control_ukr"		"Ретранслятор - служит для управления БПЛА Блискавка"}
+		{"drone_station_ukr"		"Станция управления дронами - связь в радиусе 390 м, пока за ней сидит оператор"}
+		{"drone_antenna_ukr"		"Антенна управления дронами - связь в радиусе 390 м"}
+		{"drone_station_fpv"		"Станция управления FPV-дронами - ведёт один дрон, пока за ней сидит оператор. Запускать дроны не дальше 150 м от неё"}
+		{"drone_antenna_fpv_ukr"		"Направленная антенна ударных FPV - связь до 690 м вперёд, 90 м назад. Ставьте её, повернувшись лицом к цели"}
 		{"puls_travel_lock"		"Стопор пусковой"}
 		{"m454_idf submunition"		"<c(CF9FFF)>Submunition M454</c>"}
 		{"m99_idf submunition"		"<c(CF9FFF)>Submunition M99</c>"}
@@ -377,11 +386,14 @@
 		{"gbu28x1" "GBU-28"}
 		{"f15_jdam_erx2" "JDAM-ER x2"}
 		{"fpv_drone_mark"												"<c(FFAF00)>FPV-дрон<c(FFFFFF)> выбор цели"}
+		{"sting_attack"												"<c(FFAF00)>«Стинг»<c(FFFFFF)> таран воздушной цели"}
 		{"fpv_drone_attack"												"<c(FFAF00)>FPV-дрон<c(FFFFFF)> атака цели"}
 		{"geran5_airlaunch_x2" "Герань-5"}
 		{"example_item"													"Example name"}
 		{"storm_shadowx1" "Storm Shadow / SCALP-EG"}
 		{"aasm_x6" "AASM HAMMER-250 x6"}
+		{"aasm_x2" "AASM HAMMER-250 x2"}
+		{"r73x6" "<c(FFAF00)>Р-73<c(FFFFFF)> x6"}
 		{"storm_shadowx2"												"<c(00FF00)>Storm Shadow<c(FFFFFF)>"}
 		{"105mm_L7A3_ua gun"											"<c(FFFFFF)>105мм <c(FFAF00)>L7A3<c(FFFFFF)> (модерн.)\n дальность - <c(FFAF00)>150<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 0,14..0,26<c(FFFFFF)> т.д. "}
 		{"105mm_m20_hawkeye gun"											"<c(FFFFFF)>105мм гаубица <c(FFAF00)>M20<c(FFFFFF)> (Hawkeye)\n дальность - <c(FFAF00)>275..325<c(FFFFFF)> м.\n скорострельность - <c(FFAF00)>8,5<c(FFFFFF)> выстр./мин "}

@@ -2253,8 +2253,12 @@
 	{item "tornado_s 9m542 fg ammo" 3 {max 12}{value 150}}
 	("tochka")
 )
-(define "sam_ukr"	;Buk-M1 with its own 9M38 (sam_rus has the 9M317 only), NASAMS, Strela, and what may be captured
+(define "sam_ukr"	;also R-73 and R-27 for the fighters of the air defence tab. Buk-M1 with its own 9M38 (sam_rus has the 9M317 only), NASAMS, Strela, and what may be captured
 	{item "9m38 buk ammo" 2 {max 8}{value 25}}
+	{item "sting_drone" 1 {max 4}{value 15}}
+	{item "r-73 ammo" 1 {max 6}{value 5}}
+	{item "r_27er ammo" 1 {max 6}{value 5}}
+	{item "GSH-30_ammo ap ammo" 10 {max 150}{value 2}}
 	{item "AIM-120C7 ammo" 2 {max 6}{value 5}}
 	{item "strela10 9m333 ammo" 2 {max 8}{value 9}}
 	{item "9m31 ammo" 1 {max 4}{value 9}}
@@ -2265,7 +2269,8 @@
 	{item "pantsir 57e6e ammo" 6 {max 12}{value 20}}
 )
 (define "air_stuff_ukr"	;what the western and the refitted Soviet aircraft carry
-	{item "r-73 ammo" 1 {max 4}{value 5}}	;the MiG-29 has four
+	{item "r-73 ammo" 1 {max 6}{value 5}}	;the MiG-29 against drones has six
+	{item "sdb1 ammo" 8 {max 8}{value 150}}	;F-16AM with GBU-39
 	{item "AIM-120C7 ammo" 2 {max 4}{value 5}}
 	{item "magic2_ammo ammo" 2 {max 4}{value 7}}
 	{item "agm88 ammo" 2 {max 4}{value 80}}

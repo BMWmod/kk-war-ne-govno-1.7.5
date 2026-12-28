@@ -1,0 +1,40 @@
+{Skeleton
+	{animation
+		{sequence "move" {speed 1}}
+	}
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{VolumeView "sting_body.ply"}
+			{bone "propeller_work"
+				{parameters "id=body;"}
+				{Position -3.888	3.9902	-3.9902}
+				{VolumeView "sting_prop.ply"}
+			}
+			{bone "propeller_work002"
+				{parameters "id=body;"}
+				{Position -3.888	3.9902	3.9902}
+				{VolumeView "sting_prop.ply"}
+			}
+			{bone "propeller_work003"
+				{parameters "id=body;"}
+				{Position -3.888	-3.9902	3.9902}
+				{VolumeView "sting_prop.ply"}
+			}
+			{bone "propeller_work004"
+				{parameters "id=body;"}
+				{Position -3.888	-3.9902	-3.9902}
+				{VolumeView "sting_prop.ply"}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 12 3 3}
+	{Bone "body"}
+	{Position 0	0	0}
+}

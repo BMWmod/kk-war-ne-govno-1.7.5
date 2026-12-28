@@ -1,0 +1,127 @@
+{game_entity
+	(include "/properties/airborne_M.ext")	;сюда впишем общие свойства и компоненты
+	{PatherID  "airborne"}
+	(include "/properties/shadow/airborn.inc" scale(1.1))
+	(include "/properties/selection/airborne.inc" scale(3.0))
+	(include "/properties/car_crew.ext")
+	{props "airborne_M" "fighter" "vision_lev_drone_UAV" "small_UAV" "loitering_uav" "smalluav_fpv" "altmax_40m" "-radar_spo" "-IR_spo" "cw_autotakeoff" "sting_ukr"}	
+	{Extension "sting_ukr.mdl"}
+		("missile_aimpoint_custom" height(0) front(0) side(0))
+		{extender "vision_mode"
+		;only one {timer_object} is supported at the moment for vision_mode extender.
+		{timer_object
+			{tag		"thermal"}  ; -> only thermal, night or drone are supported right now
+			{active_time	   36000}  ;Sec 
+			{recharge_rate	  0.5}  ;Factor * game time -> only valid for type "recharge"
+			;{cooldown		   10}  ;Sec -> Only valid for type "consume" or "switch"
+			{type	     "recharge"}; -> only recharge, consume or switch are supported right now
+	    }
+	}
+	{collider "particle.big"}
+	{targetClass 	"fpv_kamikaze"}
+	{targetSelector "sting_focus"}
+
+	{mass 2.5}
+	{armor
+		("small_UAV_armor")
+	}
+	{extender "inventory"
+		{box
+			{clear}
+		}
+	}
+{Weaponry
+		{place "attack"
+			{weapon "sting_attack" filling "sting ammo" 1}
+			{foresight "foresight1"}
+			{charger "driver"}
+			{gunner "driver"}
+			{basic}
+		}
+		{place "straight"
+			{weapon "spot" filled}
+			{foresight "aiming_mark"}
+			{basic}
+		}
+	}
+	{extender "stuff"
+		{item "sting_impactor"}
+	}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin 47.1027	-91.7563	14.3619}
+			{lookat 1.33385	-4.0601	0.945669}
+			{fov 9.5929}
+			{horizon 2.83041}
+		}
+		{lights
+			{"0"
+				{type point}
+				{position 4.23843	-5.67377	10.8797}
+			}
+			{"1"
+				{type directional}
+				{direction -0.0793779	0.377597	-0.317993}
+			}
+			{"2"
+				{type point}
+				{position -4.39621	-4.88662	8.11211}
+			}
+		}
+	}
+}
+("Chassis_parameters" 
+	Speed(48) TurnRadius(4) 
+	Fuel(12) Fuel_remain(12) Fuel_rate(0.06) 
+;	Acc_hor(2.00) Maneuvrability_hor(11.83)
+;	Acc_ver(1.37) Maneuvrability_ver(2.65)
+	Acc_hor(10) Maneuvrability_hor(9)
+	Acc_ver(6) Maneuvrability_ver(9)
+	;Стандартная шкала не годится, подобрано по удобству использования.
+
+)
+
+ {Chassis "wheel"
+	{locomotion ("locomotion")
+		{MaxSpeed 1} 
+		{StartTime 		1  } 
+		{BrakeTime 		0.01  } 
+		{StopTime		0.01  }    
+	}
+ }
+
+	{Sensor
+		{Visor "seeker"	;thermal camera in the nose: finds what flies about 120 m ahead
+			{vision "sting_seeker"}
+			{bone "visor_OLS"}
+		}
+		{Visor "OLS"
+			{vision "uav_optic_optic_IR_1g"}
+			{bone "visor_OLS"}
+		}
+		{Visor "OLS1"
+			{vision "tank_gunner_optic_1g"}
+			{bone "visor_OLS1"}
+		}
+	}
+	{brain
+		{properties
+			{control user}
+			{fire_mode open}
+		}
+	}
+	{Chassis "airborne"
+			{Altitude 25}
+		}
+	{ChassisManager
+			{Current "airborne"}
+	}
+
+       {autooperatable 1}
+       {placer
+          {crew 0}
+          {place "driver" remove}
+       }
+
+}

@@ -1,0 +1,23 @@
+; Hidden link point of the directional aerial. Prop "fpv_relay": see drone_antenna_ukr.def
+{actor
+	{simulation {able 1} {disableLinked 1}}
+	{constrain none}
+	{props "nocover" "dummy" "-steel" "-wood" "vis_proj_point" "fpv_relay"}	;never "proj_point": things with that prop delete themselves after some seconds
+	{lodclass "stuff_small"}
+	{simulatorId "grenade"}
+	{able "-select"}
+	{autooperatable 1}
+	{placer
+		{crew 0}
+		{place "driver" remove}
+	}
+	{brain "vehicle"
+		{state "vehicle"}
+	}
+	{collider "proj_target"}
+	{obstacleID "nothing"}
+	{extender "stuff"
+		{item "empty_stuff"}
+	}
+	{Extension "drone_beam_point.mdl"}
+}

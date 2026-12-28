@@ -712,6 +712,12 @@
 		{delay 0.1 {with_linked_entity "missile" {ani_play "move" loop}}}
 	}
 };FPV kamikaze, manual target mark
+{("CWPS_proj" missilename(sting) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(30) tail(none) eng_time(1))("speed_normal" coeff(0.85)) ("antislip")
+	{on "link_effects" overload
+		{delay 0.1 {with_linked_entity "missile" {ani_play "move" loop}}}
+		{delay 0.15 {volumes "proximity" enable contact}}	;the common rule arms the fuse only after 1 s: from 35 m the drone flew past its target
+	}
+};Sting interceptor
 {("CWPS_proj" missilename(fpv_drone120) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range(21) tail(none) eng_time(1))("speed_slow" coeff(0.8))
 	{on "link_effects" overload
 		{delay 0.1 {with_linked_entity "missile" {ani_play "move" loop}}}

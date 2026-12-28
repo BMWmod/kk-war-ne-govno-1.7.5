@@ -321,6 +321,22 @@
     ("radius" r(54))
     ("vision_radar_short")
 }
+{"sting_seeker"	; nose camera of the Sting interceptor: only what flies, 120 .. 140 m ahead
+    ("uncover" u(5))
+    ("h_fov" h(110))
+    ("v_fov" v(150))
+    ("radius" r(40))
+    {rules
+        ("human_invisible")
+        ("ground_veh_invisible")
+        ("proj_point_invisible")
+        {small_UAV 3 {still 3}} {hadid110_irn 2.4 {still 2.4}} {drone_UAV 2 {still 2}} {UAV 3.2 {still 3.2}}
+        {plane 3.5 {still 2}} {helicopter 3.5 {still 3}} {stealth_plane 2 {still 1}}
+        {missile 0.001} {impactor 0.001} {targetable_missile 0.001} {targetable_impactor 0.001} {glide_bomb 0.001}
+        {bigship 0.001} {submarine 0.001}
+    }
+    {mods {stand 1}}
+}
 {"radar_around_skynex"	; Skynex: radar_around + FPV drones (class drone_UAV) 3x farther (~160 m instead of 54, gun range 150)
     ("uncover" u(1))
     ("h_fov" h(360))

@@ -25,6 +25,7 @@
 ("soldier" breed(nso_at_pzf3) side(srbsk) brig(srbs_part) sc(10) cp(4) cw(1) c(5) tags())
 ("soldier" breed(nso_at_rpg7) side(srbsk) brig(srbs_part) sc(10) cp(4) cw(1) c(5) tags())
 ("soldier" breed(nso_fpv) side(srbsk) brig(srbs_part) sc(10) cp(4) cw(1) c(5) tags())
+("soldier" breed(nso_fpv_spotter) side(srbsk) brig(srbs_part) sc(10) cp(4) cw(1) c(5) tags())
 ("soldier" breed(nso_guard_ak) side(srbsk) brig(srbs_vdv) sc(10) cp(4) cw(1) c(5) tags())
 ("soldier" breed(nso_guard_com) side(srbsk) brig(srbs_vdv) sc(10) cp(4) cw(1) c(5) tags())
 ("soldier" breed(nso_guard_g36) side(srbsk) brig(srbs_vdv) sc(10) cp(4) cw(1) c(5) tags())

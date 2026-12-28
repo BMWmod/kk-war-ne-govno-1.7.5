@@ -1504,6 +1504,28 @@
 {"brem-1_ukr"						"<c(FFFF00)>Бронированная ремонтно-эвакуационная машина</c>"}
 {"spotter"						"<c(FFFF00)>Автомобиль</c>"}
 {"f-16c_antirad_ukr"						"<c(FFFF00)>Многоцелевой истребитель</c>"}
+{"sting_ukr" "<c(FFFF00)>Дрон-перехватчик</c>"}
+{"sting_carrier" "<c(FFFF00)>Дрон-перехватчик</c>"}
+{"drone_station_ukr" "<c(FFFF00)>Наземный пункт управления БПЛА</c>"}
+{"drone_antenna_ukr" "<c(FFFF00)>Ретранслятор связи с БПЛА</c>"}
+{"alba_hilux_fpv" "<c(FFFF00)>Автомобиль</c>"}
+{"toyota_hilux_fpv_irn" "<c(FFFF00)>Автомобиль</c>"}
+{"land_rover_snatch_fpv" "<c(FFFF00)>Автомобиль</c>"}
+{"beijing_bj2022_fpv" "<c(FFFF00)>Автомобиль</c>"}
+{"hmmwv_m998_idf_fpv" "<c(FFFF00)>Автомобиль</c>"}
+{"hmmwv_m998_fpv" "<c(FFFF00)>Автомобиль</c>"}
+{"uaz_car_fpv" "<c(FFFF00)>Автомобиль</c>"}
+{"drone_station_fpv" "<c(FFFF00)>Наземный пункт управления БПЛА</c>"}
+{"drone_antenna_fpv_ukr" "<c(FFFF00)>Направленная антенна связи с FPV-дронами</c>"}
+{"mig-29s_r73_ukr" "<c(FFFF00)>Истребитель-перехватчик</c>"}
+{"mig-29s_aasm_ukr" "<c(FFFF00)>Многоцелевой истребитель</c>"}
+{"su-27p_ukr" "<c(FFFF00)>Истребитель-перехватчик</c>"}
+{"mi-24p_ukr" "<c(FFFF00)>Многоцелевой ударный вертолёт</c>"}
+{"mi17_b8_ukr" "<c(FFFF00)>Многоцелевой вертолёт</c>"}
+{"su-25m1_ukr" "<c(FFFF00)>Штурмовик</c>"}
+{"f-16am_harm_ukr" "<c(FFFF00)>Многоцелевой истребитель</c>"}
+{"f-16am_sdb_ukr" "<c(FFFF00)>Многоцелевой истребитель</c>"}
+{"bayraktar_tb2_ukr" "<c(FFFF00)>Многоцелевой БПЛА</c>"}
 {"mig-29s_aa_ukr"						"<c(FFFF00)>Многоцелевой истребитель</c>"}
 {"su-25sm_support_light_ukr"						"<c(FFFF00)>Штурмовик</c>"}
 {"mi17_ukr"						"<c(FFFF00)>Многоцелевой вертолёт</c>"}

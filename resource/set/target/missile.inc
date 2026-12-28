@@ -307,6 +307,7 @@
     }
 }
 (include "sam358_focus.inc")
+(include "sting_focus.inc")
 (include "samavat_irn.inc")
 (include "bullseye_idf_missile.inc")
 (include "kilshon_seeker.inc")

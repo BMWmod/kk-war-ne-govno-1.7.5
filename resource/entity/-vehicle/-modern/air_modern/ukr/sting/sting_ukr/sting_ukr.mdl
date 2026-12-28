@@ -1,0 +1,95 @@
+{Skeleton
+	{animation
+		{sequence "basis" {speed 1}}
+		{sequence "engine_start" {speed 1}}
+		{sequence "engine_work" {speed 1}}
+		{sequence "engine_stop" {speed 1}}
+	}
+	{bone "basis"
+		{parameters "Wheelradius=0.05;SteerMax=23;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "cwhs_ani"
+			{Position 0	0	5.8}
+			{bone "cwhs_ani1"
+				{bone "body"
+					{VolumeView "sting_body.ply"}
+					{bone "propeller_work"
+						{parameters "id=body;"}
+						{Position -3.888	3.9902	-3.9902}
+						{VolumeView "sting_prop.ply"}
+					}
+					{bone "propeller_work002"
+						{parameters "id=body;"}
+						{Position -3.888	3.9902	3.9902}
+						{VolumeView "sting_prop.ply"}
+					}
+					{bone "propeller_work003"
+						{parameters "id=body;"}
+						{Position -3.888	-3.9902	3.9902}
+						{VolumeView "sting_prop.ply"}
+					}
+					{bone "propeller_work004"
+						{parameters "id=body;"}
+						{Position -3.888	-3.9902	-3.9902}
+						{VolumeView "sting_prop.ply"}
+					}
+					{bone "visor_ols"
+						{Position 7.2	0	0}
+						{bone revolute "foresight1_rot"
+							{limits -85 85}
+							{speed 1}
+							{Matrix34
+								1	0	0
+								0	0	1
+								0	-1	0
+								0	0	0
+							}
+							{bone revolute "foresight1"
+								{limits -85 85}
+								{speed 1}
+								{Matrix34
+									1	0	0
+									0	0	-1
+									0	1	0
+									0.8	0	0
+								}
+							}
+						}
+						{bone "visor_ols1"
+						}
+					}
+				}
+			}
+		}
+		{bone revolute "rudder_proj"
+			{limits -20 20}
+			{speed 0.04}
+			{Matrix34
+				1	0	0
+				0	-1	0
+				0	0	-1
+				-0.45	0	0.8
+			}
+		}
+		{bone "pivot_back"
+			{Position -6	0	4}
+		}
+		{bone "pivot_front"
+			{Position 6	0	4}
+		}
+	}
+}
+{Volume "ammo_storage_main"
+	{Box 4 2.2 2.2}
+	{Bone "body"}
+	{Position 3	0	0}
+}
+{Volume "body"
+	{Box 6 2.6 2.6}
+	{Bone "body"}
+	{Position -2	0	0}
+}

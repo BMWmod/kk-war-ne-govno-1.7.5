@@ -1,0 +1,51 @@
+; Directional aerial for strike FPV drones: carries the hidden point "drone_beam_point" on the bone "beam"
+{actor
+	(include "/properties/cannon_mgun_mod.ext")
+	(include "/properties/shadow/tank.inc"  scale(0.3))
+	{props "-unit" "-mg_stan" "-emit_on_sink" "collectable" "vision_lev02_can" "smalluav_ukr_control" "drone_antenna_fpv"}
+	{extender "stuff"
+		{item "drone_antenna_fpv_ukr"}
+	}
+	{extender "inventory"
+		{box
+			{Size 1 1}
+			{weight 200}
+		}	
+	}
+	{able "-select"}
+	{autooperatable 1}
+	{placer
+		{crew 0}	;works without a man, as long as it stands; a man is only needed to carry it
+		{place "gunner" remove}
+		{place "driver" remove}
+		{place "commander" remove}
+		{place "beam"	;link point 300 m ahead: link from 90 m behind the aerial to 690 m in front of it
+			{entity "drone_beam_point"}
+			{linkbone "beam"}
+			{handlebone "basis"}
+			{obstacle disable}
+		}
+		{place "driver1" remove}
+		{place "driver2" remove}
+	}
+
+	{Extension "drone_antenna_fpv_ukr.mdl"}
+	("missile_aimpoint_stansize")
+	{Volume "body"
+		{tags "body"}
+		{able {obstacle 0}}
+		{thickness 2}
+		{component "body"}
+	}
+	{Volume "part1"
+		{tags "body" "part"}
+		{able {obstacle 0}}
+		{thickness 2}
+		{component "body"}
+	}
+{Volume "select"
+		{able{obstacle 0} {Bullet 0} {Contact 0} {Select 1} {Blast 0} {Overlap 0} {Touch 1} {Contact_ground 0}}
+	}
+
+	{mass 10}
+}

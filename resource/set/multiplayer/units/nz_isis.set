@@ -21,7 +21,7 @@
 ("squad_with1types" name(tankman) f(1) c(30) cost(15) g(eng) b(supl) brig(common) side(iregular) t(all_nz ) info(tankman) c1(tankman:2) )
 ("squad_with1types" name(vehicle_supporter) f(1) c(30) cost(10) g(support) b(supl) brig(common) side(iregular) t(all_nz ) info(vehicle_supporter) c1(vehicle_supporter:4) )
 {"saper_squad" {fore 0} ("v_explicit" c(180) sc(55) g(sapres) b(supl) brig(common) s(iregular) i(7) cw(0) cp(10) t(all_nz inf_irg infantry) c1(toyota_hilux_transport_v2) n(1) n1(tankman:1) n2(saper:5) ) {content "toyota_hilux_transport_v2 ( mp2/iregular/tankman:1 mp2/iregular/saper:5 )"} }
-{"toyota_radar" {fore 1} ("v_explicit" c(450) sc(90) g(pizdec_radar) b(supl) brig(common) s(iregular) i(8) cw(0) cp(10) t(all_nz supply) n(2) c1(toyota_radar_v2) n1(vehicle_supporter:3) n2(spotter:1) ) {content "toyota_radar_v2 ( mp2/iregular/vehicle_supporter:3 mp2/iregular/spotter:1 )"} }
+{"toyota_radar" {fore 1} ("v_explicit" c(450) sc(90) g(pizdec_radar) b(supl) brig(common) s(iregular) i(8) cw(0) cp(10) t(all_nz supply) n(2) c1(toyota_radar_v2) n1(vehicle_supporter:2) n2(spotter:1) ) {content "toyota_radar_v2 ( mp2/iregular/vehicle_supporter:2 mp2/iregular/spotter:1 mp2/iregular/fpv_spotter:1 )"} }
 {"btr152_163" {fore 1} ("v_explicit" c(120) sc(50) g(163) b(supl) brig(common) s(iregular) i(9) cw(0) cp(10) t(all_nz aat antiair) n(3) ) {content "btr152_163_v2 ( mp2/iregular/tankman:3 )"} }
 
 ; ВВС и ПВО
@@ -37,7 +37,7 @@
 
 ; Артиллерия
 {"uaz_car_konkurs" {basic} {not_for_sale} {cost 150} {cp 10} {score 1} {cw 0}}
-{"uaz_car_konkurs_i" {fore 1} ("v_explicit" c(550) sc(150) g(FPV_OPERATOR) b(iart_hqcar) brig(iart) s(iregular) i(1) cw(0) cp(10) t(all_nz supply) n(2) c1(uaz_car_konkurs) n1(reserv5:1) n2(spotter:1) ) {content "uaz_car_konkurs ( mp2/iregular/reserv5:1 mp2/iregular/spotter:1 )"} }
+{"uaz_car_konkurs_i" {fore 1} ("v_explicit" c(550) sc(150) g(FPV_OPERATOR) b(iart_hqcar) brig(iart) s(iregular) i(1) cw(0) cp(10) t(all_nz supply) n(2) c1(uaz_car_konkurs) n1(spotter:1) n2(fpv_spotter:1) ) {content "uaz_car_konkurs ( mp2/iregular/spotter:1 mp2/iregular/fpv_spotter:1 )"} }
 {"2b11_isis" {fore 1} ("v" c(300) sc(80) g(art5) b(iart_hqcar) brig(iart) s(iregular) i(2) cw(0) cp(15) t(all_nz art support_frontline) n(2) ) }
 {"grad_p" {fore 1} ("vs" c(350) sc(45) g(stan5) b(iart_hqcar) brig(iart) s(iregular) i(3) cw(1) cp(10) t(all_nz art) n(2) ) }
 {"toyota_hilux_t69" {fore 1} ("v_explicit" c(500) sc(85) g(no_uut) b(iart_hqcar) brig(iart) s(iregular) i(4) cw(0) cp(5) t(all_nz art support_frontline) n(4) ) {content "toyota_hilux_t69_v2 ( mp2/iregular/tankman:4 )"} }

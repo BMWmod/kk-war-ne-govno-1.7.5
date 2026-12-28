@@ -30,6 +30,7 @@
 		{"ir_proxy_lbn_mt_dmr" "<c(FFFFFF)>Снайпер горной группы «Хезболлы»</c>"}
 		{"ir_proxy_lbn_mt_rifle" "<c(FFFFFF)>Стрелок горной группы «Хезболлы»</c>"}
 		{"ir_proxy_lbn_fpv" "<c(FFFFFF)>Оператор FPV «Хезболлы»</c>"}
+		{"ir_proxy_lbn_fpv_spotter" "<c(FFFFFF)>Споттер расчёта FPV<c(FFFFFF)>"}
 		{"ir_proxy_lbn_at" "<c(FFFFFF)>Ливанский гранатомётчик с РПГ-29</c>"}
 		{"ir_proxy_lbn_loader" "<c(FFFFFF)>Помощник гранатомётчика (Ливан)</c>"}
 		{"mp2"
@@ -134,6 +135,7 @@
 				{"int_salvador" "<c(FFFFFF)>Ветеран из Сальвадора</c>"}
 				{"int_salvador_mg" "<c(FFFFFF)>Пулемётчик из Сальвадора</c>"}
 				{"int_fpv" "<c(FFFFFF)>Оператор FPV интербригады</c>"}
+				{"int_fpv_spotter" "<c(FFFFFF)>Споттер расчёта FPV<c(FFFFFF)>"}
 				{"int_spec" "<c(FFFFFF)>Ветеран «Камило Торрес»</c>"}
 				{"int_spec_lead" "<c(FFFFFF)>Командир «Камило Торрес»</c>"}
 				{"int_spec_mg" "<c(FFFFFF)>Пулемётчик «Камило Торрес»</c>"}
@@ -268,9 +270,11 @@
 				{"ukr_art" "<c(FFFFFF)>Артиллерист</c>"}
 				{"ukr_artcrew" "<c(FFFFFF)>Артиллерист</c>"}
 				{"spotter" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
+				{"fpv_spotter" "<c(FFFFFF)>Споттер расчёта FPV<c(FFFFFF)>"}
 			}
 			{"srbsk"
 				{"spotter" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
+				{"fpv_spotter" "<c(FFFFFF)>Споттер расчёта FPV<c(FFFFFF)>"}
 				{"1st_com" "<c(FFFFFF)>Командир отделения<c(FFFFFF)>"}
 				{"1st_mg" "<c(FFFFFF)>Пулеметчик<c(FFFFFF)>"}
 				{"army_sniper" "<c(FFFFFF)>Снайпер<c(FFFFFF)>"}
@@ -336,6 +340,7 @@
 				{"nso_hunter_sniper" "<c(FFFFFF)>Охотник-снайпер<c(FFFFFF)>"}
 				{"nso_hunter_spotter" "<c(FFFFFF)>Охотник-наблюдатель<c(FFFFFF)>"}
 				{"nso_fpv" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
+				{"nso_fpv_spotter" "<c(FFFFFF)>Споттер расчёта FPV<c(FFFFFF)>"}
 				{"nso_uav" "<c(FFFFFF)>Оператор разведывательного БПЛА</c>"}
 				{"nso_spotter" "<c(FFFFFF)>Наблюдатель</c>"}
 				{"nsp_br_com" "<c(FFFFFF)>Командир отделения «Братства»<c(FFFFFF)>"}
@@ -399,6 +404,7 @@
 				{"khansa_a" "<c(FFFFFF)>Стрелок бригад аль-Хансы</c>"}
 				{"khansa_b" "<c(FFFFFF)>Стрелок бригад аль-Хансы</c>"}
 				{"spotter" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
+				{"fpv_spotter" "<c(FFFFFF)>Споттер расчёта FPV<c(FFFFFF)>"}
 			 	{"army_com" "<c(FFFFFF)>Командир отделения<c(FFFFFF)>"}
 				{"army_mgun" "<c(FFFFFF)>Пулеметчик<c(FFFFFF)>"}
 				{"army_mgunhelp" "<c(FFFFFF)>Помощник пулеметчика<c(FFFFFF)>"}
@@ -416,6 +422,7 @@
 		
 			{"rus"
 				{"fpv_operator" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
+				{"fpv_spotter" "<c(FFFFFF)>Споттер расчёта FPV<c(FFFFFF)>"}
 				
 				
 				
@@ -540,6 +547,7 @@
             }
 			{"usa"
 				{"fpv_operator" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
+				{"fpv_spotter" "<c(FFFFFF)>Споттер расчёта FPV<c(FFFFFF)>"}
 				{"antipersonel_miner" "<c(FFFFFF)>ПП минер<c(FFFFFF)>"}
 				{"antitank_miner" "<c(FFFFFF)>ПТ минер<c(FFFFFF)>"}
 				{"bazooker" "<c(FFFFFF)>Гранатометчик<c(FFFFFF)>"}
@@ -817,6 +825,7 @@
 			}
 			{"brit"
 				{"fpv_operator" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
+				{"fpv_spotter" "<c(FFFFFF)>Споттер расчёта FPV<c(FFFFFF)>"}
 				{"brit_at_rifle" "<c(FFFFFF)>Анти-снайпер<c(FFFFFF)>"}
 				{"brit_at_rifle_help" "<c(FFFFFF)>Наводчик<c(FFFFFF)>"}
 				{"brit_marksman" "<c(FFFFFF)>Марксман<c(FFFFFF)>"}
@@ -922,6 +931,7 @@
 			}
             {"cn"
 				{"fpv_operator" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
+				{"fpv_spotter" "<c(FFFFFF)>Споттер расчёта FPV<c(FFFFFF)>"}
 				{"antipersonel_miner" "<c(FFFFFF)>ПП минер<c(FFFFFF)>"}
 				{"antitank_miner" "<c(FFFFFF)>ПТ минер<c(FFFFFF)>"}
 				{"at_rifle" "<c(FFFFFF)>Тяж. снайпер<c(FFFFFF)>"}
