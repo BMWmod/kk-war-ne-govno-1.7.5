@@ -1906,7 +1906,7 @@
 {"nso_r17" "<c(FFFFFF)e(shadow)>9К72 «Эльбрус» с Р-17</c>"}
 {"nso_polonez" "<c(FFFFFF)e(shadow)>В-200 «Полонез»</c>"}
 {"nso_heavy" "<c(FFFFFF)e(shadow)>Тяжёлые штурмовики на БТР-82А</c>"}
-{"nso_t64bv22" "<c(FFFFFF)e(shadow)>Т-64БВ обр. 2022 г.</c>"}
+{"nso_t64bv22" "<c(FFFFFF)e(shadow)>Т-64БВ</c>"}
 {"nso_t72bm2" "<c(FFFFFF)e(shadow)>Т-72БМ2</c>"}
 {"nso_mi24" "<c(FFFFFF)e(shadow)>Десантники на Ми-24В</c>"}
 {"nso_volat_v2" "<c(FFFFFF)e(shadow)>Volat V2</c>"}
