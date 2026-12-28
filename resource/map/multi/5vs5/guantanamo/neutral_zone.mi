@@ -1,6 +1,6 @@
 {mission
 	{Entity "trailer" 0x9fff
-		{Position 10000 10000 -990}
+		{Position 10000 10000 -1650}
 		{Extender "cannon"
 			{animation
 				{switch close}
@@ -535,11 +535,11 @@
     {Tags "invisible_wall_mp_nz" 0xc04b}
     {Environment "multi/multi_01"}
     {Helpers
-        {zone "poly" {position -10300 -720 48}
+        {zone "poly" {position -10300 -720 -612}
             {Name "cw_auto_landing_team_a"}
             {Point -1130 -3300} {Point -1130 3300} {Point 1130 3300} {Point 1130 -3300}
         }
-        {zone "poly" {position 10300 -720 48}
+        {zone "poly" {position 10300 -720 -612}
             {Name "cw_auto_landing_team_b"}
             {Point -1130 -3300} {Point -1130 3300} {Point 1130 3300} {Point 1130 -3300}
         }
@@ -16380,7 +16380,7 @@
                 {condition}
                 {actions
                     {"delay" {time 1}}
-                    {"timer" {time 150} {title "Äî íà÷àëà øòóðìà"}}
+                    {"timer" {time 150} {title "Ð”Ð¾ Ð½Ð°Ñ‡Ð°Ð»Ð° ÑˆÑ‚ÑƒÑ€Ð¼Ð°"}}
                     {"delay" {time 150}}
                     {"timer" {hide} {title ""}}
                     {"delete" {selector {tag invisible_wall_mp_nz}}}
@@ -16388,20 +16388,20 @@
             }
         }
         {waypoints "auto_landing_a"
-            {"0" {position -10920 -3620 48} {transition "1"} {commands {"air_state" {altitude 1}}}}
-            {"1" {position -10920 -2350 48} {transition "2"} {commands {"air_state" {altitude 0.5}}}}
-            {"2" {position -10920 -1060 48} {transition "3"} {commands {"air_state" {ground}}}}
-            {"3" {position -10920 1740 48} {transition "4"}}
-            {"4" {position -10200 1740 48} {transition "5"}}
-            {"5" {position -10200 940 48}}
+            {"0" {position -10920 -3620 -612} {transition "1"} {commands {"air_state" {altitude 1}}}}
+            {"1" {position -10920 -2350 -612} {transition "2"} {commands {"air_state" {altitude 0.5}}}}
+            {"2" {position -10920 -1060 -612} {transition "3"} {commands {"air_state" {ground}}}}
+            {"3" {position -10920 1740 -612} {transition "4"}}
+            {"4" {position -10200 1740 -612} {transition "5"}}
+            {"5" {position -10200 940 -612}}
         }
         {waypoints "auto_landing_b"
-            {"6" {position 10920 -3620 48} {transition "7"} {commands {"air_state" {altitude 1}}}}
-            {"7" {position 10920 -2350 48} {transition "8"} {commands {"air_state" {altitude 0.5}}}}
-            {"8" {position 10920 -1060 48} {transition "9"} {commands {"air_state" {ground}}}}
-            {"9" {position 10920 1740 48} {transition "10"}}
-            {"10" {position 10200 1740 48} {transition "11"}}
-            {"11" {position 10200 940 48}}
+            {"6" {position 10920 -3620 -612} {transition "7"} {commands {"air_state" {altitude 1}}}}
+            {"7" {position 10920 -2350 -612} {transition "8"} {commands {"air_state" {altitude 0.5}}}}
+            {"8" {position 10920 -1060 -612} {transition "9"} {commands {"air_state" {ground}}}}
+            {"9" {position 10920 1740 -612} {transition "10"}}
+            {"10" {position 10200 1740 -612} {transition "11"}}
+            {"11" {position 10200 940 -612}}
         }
         {modifiers {"file" {name "/map/damaged_range.mod"}}}
     }
