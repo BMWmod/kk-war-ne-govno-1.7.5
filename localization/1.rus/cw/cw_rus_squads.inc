@@ -37,6 +37,10 @@
 			{"pilot(iregular)" 						"<c(FFFFFF)e(shadow)>Пилот</c>"}	
 ;________________________________________________________________________________________________________
 ;Украина
+			{"ukr_sso(ukr)" "<c(FFFFFF)e(shadow)>Группа ССО</c>"}
+			{"ukr_gur(ukr)" "<c(FFFFFF)e(shadow)>Группа ГУР</c>"}
+			{"ukr_mech(ukr)" "<c(FFFFFF)e(shadow)>Отделение штурмовой бригады</c>"}
+			{"ukr_rg1(ukr)" "<c(FFFFFF)e(shadow)>Расчёты РГ-1 «Поршень»</c>"}
 			{"ukr_dshv(ukr)" "<c(FFFFFF)e(shadow)>Отделение ДШВ</c>"}
 			{"ukr_marines(ukr)" "<c(FFFFFF)e(shadow)>Отделение морской пехоты</c>"}
 			{"ukr_marines_at(ukr)" "<c(FFFFFF)e(shadow)>Противотанковая группа морской пехоты</c>"}
@@ -50,7 +54,7 @@
 			{"azov_at(ukr)"							"<c(FFFFFF)e(shadow)>Противотанковое отделение</c>"}
 			{"azov_zzzzzz(ukr)"						"<c(FFFFFF)e(shadow)>Бригада Азов</c>"}
 			{"azov_zsniper(ukr)"					"<c(FFFFFF)e(shadow)>Снайперы Азова</c>"}
-			{"terminator(ukr)"						"<c(FFFFFF)e(shadow)>Терминатор</c>"}
+			{"terminator(ukr)"						"<c(FFFFFF)e(shadow)>Расчёт Javelin</c>"}
 			{"hacipuri(ukr)"						"<c(FFFFFF)e(shadow)>Грузинский легион</c>"}
 ;Израиль
 			{"pzrk(isr)"						"<c(FFFFFF)e(shadow)>Расчет ПЗРК «Стингер»</c>"}
@@ -686,7 +690,7 @@
 {"novator_ukr" "<c(FFFFFF)e(shadow)>Сапёры на «Новаторе»</c>"}
 {"btr70_ukr_if" "<c(FFFFFF)e(shadow)>Противотанковая группа на БТР-70</c>"}
 {"bmp1_ukr_tro_at" "<c(FFFFFF)e(shadow)>Противотанковая группа на БМП-1</c>"}
-{"bmd2_ukr_tro" "<c(FFFFFF)e(shadow)>Тероборона на БМД-2</c>"}
+{"bmd2_ukr_tro" "<c(FFFFFF)e(shadow)>ДШВ на БМД-2</c>"}
 {"marder_1a3_ukr_inf" "<c(FFFFFF)e(shadow)>Отделение ДШВ на Marder 1A3</c>"}
 {"m2a2_ods_ukr_ifv" "<c(FFFFFF)e(shadow)>Отделение ДШВ на M2A2 ODS-SA Bradley</c>"}
 {"uh60_ukr" "<c(FFFFFF)e(shadow)>Отделение ДШВ на UH-60 Black Hawk</c>"}

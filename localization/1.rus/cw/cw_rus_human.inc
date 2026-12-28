@@ -213,6 +213,60 @@
 				{"ir_quds_support" "<c(FFFFFF)>Стрелок поддержки «Аль-Кудс»</c>"}
 			}
 			{"ukr"
+				{"ukr_comua" "<c(FFFFFF)>Командир отделения ТРО</c>"}
+				{"ukr_mgunua" "<c(FFFFFF)>Пулемётчик ТРО с РПК-74</c>"}
+				{"ukr_mgunhelpua" "<c(FFFFFF)>Помощник пулемётчика ТРО</c>"}
+				{"ukr_smgua" "<c(FFFFFF)>Боец ТРО с АКМС</c>"}
+				{"ukr_smg2ua" "<c(FFFFFF)>Боец ТРО с РПГ-18</c>"}
+				{"ukr_rpgua" "<c(FFFFFF)>Гранатомётчик ТРО</c>"}
+				{"ukr_rpghelpua" "<c(FFFFFF)>Помощник гранатомётчика ТРО</c>"}
+				{"ukr_sniperua" "<c(FFFFFF)>Снайпер ТРО</c>"}
+				{"ukr_at" "<c(FFFFFF)>Гранатомётчик с RGW-90</c>"}
+				{"ukr_srochnik" "<c(FFFFFF)>Срочник</c>"}
+				{"ukr_srochnik2" "<c(FFFFFF)>Срочник</c>"}
+				{"ukr_srochnik_at" "<c(FFFFFF)>Срочник с РПГ-7</c>"}
+				{"ukr_mech_com" "<c(FFFFFF)>Командир отделения</c>"}
+				{"ukr_mech_mgun" "<c(FFFFFF)>Пулемётчик</c>"}
+				{"ukr_mech_mgunhelp" "<c(FFFFFF)>Помощник пулемётчика</c>"}
+				{"ukr_mech_smg" "<c(FFFFFF)>Стрелок</c>"}
+				{"ukr_mech_smg2" "<c(FFFFFF)>Стрелок с ГП-25</c>"}
+				{"ukr_mech_rpg" "<c(FFFFFF)>Гранатомётчик</c>"}
+				{"ukr_mech_rpghelp" "<c(FFFFFF)>Помощник гранатомётчика</c>"}
+				{"ukr_mech_sniper" "<c(FFFFFF)>Снайпер</c>"}
+				{"dshv_com" "<c(FFFFFF)>Командир отделения ДШВ</c>"}
+				{"dshv_smg" "<c(FFFFFF)>Десантник</c>"}
+				{"dshv_mg" "<c(FFFFFF)>Пулемётчик ДШВ</c>"}
+				{"dshv_rpg" "<c(FFFFFF)>Гранатомётчик ДШВ с Carl Gustaf</c>"}
+				{"dshv_miner" "<c(FFFFFF)>Сапёр ДШВ</c>"}
+				{"dshv_marksman" "<c(FFFFFF)>Марксман ДШВ</c>"}
+				{"marine_com" "<c(FFFFFF)>Командир отделения морской пехоты</c>"}
+				{"marine_smg" "<c(FFFFFF)>Морской пехотинец</c>"}
+				{"marine_at" "<c(FFFFFF)>Морской пехотинец с Matador</c>"}
+				{"marine_mg" "<c(FFFFFF)>Пулемётчик морской пехоты</c>"}
+				{"marine_rpg" "<c(FFFFFF)>Гранатомётчик морской пехоты</c>"}
+				{"marine_marksman" "<c(FFFFFF)>Снайпер морской пехоты</c>"}
+				{"azov_mg" "<c(FFFFFF)>Пулемётчик «Азова»</c>"}
+				{"azov_smg1" "<c(FFFFFF)>Боец «Азова» с M4</c>"}
+				{"azov_smg2" "<c(FFFFFF)>Боец «Азова» с ГП-25</c>"}
+				{"azov_nlaw" "<c(FFFFFF)>Боец «Азова» с NLAW</c>"}
+				{"azov_at" "<c(FFFFFF)>Гранатомётчик «Азова»</c>"}
+				{"azov_sniper" "<c(FFFFFF)>Снайпер «Азова»</c>"}
+				{"azov_officer" "<c(FFFFFF)>Наводчик «Азова»</c>"}
+				{"ukr_terminator" "<c(FFFFFF)>Оператор Javelin</c>"}
+				{"ukr_javhelp" "<c(FFFFFF)>Помощник оператора Javelin</c>"}
+				{"sso_com" "<c(FFFFFF)>Командир группы ССО</c>"}
+				{"sso_smg" "<c(FFFFFF)>Оператор ССО</c>"}
+				{"sso_mgun" "<c(FFFFFF)>Пулемётчик ССО</c>"}
+				{"sso_sniper" "<c(FFFFFF)>Снайпер ССО</c>"}
+				{"sso_at" "<c(FFFFFF)>Оператор ССО с NLAW</c>"}
+				{"gur_com" "<c(FFFFFF)>Командир группы ГУР</c>"}
+				{"gur_smg" "<c(FFFFFF)>Разведчик-подрывник ГУР</c>"}
+				{"gur_smg2" "<c(FFFFFF)>Разведчик ГУР</c>"}
+				{"gur_sniper" "<c(FFFFFF)>Снайпер ГУР</c>"}
+				{"gur_rg1" "<c(FFFFFF)>Стрелок РГ-1 «Поршень»</c>"}
+				{"gur_rg1_help" "<c(FFFFFF)>Помощник стрелка РГ-1</c>"}
+				{"ukr_art" "<c(FFFFFF)>Артиллерист</c>"}
+				{"ukr_artcrew" "<c(FFFFFF)>Артиллерист</c>"}
 				{"spotter" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
 			}
 			{"srbsk"

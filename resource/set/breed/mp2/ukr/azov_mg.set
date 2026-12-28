@@ -1,59 +1,21 @@
 {breed
 	{skin "kk_ua_ngu_ukr"}
 	{portrait "_new/ukr/inf"}
-	{icon "smgs"}
-	{icon_priority 1}
+	{icon "mgs"}
+	{icon_priority 2}
 	{nationality ukr}
 	{armors
 		{head "kaska_1m_chehol_ngu"}
 	}
-	{perks
-        {"vision" mp_soldier
-		}
-		{"smg" lvl_4
-		}
-		{"mgun" lvl_4
-		}
-		{"rifle" lvl_4
-		}
-		{"rocketlauncher" lvl_4
-		}
-		{"pistol" lvl_4
-		}
-		{"gra_launch" lvl_3
-		}
-		{"melee" lvl_3
-		}
-		{"avoidance" lvl_2
-		}
-		{"health" "250%"
-		}
-		{"health_regeneration" "110%"
-		}
-		{"stamina" "120%"
-		}
-		{"stamina_regeneration" "100%"
-		}
-		{"speed" 1.1
-		}
-		{"skill_tankgun" lev_1
-		}
-		{"skill_atgm_launcher" lev_1
-		}
-		{"skill_airgun" lev_1
-		}
-		{"skill_airgm_launcher" lev_1
-		}
-	}
+	(include "../../perks.inc")
+	("traits_specnaz_mgun")
 	{inventory
-        {item "otv_ukr_mg"}
+		{item "otv_ukr_mg"}
 		{item "bandage" 10}
-		{item "smoke m18 grenade"}
-		{item "m67 grenade" 4}
+		{item "smoke m18 grenade" 2}
+		{item "m67 grenade" 2}
 		{item "762nato ammo" 300}
 		{item "m240_acog" filling "762nato ammo" 100}
-		{item "smoke m18 grenade"}
-		{item "smoke m18 grenade"}
 		{in_hands 5}
 	}
-}	
+}

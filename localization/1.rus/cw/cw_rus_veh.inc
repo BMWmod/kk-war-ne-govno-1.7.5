@@ -268,7 +268,7 @@
    {"t-64bm1_ukr"								    "<c(FFFFFF)e(shadow)>БМ Булат</c>"}
 
    ;ЗСУ
-   {"bmd2_ukr_tro"								    "<c(FFFFFF)e(shadow)>Тероборона на БМД-2</c>"}
+   {"bmd2_ukr_tro"								    "<c(FFFFFF)e(shadow)>ДШВ на БМД-2</c>"}
    {"bmp1_ukr_tro_at"								    "<c(FFFFFF)e(shadow)>Противотанковая группа на БМП-1</c>"}
    {"marder_1a3_ukr"								    "<c(FFFFFF)e(shadow)>Marder 1A3</c>"}
    {"marder_1a3_ukr_inf"								    "<c(FFFFFF)e(shadow)>Отделение ДШВ на Marder 1A3</c>"}
@@ -1462,7 +1462,7 @@
 			{"art_ua_mp_flag"							"<c(FFFFFF)e(shadow)>Артиллерия ВСУ</c>"}
 			{"vsu_ua_mp_flag"							"<c(FFFFFF)e(shadow)>Территориальная оборона</c>"}
 			{"ngu_ua_mp_flag"							"<c(FFFFFF)e(shadow)>Национальная гвардия Украины — бригада «Азов»</c>"}
-			{"sso_ua_mp_flag"							"<c(FFFFFF)e(shadow)>ССО / ДШВ</c>"}
+			{"sso_ua_mp_flag"							"<c(FFFFFF)e(shadow)>ССО / ГУР / ДШВ / морпехи</c>"}
 			{"brt_ua_mp_flag"							"<c(FFFFFF)e(shadow)>Отдельная штурмовая бригада</c>"}
 			{"avia_il_mp_flag"							"<c(FFFFFF)e(shadow)>ВВС Израиля</c>"}
 			{"pvo_il_mp_flag"							"<c(FFFFFF)e(shadow)>ПВО Израиля</c>"}
