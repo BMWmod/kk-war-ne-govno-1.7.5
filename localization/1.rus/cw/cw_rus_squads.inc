@@ -693,7 +693,7 @@
 {"bmd2_ukr_tro" "<c(FFFFFF)e(shadow)>ДШВ на БМД-2</c>"}
 {"marder_1a3_ukr_inf" "<c(FFFFFF)e(shadow)>Отделение ДШВ на Marder 1A3</c>"}
 {"m2a2_ods_ukr_ifv" "<c(FFFFFF)e(shadow)>Отделение ДШВ на M2A2 ODS-SA Bradley</c>"}
-{"uh60_ukr" "<c(FFFFFF)e(shadow)>Отделение ДШВ на UH-60 Black Hawk</c>"}
+{"uh60_ukr" "<c(FFFFFF)e(shadow)>Группа ГУР на UH-60 Black Hawk</c>"}
 {"ypr_765_inf" "<c(FFFFFF)e(shadow)>Пехота на YPR-765</c>"}
 {"warrior_wrap2_ukr_inf" "<c(FFFFFF)e(shadow)>3-я штурмовая бригада на Warrior с ДЗ</c>"}
 {"uh60_isr" "<c(FFFFFF)e(shadow)>Пехота ЦАХАЛ на UH-60 «Яншуф»</c>"}

@@ -1,8 +1,8 @@
-; Directional aerial for strike FPV drones: carries the hidden point "drone_beam_point" on the bone "beam"
+; Directional aerial of strike FPV drones: carries the hidden point "drone_beam_point" 150 m ahead; works without a man. Range and pairing: /map/fpv_operators.inc
 {actor
 	(include "/properties/cannon_mgun_mod.ext")
 	(include "/properties/shadow/tank.inc"  scale(0.3))
-	{props "-unit" "-mg_stan" "-emit_on_sink" "collectable" "vision_lev02_can" "smalluav_ukr_control" "drone_antenna_fpv"}
+	{props "no_minimap_view" "collectable" "vision_lev02_can" "smalluav_ukr_control" "drone_antenna_fpv"}
 	{extender "stuff"
 		{item "drone_antenna_fpv_ukr"}
 	}
@@ -12,14 +12,24 @@
 			{weight 200}
 		}	
 	}
-	{able "-select"}
-	{autooperatable 1}
+	{extender "cannon"
+		{animation
+			{move "walk_2hand" ""}
+			{reload "" "cannon_kpvt_charger"}
+		}
+		{animation
+			{switch close}
+		}
+		{move {workers "driver"} {obstacle "close"}}
+		{attack {workers "gunner"} {obstacle "open"}}
+	}
+	("crew_inside")
+	("crew_human" place(driver) bone(driver1)	door(emit1) animation(driver))
+	("crew_human" place(gunner)	bone(gunner)	door(emit1) animation(gunner))
 	{placer
-		{crew 0}	;works without a man, as long as it stands; a man is only needed to carry it
-		{place "gunner" remove}
-		{place "driver" remove}
+		{place "gunner" {UseVision 0}}
 		{place "commander" remove}
-		{place "beam"	;link point 300 m ahead: link from 90 m behind the aerial to 690 m in front of it
+		{place "beam"	;link point 150 m ahead, 150 m around it: link up to 300 m in front of the aerial
 			{entity "drone_beam_point"}
 			{linkbone "beam"}
 			{handlebone "basis"}
@@ -27,6 +37,15 @@
 		}
 		{place "driver1" remove}
 		{place "driver2" remove}
+	}
+	{boarder
+		{anm "gunner"
+			{forward	{end "lie_take_item_begin"}}
+		}
+		{anm "driver"
+			{forward {end "walk_2hand"}}
+		}
+		{link "driver" "gunner"}
 	}
 
 	{Extension "drone_antenna_fpv_ukr.mdl"}
@@ -48,4 +67,7 @@
 	}
 
 	{mass 10}
+	{Chassis "human_carrier"	;the pace of a man with a load in his hands
+		{locomotion ("loco_params") {FallSlope 60} {MaxSpeed 8} {StartTime 1} {TurnTime 3} {TurnRadius 1}}
+	}
 }

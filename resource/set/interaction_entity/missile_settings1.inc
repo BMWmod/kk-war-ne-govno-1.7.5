@@ -254,7 +254,7 @@
 	else stuff "majid_air_irn ammo"
 	("spawn_proj_7" country(rus) type(ir) weapon_tag(majid_air_irn_target) decoytype(flare) decoyprob(0.04) min_alt(2))
 	else stuff "sting ammo"
-	("spawn_proj_7" country(usa) type(ir) weapon_tag(sting_target) decoytype(flare) decoyprob(0) min_alt(1))
+	{if tagged "sting_prey" ("spawn_proj_7" country(usa) type(ir) weapon_tag(sting_target) decoytype(flare) decoyprob(0) min_alt(1))}
 	else stuff "fakour90_irn ammo"
 	("spawn_proj_7" country(usa) type(active) weapon_tag(fakour90_irn_target) decoytype(chaff) decoyprob(0.10) min_alt(10))
 	else stuff "magic2_ammo ammo"

@@ -120,8 +120,8 @@
  ;Бук-М1
  {"buk_m1_ukr" {fore -0.11} ("v_explicit" c(900) sc(270) g(buk) b(ppo_ua_hqcar) brig(ppo_ua) s(ukr)  i(9676) cw(0) cp(45) t(all_nz) c1(buk_m1) n(2)  n1(tankman:3)  ) {content "buk_m1 ( mp2/ukr/tankman:3 )"} }
 
- ;Стинг: два оператора, станция управления и антенна
- {"sting_ukr" {fore 1} ("v_explicit" c(500) sc(90) g(sting_ukr) b(ppo_ua_hqcar) brig(ppo_ua) s(ukr)  i(9681) cw(0) cp(5) t(all_nz nobot) c1(drone_station_ukr) n(2) n1(sting_operator:2) ) {content "drone_station_ukr ( mp2/ukr/sting_operator:1 ) drone_antenna_ukr ( mp2/ukr/sting_operator:1 )"} }
+ ;Стинг: оператор и споттер на Хайлюксе, станция и антенна в машине
+ {"sting_ukr" {fore 1} ("v_explicit" c(500) sc(90) g(sting_ukr) b(ppo_ua_hqcar) brig(ppo_ua) s(ukr)  i(9681) cw(0) cp(5) t(all_nz nobot) c1(toyota_hilux_sting_ukr) n(2) n1(sting_operator:1) n2(sting_spotter:1) ) {content "toyota_hilux_sting_ukr ( mp2/ukr/sting_operator:1 mp2/ukr/sting_spotter:1 )"} }
 
  ;МиГ-29 против дронов, шесть Р-73
  {"mig-29s_r73_ukr" {fore -1.4} ("v_explicit" c(400) sc(230) g(air_mig29_ppo_ua) b(ppo_ua_hqcar) brig(ppo_ua) s(ukr)  i(9679) cw(0) cp(40) t(all_nz) c1(mig-29s_r73_ukr) n(1) n1(pilot:1) ) {content "mig-29s_r73_ukr ( mp2/ukr/pilot:1 )"} }
@@ -305,8 +305,8 @@
  ;Bradley с ДШВ
  {"m2a2_ods_ukr_ifv" {fore 0} ("v_explicit" c(300) sc(140) g(mobshtorm)  b(sso_ua_hqcar) brig(sso_ua) s(ukr)  i(89676) cw(10) cp(25) t(all_nz) c1(m2a2_ods_sa) n(5) n1(tankman:3) n2(dshv_com:1) n3(dshv_rpg:1) n4(dshv_smg:2) n5(dshv_mg:1) n6(dshv_miner:1) n7(dshv_marksman:1) ) {content "m2a2_ods_sa ( mp2/ukr/tankman:3 mp2/ukr/dshv_com:1 mp2/ukr/dshv_rpg:1 mp2/ukr/dshv_smg:2 mp2/ukr/dshv_mg:1 mp2/ukr/dshv_miner:1 mp2/ukr/dshv_marksman:1 )"} }
 
- ;UH-60 с ДШВ
- {"uh60_ukr" {fore 0.0} ("v_explicit" c(420) sc(180) g(uh60_ua88) b(sso_ua_hqcar) brig(sso_ua) s(ukr)  i(1080) cw(0) cp(5) t(all_nz) c1(uh60) n(8) n1(pilot:1) n2(dshv_com:1) n3(dshv_rpg:1) n4(dshv_smg:4) n5(dshv_mg:2) n6(dshv_miner:4) n7(dshv_marksman:2)) {content "uh60 ( mp2/ukr/pilot:1 mp2/ukr/dshv_com:1 mp2/ukr/dshv_rpg:1 mp2/ukr/dshv_smg:4 mp2/ukr/dshv_mg:2 mp2/ukr/dshv_miner:4 mp2/ukr/dshv_marksman:2 )"} }
+ ;UH-60 ГУР без пулемётов, с группой ГУР
+ {"uh60_ukr" {fore 0.0} ("v_explicit" c(420) sc(180) g(uh60_ua88) b(sso_ua_hqcar) brig(sso_ua) s(ukr)  i(1080) cw(0) cp(5) t(all_nz) c1(uh60_gur_ukr) n(5) n1(pilot:1) n2(gur_com:1) n3(gur_smg:4) n4(gur_smg2:3) n5(gur_sniper:2)) {content "uh60_gur_ukr ( mp2/ukr/pilot:1 mp2/ukr/gur_com:1 mp2/ukr/gur_smg:4 mp2/ukr/gur_smg2:3 mp2/ukr/gur_sniper:2 )"} }
 
  ;Challenger 2
  {"challenger_2_ukr" {fore -1.0} ("v_explicit" c(600) sc(120) g(newua) b(sso_ua_hqcar) brig(sso_ua) s(ukr) i(21010) cw(0) cp(50) t(all_nz) c1(challenger_2) n(1) n1(tankman:4)) {content "challenger_2 ( mp2/ukr/tankman:4 )"} }

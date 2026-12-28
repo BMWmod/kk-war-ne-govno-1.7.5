@@ -263,6 +263,8 @@
 				{"sso_sniper" "<c(FFFFFF)>Снайпер ССО</c>"}
 				{"sso_at" "<c(FFFFFF)>Оператор ССО с NLAW</c>"}
 				{"gur_com" "<c(FFFFFF)>Командир группы ГУР</c>"}
+				{"sting_operator" "<c(FFFFFF)>Оператор «Стинга»</c>"}
+				{"sting_spotter" "<c(FFFFFF)>Споттер «Стинга»</c>"}
 				{"gur_smg" "<c(FFFFFF)>Разведчик-подрывник ГУР</c>"}
 				{"gur_smg2" "<c(FFFFFF)>Разведчик ГУР</c>"}
 				{"gur_sniper" "<c(FFFFFF)>Снайпер ГУР</c>"}

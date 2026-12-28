@@ -1,5 +1,6 @@
-; One station with an operator at it flies one FPV drone. A thrown drone has the tag fpv_new (custom3.inc); the nearest free manned station (prop drone_station) of the same player within 150 m takes it,
+; One station with an operator at it flies one drone. A thrown drone has the tag fpv_new, a Sting sting_new (custom3.inc); the nearest free manned station of its kind (prop drone_station, sting_station) of the same player within 100 m takes it,
 ; both get the tag fpv_pair<n>. Without such a station, or 5 s after the man has left it, the drone gets fpv_refused and falls as an item. The station is free again 3 s after its drone is gone.
+; Range on every map: about 100 m around the manned station (115 m straight to the drone, which flies 40 .. 70 m high), 300 m ahead of a directional aerial (150 m around its point, prop fpv_beam), 250 m around an aerial of the Sting (tag fpv_aerial_up); 4 s outside: the drone falls.
 ; Written by _build/carriers.py ; included by the second line of every match map.
 {Helpers
 	{triggers
@@ -50,7 +51,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -128,6 +129,131 @@
 				{"trigger" {name "service/fpv_operator/assign0"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting0"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "0"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "0"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "0"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "0"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "0"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "0"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "0"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting0"}}
+			}
+		}
 		{"service/fpv_operator/assign1"
 			{autoreset}
 			{condition
@@ -175,7 +301,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -253,6 +379,131 @@
 				{"trigger" {name "service/fpv_operator/assign1"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting1"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "1"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "1"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "1"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "1"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "1"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "1"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "1"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting1"}}
+			}
+		}
 		{"service/fpv_operator/assign2"
 			{autoreset}
 			{condition
@@ -300,7 +551,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -378,6 +629,131 @@
 				{"trigger" {name "service/fpv_operator/assign2"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting2"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "2"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "2"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "2"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "2"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "2"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "2"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "2"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting2"}}
+			}
+		}
 		{"service/fpv_operator/assign3"
 			{autoreset}
 			{condition
@@ -425,7 +801,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -503,6 +879,131 @@
 				{"trigger" {name "service/fpv_operator/assign3"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting3"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "3"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "3"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "3"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "3"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "3"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "3"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "3"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting3"}}
+			}
+		}
 		{"service/fpv_operator/assign4"
 			{autoreset}
 			{condition
@@ -550,7 +1051,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -628,6 +1129,131 @@
 				{"trigger" {name "service/fpv_operator/assign4"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting4"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "4"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "4"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "4"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "4"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "4"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "4"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "4"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting4"}}
+			}
+		}
 		{"service/fpv_operator/assign5"
 			{autoreset}
 			{condition
@@ -675,7 +1301,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -753,6 +1379,131 @@
 				{"trigger" {name "service/fpv_operator/assign5"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting5"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "5"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "5"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "5"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "5"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "5"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "5"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "5"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting5"}}
+			}
+		}
 		{"service/fpv_operator/assign6"
 			{autoreset}
 			{condition
@@ -800,7 +1551,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -878,6 +1629,131 @@
 				{"trigger" {name "service/fpv_operator/assign6"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting6"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "6"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "6"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "6"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "6"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "6"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "6"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "6"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting6"}}
+			}
+		}
 		{"service/fpv_operator/assign7"
 			{autoreset}
 			{condition
@@ -925,7 +1801,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -1003,6 +1879,131 @@
 				{"trigger" {name "service/fpv_operator/assign7"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting7"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "7"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "7"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "7"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "7"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "7"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "7"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "7"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting7"}}
+			}
+		}
 		{"service/fpv_operator/assign8"
 			{autoreset}
 			{condition
@@ -1050,7 +2051,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -1128,6 +2129,131 @@
 				{"trigger" {name "service/fpv_operator/assign8"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting8"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "8"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "8"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "8"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "8"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "8"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "8"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "8"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting8"}}
+			}
+		}
 		{"service/fpv_operator/assign9"
 			{autoreset}
 			{condition
@@ -1175,7 +2301,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -1253,6 +2379,131 @@
 				{"trigger" {name "service/fpv_operator/assign9"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting9"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "9"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "9"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "9"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "9"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "9"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "9"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "9"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting9"}}
+			}
+		}
 		{"service/fpv_operator/assign10"
 			{autoreset}
 			{condition
@@ -1300,7 +2551,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -1378,6 +2629,131 @@
 				{"trigger" {name "service/fpv_operator/assign10"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting10"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "10"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "10"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "10"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "10"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "10"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "10"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "10"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting10"}}
+			}
+		}
 		{"service/fpv_operator/assign11"
 			{autoreset}
 			{condition
@@ -1425,7 +2801,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -1503,6 +2879,131 @@
 				{"trigger" {name "service/fpv_operator/assign11"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting11"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "11"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "11"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "11"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "11"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "11"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "11"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "11"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting11"}}
+			}
+		}
 		{"service/fpv_operator/assign12"
 			{autoreset}
 			{condition
@@ -1550,7 +3051,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -1628,6 +3129,131 @@
 				{"trigger" {name "service/fpv_operator/assign12"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting12"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "12"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "12"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "12"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "12"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "12"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "12"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "12"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting12"}}
+			}
+		}
 		{"service/fpv_operator/assign13"
 			{autoreset}
 			{condition
@@ -1675,7 +3301,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -1753,6 +3379,131 @@
 				{"trigger" {name "service/fpv_operator/assign13"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting13"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "13"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "13"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "13"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "13"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "13"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "13"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "13"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting13"}}
+			}
+		}
 		{"service/fpv_operator/assign14"
 			{autoreset}
 			{condition
@@ -1800,7 +3551,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -1878,6 +3629,131 @@
 				{"trigger" {name "service/fpv_operator/assign14"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting14"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "14"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "14"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "14"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "14"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "14"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "14"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "14"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting14"}}
+			}
+		}
 		{"service/fpv_operator/assign15"
 			{autoreset}
 			{condition
@@ -1925,7 +3801,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -2003,6 +3879,131 @@
 				{"trigger" {name "service/fpv_operator/assign15"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting15"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "15"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "15"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "15"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "15"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "15"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "15"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "15"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting15"}}
+			}
+		}
 		{"service/fpv_operator/assign16"
 			{autoreset}
 			{condition
@@ -2050,7 +4051,7 @@
 										{exclude {tag {tag fpv_busy}}}
 									}
 							}
-							{distance 150}
+							{distance 100}
 						}
 						{"entity_state"
 							{selector
@@ -2128,6 +4129,131 @@
 				{"trigger" {name "service/fpv_operator/assign16"}}
 			}
 		}
+		{"service/fpv_operator/assign_sting16"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag sting_new}}}
+								{include {prop {prop smalluav_fpv}} {player {player "16"}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_now}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag sting_new}}}
+										{include {prop {prop smalluav_fpv}} {player {player "16"}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop sting_station}} {state {state operatable}} {player {player "16"}}}
+										{exclude {tag {tag fpv_busy}}}
+									}
+							}
+							{distance 100}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "16"}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{include {prop {prop sting_station}} {state {state operatable}} {player {player "16"}}}
+												{exclude {tag {tag fpv_busy}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_now}
+							{tag_remove sting_new}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop sting_station}} {state {state operatable}} {player {player "16"}}}
+									{exclude {tag {tag fpv_busy}}}
+								}
+								{sort
+									{type entity}
+									{entity
+											{source advanced}
+											{ignore_captured_by_user 0}
+											{group
+												{select {tag {tag fpv_now}}}
+											}
+									}
+								}
+								{amount 1}
+							}
+							{tag_add fpv_me}
+						}
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_me}}}
+								}
+							}
+							{tag_add fpv_busy}
+						}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag sting_new}}}
+									{include {prop {prop smalluav_fpv}} {player {player "16"}}}
+								}
+							}
+							{tag_add fpv_refused}
+							{tag_remove sting_new}
+						}
+					}
+				}
+				{"delay" {time 0.1}}
+				{"trigger" {name "service/fpv_operator/assign_sting16"}}
+			}
+		}
 		{"service/fpv_operator/pair1"
 			{autoreset}
 			{condition
@@ -2190,7 +4316,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair1}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -2214,7 +4340,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair1}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -2225,7 +4351,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair1}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair1}
@@ -2254,7 +4380,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair1}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -2271,7 +4398,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair1}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -2356,7 +4484,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair2}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -2380,7 +4508,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair2}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -2391,7 +4519,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair2}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair2}
@@ -2420,7 +4548,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair2}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -2437,7 +4566,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair2}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -2522,7 +4652,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair3}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -2546,7 +4676,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair3}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -2557,7 +4687,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair3}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair3}
@@ -2586,7 +4716,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair3}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -2603,7 +4734,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair3}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -2688,7 +4820,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair4}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -2712,7 +4844,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair4}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -2723,7 +4855,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair4}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair4}
@@ -2752,7 +4884,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair4}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -2769,7 +4902,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair4}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -2854,7 +4988,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair5}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -2878,7 +5012,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair5}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -2889,7 +5023,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair5}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair5}
@@ -2918,7 +5052,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair5}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -2935,7 +5070,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair5}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -3020,7 +5156,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair6}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3044,7 +5180,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair6}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -3055,7 +5191,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair6}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair6}
@@ -3084,7 +5220,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair6}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3101,7 +5238,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair6}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -3186,7 +5324,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair7}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3210,7 +5348,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair7}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -3221,7 +5359,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair7}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair7}
@@ -3250,7 +5388,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair7}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3267,7 +5406,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair7}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -3352,7 +5492,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair8}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3376,7 +5516,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair8}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -3387,7 +5527,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair8}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair8}
@@ -3416,7 +5556,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair8}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3433,7 +5574,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair8}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -3518,7 +5660,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair9}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3542,7 +5684,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair9}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -3553,7 +5695,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair9}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair9}
@@ -3582,7 +5724,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair9}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3599,7 +5742,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair9}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -3684,7 +5828,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair10}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3708,7 +5852,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair10}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -3719,7 +5863,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair10}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair10}
@@ -3748,7 +5892,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair10}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3765,7 +5910,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair10}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -3850,7 +5996,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair11}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3874,7 +6020,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair11}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -3885,7 +6031,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair11}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair11}
@@ -3914,7 +6060,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair11}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -3931,7 +6078,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair11}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -4016,7 +6164,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair12}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4040,7 +6188,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair12}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -4051,7 +6199,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair12}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair12}
@@ -4080,7 +6228,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair12}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4097,7 +6246,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair12}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -4182,7 +6332,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair13}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4206,7 +6356,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair13}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -4217,7 +6367,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair13}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair13}
@@ -4246,7 +6396,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair13}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4263,7 +6414,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair13}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -4348,7 +6500,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair14}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4372,7 +6524,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair14}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -4383,7 +6535,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair14}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair14}
@@ -4412,7 +6564,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair14}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4429,7 +6582,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair14}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -4514,7 +6668,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair15}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4538,7 +6692,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair15}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -4549,7 +6703,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair15}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair15}
@@ -4578,7 +6732,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair15}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4595,7 +6750,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair15}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -4680,7 +6836,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair16}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4704,7 +6860,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair16}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -4715,7 +6871,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair16}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair16}
@@ -4744,7 +6900,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair16}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4761,7 +6918,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair16}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -4846,7 +7004,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair17}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4870,7 +7028,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair17}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -4881,7 +7039,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair17}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair17}
@@ -4910,7 +7068,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair17}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -4927,7 +7086,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair17}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -5012,7 +7172,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair18}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5036,7 +7196,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair18}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -5047,7 +7207,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair18}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair18}
@@ -5076,7 +7236,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair18}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5093,7 +7254,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair18}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -5178,7 +7340,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair19}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5202,7 +7364,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair19}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -5213,7 +7375,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair19}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair19}
@@ -5242,7 +7404,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair19}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5259,7 +7422,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair19}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -5344,7 +7508,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair20}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5368,7 +7532,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair20}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -5379,7 +7543,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair20}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair20}
@@ -5408,7 +7572,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair20}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5425,7 +7590,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair20}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -5510,7 +7676,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair21}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5534,7 +7700,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair21}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -5545,7 +7711,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair21}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair21}
@@ -5574,7 +7740,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair21}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5591,7 +7758,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair21}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -5676,7 +7844,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair22}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5700,7 +7868,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair22}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -5711,7 +7879,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair22}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair22}
@@ -5740,7 +7908,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair22}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5757,7 +7926,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair22}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -5842,7 +8012,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair23}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5866,7 +8036,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair23}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -5877,7 +8047,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair23}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair23}
@@ -5906,7 +8076,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair23}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -5923,7 +8094,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair23}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -6008,7 +8180,7 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair24}}}
-								{include {prop {prop drone_station}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -6032,7 +8204,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair24}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_busy}
@@ -6043,7 +8215,7 @@
 						{ignore_captured_by_user 0}
 						{group
 							{select {tag {tag fpv_pair24}}}
-							{include {prop {prop drone_station}}}
+							{exclude {prop {prop smalluav_fpv}}}
 						}
 					}
 					{tag_remove fpv_pair24}
@@ -6072,7 +8244,8 @@
 							{ignore_captured_by_user 0}
 							{group
 								{select {tag {tag fpv_pair24}}}
-								{include {prop {prop drone_station}} {state {state operatable}}}
+								{include {state {state operatable}}}
+								{exclude {prop {prop smalluav_fpv}}}
 							}
 						}
 					}
@@ -6089,7 +8262,8 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair24}}}
-									{include {prop {prop drone_station}} {state {state operatable}}}
+									{include {state {state operatable}}}
+									{exclude {prop {prop smalluav_fpv}}}
 								}
 							}
 						}
@@ -6110,6 +8284,3822 @@
 					}
 				}
 				{"trigger" {name "service/fpv_operator/lost24"}}
+			}
+		}
+		{"service/fpv_operator/far1"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair1}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair1}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair1}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair1}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair1}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair1}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair1}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair1}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair1}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair1}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far1"}}
+			}
+		}
+		{"service/fpv_operator/far2"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair2}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair2}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair2}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair2}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair2}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair2}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair2}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair2}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair2}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair2}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far2"}}
+			}
+		}
+		{"service/fpv_operator/far3"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair3}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair3}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair3}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair3}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair3}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair3}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair3}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair3}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair3}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair3}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far3"}}
+			}
+		}
+		{"service/fpv_operator/far4"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair4}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair4}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair4}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair4}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair4}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair4}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair4}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair4}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair4}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair4}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far4"}}
+			}
+		}
+		{"service/fpv_operator/far5"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair5}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair5}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair5}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair5}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair5}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair5}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair5}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair5}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair5}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair5}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far5"}}
+			}
+		}
+		{"service/fpv_operator/far6"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair6}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair6}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair6}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair6}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair6}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair6}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair6}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair6}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair6}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair6}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far6"}}
+			}
+		}
+		{"service/fpv_operator/far7"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair7}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair7}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair7}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair7}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair7}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair7}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair7}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair7}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair7}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair7}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far7"}}
+			}
+		}
+		{"service/fpv_operator/far8"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair8}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair8}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair8}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair8}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair8}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair8}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair8}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair8}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair8}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair8}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far8"}}
+			}
+		}
+		{"service/fpv_operator/far9"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair9}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair9}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair9}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair9}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair9}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair9}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair9}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair9}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair9}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair9}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far9"}}
+			}
+		}
+		{"service/fpv_operator/far10"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair10}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair10}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair10}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair10}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair10}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair10}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair10}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair10}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair10}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair10}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far10"}}
+			}
+		}
+		{"service/fpv_operator/far11"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair11}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair11}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair11}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair11}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair11}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair11}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair11}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair11}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair11}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair11}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far11"}}
+			}
+		}
+		{"service/fpv_operator/far12"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair12}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair12}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair12}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair12}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair12}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair12}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair12}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair12}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair12}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair12}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far12"}}
+			}
+		}
+		{"service/fpv_operator/far13"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair13}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair13}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair13}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair13}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair13}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair13}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair13}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair13}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair13}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair13}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far13"}}
+			}
+		}
+		{"service/fpv_operator/far14"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair14}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair14}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair14}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair14}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair14}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair14}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair14}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair14}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair14}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair14}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far14"}}
+			}
+		}
+		{"service/fpv_operator/far15"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair15}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair15}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair15}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair15}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair15}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair15}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair15}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair15}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair15}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair15}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far15"}}
+			}
+		}
+		{"service/fpv_operator/far16"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair16}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair16}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair16}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair16}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair16}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair16}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair16}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair16}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair16}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair16}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far16"}}
+			}
+		}
+		{"service/fpv_operator/far17"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair17}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair17}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair17}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair17}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair17}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair17}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair17}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair17}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair17}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair17}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far17"}}
+			}
+		}
+		{"service/fpv_operator/far18"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair18}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair18}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair18}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair18}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair18}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair18}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair18}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair18}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair18}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair18}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far18"}}
+			}
+		}
+		{"service/fpv_operator/far19"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair19}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair19}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair19}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair19}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair19}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair19}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair19}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair19}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair19}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair19}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far19"}}
+			}
+		}
+		{"service/fpv_operator/far20"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair20}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair20}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair20}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair20}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair20}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair20}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair20}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair20}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair20}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair20}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far20"}}
+			}
+		}
+		{"service/fpv_operator/far21"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair21}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair21}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair21}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair21}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair21}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair21}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair21}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair21}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair21}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair21}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far21"}}
+			}
+		}
+		{"service/fpv_operator/far22"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair22}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair22}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair22}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair22}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair22}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair22}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair22}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair22}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair22}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair22}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far22"}}
+			}
+		}
+		{"service/fpv_operator/far23"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair23}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair23}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair23}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair23}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair23}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair23}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair23}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair23}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair23}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair23}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far23"}}
+			}
+		}
+		{"service/fpv_operator/far24"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3 & !4"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{select {tag {tag fpv_pair24}}}
+								{include {prop {prop smalluav_fpv}}}
+							}
+						}
+					}
+					{"2.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair24}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair24}}}
+									{exclude {prop {prop smalluav_fpv}}}
+								}
+						}
+						{distance 115}
+					}
+					{"3.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair24}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop fpv_beam}} {state {state operatable}}}
+								}
+						}
+						{distance 150}
+					}
+					{"4.near"
+						{units
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair24}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+						}
+						{near_to
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_aerial_up}}}
+								}
+						}
+						{distance 250}
+					}
+				}
+			}
+			{actions
+				{"delay" {time 4}}
+				{"switch"
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair24}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair24}}}
+										{exclude {prop {prop smalluav_fpv}}}
+									}
+							}
+							{distance 115}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair24}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop fpv_beam}} {state {state operatable}}}
+									}
+							}
+							{distance 150}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"case"
+						{condition
+							{type near}
+							{units
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_pair24}}}
+										{include {prop {prop smalluav_fpv}}}
+									}
+							}
+							{near_to
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{select {tag {tag fpv_aerial_up}}}
+									}
+							}
+							{distance 250}
+						}
+						{"delay" {time 0.1}}
+					}
+					{"default"
+						{"entity_state"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_pair24}}}
+									{include {prop {prop smalluav_fpv}}}
+								}
+							}
+							{tag_add fpv_refused}
+						}
+					}
+				}
+				{"trigger" {name "service/fpv_operator/far24"}}
 			}
 		}
 	}

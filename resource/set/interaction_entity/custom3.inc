@@ -203,23 +203,58 @@
 		}
 	}
 }
-{"drone_antenna_fpv_ukr"	;the link point lives and dies with the aerial, and is off while the aerial is carried or lies in a car
+(define "hand_fold"	;the station is shut and bare while a man holds it as a thing taken from a car
+	{on spawn {call "hand_check"}}
+	{on "hand_check"
+		{if linked {if not tagged "in_hand" {tags add "in_hand"} {ani_play "inhand"}} else tagged "in_hand" {tags remove "in_hand"} {ani_play "unhand"}}
+		{delay 0.4 {call "hand_check"}}
+	}
+)
+{"drone_antenna_fpv_ukr"	;its link point 150 m ahead is off while the aerial is carried, lies in a car or is destroyed
 	{on spawn {call "aerial_check"}}
 	{on "aerial_check"
+		{if linked {if not tagged "in_hand" {tags add "in_hand"} {ani_play "inhand"}} else tagged "in_hand" {tags remove "in_hand"} {ani_play "unhand"}}
 		{if linked {with_linked_entity "beam" {auto_operatable 0}}
-			else operatable {with_linked_entity "beam" {auto_operatable 1}}
+			else tagged "destroyed" {with_linked_entity "beam" {auto_operatable 0}}
+			else crew_in_place "driver" {with_linked_entity "beam" {auto_operatable 0}}
+			else {with_linked_entity "beam" {auto_operatable 1}}
 		}
-		{delay 0.7 {call "aerial_check"}}
+		{delay 0.4 {call "aerial_check"}}
 	}
-	{on operatable off {with_linked_entity "beam" {auto_operatable 0}}}
 }
-{"drone_antenna_ukr"	;no link while it is carried or lies in a car
+{"drone_antenna_ukr"	;the tag is the link for /map/fpv_operators.inc: none while the aerial is carried, lies in a car or is destroyed
 	{on spawn {call "aerial_check"}}
 	{on "aerial_check"
-		{if linked {auto_operatable 0} else tagged "destroyed" {auto_operatable 0} else {auto_operatable 1}}
-		{delay 0.7 {call "aerial_check"}}
+		{if linked {if not tagged "in_hand" {tags add "in_hand"} {ani_play "inhand"}} else tagged "in_hand" {tags remove "in_hand"} {ani_play "unhand"}}
+		{if linked {tags remove "fpv_aerial_up"}
+			else tagged "destroyed" {tags remove "fpv_aerial_up"}
+			else crew_in_place "driver" {tags remove "fpv_aerial_up"}
+			else {tags add "fpv_aerial_up"}
+		}
+		{delay 0.4 {call "aerial_check"}}
 	}
 }
+{"drone_station_ukr" ("hand_fold")}
+{"drone_station_fpv" ("hand_fold")}
+{"sting_ukr"	;one station of the Sting flies one drone, see /map/fpv_operators.inc
+	{on spawn
+		{tags add "sting_new"}
+		{call "fpv_check"}
+	}
+	{on "fpv_check"
+		{if tagged "fpv_refused" {spawn "sting_ammo" "basis" x {impulse up 0.3 com}} {delete}}
+		{delay 1 {call "fpv_check"}}
+	}
+}
+;what the Sting may hunt: drones of every size, no aeroplane and no helicopter
+{"vision_lev_UAV" {on spawn {tags add "sting_prey"}}}
+{"vision_lev_small_UAV" {on spawn {tags add "sting_prey"}}}
+{"vision_lev_drone_UAV" {on spawn {tags add "sting_prey"}}}
+;map.info of some maps ({texMod desert}, {texMod winter}, {texMod 2}) repaints everything bought there; these keep the coat of Ukraine
+{"mi-24p_ukr" {on spawn {delay 0.2 {tex_mod "ukr"}}}}
+{"mi17_b8_ukr" {on spawn {delay 0.2 {tex_mod "ukr"}}}}
+{"mig-29s_r73_ukr" {on spawn {delay 0.2 {tex_mod "ukraine"}}}}
+{"mig-29s_aasm_ukr" {on spawn {delay 0.2 {tex_mod "ukraine"}}}}
 {"fpv_drone"	;flies only with an operator at the station, see /map/fpv_operators.inc
 	{on spawn
 		{tags add "fpv_new"}

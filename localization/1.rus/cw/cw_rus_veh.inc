@@ -235,8 +235,10 @@
    {"f-16c_antirad_ukr"								    "<c(FFFFFF)e(shadow)>Ф-16 ПРР</c>"}
    {"sting_ukr" "<c(FFFFFF)e(shadow)>Дрон-перехватчик «Стинг»</c>"}
    {"sting_carrier" "<c(FFFFFF)e(shadow)>Дрон-перехватчик «Стинг»</c>"}
-   {"drone_station_ukr" "<c(FFFFFF)e(shadow)>Станция управления дронами</c>"}
-   {"drone_antenna_ukr" "<c(FFFFFF)e(shadow)>Антенна управления дронами</c>"}
+   {"drone_station_ukr" "<c(FFFFFF)e(shadow)>Станция управления «Стинг»</c>"}
+   {"toyota_hilux_sting_ukr" "<c(FFFFFF)e(shadow)>Toyota Hilux расчёта «Стинг»</c>"}
+   {"uh60_gur_ukr" "<c(FFFFFF)e(shadow)>UH-60 Black Hawk ГУР</c>"}
+   {"drone_antenna_ukr" "<c(FFFFFF)e(shadow)>Антенна «Стинг»</c>"}
    {"alba_hilux_fpv" "<c(FFFFFF)e(shadow)>Toyota Hilux расчёта FPV</c>"}
    {"toyota_hilux_fpv_irn" "<c(FFFFFF)e(shadow)>Toyota Hilux расчёта FPV</c>"}
    {"land_rover_snatch_fpv" "<c(FFFFFF)e(shadow)>Land Rover Wolf расчёта FPV</c>"}
@@ -316,7 +318,7 @@
 
    ;Авиация
    {"su-25sm_support_light_ukr"								    "<c(FFFFFF)e(shadow)>Су-25 поддержки лёгкий</c>"}
-   {"uh60_ukr"								    "<c(FFFFFF)e(shadow)>Отделение ДШВ на UH-60 Black Hawk</c>"}
+   {"uh60_ukr"								    "<c(FFFFFF)e(shadow)>Группа ГУР на UH-60 Black Hawk</c>"}
 
    ;Спец очки
    {"f-16c_strike_ukr88"								    "<c(FFFFFF)e(shadow)>Су-24М со Storm Shadow</c>"}

@@ -1,8 +1,8 @@
-; Ground control station of drones. Prop "fpv_relay": the map triggers "service/smalluav/fpv/relay_on" keep every FPV drone within 390 m linked while the thing can operate, and this one can only with a man at it
+; Control station of strike FPV drones: flies one drone while a man sits at it. Range and pairing: /map/fpv_operators.inc
 {actor
 	(include "/properties/cannon_mgun_mod.ext")
 	(include "/properties/shadow/tank.inc"  scale(0.3))
-	{props "collectable" "vision_lev03_can" "smalluav_ukr_control" "fpv_relay" "drone_station"}
+	{props "collectable" "vision_lev03_can" "smalluav_ukr_control" "drone_station"}
 	{extender "stuff"
 		{item "drone_station_fpv"}
 	}
@@ -14,7 +14,7 @@
 	}
 	{extender "cannon"
 		{animation
-			{move "mortar_driver_r" ""}
+			{move "walk_2hand" ""}
 			{reload "" "cannon_kpvt_charger"}
 		}
 		{animation
@@ -37,7 +37,7 @@
 			{forward	{end "lie_take_item_begin"}}
 		}
 		{anm "driver"
-			{forward {end "mortar_driver_r"}}
+			{forward {end "walk_2hand"}}
 		}
 		{link "driver" "gunner"}
 	}
@@ -61,4 +61,7 @@
 	}
 
 	{mass 10}
+	{Chassis "human_carrier"	;the pace of a man with a load in his hands
+		{locomotion ("loco_params") {FallSlope 60} {MaxSpeed 8} {StartTime 1} {TurnTime 3} {TurnRadius 1}}
+	}
 }

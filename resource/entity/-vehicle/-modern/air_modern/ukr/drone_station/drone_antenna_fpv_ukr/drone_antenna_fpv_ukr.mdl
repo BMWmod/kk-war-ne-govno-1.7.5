@@ -1,6 +1,8 @@
 {Skeleton
 	{animation
 		{sequence "close" {speed 1}}
+		{sequence "inhand" {speed 1}}
+		{sequence "unhand" {speed 1}}
 	}
 	{bone "basis"
 		{Orientation
@@ -11,13 +13,25 @@
 		{bone "body"
 			{parameters "ID=body;"}
 			{VolumeView "mast.ply"}
-			{bone "topd"
+			{bone "tube2"
 				{parameters "ID=body;"}
-				{VolumeView "topd.ply"}
+				{VolumeView "mast2.ply"}
+				{bone "tube3"
+					{parameters "ID=body;"}
+					{VolumeView "mast3.ply"}
+					{bone "topd"
+						{parameters "ID=body;"}
+						{VolumeView "topd.ply"}
+					}
+				}
+			}
+			{bone "stays"
+				{parameters "ID=body;"}
+				{VolumeView "stays.ply"}
 			}
 		}
 		{bone "beam"
-			{Position 6000	0	60}
+			{Position 3000	0	60}
 		}
 		{bone "gunner"
 			{Matrix34
@@ -56,7 +70,7 @@
 }
 {Volume "part1"
 	{Box 6 9 7}
-	{Bone "body"}
+	{Bone "tube3"}
 	{Position 2.5	-1	85.5}
 }
 {Volume "select"

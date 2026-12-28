@@ -1,6 +1,8 @@
 {Skeleton
 	{animation
 		{sequence "close" {speed 1}}
+		{sequence "inhand" {speed 1}}
+		{sequence "unhand" {speed 1}}
 	}
 	{bone "basis"
 		{Orientation
@@ -26,6 +28,16 @@
 					3.82	0	3.5
 				}
 				{VolumeView "lid.ply"}
+			}
+			{bone "sticks"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.939693	-0.34202	0
+					0.34202	0.939693	0
+					0	0	1
+					10.3332	-15.4669	0
+				}
+				{VolumeView "sticks.ply"}
 			}
 		}
 		{bone "kit"
