@@ -223,6 +223,7 @@
 				{"ukr_rpgua" "<c(FFFFFF)>Гранатомётчик ТРО</c>"}
 				{"ukr_rpghelpua" "<c(FFFFFF)>Помощник гранатомётчика ТРО</c>"}
 				{"ukr_sniperua" "<c(FFFFFF)>Снайпер ТРО</c>"}
+				{"ukr_tro_mosin" "<c(FFFFFF)>Доброволец ТРО с винтовкой Мосина</c>"}
 				{"ukr_at" "<c(FFFFFF)>Гранатомётчик с RGW-90</c>"}
 				{"ukr_srochnik" "<c(FFFFFF)>Срочник</c>"}
 				{"ukr_srochnik2" "<c(FFFFFF)>Срочник</c>"}
