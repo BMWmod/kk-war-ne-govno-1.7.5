@@ -41,6 +41,14 @@
 	("ERA_element" args 34) ("ERA_element" args 35) ("ERA_element" args 36) ("ERA_element" args 37) ("ERA_element" args 38) ("ERA_element" args 39) ("ERA_element" args 40) ("ERA_element" args 41)
 	("ERA_element" args 42) ("ERA_element" args 43) ("ERA_element" args 44) ("ERA_element" args 45) ("ERA_element" args 46) ("ERA_element" args 47) ("ERA_element" args 48) ("ERA_element" args 49)
 	("ERA_element" args 50) ("ERA_element" args 51) ("ERA_element" args 52) ("ERA_element" args 53) ("ERA_element" args 54) ("ERA_element" args 55) ("ERA_element" args 56) ("ERA_element" args 57)
+	{volume "d_a18" {thickness {left 180} {right 1}}} {volume "comp_d_a18" {thickness {left 150} {right 290}}}
+	{volume "d_a19" {thickness {left 180} {right 1}}} {volume "comp_d_a19" {thickness {left 150} {right 290}}}
+	{volume "d_a20" {thickness {left 180} {right 1}}} {volume "comp_d_a20" {thickness {left 150} {right 290}}}
+	{volume "d_a21" {thickness {left 180} {right 1}}} {volume "comp_d_a21" {thickness {left 150} {right 290}}}
+	{volume "d_a22" {thickness {right 180} {left 1}}} {volume "comp_d_a22" {thickness {right 150} {left 290}}}
+	{volume "d_a23" {thickness {right 180} {left 1}}} {volume "comp_d_a23" {thickness {right 150} {left 290}}}
+	{volume "d_a24" {thickness {right 180} {left 1}}} {volume "comp_d_a24" {thickness {right 150} {left 290}}}
+	{volume "d_a25" {thickness {right 180} {left 1}}} {volume "comp_d_a25" {thickness {right 150} {left 290}}}
 	{armor
 		{setting "d_a_front"
 			{thickness 75}
@@ -62,10 +70,11 @@
 				"comp_d_a17"
 			}
 		}
-		;against sabots 135 mm instead of 40 (2026-12-28, as the Nizh on the skirts of the Bulat): the front part of the side holds the Mango up to 30 degrees off the bow, before from 17 on pierced.
-		;These boxes look to the bow: first and third number = end faces, second = flat faces. Blast values written out, they stay those of 40 mm
+		;against sabots (2026-12-28, as the Nizh on the skirts of the Bulat): the front part of the side holds the Mango up to 30 degrees off the bow, before (40 mm) from 17 on pierced. These boxes look to the bow:
+		;first and third number = ends, second = 0, there the {thickness} of each volume above counts (outer face 180, inner face 1: a round that fails at the inner face flies on into the hull as a ricochet).
+		;Composite layer: outer face 150 instead of 290, so that both together stay the 330 mm against shaped charges. Blast values are those of 40 mm
 		{setting "d_a_side"
-			{thickness 400 135 400 135}
+			{thickness 400 0 400 180}
 			{durability {blast {value 480}} {pierce {value 75}}}
 			{threshold {blast {value 40}} {pierce {koef 2} {calibre 6}}}
 			{volumes
@@ -73,7 +82,7 @@
 			}
 		}
 		{setting "comp_d_a_side"
-			{thickness 290}
+			{thickness 290 0 290 290}
 			{durability {blast {koef 12}} {pierce {value 120}}}
 			{threshold {blast {koef 1}} {pierce {koef 2} {calibre 6}}}
 			{volumes

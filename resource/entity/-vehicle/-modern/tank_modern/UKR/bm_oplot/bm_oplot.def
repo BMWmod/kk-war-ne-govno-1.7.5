@@ -70,11 +70,20 @@
 		("aas_armor_component" volumes(apu) thickness(30))
 	}
 
-	;Duplet on the skirts against sabots: 135 mm instead of the 40 of the macro below (2026-12-28, as the Nizh on the skirts of the Bulat): the side holds the Mango up to 30 degrees off the bow, before from 17 on pierced.
-	;The boxes are 39 cm deep and stand end to end, a round passes two or three of them, so the ends (second number) keep 40; only the first box of each row has 300 there. First match wins, blast values stay those of 40 mm
+	;Duplet on the skirts against sabots (2026-12-28, as the Nizh on the skirts of the Bulat): the side holds the Mango up to 30 degrees off the bow, before (40 mm of the macro below) from 17 on pierced.
+	;Four numbers = outer face, two ends, underside, 0 = there the {thickness} of each volume counts: top = inner face 1 mm (a round that fails at it flies on into the hull as a ricochet), bottom = upper face.
+	;The boxes are 39 cm deep and stand end to end, a round passes two or three of them, so the ends keep 40; only the end of each row that looks to the bow (right) has 300.
+	;Composite layer: outer face 145 instead of 290, so that both together stay the 330 mm against shaped charges. First match wins, blast values stay those of 40 mm
+	(define "duplet_skirt" {volume "d_a%0" {thickness {top 1} {bottom 185}}})
+	(define "duplet_skirt_first" {volume "d_a%0" {thickness {top 1} {bottom 185} {left 40} {right 300}}})
+	("duplet_skirt" args 9) ("duplet_skirt" args 18) ("duplet_skirt" args 19) ("duplet_skirt" args 20) ("duplet_skirt" args 33) ("duplet_skirt" args 34) ("duplet_skirt" args 35) ("duplet_skirt" args 36)
+	("duplet_skirt" args 40) ("duplet_skirt" args 41) ("duplet_skirt" args 42) ("duplet_skirt" args 43) ("duplet_skirt" args 44) ("duplet_skirt" args 45) ("duplet_skirt" args 46) ("duplet_skirt" args 47)
+	("duplet_skirt" args 48) ("duplet_skirt" args 50) ("duplet_skirt" args 51) ("duplet_skirt" args 52) ("duplet_skirt" args 53) ("duplet_skirt" args 54) ("duplet_skirt" args 59) ("duplet_skirt" args 60)
+	("duplet_skirt" args 62) ("duplet_skirt" args 71) ("duplet_skirt" args 72) ("duplet_skirt" args 73) ("duplet_skirt" args 74) ("duplet_skirt" args 75) ("duplet_skirt" args 76) ("duplet_skirt" args 77)
+	("duplet_skirt_first" args 10) ("duplet_skirt_first" args 39) ("duplet_skirt_first" args 49) ("duplet_skirt_first" args 61)
 	{armor
 		{setting "d_a_skirt_first"
-			{thickness 135 300 135 135}
+			{thickness 185 0 185 0}
 			{durability {blast {value 480}} {pierce {value 75}}}
 			{threshold {blast {value 40}} {pierce {koef 2} {calibre 6}}}
 			{volumes
@@ -82,7 +91,7 @@
 			}
 		}
 		{setting "d_a_skirt"
-			{thickness 135 40 135 135}
+			{thickness 185 40 185 0}
 			{durability {blast {value 480}} {pierce {value 75}}}
 			{threshold {blast {value 40}} {pierce {koef 2} {calibre 6}}}
 			{volumes
@@ -90,6 +99,18 @@
 				"d_a40" "d_a41" "d_a42" "d_a43" "d_a44" "d_a45" "d_a46" "d_a47"
 				"d_a48" "d_a50" "d_a51" "d_a52" "d_a53" "d_a54" "d_a59" "d_a60"
 				"d_a62" "d_a71" "d_a72" "d_a73" "d_a74" "d_a75" "d_a76" "d_a77"
+			}
+		}
+		{setting "comp_d_a_skirt"
+			{thickness 145 290 290 290}
+			{durability {blast {koef 12}} {pierce {value 120}}}
+			{threshold {blast {koef 1}} {pierce {koef 2} {calibre 6}}}
+			{volumes
+				"comp_d_a9" "comp_d_a10" "comp_d_a18" "comp_d_a19" "comp_d_a20" "comp_d_a33" "comp_d_a34" "comp_d_a35"
+				"comp_d_a36" "comp_d_a39" "comp_d_a40" "comp_d_a41" "comp_d_a42" "comp_d_a43" "comp_d_a44" "comp_d_a45"
+				"comp_d_a46" "comp_d_a47" "comp_d_a48" "comp_d_a49" "comp_d_a50" "comp_d_a51" "comp_d_a52" "comp_d_a53"
+				"comp_d_a54" "comp_d_a59" "comp_d_a60" "comp_d_a61" "comp_d_a62" "comp_d_a71" "comp_d_a72" "comp_d_a73"
+				"comp_d_a74" "comp_d_a75" "comp_d_a76" "comp_d_a77"
 			}
 		}
 	}
