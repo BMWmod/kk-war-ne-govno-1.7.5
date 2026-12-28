@@ -62,10 +62,12 @@
 				"comp_d_a17"
 			}
 		}
+		;against sabots 135 mm instead of 40 (2026-12-28, as the Nizh on the skirts of the Bulat): the front part of the side holds the Mango up to 30 degrees off the bow, before from 17 on pierced.
+		;These boxes look to the bow: first and third number = end faces, second = flat faces. Blast values written out, they stay those of 40 mm
 		{setting "d_a_side"
-			{thickness 40}
-			{durability {blast {koef 12}} {pierce {value 75}}}
-			{threshold {blast {koef 1}} {pierce {koef 2} {calibre 6}}}
+			{thickness 400 135 400 135}
+			{durability {blast {value 480}} {pierce {value 75}}}
+			{threshold {blast {value 40}} {pierce {koef 2} {calibre 6}}}
 			{volumes
 				"d_a18" "d_a19" "d_a20" "d_a21" "d_a22" "d_a23" "d_a24" "d_a25"
 			}

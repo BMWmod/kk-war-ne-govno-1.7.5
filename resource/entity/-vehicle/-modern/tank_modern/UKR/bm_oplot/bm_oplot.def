@@ -70,6 +70,29 @@
 		("aas_armor_component" volumes(apu) thickness(30))
 	}
 
+	;Duplet on the skirts against sabots: 135 mm instead of the 40 of the macro below (2026-12-28, as the Nizh on the skirts of the Bulat): the side holds the Mango up to 30 degrees off the bow, before from 17 on pierced.
+	;The boxes are 39 cm deep and stand end to end, a round passes two or three of them, so the ends (second number) keep 40; only the first box of each row has 300 there. First match wins, blast values stay those of 40 mm
+	{armor
+		{setting "d_a_skirt_first"
+			{thickness 135 300 135 135}
+			{durability {blast {value 480}} {pierce {value 75}}}
+			{threshold {blast {value 40}} {pierce {koef 2} {calibre 6}}}
+			{volumes
+				"d_a10" "d_a39" "d_a49" "d_a61"
+			}
+		}
+		{setting "d_a_skirt"
+			{thickness 135 40 135 135}
+			{durability {blast {value 480}} {pierce {value 75}}}
+			{threshold {blast {value 40}} {pierce {koef 2} {calibre 6}}}
+			{volumes
+				"d_a9" "d_a18" "d_a19" "d_a20" "d_a33" "d_a34" "d_a35" "d_a36"
+				"d_a40" "d_a41" "d_a42" "d_a43" "d_a44" "d_a45" "d_a46" "d_a47"
+				"d_a48" "d_a50" "d_a51" "d_a52" "d_a53" "d_a54" "d_a59" "d_a60"
+				"d_a62" "d_a71" "d_a72" "d_a73" "d_a74" "d_a75" "d_a76" "d_a77"
+			}
+		}
+	}
 	("d_a_Duplet")
 
 	{extender "shield"
