@@ -255,6 +255,12 @@
 {"mi17_b8_ukr" {on spawn {delay 0.2 {tex_mod "ukr"}}}}
 {"mig-29s_r73_ukr" {on spawn {delay 0.2 {tex_mod "ukraine"}}}}
 {"mig-29s_aasm_ukr" {on spawn {delay 0.2 {tex_mod "ukraine"}}}}
+;no German crosses on the machines of Ukraine, on sand and snow either
+{"leopard_2a6_dz" {on spawn {delay 0.2 {tex_mod "bez_hresta"}}}}
+{"marder_1a3_ukr" {on spawn {delay 0.2 {tex_mod "bez_hresta"}}}}
+{"gepard_ua" {on spawn {delay 0.2 {tex_mod "bez_hresta"}}}}
+{"pzh2000_ua" {on spawn {delay 0.2 {tex_mod "bez_hresta"}}}}
+{"fennek_ukr" {on spawn {delay 0.2 {tex_mod "bez_hresta"}}}}
 {"fpv_drone"	;flies only with an operator at the station, see /map/fpv_operators.inc
 	{on spawn
 		{tags add "fpv_new"}
