@@ -246,7 +246,7 @@
 	}
 	{on "fpv_check"
 		{if tagged "fpv_refused" {spawn "sting_ammo" "basis" x {impulse up 0.3 com}} {delete}}
-		{delay 1 {call "fpv_check"}}
+		{delay 0.3 {call "fpv_check"}}
 	}
 }
 ;what the Sting may hunt: drones of every size, no aeroplane and no helicopter
@@ -271,7 +271,7 @@
 	}
 	{on "fpv_check"
 		{if tagged "fpv_refused" {spawn "fpv_drone_ammo" "basis" x {impulse up 0.3 com}} {delete}}
-		{delay 1 {call "fpv_check"}}
+		{delay 0.3 {call "fpv_check"}}
 	}
 }
 {"fpv_drone120"	;flies only with an operator at the station, see /map/fpv_operators.inc
@@ -281,7 +281,7 @@
 	}
 	{on "fpv_check"
 		{if tagged "fpv_refused" {spawn "fpv_drone120_ammo" "basis" x {impulse up 0.3 com}} {delete}}
-		{delay 1 {call "fpv_check"}}
+		{delay 0.3 {call "fpv_check"}}
 	}
 }
 {"sting_ammo"				{on "onThrow"	        {spawn "sting_ukr" 		"root" dir_velocity no_normal}					{delete}	    }	}

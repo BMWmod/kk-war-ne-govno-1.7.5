@@ -1,6 +1,6 @@
 ; One station with an operator at it flies one drone. A thrown drone has the tag fpv_new, a Sting sting_new (custom3.inc); the nearest free manned station of its kind (prop drone_station, sting_station) of the same player within 100 m takes it,
-; both get the tag fpv_pair<n>. Without such a station, or 5 s after the man has left it, the drone gets fpv_refused and falls as an item. The station is free again 3 s after its drone is gone.
-; Range on every map: about 100 m around the manned station (115 m straight to the drone, which flies 40 .. 70 m high), 300 m ahead of a directional aerial (150 m around its point, prop fpv_beam), 250 m around an aerial of the Sting (tag fpv_aerial_up), for Sting drones only (prop sting_ukr); 4 s outside: the drone falls.
+; both get the tag fpv_pair<n>. Without such a station, or 1 s after the man has left it, the drone gets fpv_refused and falls as an item. The station is free again 3 s after its drone is gone.
+; Range on every map: about 100 m around the manned station (115 m straight to the drone, which flies 40 .. 70 m high), 300 m ahead of a directional aerial (150 m around its point, prop fpv_beam), 250 m around an aerial of the Sting (tag fpv_aerial_up), for Sting drones only (prop sting_ukr); 2 s outside: the drone falls.
 ; Written by _build/carriers.py ; included by the second line of every match map.
 {Helpers
 	{triggers
@@ -4388,7 +4388,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -4556,7 +4556,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -4724,7 +4724,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -4892,7 +4892,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -5060,7 +5060,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -5228,7 +5228,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -5396,7 +5396,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -5564,7 +5564,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -5732,7 +5732,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -5900,7 +5900,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -6068,7 +6068,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -6236,7 +6236,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -6404,7 +6404,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -6572,7 +6572,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -6740,7 +6740,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -6908,7 +6908,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -7076,7 +7076,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -7244,7 +7244,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -7412,7 +7412,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -7580,7 +7580,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -7748,7 +7748,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -7916,7 +7916,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -8084,7 +8084,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -8252,7 +8252,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 5}}
+				{"delay" {time 1}}
 				{"switch"
 					{"case"
 						{condition
@@ -8359,7 +8359,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -8518,7 +8518,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -8677,7 +8677,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -8836,7 +8836,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -8995,7 +8995,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -9154,7 +9154,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -9313,7 +9313,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -9472,7 +9472,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -9631,7 +9631,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -9790,7 +9790,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -9949,7 +9949,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -10108,7 +10108,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -10267,7 +10267,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -10426,7 +10426,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -10585,7 +10585,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -10744,7 +10744,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -10903,7 +10903,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -11062,7 +11062,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -11221,7 +11221,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -11380,7 +11380,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -11539,7 +11539,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -11698,7 +11698,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -11857,7 +11857,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition
@@ -12016,7 +12016,7 @@
 				}
 			}
 			{actions
-				{"delay" {time 4}}
+				{"delay" {time 2}}
 				{"switch"
 					{"case"
 						{condition

@@ -1,9 +1,9 @@
-; Car of the Sting crew: toyota_hilux_ammo_ukr_v2.def without the supply store, with the folded station, the aerial and eight drones in its box
+; Car of the Sting crew: toyota_hilux_transport_v2.def in the coat of Ukraine, station, aerial and drones in its box
 {entity
 	(include "/properties/car.ext")
 	(include "/properties/shadow/tank.inc"  scale(0.9))
 	(include "/properties/selection/vehicle.inc"  scale(1.1))
-	{mass 1700}
+	{mass 1410}
 	{props "vehicle" "car" "wheeled" "turn_over" "vision_lev02" "-tractor" "toyota"}
 	{PatherId "vehicle.small"}
 	("armor_car_civilian")
@@ -11,36 +11,51 @@
 	("wheel" args "wheell1")
 	("wheel" args "wheelr2")
 	("wheel" args "wheell2")
-	("crew_2_human")
+	("crew_inside")
+	("crew_human" place(driver)	bone(driver)	door(emit1)	animation(driver))
+	("crew_human" place(commander)	bone(commander)	door(emit2)	animation(commander))
 	{extender "enumerator"}
 	{boarder
 		{anm "driver"
 			{forward	{begin	"board_Kubel_driver"} {end "seat_willis_driver"} {base "doorleft"}}
-			{reverse 	{end	"board_Kubel_driver" -1} {base "doorleft" -1}}
+			{reverse 	{end	"board_Kubel_driver" -1} {base "doorleft"}}
 		}
 		{anm "commander"
 			{forward	{begin	"board_Kubel_commander"} {end "seat_willis_passenger"} {base "doorright"}}
-			{reverse 	{end	"board_Kubel_commander" -1} {base "doorright" -1}}
+			{reverse 	{end	"board_Kubel_commander" -1} {base "doorright"}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_LowTank_stand"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_1_hold" 1}}
 		}
 		{anm "pas1"
 			{forward	{begin	"board_Kubel_driver"} {end "seat_willis_passenger"} {base "doorleft"}}
-			{reverse 	{end	"board_Kubel_driver" -1} {base "doorleft" -1}}
+			{reverse 	{end	"board_Kubel_driver" -1} {base "doorleft"}}
 		}
 		{anm "pas2"
 			{forward	{begin	"board_Kubel_commander"} {end "seat_willis_passenger"} {base "doorright"}}
-			{reverse 	{end	"board_Kubel_commander" -1} {base "doorright" -1}}
+			{reverse 	{end	"board_Kubel_commander" -1} {base "doorright"}}
+		}
+		{anm "pas3"
+			{forward	{begin	"board_lowArmor"} {end "seat_passenger"}}
+			{reverse 	{end	"emit_body"}}
 		}
 	}
-	("crew_human" place(seat1)	bone(seat_p1)	door(emit1)	animation(pas1))
-	("crew_human" place(seat2)	bone(seat_p2)	door(emit2)	animation(pas2))
+	("crew_human" place(seat_p01)	bone(seat_p01)	door(emit05)	animation(pas3))
+	("crew_human" place(seat_p02)	bone(seat_p02)	door(emit06)	animation(pas3))
+	("crew_human" place(seat_p06)	bone(seat_p06)	door(emit4)	animation(pas3))
+	("crew_human" place(seat_p08)	bone(seat_p08)	door(emit03)	animation(pas3))
 	{placer
 		{place "driver"		{group "crew"} {visor "driver"}}
-		{place "commander"	{group "crew"} {visor "main"}}
 	}
 	{sensor
 		{visor "driver"
 			{bone "visor1"}
 			{vision "moto_crew"}
+		}		
+		{visor "mgun"
+			{bone "visor2"}
+			{vision "vehicle_top_mgun"}
 		}	
 	}
 	{extender "inventory"
@@ -48,8 +63,8 @@
 			{mask "weapon mgun"}
 		}
 		{Box
-			{Size 12 13}
-			{weight 1500}
+			{Size 15 15}
+			{weight 1800}
 			{item "drone_station_ukr"}
 			{item "drone_antenna_ukr"}
 			{item "sting_drone" 8}
@@ -71,7 +86,7 @@
 	}
 	{props "cwfs_fuel_70"}
 	("two_headlights")
-	{Extension "toyota_hilux_ammo_v2.mdl"}
+	{Extension "toyota_hilux_transport_v2.mdl"}
 	{texmod "ukr"}
 	("missile_aimpoint_wieselsize")
 }

@@ -1,0 +1,72 @@
+; seats of uh60_gur_ukr: pilot and eleven men
+;SDL
+{boarder
+		{anm "driver"
+			{forward	{begin	"board_big-midcar_driver"} {end "seat_driver_car"} {base "doorleft"}}
+			{reverse 	{end	"board_big-midcar_driver" -1} {base "doorleft" -1}}
+		}
+		{anm "left"
+			{forward	{begin	"board_SdKfz251-1"} {end "seat_passenger"} {base "doorcenter"}}
+			{reverse 	{end	"emit_body" 1}{base "doorcenter"}}
+		}
+		{anm "right"
+			{forward	{begin	"board_SdKfz251-1"} {end "seat_passenger"} {base "doorcenter1"}}
+			{reverse 	{end	"emit_body" 1}{base "doorcenter1"}}
+		}
+		{anm "down"
+			{forward {speed 3} {loop "climb_down_rope" 1} {fix_orientation}}
+		}
+		{door "ropel_node5"}
+		{door "roper_node5"}
+		{node "ropel_point1a"}
+		{node "roper_point1a"}
+		{node "emit_ropel"}
+		{node "emit_roper"}
+		{link "ropel_point1a" "ropel_node5"	{anm "down"}}
+		{link "roper_point1a" "roper_node5"	{anm "down"}}
+		{link "emit_ropel"	"ropel_point1a"}
+		{link "emit_roper"	"roper_point1a"}
+}
+(define "crew_human"
+	{placer
+		{place "%place"
+			{group "crew"}
+			{linkbone "%bone"}
+			{turnoff {sensor} {shadow}}
+		}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+	("crew_human" place(driver) bone(driver) door(emit1) animation(driver))
+(define "passenger"
+	{placer
+		{place "%place"
+			{group "passengers"}
+			{linkbone "%bone"}
+			{turnoff {sensor} {shadow}}
+		}
+	}
+	{boarder
+		{link "emit_ropel"	"%place" {anm "left"}}	
+		{link "emit_roper" "%place" {anm "right"}}	
+;		{link "emit3"	"%place" {anm "left"}}	;for CtA only
+;		{link "emit4" "%place" {anm "right"}}	;for CtA only
+	}
+)
+	{placer
+		{place "driver"	{visor "main"}}
+	}
+	("passenger" place(passenger01)	door1(emit3) door2(emit4) bone(seat01))
+	("passenger" place(passenger02)	door1(emit3) door2(emit4) bone(seat02))
+	("passenger" place(passenger03)	door1(emit3) door2(emit4) bone(seat03))
+	("passenger" place(passenger04)	door1(emit3) door2(emit4) bone(seat04))
+	("passenger" place(passenger05)	door1(emit3) door2(emit4) bone(seat05))
+	("passenger" place(passenger06)	door1(emit3) door2(emit4) bone(seat06))
+	("passenger" place(passenger07)	door1(emit3) door2(emit4) bone(seat07))
+	("passenger" place(passenger08)	door1(emit3) door2(emit4) bone(seat08))
+	("passenger" place(passenger09)	door1(emit3) door2(emit4) bone(seat09))
+	("passenger" place(passenger10)	door1(emit3) door2(emit4) bone(seat10))
+	("passenger" place(passenger11)	door1(emit3) door2(emit4) bone(seat11))

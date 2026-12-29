@@ -1508,6 +1508,7 @@
 {"sting_ukr" "<c(FFFF00)>Дрон-перехватчик</c>"}
 {"sting_carrier" "<c(FFFF00)>Дрон-перехватчик</c>"}
 {"drone_station_ukr" "<c(FFFF00)>Наземный пункт управления БПЛА</c>"}
+{"toyota_hilux_fpv_ukr" "<c(FFFF00)>Автомобиль</c>"}
 {"toyota_hilux_sting_ukr" "<c(FFFF00)>Автомобиль</c>"}
 {"uh60_gur_ukr" "<c(FFFF00)>Транспортный вертолёт</c>"}
 {"drone_antenna_ukr" "<c(FFFF00)>Ретранслятор связи с БПЛА</c>"}

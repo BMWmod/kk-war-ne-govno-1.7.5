@@ -236,6 +236,7 @@
    {"sting_ukr" "<c(FFFFFF)e(shadow)>Дрон-перехватчик «Стинг»</c>"}
    {"sting_carrier" "<c(FFFFFF)e(shadow)>Дрон-перехватчик «Стинг»</c>"}
    {"drone_station_ukr" "<c(FFFFFF)e(shadow)>Станция управления «Стинг»</c>"}
+   {"toyota_hilux_fpv_ukr" "<c(FFFFFF)e(shadow)>Toyota Hilux расчёта FPV</c>"}
    {"toyota_hilux_sting_ukr" "<c(FFFFFF)e(shadow)>Toyota Hilux расчёта «Стинг»</c>"}
    {"uh60_gur_ukr" "<c(FFFFFF)e(shadow)>UH-60 Black Hawk ГУР</c>"}
    {"drone_antenna_ukr" "<c(FFFFFF)e(shadow)>Антенна «Стинг»</c>"}

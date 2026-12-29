@@ -14,13 +14,7 @@
 	("wheel" args "wheell2")
 	("crew_inside")
 	("crew_human" place(driver)	bone(driver)	door(emit1)	animation(driver))
-	{placer
-		{place "commander" {group "commander"}}
-	}
-	{boarder
-		{door "emit2"}
-		{link "emit2" "commander" {anm "commander"} {forward putoff} {reverse puton}}
-	}
+	("crew_human" place(commander)	bone(commander)	door(emit2)	animation(commander))
 	{extender "enumerator"}
 	{boarder
 		{anm "driver"
@@ -47,20 +41,6 @@
 			{forward	{begin	"board_lowArmor"} {end "seat_passenger"}}
 			{reverse 	{end	"emit_body"}}
 		}
-	}
-	{placer
-		{place "seat_p1" {group "seat_p1"}}
-	}
-	{boarder
-		{door "emit1"}
-		{link "emit1" "seat_p1" {anm "pas1"} {forward putoff} {reverse puton}}
-	}
-	{placer
-		{place "seat_p2" {group "seat_p2"}}
-	}
-	{boarder
-		{door "emit2"}
-		{link "emit2" "seat_p2" {anm "pas2"} {forward putoff} {reverse puton}}
 	}
 	("crew_human" place(seat_p01)	bone(seat_p01)	door(emit05)	animation(pas3))
 	("crew_human" place(seat_p02)	bone(seat_p02)	door(emit06)	animation(pas3))
