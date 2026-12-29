@@ -258,6 +258,7 @@
 				{"ukr_terminator" "<c(FFFFFF)>Оператор Javelin</c>"}
 				{"stugna_loader" "<c(FFFFFF)>Заряжающий ПТРК Стугна-П</c>"}
 				{"stugna_operator" "<c(FFFFFF)>Оператор ПТРК Стугна-П</c>"}
+				{"leleka_operator" "<c(FFFFFF)>Оператор БПЛА Лелека</c>"}
 				{"ukr_javhelp" "<c(FFFFFF)>Помощник оператора Javelin</c>"}
 				{"sso_com" "<c(FFFFFF)>Командир группы ССО</c>"}
 				{"sso_smg" "<c(FFFFFF)>Оператор ССО</c>"}

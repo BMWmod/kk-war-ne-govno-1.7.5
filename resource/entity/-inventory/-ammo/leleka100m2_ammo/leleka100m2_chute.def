@@ -1,0 +1,15 @@
+{game_entity
+	; the Leleka-100M2 under its parachute (see set/interaction_entity/leleka_ukr.inc)
+	(include "/properties/stuff_small.ext")
+	(include "/properties/shadow/round.inc")
+	{body {proper body sensible} {permit body}}
+	{extender "stuff"	;without it the engine does not let the thing move by physics
+		{item "leleka100m2 ammo"}
+	}
+	{Extension "leleka100m2_chute.mdl"}
+	{Volume "body"
+		{Tags  "body"}
+		{Thickness 2}
+	}
+	{lodclass "vehicle_small"}
+}

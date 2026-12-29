@@ -59,10 +59,8 @@
 
  {"novator_ukr" {fore 1} ("v_explicit" c(600) sc(80) g(270)  b(supl) brig(common) s(ukr)  i(1702) cw(0) cp(5) t(all_nz supply ) n(2) c1(novator) n1(ukr_miner:4)      ) {content "novator ( mp2/ukr/ukr_miner:4 )"} }
 
- ;Оператор БПЛА
- ("squad_with1types_custom" side(ukr) crew_nation(ukr) name(operator_bpla) c(600) g(ukr_bpla)
-  c1(operator_bpla_ukr:1)
-  b(supl) brig(common) t(all_nz inf_irg) cost(60) f(0.6) )
+ ;Лелека-100М2: пункт управления и катапульта, при каждом один оператор; связь - 400 м от занятого пункта (service/leleka в /map/fpv_operators.inc)
+ {"leleka100m2_ukr" {fore 0.6} ("v_explicit" c(600) sc(75) g(ukr_bpla) b(supl) brig(common) s(ukr)  i(1706) cw(0) cp(4) t(all_nz nobot) c1(leleka_gcs_ukr) c2(leleka_catapult_ukr) n(2) n1(leleka_operator:2) ) {content "leleka_gcs_ukr ( mp2/ukr/leleka_operator:1 ) leleka_catapult_ukr ( mp2/ukr/leleka_operator:1 )"} }
 
  ;Корректировщики
  {"spotter" {fore 1} ("v_explicit" c(600) sc(90) g(FPV) b(supl) brig(common) s(ukr)  i(232) cw(0) cp(2) t(all_nz) n(3) c1(toyota_hilux_fpv_ukr) n1(vehicle_supporter:1) n2(spotter:1) n3(fpv_spotter:1) ) {content "toyota_hilux_fpv_ukr ( mp2/ukr/vehicle_supporter:1 mp2/ukr/spotter:1 mp2/ukr/fpv_spotter:1 )"} }

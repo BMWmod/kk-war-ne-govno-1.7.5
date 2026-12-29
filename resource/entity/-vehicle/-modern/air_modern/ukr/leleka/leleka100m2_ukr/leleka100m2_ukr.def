@@ -1,0 +1,71 @@
+{game_entity
+	; Leleka-100M2 (DeViRo), reconnaissance UAV of Ukraine. Launched by leleka_catapult_ukr, flown from leleka_gcs_ukr: the map triggers
+	; service/leleka/* (/map/fpv_operators.inc) cut the link more than 400 m from the nearest manned station of the same player and send the
+	; drone home to the catapult; "return to base" lands it there on its parachute as the item leleka100m2_ammo (set/interaction_entity/leleka_ukr.inc).
+	(include "/properties/airborne_M.ext")
+	{PatherID  "airborne"}
+	(include "/properties/shadow/airborn.inc" scale(1.4))
+	(include "/properties/selection/airborne.inc" scale(3.5))
+	(include "/properties/car_crew.ext")
+	{props "airborne_M" "fighter" "vision_lev_small_UAV" "small_UAV" "leleka_uav" "altmax_40m" "-radar_spo" "-IR_spo" "cw_autotakeoff"}
+	{props "ecm_vulnerable_usa"}
+	{Extension "leleka100m2_ukr.mdl"}
+	("missile_aimpoint_custom" height(0) front(0) side(0))
+	{collider "particle.big"}
+	{targetClass 	"small_UAV"}
+	{targetSelector "cannon_bullet"}
+	{mass 5}
+	{armor
+		("small_UAV_armor")
+	}
+	{extender "inventory"
+		{box
+			{clear}
+		}
+	}
+	{extender "vision_mode"
+		{timer_object
+			{tag		"thermal"}
+			{active_time	   36000}
+			{recharge_rate	  0.5}
+			{type	     "recharge"}
+	    }
+	}
+("Chassis_parameters"
+	Speed(24) TurnRadius(25)
+	Fuel(6) Fuel_remain(6) Fuel_rate(0.007)
+	Acc_hor(5) Maneuvrability_hor(5)
+	Acc_ver(5) Maneuvrability_ver(5)
+)
+ {Chassis "wheel"
+	{locomotion ("locomotion")
+		{MaxSpeed 1}
+		{StartTime 		1  }
+		{BrakeTime 		0.01  }
+		{StopTime		0.01  }
+	}
+ }
+	{Sensor
+		{Visor "OLS"
+			{vision "aircraft_optic_3g_wide"}
+			{bone "visor_ols"}
+		}
+	}
+	{brain
+		{properties
+			{fire_mode hold}
+			{control user}
+		}
+	}
+	{Chassis "airborne"
+			{Altitude 25}
+		}
+	{ChassisManager
+			{Current "airborne"}
+	}
+       {autooperatable 1}
+       {placer
+          {crew 0}
+          {place "driver" remove}
+       }
+}

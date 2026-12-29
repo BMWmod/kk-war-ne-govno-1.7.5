@@ -250,6 +250,9 @@
    {"drone_station_fpv" "<c(FFFFFF)e(shadow)>Станция управления FPV-дронами</c>"}
    {"stugna_p_ukr" "<c(FFFFFF)e(shadow)>ПТРК Стугна-П</c>"}
    {"stugna_pdu_ukr" "<c(FFFFFF)e(shadow)>Пульт ПТРК Стугна-П</c>"}
+   {"leleka100m2_ukr" "<c(FFFFFF)e(shadow)>Лелека-100М2</c>"}
+   {"leleka_catapult_ukr" "<c(FFFFFF)e(shadow)>Катапульта Лелеки-100М2</c>"}
+   {"leleka_gcs_ukr" "<c(FFFFFF)e(shadow)>Пункт управления Лелеки-100М2</c>"}
    {"drone_antenna_fpv_ukr" "<c(FFFFFF)e(shadow)>Направленная антенна ударных FPV</c>"}
    {"mig-29s_r73_ukr" "<c(FFFFFF)e(shadow)>МиГ-29 «Антидрон»</c>"}
    {"mig-29s_aasm_ukr" "<c(FFFFFF)e(shadow)>МиГ-29 с AASM HAMMER</c>"}

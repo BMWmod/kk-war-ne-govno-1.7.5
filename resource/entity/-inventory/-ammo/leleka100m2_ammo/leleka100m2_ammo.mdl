@@ -1,0 +1,56 @@
+{Skeleton
+	{bone "body"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "body.ply"}
+		{bone "ols"
+			{parameters "ID=body;"}
+			{Position 10.12	0	2}
+			{VolumeView "ols.ply"}
+			{bone "ols_head"
+				{parameters "ID=body;"}
+				{Position 0	0	-0.72}
+				{VolumeView "ols_head.ply"}
+			}
+		}
+		{bone "propeller"
+			{parameters "ID=body;"}
+			{Position -10.5	0	2.34}
+			{VolumeView "prop.ply"}
+		}
+	}
+}
+{Volume "body"
+	{Box 22 39.6 3.2}
+	{Bone "body"}
+	{Position 0	0	2.52}
+}
+{Volume "select"
+	{Box 24 40 6}
+	{Bone "body"}
+	{Position 0	0	3.12}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin 34 40 30}
+			{lookat 0 0 2}
+			{fov 40}
+		}
+		{lights
+			{"0"
+				{type point}
+				{diffuse 0x404040}
+				{position 60 -70 60}
+			}
+			{"1"
+				{type directional}
+				{diffuse 0x606060}
+				{direction -0.45 0.5 -0.4}
+			}
+		}
+	}
+}

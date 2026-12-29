@@ -1,0 +1,44 @@
+{Skeleton
+	{animation
+		{sequence "swing" {speed 0.5}}
+	}
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "swing"
+			{Position 0	0	2.12}
+			{bone "body"
+				{parameters "ID=body;"}
+				{VolumeView "body_c.ply"}
+				{bone "ols"
+					{parameters "ID=body;"}
+					{Position 10.12	0	-0.12}
+					{VolumeView "ols.ply"}
+					{bone "ols_head"
+						{parameters "ID=body;"}
+						{Position 0	0	-0.72}
+						{VolumeView "ols_head.ply"}
+					}
+				}
+				{bone "propeller"
+					{parameters "ID=body;"}
+					{Position -10.5	0	0.22}
+					{VolumeView "prop.ply"}
+				}
+			}
+			{bone "parachute"
+				{parameters "ID=body;"}
+				{Position 1	0	1.8}
+				{VolumeView "parachute.ply"}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 22 39.6 3.2}
+	{Bone "basis"}
+	{Position 0	0	2.52}
+}

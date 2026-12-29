@@ -2209,6 +2209,7 @@
 	{item "smoke grenade smoke_gb" 1 {max 2}{value 1}}
 	{item "smoke grenade smoke_ger" 1 {max 2}{value 1}}
 	{item "rq11raven" 1 {max 4}{value 15}}
+	{item "leleka100m2 ammo" 1 {max 3}{value 15}}
 )
 (define "guns_ukr"	;own lines instead of autocannons_nato: that list would also give the M2A3 French rounds
 	{item "bullet20_139 ap ammo" 10 {max 200}{value 2}}	;Marder

@@ -1,0 +1,109 @@
+{Skeleton
+	{animation
+		{sequence "close" {speed 1}}
+	}
+	{bone "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Matrix34
+				0.939693	0.34202	0
+				-0.34202	0.939693	0
+				0	0	1
+				-15	11	0
+			}
+			{VolumeView "case.ply"}
+			{bone "lid"
+				{parameters "ID=body;"}
+				{Matrix34
+					0.970296	0	-0.241922
+					0	1	0
+					0.241922	0	0.970296
+					4.4	0	3.92
+				}
+				{VolumeView "lid.ply"}
+			}
+		}
+		{bone "kit"
+			{parameters "ID=body;"}
+			{Position 14	-9	0}
+			{VolumeView "kit.ply"}
+		}
+		{bone "gunner"
+			{Matrix34
+				0.939693	0.34202	0
+				-0.34202	0.939693	0
+				0	0	1
+				-36.75	4.906	0
+			}
+		}
+		{bone "emit1"
+			{Matrix34
+				0.939693	0.34202	0
+				-0.34202	0.939693	0
+				0	0	1
+				-38.15	4.27	0
+			}
+		}
+		{bone "driver1"
+			{Position -0.571	-1.056	0}
+		}
+		{bone "support1"
+			{Position 12.7	12.3	0}
+		}
+		{bone "support2"
+			{Position -14.5	12	0}
+		}
+		{bone "support3"
+			{Position -9.5	-0.44	0}
+		}
+		{bone "visor"
+			{Position -15	11	8}
+		}
+	}
+}
+{Volume "body"
+	{Box 9.6 12.8 4}
+	{Bone "body"}
+	{Position 0	0	2}
+}
+{Volume "part1"
+	{Box 3 3 32}
+	{Bone "kit"}
+	{Position 0	0	16}
+}
+{Volume "part2"
+	{Box 2 5.4 5.4}
+	{Bone "kit"}
+	{Position 0.6	0	35.6}
+}
+{Volume "select"
+	{Box 40 34 5}
+	{Bone "basis"}
+	{Position -4	2	2}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin -70 -60 46}
+			{lookat -2 2 8}
+			{fov 38}
+		}
+		{lights
+			{"0"
+				{type point}
+				{diffuse 0x404040}
+				{position 60 -70 60}
+			}
+			{"1"
+				{type directional}
+				{diffuse 0x606060}
+				{direction -0.45 0.5 -0.4}
+			}
+		}
+	}
+}

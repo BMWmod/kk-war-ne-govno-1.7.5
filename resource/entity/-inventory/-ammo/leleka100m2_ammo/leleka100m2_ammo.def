@@ -1,0 +1,17 @@
+{game_entity
+	(include "/properties/stuff_small.ext")
+	(include "/properties/shadow/round.inc")
+	{body {proper body sensible} {permit body}}
+	{extender "stuff"
+		{item "leleka100m2 ammo"}
+	}
+	{Extension "leleka100m2_ammo.mdl"}
+	{Volume "body"
+		{Tags  "body"}
+		{Thickness 2}
+	}
+	{Volume "select"
+		{Tags  "select"}
+	}
+	{lodclass "vehicle_small"}
+}

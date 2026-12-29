@@ -18078,5 +18078,10648 @@
 			}
 		}
 ;FPV-DROP END
+;LELEKA BEGIN: link of the Leleka-100M2 (prop leleka_uav) with its manned ground station (prop leleka_gcs) of the same player, 400 m. Written by
+;Desktop\Blender KK\Leleka-100M2\_build\leleka_triggers.py; scripts of the drone and the catapult: set/interaction_entity/leleka_ukr.inc
+		{"service/leleka/lost1"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "1"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "1"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost1"}}
+			}
+		}
+		{"service/leleka/back1"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back1"}}
+			}
+		}
+		{"service/leleka/goc1"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "1"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "1"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc1"}}
+			}
+		}
+		{"service/leleka/gos1"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "1"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos1"}}
+			}
+		}
+		{"service/leleka/land1"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "1"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "1"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "1"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land1"}}
+			}
+		}
+		{"service/leleka/lands1"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "1"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands1"}}
+			}
+		}
+		{"service/leleka/none1"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "1"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none1"}}
+			}
+		}
+		{"service/leleka/orphan1"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan1"}}
+			}
+		}
+		{"service/leleka/adopt1"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "1"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "1"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt1"}}
+			}
+		}
+		{"service/leleka/lost2"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "2"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "2"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost2"}}
+			}
+		}
+		{"service/leleka/back2"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back2"}}
+			}
+		}
+		{"service/leleka/goc2"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "2"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "2"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc2"}}
+			}
+		}
+		{"service/leleka/gos2"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "2"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos2"}}
+			}
+		}
+		{"service/leleka/land2"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "2"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "2"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "2"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land2"}}
+			}
+		}
+		{"service/leleka/lands2"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "2"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands2"}}
+			}
+		}
+		{"service/leleka/none2"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "2"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none2"}}
+			}
+		}
+		{"service/leleka/orphan2"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan2"}}
+			}
+		}
+		{"service/leleka/adopt2"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "2"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "2"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt2"}}
+			}
+		}
+		{"service/leleka/lost3"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "3"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "3"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost3"}}
+			}
+		}
+		{"service/leleka/back3"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back3"}}
+			}
+		}
+		{"service/leleka/goc3"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "3"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "3"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc3"}}
+			}
+		}
+		{"service/leleka/gos3"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "3"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos3"}}
+			}
+		}
+		{"service/leleka/land3"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "3"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "3"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "3"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land3"}}
+			}
+		}
+		{"service/leleka/lands3"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "3"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands3"}}
+			}
+		}
+		{"service/leleka/none3"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "3"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none3"}}
+			}
+		}
+		{"service/leleka/orphan3"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan3"}}
+			}
+		}
+		{"service/leleka/adopt3"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "3"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "3"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt3"}}
+			}
+		}
+		{"service/leleka/lost4"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "4"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "4"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost4"}}
+			}
+		}
+		{"service/leleka/back4"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back4"}}
+			}
+		}
+		{"service/leleka/goc4"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "4"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "4"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc4"}}
+			}
+		}
+		{"service/leleka/gos4"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "4"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos4"}}
+			}
+		}
+		{"service/leleka/land4"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "4"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "4"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "4"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land4"}}
+			}
+		}
+		{"service/leleka/lands4"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "4"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands4"}}
+			}
+		}
+		{"service/leleka/none4"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "4"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none4"}}
+			}
+		}
+		{"service/leleka/orphan4"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan4"}}
+			}
+		}
+		{"service/leleka/adopt4"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "4"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "4"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt4"}}
+			}
+		}
+		{"service/leleka/lost5"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "5"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "5"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost5"}}
+			}
+		}
+		{"service/leleka/back5"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back5"}}
+			}
+		}
+		{"service/leleka/goc5"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "5"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "5"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc5"}}
+			}
+		}
+		{"service/leleka/gos5"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "5"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos5"}}
+			}
+		}
+		{"service/leleka/land5"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "5"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "5"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "5"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land5"}}
+			}
+		}
+		{"service/leleka/lands5"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "5"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands5"}}
+			}
+		}
+		{"service/leleka/none5"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "5"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none5"}}
+			}
+		}
+		{"service/leleka/orphan5"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan5"}}
+			}
+		}
+		{"service/leleka/adopt5"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "5"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "5"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt5"}}
+			}
+		}
+		{"service/leleka/lost6"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "6"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "6"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost6"}}
+			}
+		}
+		{"service/leleka/back6"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back6"}}
+			}
+		}
+		{"service/leleka/goc6"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "6"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "6"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc6"}}
+			}
+		}
+		{"service/leleka/gos6"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "6"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos6"}}
+			}
+		}
+		{"service/leleka/land6"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "6"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "6"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "6"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land6"}}
+			}
+		}
+		{"service/leleka/lands6"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "6"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands6"}}
+			}
+		}
+		{"service/leleka/none6"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "6"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none6"}}
+			}
+		}
+		{"service/leleka/orphan6"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan6"}}
+			}
+		}
+		{"service/leleka/adopt6"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "6"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "6"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt6"}}
+			}
+		}
+		{"service/leleka/lost7"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "7"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "7"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost7"}}
+			}
+		}
+		{"service/leleka/back7"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back7"}}
+			}
+		}
+		{"service/leleka/goc7"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "7"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "7"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc7"}}
+			}
+		}
+		{"service/leleka/gos7"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "7"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos7"}}
+			}
+		}
+		{"service/leleka/land7"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "7"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "7"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "7"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land7"}}
+			}
+		}
+		{"service/leleka/lands7"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "7"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands7"}}
+			}
+		}
+		{"service/leleka/none7"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "7"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none7"}}
+			}
+		}
+		{"service/leleka/orphan7"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan7"}}
+			}
+		}
+		{"service/leleka/adopt7"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "7"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "7"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt7"}}
+			}
+		}
+		{"service/leleka/lost8"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "8"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "8"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost8"}}
+			}
+		}
+		{"service/leleka/back8"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back8"}}
+			}
+		}
+		{"service/leleka/goc8"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "8"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "8"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc8"}}
+			}
+		}
+		{"service/leleka/gos8"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "8"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos8"}}
+			}
+		}
+		{"service/leleka/land8"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "8"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "8"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "8"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land8"}}
+			}
+		}
+		{"service/leleka/lands8"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "8"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands8"}}
+			}
+		}
+		{"service/leleka/none8"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "8"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none8"}}
+			}
+		}
+		{"service/leleka/orphan8"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan8"}}
+			}
+		}
+		{"service/leleka/adopt8"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "8"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "8"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt8"}}
+			}
+		}
+		{"service/leleka/lost9"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "9"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "9"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost9"}}
+			}
+		}
+		{"service/leleka/back9"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back9"}}
+			}
+		}
+		{"service/leleka/goc9"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "9"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "9"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc9"}}
+			}
+		}
+		{"service/leleka/gos9"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "9"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos9"}}
+			}
+		}
+		{"service/leleka/land9"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "9"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "9"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "9"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land9"}}
+			}
+		}
+		{"service/leleka/lands9"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "9"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands9"}}
+			}
+		}
+		{"service/leleka/none9"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "9"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none9"}}
+			}
+		}
+		{"service/leleka/orphan9"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan9"}}
+			}
+		}
+		{"service/leleka/adopt9"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "9"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "9"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt9"}}
+			}
+		}
+		{"service/leleka/lost10"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "10"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "10"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost10"}}
+			}
+		}
+		{"service/leleka/back10"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back10"}}
+			}
+		}
+		{"service/leleka/goc10"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "10"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "10"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc10"}}
+			}
+		}
+		{"service/leleka/gos10"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "10"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos10"}}
+			}
+		}
+		{"service/leleka/land10"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "10"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "10"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "10"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land10"}}
+			}
+		}
+		{"service/leleka/lands10"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "10"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands10"}}
+			}
+		}
+		{"service/leleka/none10"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "10"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none10"}}
+			}
+		}
+		{"service/leleka/orphan10"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan10"}}
+			}
+		}
+		{"service/leleka/adopt10"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "10"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "10"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt10"}}
+			}
+		}
+		{"service/leleka/lost11"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "11"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "11"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost11"}}
+			}
+		}
+		{"service/leleka/back11"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back11"}}
+			}
+		}
+		{"service/leleka/goc11"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "11"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "11"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc11"}}
+			}
+		}
+		{"service/leleka/gos11"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "11"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos11"}}
+			}
+		}
+		{"service/leleka/land11"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "11"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "11"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "11"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land11"}}
+			}
+		}
+		{"service/leleka/lands11"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "11"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands11"}}
+			}
+		}
+		{"service/leleka/none11"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "11"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none11"}}
+			}
+		}
+		{"service/leleka/orphan11"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan11"}}
+			}
+		}
+		{"service/leleka/adopt11"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "11"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "11"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt11"}}
+			}
+		}
+		{"service/leleka/lost12"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "12"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "12"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost12"}}
+			}
+		}
+		{"service/leleka/back12"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back12"}}
+			}
+		}
+		{"service/leleka/goc12"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "12"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "12"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc12"}}
+			}
+		}
+		{"service/leleka/gos12"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "12"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos12"}}
+			}
+		}
+		{"service/leleka/land12"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "12"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "12"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "12"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land12"}}
+			}
+		}
+		{"service/leleka/lands12"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "12"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands12"}}
+			}
+		}
+		{"service/leleka/none12"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "12"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none12"}}
+			}
+		}
+		{"service/leleka/orphan12"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan12"}}
+			}
+		}
+		{"service/leleka/adopt12"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "12"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "12"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt12"}}
+			}
+		}
+		{"service/leleka/lost13"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "13"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "13"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost13"}}
+			}
+		}
+		{"service/leleka/back13"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back13"}}
+			}
+		}
+		{"service/leleka/goc13"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "13"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "13"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc13"}}
+			}
+		}
+		{"service/leleka/gos13"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "13"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos13"}}
+			}
+		}
+		{"service/leleka/land13"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "13"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "13"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "13"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land13"}}
+			}
+		}
+		{"service/leleka/lands13"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "13"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands13"}}
+			}
+		}
+		{"service/leleka/none13"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "13"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none13"}}
+			}
+		}
+		{"service/leleka/orphan13"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan13"}}
+			}
+		}
+		{"service/leleka/adopt13"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "13"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "13"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt13"}}
+			}
+		}
+		{"service/leleka/lost14"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "14"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "14"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost14"}}
+			}
+		}
+		{"service/leleka/back14"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back14"}}
+			}
+		}
+		{"service/leleka/goc14"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "14"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "14"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc14"}}
+			}
+		}
+		{"service/leleka/gos14"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "14"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos14"}}
+			}
+		}
+		{"service/leleka/land14"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "14"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "14"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "14"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land14"}}
+			}
+		}
+		{"service/leleka/lands14"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "14"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands14"}}
+			}
+		}
+		{"service/leleka/none14"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "14"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none14"}}
+			}
+		}
+		{"service/leleka/orphan14"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan14"}}
+			}
+		}
+		{"service/leleka/adopt14"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "14"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "14"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt14"}}
+			}
+		}
+		{"service/leleka/lost15"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "15"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "15"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost15"}}
+			}
+		}
+		{"service/leleka/back15"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back15"}}
+			}
+		}
+		{"service/leleka/goc15"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "15"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "15"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc15"}}
+			}
+		}
+		{"service/leleka/gos15"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "15"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos15"}}
+			}
+		}
+		{"service/leleka/land15"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "15"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "15"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "15"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land15"}}
+			}
+		}
+		{"service/leleka/lands15"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "15"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands15"}}
+			}
+		}
+		{"service/leleka/none15"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "15"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none15"}}
+			}
+		}
+		{"service/leleka/orphan15"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan15"}}
+			}
+		}
+		{"service/leleka/adopt15"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "15"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "15"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt15"}}
+			}
+		}
+		{"service/leleka/lost16"
+			{autoreset}
+			{condition
+				{expression "2 & !1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "16"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+								{mode farthest}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 400}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "16"}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{effect leleka_lost}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+							{mode farthest}
+						}
+						{amount 1}
+					}
+					{tag_add smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{remove select}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect reset_manual_control}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lost16"}}
+			}
+		}
+		{"service/leleka/back16"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 380}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_link}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag uav_jammed}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{tag_remove smalluav_no_connect}
+				}
+				{"ables"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag smalluav_no_connect}} {tag {tag leleka_done}}}
+						}
+					}
+					{add select}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/back16"}}
+			}
+		}
+		{"service/leleka/goc16"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "16"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_cat}} {player {player "16"}}}
+							{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/goc16"}}
+			}
+		}
+		{"service/leleka/gos16"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & 3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_go}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "16"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"action"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_go}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{drop orders}
+					{action move}
+					{target
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+							{exclude {state {state inactive}} {tag {tag hidden}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_go}}}
+									{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+				}
+				{"delay" {time 3}}
+				{"trigger" {name "service/leleka/gos16"}}
+			}
+		}
+		{"service/leleka/land16"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_cat}} {player {player "16"}}}
+										{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "16"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_cat}} {player {player "16"}}}
+									{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/land16"}}
+			}
+		}
+		{"service/leleka/lands16"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.near"
+						{units
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+							{sort
+								{type entity}
+								{entity
+									{source advanced}
+									{ignore_captured_by_user 0}
+									{group
+										{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+										{exclude {state {state inactive}} {tag {tag hidden}}}
+									}
+								}
+							}
+							{amount 1}
+						}
+						{near_to
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+						{distance 60}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "16"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+						{sort
+							{type entity}
+							{entity
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+									{exclude {state {state inactive}} {tag {tag hidden}}}
+								}
+							}
+						}
+						{amount 1}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/lands16"}}
+			}
+		}
+		{"service/leleka/none16"
+			{autoreset}
+			{condition
+				{expression "1 & !2 & !3"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_rtb}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_cat}} {player {player "16"}}}
+								{exclude {tag {tag destroyed}} {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+					{"3.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_rtb}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_chute}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/none16"}}
+			}
+		}
+		{"service/leleka/orphan16"
+			{autoreset}
+			{condition
+				{expression "1 & !2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag smalluav_no_connect}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag smalluav_no_connect}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_orphan}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_add leleka_orphan}
+				}
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/orphan16"}}
+			}
+		}
+		{"service/leleka/adopt16"
+			{autoreset}
+			{condition
+				{expression "1 & 2"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_orphan}}}
+								{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+							}
+						}
+					}
+					{"2.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop leleka_gcs}} {state {state "operatable inhabited"}} {player {player "16"}}}
+								{exclude {state {state inactive}} {tag {tag hidden}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"effect"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{effect leleka_adopt}
+				}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop leleka_uav}} {player {player "16"}} {tag {tag leleka_orphan}}}
+							{exclude {tag {tag destroyed}} {tag {tag ally}} {state {state inactive}} {tag {tag leleka_done}}}
+						}
+					}
+					{tag_remove leleka_orphan}
+				}
+				{"delay" {time 0.5}}
+				{"trigger" {name "service/leleka/adopt16"}}
+			}
+		}
+;LELEKA END
 	}
 }

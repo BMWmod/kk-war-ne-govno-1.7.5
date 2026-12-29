@@ -759,6 +759,7 @@
 (include "puls_idf.inc")
 (include "barakmx_idf.inc")
 (include "stugna_p_ukr.inc")
+(include "leleka_ukr.inc")
 (include "kilshon_idf.inc")
 (include "m2a2_bradley.inc")
 (include "m2a3_v2.inc")
