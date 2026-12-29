@@ -1,0 +1,9 @@
+{actor
+	(include "/properties/projectile_impactor.ext")
+	{extension "sting_fly.mdl"}
+	{props "projectile_impactor" "propfan"}
+	{extender "stuff" {item "sting_impactor"}}
+	{volume "body" {able {contact} {bullet} {blast} {contact_ground}}}
+	;only here, never in sting_impactor: this record stops the detonation
+	("targetable_impactor_small_kamikadze")
+}

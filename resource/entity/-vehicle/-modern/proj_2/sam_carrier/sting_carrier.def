@@ -3,6 +3,20 @@
 	{collider "projectile_nopush"}
 	{Extension "sam_carrier_offset_far_forward_proximity.mdl"}
 	{props "need_lockon"}
-	("missile_placer" missile("sting_impactor") country(usa) type(ir) calibre(93) speed(slow) guidance(propsam))
+	("missile_placer" missile("sting_impactor_link") country(usa) type(ir) calibre(93) speed(slow) guidance(propsam))
 	("maneuvrability_SAMs_short_cwps3" deg_per_s(110))
+	;while it dives at its prey it can be shot down by the same weapons as an FPV drone (fpv_drone_carrier.def)
+	("targetable_missile")
+	{targetClass 	"medium_UAV"}
+	{Volume "missile1"
+		{Cylinder (* 0.01 76) 80}
+		{Bone "missile_point"}
+		{Matrix34
+			0	0	-1
+			0	1	0
+			1	0	0
+			24.5	0	0
+		}
+	}
+	{Volume "missile1" {able clear {contact 1}}}
 }

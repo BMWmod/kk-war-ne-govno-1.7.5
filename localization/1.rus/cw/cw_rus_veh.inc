@@ -256,7 +256,7 @@
    {"drone_antenna_fpv_ukr" "<c(FFFFFF)e(shadow)>Направленная антенна ударных FPV</c>"}
    {"mig-29s_r73_ukr" "<c(FFFFFF)e(shadow)>МиГ-29 «Антидрон»</c>"}
    {"mig-29s_aasm_ukr" "<c(FFFFFF)e(shadow)>МиГ-29 с AASM HAMMER</c>"}
-   {"su-27p_ukr" "<c(FFFFFF)e(shadow)>Су-27П</c>"}
+   {"su-27p_ukr" "<c(FFFFFF)e(shadow)>Су-27П ПВО</c>"}
    {"mi-24p_ukr" "<c(FFFFFF)e(shadow)>Ми-24П</c>"}
    {"mi17_b8_ukr" "<c(FFFFFF)e(shadow)>Ми-17 с НАР С-8</c>"}
    {"su-25m1_ukr" "<c(FFFFFF)e(shadow)>Су-25М1</c>"}

@@ -2,11 +2,11 @@
 	{able "-select"}
 	{lodclass "vehicle_small"}
 	{simulation {able 1} {disableLinked 1}}
-	{targetclass "tank" "ap fg bullet"}
+	{targetclass "unknown"}	;a drone that lies about is nobody's target
 	{brain "actor"}
 	{props "steel" "stuff" "collectable" "nocover"}
 {volume "body"
-	{able clear {visible} {bullet} {contact_ground} {touch} {contact} {blast}}
+	{able clear {bullet} {contact_ground} {touch} {contact} {blast}}
 }
 {volume "select"
 	{able clear}
