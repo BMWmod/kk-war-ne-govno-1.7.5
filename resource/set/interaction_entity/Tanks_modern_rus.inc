@@ -283,6 +283,16 @@
 	("T64_sound")	    	("2a46_type_gun_nogilz")
 }
 {
+	"t-64bv_2022_ukr"
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel4"		"Foresight5"
+		}
+	}
+	("T64_sound")	    	("2a46_type_gun_nogilz")
+}
+{
 	"t-64bv_kmt6"
 	{
 		on spawn
