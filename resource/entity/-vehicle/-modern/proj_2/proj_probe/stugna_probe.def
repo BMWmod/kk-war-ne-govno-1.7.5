@@ -1,0 +1,12 @@
+; probe of the Stugna-P: like proj_probe (Cold War), but its own interaction entry starts the Stugna's carriers
+{actor
+	(include "/properties/stuff_grenade.ext")
+	{Extension "proj_probe.mdl"}
+	{Volume "body" {able clear {bullet}} {Thickness 0.1}}
+	{props "steel" "-wood"}
+	{obstacleID "nothing"}
+	{collider "nothing"}
+	{extender "stuff"
+		{item "empty_stuff"}
+	}
+}

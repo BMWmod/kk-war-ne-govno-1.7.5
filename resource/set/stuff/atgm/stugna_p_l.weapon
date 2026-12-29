@@ -1,4 +1,5 @@
-; Stugna-P launcher: one RK-2S / RK-2OF container (ammo p2c), the same missiles and guidance chain as the Barrier (barier_x2_l).
+; Stugna-P launcher: one RK-2S / RK-2OF container (ammo p2c). Range 160 m (user). The same missiles as the Barrier, but its own probe and carriers
+; (stugna_probe, stugna_cm/fg_carrier in stugna_p_ukr.inc): no wobble, steadier guidance than the Barrier
 ; The container bone "rocket" is shown only while a missile is loaded. Reload time = a new container put in by the loader.
 {from "pattern proj_weapon_ground"	; ground pattern like the Konkurs (skill_atgm_launcher)
 	{tag "gun"}
@@ -14,14 +15,15 @@
 	{cursorReloading "zenite_reload"}
 	("damage" a(1) b(1) c(1) d(1) e(1))
 	{projectileDamage 0}
-	{maxRange 240}
-	{aimRange 240}
+	{AimingTolerance 0.02}	; the pattern has 0.1: the turret must point straighter before the launch
+	{maxRange 160}
+	{aimRange 160}
 	{parameters "ammo p2c cm"
-		{maxRange 240}
-		{aimRange 240}
+		{maxRange 160}
+		{aimRange 160}
 	}
 	{parameters "ammo p2c fg"
-		{maxRange 240}
-		{aimRange 240}
+		{maxRange 160}
+		{aimRange 160}
 	}
 }

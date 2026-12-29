@@ -1,0 +1,8 @@
+; carrier of the Stugna-P missile (p2c fg): like p2c_carrier, but it turns faster (64 deg/s like the Kombat instead of 38)
+{actor
+	(include "/properties/projectile.ext")
+	{Extension "atgm_carrier_forward.mdl"}
+	{props "normal"}
+	("missile_placer" missile("stugna_fg_impactor") country(rus) type(other) calibre(152) speed(normal) guidance(3point))
+	("maneuvrability_cwps3" deg_per_s(64))
+}

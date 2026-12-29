@@ -207,6 +207,7 @@
 	{on spawn {call "hand_check"}}
 	{on "hand_check"
 		{if linked {if not tagged "in_hand" {tags add "in_hand"} {ani_play "inhand"}} else tagged "in_hand" {tags remove "in_hand"} {ani_play "unhand"}}
+		{if crew_in_place "driver" {if not tagged "fpv_carried" {tags add "fpv_carried"} {ani_play "lift"}} else tagged "fpv_carried" {tags remove "fpv_carried"} {ani_play "lower"}}	;a man carries it: up to his palms (lift.anm), set down: back (2026-12-29)
 		{delay 0.4 {call "hand_check"}}
 	}
 )
@@ -214,6 +215,7 @@
 	{on spawn {call "aerial_check"}}
 	{on "aerial_check"
 		{if linked {if not tagged "in_hand" {tags add "in_hand"} {ani_play "inhand"}} else tagged "in_hand" {tags remove "in_hand"} {ani_play "unhand"}}
+		{if crew_in_place "driver" {if not tagged "fpv_carried" {tags add "fpv_carried"} {ani_play "lift"}} else tagged "fpv_carried" {tags remove "fpv_carried"} {ani_play "lower"}}	;a man carries it: up to his palms (lift.anm), set down: back (2026-12-29)
 		{if linked {with_linked_entity "beam" {auto_operatable 0}}
 			else tagged "destroyed" {with_linked_entity "beam" {auto_operatable 0}}
 			else crew_in_place "driver" {with_linked_entity "beam" {auto_operatable 0}}
@@ -226,6 +228,7 @@
 	{on spawn {call "aerial_check"}}
 	{on "aerial_check"
 		{if linked {if not tagged "in_hand" {tags add "in_hand"} {ani_play "inhand"}} else tagged "in_hand" {tags remove "in_hand"} {ani_play "unhand"}}
+		{if crew_in_place "driver" {if not tagged "fpv_carried" {tags add "fpv_carried"} {ani_play "lift"}} else tagged "fpv_carried" {tags remove "fpv_carried"} {ani_play "lower"}}	;a man carries it: up to his palms (lift.anm), set down: back (2026-12-29)
 		{if linked {tags remove "fpv_aerial_up"}
 			else tagged "destroyed" {tags remove "fpv_aerial_up"}
 			else crew_in_place "driver" {tags remove "fpv_aerial_up"}

@@ -55,7 +55,7 @@
 			{"azov_zzzzzz(ukr)"						"<c(FFFFFF)e(shadow)>Бригада Азов</c>"}
 			{"azov_zsniper(ukr)"					"<c(FFFFFF)e(shadow)>Снайперы Азова</c>"}
 			{"terminator(ukr)"						"<c(FFFFFF)e(shadow)>Расчёт Javelin</c>"}
-			{"ukr_stugna(ukr)"						"<c(FFFFFF)e(shadow)>Расчёт ПТРК Стугна-П</c>"}
+			{"ukr_stugna"						"<c(FFFFFF)e(shadow)>Расчёт ПТРК Стугна-П</c>"}
 			{"hacipuri(ukr)"						"<c(FFFFFF)e(shadow)>Грузинский легион</c>"}
 ;Израиль
 			{"pzrk(isr)"						"<c(FFFFFF)e(shadow)>Расчет ПЗРК «Стингер»</c>"}

@@ -1,6 +1,6 @@
 ; One station with an operator at it flies one drone. A thrown drone has the tag fpv_new, a Sting sting_new (custom3.inc); the nearest free manned station of its kind (prop drone_station, sting_station) of the same player within 100 m takes it,
 ; both get the tag fpv_pair<n>. Without such a station, or 5 s after the man has left it, the drone gets fpv_refused and falls as an item. The station is free again 3 s after its drone is gone.
-; Range on every map: about 100 m around the manned station (115 m straight to the drone, which flies 40 .. 70 m high), 300 m ahead of a directional aerial (150 m around its point, prop fpv_beam), 250 m around an aerial of the Sting (tag fpv_aerial_up); 4 s outside: the drone falls.
+; Range on every map: about 100 m around the manned station (115 m straight to the drone, which flies 40 .. 70 m high), 300 m ahead of a directional aerial (150 m around its point, prop fpv_beam), 250 m around an aerial of the Sting (tag fpv_aerial_up), for Sting drones only (prop sting_ukr); 4 s outside: the drone falls.
 ; Written by _build/carriers.py ; included by the second line of every match map.
 {Helpers
 	{triggers
@@ -8344,7 +8344,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair1}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -8414,7 +8414,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair1}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -8503,7 +8503,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair2}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -8573,7 +8573,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair2}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -8662,7 +8662,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair3}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -8732,7 +8732,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair3}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -8821,7 +8821,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair4}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -8891,7 +8891,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair4}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -8980,7 +8980,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair5}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -9050,7 +9050,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair5}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -9139,7 +9139,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair6}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -9209,7 +9209,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair6}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -9298,7 +9298,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair7}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -9368,7 +9368,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair7}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -9457,7 +9457,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair8}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -9527,7 +9527,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair8}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -9616,7 +9616,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair9}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -9686,7 +9686,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair9}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -9775,7 +9775,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair10}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -9845,7 +9845,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair10}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -9934,7 +9934,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair11}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -10004,7 +10004,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair11}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -10093,7 +10093,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair12}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -10163,7 +10163,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair12}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -10252,7 +10252,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair13}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -10322,7 +10322,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair13}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -10411,7 +10411,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair14}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -10481,7 +10481,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair14}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -10570,7 +10570,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair15}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -10640,7 +10640,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair15}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -10729,7 +10729,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair16}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -10799,7 +10799,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair16}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -10888,7 +10888,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair17}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -10958,7 +10958,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair17}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -11047,7 +11047,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair18}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -11117,7 +11117,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair18}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -11206,7 +11206,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair19}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -11276,7 +11276,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair19}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -11365,7 +11365,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair20}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -11435,7 +11435,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair20}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -11524,7 +11524,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair21}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -11594,7 +11594,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair21}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -11683,7 +11683,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair22}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -11753,7 +11753,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair22}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -11842,7 +11842,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair23}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -11912,7 +11912,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair23}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -12001,7 +12001,7 @@
 								{ignore_captured_by_user 0}
 								{group
 									{select {tag {tag fpv_pair24}}}
-									{include {prop {prop smalluav_fpv}}}
+									{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 								}
 						}
 						{near_to
@@ -12071,7 +12071,7 @@
 									{ignore_captured_by_user 0}
 									{group
 										{select {tag {tag fpv_pair24}}}
-										{include {prop {prop smalluav_fpv}}}
+										{include {prop {prop smalluav_fpv}} {prop {prop sting_ukr}}}
 									}
 							}
 							{near_to
@@ -17732,5 +17732,351 @@
 			}
 		}
 ;STUGNA-P END
+;FPV-DROP BEGIN: a station or an aerial in a pack goes onto the ground at once. Written by Desktop\Blender KK\Stugna-P\_fpv\fpv_patch.py
+		{"service/fpv_gear/drop_drone_station_fpv"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop human}} {with_item {type existance} {item drone_station_fpv}}}
+								{exclude {prop {prop vehicle}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop human}} {with_item {type existance} {item drone_station_fpv}}}
+							{exclude {prop {prop vehicle}}}
+						}
+						{amount 1}
+					}
+					{tag_add fpv_drop}
+				}
+				{"inventory"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag fpv_drop}}}
+						}
+					}
+					{action take}
+					{item "drone_station_fpv"}
+				}
+				{"delay" {time 0.5}}
+				{"switch"
+					{"case"
+						{condition
+							{type entities}
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_drop}}}
+									{include {with_item {type using} {item drone_station_fpv}}}
+								}
+							}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_drop}}}
+									{include {with_item {type using} {item drone_station_fpv}}}
+								}
+							}
+							{action drop}
+						}
+					}
+					{"default"
+						{"delay" {time 0.01}}
+					}
+				}
+				{"delay" {time 0.3}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag fpv_drop}}}
+						}
+					}
+					{tag_remove fpv_drop}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/fpv_gear/drop_drone_station_fpv"}}
+			}
+		}
+		{"service/fpv_gear/drop_drone_station_ukr"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop human}} {with_item {type existance} {item drone_station_ukr}}}
+								{exclude {prop {prop vehicle}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop human}} {with_item {type existance} {item drone_station_ukr}}}
+							{exclude {prop {prop vehicle}}}
+						}
+						{amount 1}
+					}
+					{tag_add fpv_drop}
+				}
+				{"inventory"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag fpv_drop}}}
+						}
+					}
+					{action take}
+					{item "drone_station_ukr"}
+				}
+				{"delay" {time 0.5}}
+				{"switch"
+					{"case"
+						{condition
+							{type entities}
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_drop}}}
+									{include {with_item {type using} {item drone_station_ukr}}}
+								}
+							}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_drop}}}
+									{include {with_item {type using} {item drone_station_ukr}}}
+								}
+							}
+							{action drop}
+						}
+					}
+					{"default"
+						{"delay" {time 0.01}}
+					}
+				}
+				{"delay" {time 0.3}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag fpv_drop}}}
+						}
+					}
+					{tag_remove fpv_drop}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/fpv_gear/drop_drone_station_ukr"}}
+			}
+		}
+		{"service/fpv_gear/drop_drone_antenna_fpv_ukr"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop human}} {with_item {type existance} {item drone_antenna_fpv_ukr}}}
+								{exclude {prop {prop vehicle}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop human}} {with_item {type existance} {item drone_antenna_fpv_ukr}}}
+							{exclude {prop {prop vehicle}}}
+						}
+						{amount 1}
+					}
+					{tag_add fpv_drop}
+				}
+				{"inventory"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag fpv_drop}}}
+						}
+					}
+					{action take}
+					{item "drone_antenna_fpv_ukr"}
+				}
+				{"delay" {time 0.5}}
+				{"switch"
+					{"case"
+						{condition
+							{type entities}
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_drop}}}
+									{include {with_item {type using} {item drone_antenna_fpv_ukr}}}
+								}
+							}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_drop}}}
+									{include {with_item {type using} {item drone_antenna_fpv_ukr}}}
+								}
+							}
+							{action drop}
+						}
+					}
+					{"default"
+						{"delay" {time 0.01}}
+					}
+				}
+				{"delay" {time 0.3}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag fpv_drop}}}
+						}
+					}
+					{tag_remove fpv_drop}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/fpv_gear/drop_drone_antenna_fpv_ukr"}}
+			}
+		}
+		{"service/fpv_gear/drop_drone_antenna_ukr"
+			{autoreset}
+			{condition
+				{expression "1"}
+				{terms
+					{"1.entities"
+						{selector
+							{source advanced}
+							{ignore_captured_by_user 0}
+							{group
+								{include {prop {prop human}} {with_item {type existance} {item drone_antenna_ukr}}}
+								{exclude {prop {prop vehicle}}}
+							}
+						}
+					}
+				}
+			}
+			{actions
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{include {prop {prop human}} {with_item {type existance} {item drone_antenna_ukr}}}
+							{exclude {prop {prop vehicle}}}
+						}
+						{amount 1}
+					}
+					{tag_add fpv_drop}
+				}
+				{"inventory"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag fpv_drop}}}
+						}
+					}
+					{action take}
+					{item "drone_antenna_ukr"}
+				}
+				{"delay" {time 0.5}}
+				{"switch"
+					{"case"
+						{condition
+							{type entities}
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_drop}}}
+									{include {with_item {type using} {item drone_antenna_ukr}}}
+								}
+							}
+						}
+						{"inventory"
+							{selector
+								{source advanced}
+								{ignore_captured_by_user 0}
+								{group
+									{select {tag {tag fpv_drop}}}
+									{include {with_item {type using} {item drone_antenna_ukr}}}
+								}
+							}
+							{action drop}
+						}
+					}
+					{"default"
+						{"delay" {time 0.01}}
+					}
+				}
+				{"delay" {time 0.3}}
+				{"entity_state"
+					{selector
+						{source advanced}
+						{ignore_captured_by_user 0}
+						{group
+							{select {tag {tag fpv_drop}}}
+						}
+					}
+					{tag_remove fpv_drop}
+				}
+				{"delay" {time 0.2}}
+				{"trigger" {name "service/fpv_gear/drop_drone_antenna_ukr"}}
+			}
+		}
+;FPV-DROP END
 	}
 }

@@ -407,7 +407,7 @@
 		{"skynex_track_radar"											"Радар сопровождения цели"}
 		{"35mm_oerlikon_rg3 gun"											"<c(FFFFFF)>35мм <c(00FF00)>Oerlikon RG Mk3<c(FFFFFF)>\n дальность - <c(FFAF00)>150<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 0,50<c(FFFFFF)> т.д. "}
 		{"barier_x2_l"		" ПТРК<c(00FF00)> «Барьер»<c(FFFFFF)> (2 ПУ)\n дальность - <c(FFAF00)>240<c(FFFFFF)> м.\n тип наведения -<c(00FF00)> по лазерному лучу<c(FFFFFF)> "}
-		{"stugna_p_l"		" ПТРК<c(00FF00)> «Стугна-П»<c(FFFFFF)>\n дальность - <c(FFAF00)>240<c(FFFFFF)> м.\n тип наведения -<c(00FF00)> по лазерному лучу<c(FFFFFF)>\n управление - с пульта не дальше 20 м"}
+		{"stugna_p_l"		" ПТРК<c(00FF00)> «Стугна-П»<c(FFFFFF)>\n дальность - <c(FFAF00)>160<c(FFFFFF)> м.\n тип наведения -<c(00FF00)> по лазерному лучу<c(FFFFFF)>\n управление - с пульта не дальше 20 м"}
 		{"m58_miclic"		"Установка разминирования <c(00FF00)>M58 MICLIC<c(FFFFFF)> (2 пусковые)\n залп - <c(FFAF00)>левая, затем правая<c(FFFFFF)> пусковая\n дальность - <c(FFAF00)>52,7<c(FFFFFF)> м.\n между пусками - <c(FFAF00)>5<c(FFFFFF)> с., перезарядка - <c(FFAF00)>60<c(FFFFFF)> с."}
 		{"hero120_cat"		"<c(FFAF00)>Hero-120<c(FFFFFF)>"}
 		{"aras3_rezvan_irn_air_mark" "Атака Rezvan по отметке"}

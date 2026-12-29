@@ -1,0 +1,13 @@
+; the Stugna-P's flying RK-2S: a copy of p2c_cm_impactor (same round p2c_cm_impactor)
+{actor
+	(include "/properties/projectile_impactor.ext")
+	{Extension "p-2c.mdl"}
+	{props "projectile_impactor"}
+	{extender "stuff"
+		{item "p2c_cm_impactor"}
+	}
+	{volume "body"
+		{able {contact} {bullet} {blast} {contact_ground}}
+	}
+	{targetClass 	"laser_using_missile"}
+}
