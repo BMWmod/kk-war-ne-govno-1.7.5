@@ -193,7 +193,7 @@
    {"pt-91_ukr"								    "<c(FFFFFF)e(shadow)>PT-91 Twardy</c>"}
    {"t-64bv_ukr"								"<c(FFFFFF)e(shadow)>Т-64БВ обр. 2022</c>"}
    {"t-64bv_kmt6_ukr"								"<c(FFFFFF)e(shadow)>Т-64БВ с КМТ-6</c>"}
-   {"m1ip_2"								    "<c(FFFFFF)e(shadow)>M1IP</c>"}
+   {"m1ip_2"								    "<c(FFFFFF)e(shadow)>IPM1</c>"}
    {"leopard_2a4_dz"						    "<c(FFFFFF)e(shadow)>Леопард 2А4 с ДЗ</c>"}
    {"leopard_2a6_ukr"						    "<c(FFFFFF)e(shadow)>Леопард 2А6 с ДЗ</c>"}
    {"t62md"								        "<c(FFFFFF)e(shadow)>Т-62М с КАЗ Дрозд </c>"}
@@ -315,7 +315,7 @@
    {"hawkeye_armor_ukr"							    "<c(FFFFFF)e(shadow)>Hawkeye (бронированный HMMWV)</c>"}
    {"bohdana_bg"								    "<c(FFFFFF)e(shadow)>2С22 «Богдана-БГ»</c>"}
    {"bohdana_bg_ukr"								    "<c(FFFFFF)e(shadow)>2С22 «Богдана-БГ»</c>"}
-   {"m1a1_new_ukr"								    "<c(FFFFFF)e(shadow)>M1A1HA</c>"}
+   {"m1a1_new_ukr"								    "<c(FFFFFF)e(shadow)>M1A1SA</c>"}
    {"tochka_y_ukr"								    "<c(FFFFFF)e(shadow)>Точка-У</c>"}
    {"buk_m1_ukr"								    "<c(FFFFFF)e(shadow)>Бук-М1</c>"}
 
@@ -1425,15 +1425,15 @@
 				;m1a1_all_model
 					{"m1a1_FEP"							"<c(FFFFFF)e(shadow)>M1A1 FEP</c>"}
 					{"m1a1_new"							"<c(FFFFFF)e(shadow)>M1A1HA</c>"}
-					{"m1a2_sep"							"<c(FFFFFF)e(shadow)>M1A2B</c>"}
-					{"m1a2sep3"							"<c(FFFFFF)e(shadow)>M1A2C</c>"}
-					{"m1ip_1"							"<c(FFFFFF)e(shadow)>M1 IPM1 1984</c>"}
-					{"m1ip_2"							"<c(FFFFFF)e(shadow)>M1 IPM1 1984</c>"}
+					{"m1a2_sep"							"<c(FFFFFF)e(shadow)>M1A2 SEPv2</c>"}
+					{"m1a2sep3"							"<c(FFFFFF)e(shadow)>M1A2 SEPv3</c>"}
+					{"m1ip_1"							"<c(FFFFFF)e(shadow)>IPM1</c>"}
+					{"m1ip_2"							"<c(FFFFFF)e(shadow)>IPM1</c>"}
 				;m1a1tusk_2_new
-					{"m1a2tusk_2_new"					"<c(FFFFFF)e(shadow)>M1A2A TUSK II</c>"}
-					{"m1a2tusk_2_m2_new"				"<c(FFFFFF)e(shadow)>M1A2A TUSK</c>"}
+					{"m1a2tusk_2_new"					"<c(FFFFFF)e(shadow)>M1A2 SEP TUSK II</c>"}
+					{"m1a2tusk_2_m2_new"				"<c(FFFFFF)e(shadow)>M1A2 SEP TUSK II</c>"}
 				{"M1_Abrams"							"<c(FFFFFF)e(shadow)>M1 Abrams</c>"}
-				{"m1a2tusk"								"<c(FFFFFF)e(shadow)>M1A2A TUSK</c>"}
+				{"m1a2tusk"								"<c(FFFFFF)e(shadow)>M1A2 SEP TUSK</c>"}
 				{"m60a3"								"<c(FFFFFF)e(shadow)>M60A3</c>"}
 				{"m60a3_v2"								"<c(FFFFFF)e(shadow)>M60A3</c>"}
 		;train_modern
@@ -1587,9 +1587,9 @@
 		{"M1A1"											"<c(FFFFFF)e(shadow)>M1A1HA</c>"}
 		{"cougar"										"<c(FFFFFF)e(shadow)>Cougar 4x4</c>"}
 		{"m1a1_shield_new"								"<c(FFFFFF)e(shadow)>M1A1HA</c>"}
-		{"m1a2_all_model"								"<c(FFFFFF)e(shadow)>M1A2B</c>"}
-		{"m1a2tusk_new"									"<c(FFFFFF)e(shadow)>M1A2A TUSK</c>"}
-		{"m1ip"											"<c(FFFFFF)e(shadow)>M1IP</c>"}
+		{"m1a2_all_model"								"<c(FFFFFF)e(shadow)>M1A2 SEPv2</c>"}
+		{"m1a2tusk_new"									"<c(FFFFFF)e(shadow)>M1A2 SEP TUSK</c>"}
+		{"m1ip"											"<c(FFFFFF)e(shadow)>IPM1</c>"}
 		{"m2a3_btr"										"<c(FFFFFF)e(shadow)>M2A3 Bradley</c>"}
 		{"m2a3_new"										"<c(FFFFFF)e(shadow)>M2A3 Bradley</c>"}
 		{"mortarfru"									"<c(FFFFFF)e(shadow)>MO-120-RT61</c>"}
