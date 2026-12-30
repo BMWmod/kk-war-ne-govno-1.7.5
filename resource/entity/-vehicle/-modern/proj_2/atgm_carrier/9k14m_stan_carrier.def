@@ -1,0 +1,8 @@
+; missile of the Malyutka on its stand (malytka_stan): the common 9k14m_carrier of the BMP-1, but steady, see missile_settings2.inc
+{actor
+	(include "/properties/projectile.ext")
+	{Extension "atgm_carrier_forward.mdl"}
+	("missile_placer" missile("9k14m_stan_impactor") country(rus) type(other) calibre(125)
+	speed(slow) guidance(3point))
+	("maneuvrability_cwps3" deg_per_s(75))
+}

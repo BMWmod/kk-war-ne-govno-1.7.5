@@ -23,6 +23,14 @@
 	{range 200 200}
 	{gravity 3}
 	{speed 100}
+	;a big miss: up to 20 m across the shot (An-196 and Shahed: 8), on the ground the mark falls about 26 m off, 56 at most
+	{spreading
+		{radiusTable
+			{0 20.00}
+		}
+		{SpreadXYRatio	1.0}
+		{SpreadPower	1}
+	}
 	{AimingTolerance 1}	
 	;{cursor "fg_on"}	
 	{cursor "bpla"}

@@ -1182,7 +1182,7 @@
 		{
 			delay 0.1
 			{
-				spawn "9k14m_carrier" "Foresight1_spawn" x
+				spawn "9k14m_stan_carrier" "Foresight1_spawn" x
 			}
 		}
 	}

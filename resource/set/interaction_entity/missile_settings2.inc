@@ -584,6 +584,7 @@
 }
 
 {("CWPS_proj" missilename(9k14m) rotation(1) rand_move(1) smoke_vulnerable(1) decoyprob(0.1) range(27) tail(proj_jet_atgm) eng_time(1))("tracer" tracer(tracer_malutka) bone(tail))}
+{("CWPS_proj" missilename(9k14m_stan) rotation(0) rand_move(0) smoke_vulnerable(1) decoyprob(0.1) range(27) tail(proj_jet_atgm) eng_time(1))("tracer" tracer(tracer_malutka) bone(tail))}
 {("CWPS_proj" missilename(hj73c) rotation(1) rand_move(0) smoke_vulnerable(1)  decoyprob(0.3) range(27) tail(proj_jet_atgm) eng_time(1))("tracer" tracer(tracer_malutka) bone(tail))}
 {("CWPS_proj" missilename(9k31) rotation(1) rand_move(0) smoke_vulnerable(1) decoyprob(0.8) range(17) tail(proj_jet_sam) eng_time(3))("speed_normal" coeff(0.88))}
 {("CWPS_proj" missilename(9k37) rotation(1) rand_move(0) smoke_vulnerable(1) decoyprob(0.20) range(18) tail(proj_jet_sam) eng_time(3))}
@@ -933,7 +934,9 @@
 	{on "launch_procedures"
 		{delay 0.1 {if not tagged "cwps_not_first_stage" {with_linked_entity "missile" {ani_play "on_start"}}}}
 	}
-	{on "top_attack"	
+	{on "top_attack"
+		;the dive of the second stage has begun: no third stage any more. The change lost the order to detonate, and the new stage flew on through the ground (launches from 640..700 m)
+		{tags remove "cwps_extended_range"}
 		{delay 0.9 {call "detonate"}}
 	}
 	{on "destroyed_by_kaz" overload}
@@ -958,7 +961,9 @@
 	{on "launch_procedures"
 		{delay 0.1 {if not tagged "cwps_not_first_stage" {with_linked_entity "missile" {ani_play "on_start"}}}}
 	}
-	{on "top_attack"	
+	{on "top_attack"
+		;the dive of the second stage has begun: no third stage any more. The change lost the order to detonate, and the new stage flew on through the ground (launches from 640..700 m)
+		{tags remove "cwps_extended_range"}
 		{delay 0.9 {call "detonate"}}
 	}
 	{on "destroyed_by_kaz" overload}
@@ -968,7 +973,9 @@
 	{on "launch_procedures"
 		{delay 0.1 {if not tagged "cwps_not_first_stage" {with_linked_entity "missile" {ani_play "on_start"}}}}
 	}
-	{on "top_attack"	
+	{on "top_attack"
+		;the dive of the second stage has begun: no third stage any more. The change lost the order to detonate, and the new stage flew on through the ground (launches from 640..700 m)
+		{tags remove "cwps_extended_range"}
 		{delay 0.9 {call "detonate"}}
 	}
 	{on "destroyed_by_kaz" overload}

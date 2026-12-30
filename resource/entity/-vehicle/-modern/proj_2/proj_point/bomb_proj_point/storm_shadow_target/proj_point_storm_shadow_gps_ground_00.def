@@ -3,4 +3,6 @@
 
 {targetClass 	"proj_storm_shadow_gps_00"}
 {props "storm_shadow_gps_marker"}
+;its own weak light: at night the seeker sees only what is lit
+{LightView "storm_shadow_marker_light" {type point} {radius 1} {radiusfalloff 0} {intensity 0.01}}
 }

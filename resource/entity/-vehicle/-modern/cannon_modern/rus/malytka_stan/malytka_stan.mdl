@@ -1,0 +1,179 @@
+;Exported by: Timosh
+;Date:        Thu Sep 22 19:23:11 2016
+;File:        G:\Работа с Pheonix\Редактирование\Мои модели\Прислано Maksilin\Пак ПТРК второй\3D\Малютка станковая\Малютка 3.max
+{Skeleton
+	{animation
+		{sequence "close" {speed 0.9}}
+	}
+	{bone revolute "basis"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{bone "body"
+			{parameters "ID=body;"}
+			{Position 8.83008	5.32399	2.76099}
+			{VolumeView "body.ply"}
+			{bone revolute "gun"
+				{parameters "CommonMesh ;ID=gun;"}
+				{limits -5 7}
+				{speed 0.01}
+				{Matrix34
+					1	0	0
+					0	0	1
+					0	-1	0
+					-5.391	-0.438656	2.56677
+				}
+				{VolumeView "gun.ply"}
+				{bone "rocket00"
+					{parameters "CommonMesh;ID=gun;"}
+					{Matrix34
+						1	0	0
+						0	0	-1
+						0	1	0
+						5.01991	2.23863	-0.0168424
+					}
+					{VolumeView "rocket00.ply"}
+				}
+				{bone "foresight1"
+					{Matrix34
+						1	0	0
+						0	0	-1
+						0	1	0
+						14.8014	4.49802	0.114793
+					}
+				}
+				{bone "foresight1_spawn"
+					{Matrix34
+						1	0	0
+						0	0	-1
+						0	1	0
+						26	9	0.114793
+					}
+				}
+			}
+			{bone "turret"
+				{Position -4.02791	-0.164989	2.75744}
+			}
+			{bone "part3"
+				{parameters "ID=body;"}
+				{Position -20.0873	-13.1351	2.06043}
+				{VolumeView "part3.ply"}
+				{bone "visor1"
+					{Position -1.26666	-0.627065	4.12493}
+				}
+				{bone "part2"
+					{parameters "ID=body;"}
+					{Position -2.48635	0	-3.48835}
+					{VolumeView "part2.ply"}
+				}
+			}
+			{bone "part1"
+				{parameters "CommonMesh;ID=body;"}
+				{Position -8.14793	-5.9729	2.3571}
+				{VolumeView "part1.ply"}
+			}
+		}
+		{bone "commander"
+			{Position -23.5218	2.59098	0}
+		}
+		{bone "driver2"
+			{Position -0.0872827	-8.73923	0}
+		}
+		{bone "support1"
+			{Position -11.3807	-7.64219	0}
+		}
+		{bone "support2"
+			{Position 9.10583	5.54431	0}
+		}
+		{bone "gunner"
+			{Position -24.9023	-7.69503	-0.0690651}
+		}
+		{bone "driver1"
+			{Position -0.0179834	0.140982	0}
+		}
+		{bone "emit1"
+			{Position -19.94	6.72666	0}
+		}
+		{bone "support3"
+			{Position -11.3807	11.7287	0}
+		}
+		{bone revolute "handle"
+			{Matrix34
+				0	0	-1
+				0.807616	0.589709	0
+				0.589709	-0.807616	0
+				-3.41149	0.232571	2.77006
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 12.6139 8.85399 4.85149}
+	{Bone "body"}
+	{Position 0.208523	-0.185864	-0.335246}
+}
+{Volume "gun"
+	{Box 10.7176 2.34408 0.864671}
+	{Bone "gun"}
+	{Matrix34
+		0.993551	0.113388	0
+		0	0	-1
+		-0.113388	0.993551	0
+		3.81752	0.94106	-0.0286983
+	}
+}
+{Volume "part1"
+	{Polyhedron "part1.vol"}
+	{Bone "part1"}
+	{Position -1.73412	-1.10927	-5.1181}
+}
+{Volume "part2"
+	{Box 1.07897 1.03429 7.84381}
+	{Bone "part2"}
+	{Position 0.00792217	-0.74498	4.33153}
+}
+{Volume "part3"
+	{Box 8.67206 6.67085 1.9406}
+	{Bone "part3"}
+	{Position 0.136276	-0.0249691	-3.85113}
+}
+{Volume "rocket00"
+	{Cylinder 1.33033 15.835}
+	{Bone "rocket00"}
+	{Matrix34
+		0.126803	0	-0.991928
+		0	1	0
+		0.991928	0	0.126803
+		-0.217927	-0.188646	0.390391
+	}
+}
+{Volume "select"
+	{Box 39.902 36.3709 5.82641}
+	{Bone "body"}
+	{Position -10.2227	-5.05712	0.15221}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin 16.4117	-49.8124	21.6911}
+			{lookat 2.47529	-12.9185	6.70945}
+			{fov 45}
+		}
+		{lights
+			{"0"
+				{type point}
+				{position -0.274012	-13.3545	9.17327}
+			}
+			{"1"
+				{type directional}
+				{direction 0.375917	0.263804	-0.197722}
+			}
+			{"2"
+				{type point}
+				{position 1.39379	-14.7577	9.10099}
+			}
+		}
+	}
+}

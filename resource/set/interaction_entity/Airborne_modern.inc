@@ -6643,6 +6643,12 @@
 		}
 	}
 	("loitering_munition" missilename(tu141_base))
+	;no direct control: the player only gives it a place or a target
+	{on spawn {call "tu141_no_manual"}}
+	{on "tu141_no_manual"
+		{reset_manual_control}
+		{delay 0.2 {call "tu141_no_manual"}}
+	}
 }
 
 {
