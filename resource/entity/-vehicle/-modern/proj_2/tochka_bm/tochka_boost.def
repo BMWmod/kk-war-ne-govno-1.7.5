@@ -7,7 +7,7 @@
 	{extender "stuff"
 		{item "empty_stuff"}
 	}
-	{volume "body"
-		{able {visible} {contact_ground} {select 0} {touch 0}}	; no {bullet}: the launcher's own round would hit it
-	}
+	; only a picture. "able clear": without it the default abilities stay, and the launcher's own round, which this overtakes, could hit it 25 m in front of the launcher (2026-12-31)
+	{volume "body" {able clear {visible} {bullet 0} {contact 0} {blast 0} {select 0} {touch 0}}}
+	{volume "select" {able clear {bullet 0} {contact 0} {blast 0} {select 0} {touch 0}}}
 }
