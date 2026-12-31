@@ -1,0 +1,26 @@
+{game_entity
+	(include "/properties/construction.inc")
+	{constrain zero}
+	{mass 500}
+	{props "concrete" "bridge" "antoniv_deck" "no_destroyed_stamp"}
+	{obstacleid "nothing"}
+	{obstacleid "unbreakable" "hole"}
+	{Extension "ant_deck_g.mdl"}
+	{armor
+		{setting "body"
+			{threshold {pierce {value 100000} {calibre 2000}} {blast {value 45}}}
+			{durability {pierce {value 100000}} {blast {value 45}}}
+			{ray_cast_thickness 0}
+			{whole_wound}
+			{volumes "body*"}
+		}
+	}
+	{Volume "body"
+		{Tags "body"}
+		{Thickness 300}
+		{able clear {blast}}
+	}
+	{Extender "land_patch"
+		{TerrainType "road" "bridge"}
+	}
+}

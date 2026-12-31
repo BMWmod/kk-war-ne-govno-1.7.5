@@ -1,0 +1,88 @@
+{Skeleton
+	{bone "ant_w1"
+		{VolumeView "ant_w1.ply"}
+		{bone "window1"
+			{Matrix34 0 1 0 0 0 1 -1 0 0 -102 116.6 66.4}
+		}
+		{bone "window2"
+			{Matrix34 0 1 0 0 0 1 -1 0 0 102 116.6 66.4}
+		}
+		{bone "window3"
+			{Matrix34 0 -1 0 0 0 1 1 0 0 102 -116.6 66.4}
+		}
+		{bone "window4"
+			{Matrix34 0 -1 0 0 0 1 1 0 0 0 -116.6 66.4}
+		}
+		{bone "window5"
+			{Matrix34 0 -1 0 0 0 1 1 0 0 -102 -116.6 66.4}
+		}
+	}
+}
+{Obstacle "body"
+	{Obb2
+		{Center 0 0}
+		{Extent 150 120}
+		{Axis 1 0}
+	}
+	{Rotate}
+}
+{Volume "body"
+	{Box 300 6.8 102.4}
+	{Bone "ant_w1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 116.6 51.2}
+}
+{Volume "body1"
+	{Box 240 6.8 102.4}
+	{Bone "ant_w1"}
+	{Matrix34 0 -1 0 1 0 0 0 0 1 146.6 0 51.2}
+}
+{Volume "body2"
+	{Box 300 6.8 102.4}
+	{Bone "ant_w1"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 0 -116.6 51.2}
+}
+{Volume "body3"
+	{Box 240 6.8 102.4}
+	{Bone "ant_w1"}
+	{Matrix34 0 1 0 -1 0 0 0 0 1 -146.6 0 51.2}
+}
+{Volume "floor"
+	{Box 298 238 4}
+	{Bone "ant_w1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0.4}
+}
+{Volume "floor1"
+	{Box 298 238 4}
+	{Bone "ant_w1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 100.4}
+}
+{Volume "roof"
+	{Box 282 134.4 15.8142}
+	{Bone "ant_w1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 111.5824}
+}
+{Volume "window1"
+	{Box 2 32 48}
+	{Bone "window1"}
+	{Position 0 0 0}
+}
+{Volume "window2"
+	{Box 2 32 48}
+	{Bone "window2"}
+	{Position 0 0 0}
+}
+{Volume "window3"
+	{Box 2 32 48}
+	{Bone "window3"}
+	{Position 0 0 0}
+}
+{Volume "window4"
+	{Box 2 32 48}
+	{Bone "window4"}
+	{Position 0 0 0}
+}
+{Volume "window5"
+	{Box 2 32 48}
+	{Bone "window5"}
+	{Position 0 0 0}
+}

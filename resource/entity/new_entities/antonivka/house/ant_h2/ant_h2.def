@@ -1,0 +1,96 @@
+{game_entity
+	(include "/properties/building.inc")
+	{Extension "ant_h2.mdl"}
+	{props "gomel_part" "cornered" "concrete" "parts" "construction" "wall" "burning"}
+	("armor_light")
+	{armor {setting "body" {durability {pierce {value 700}}}}}
+	{mass 15000}
+	{placer
+		{place "1" {attach snipe_cover} {linkbone "attach1"}}
+		{place "2" {attach snipe_cover} {linkbone "attach2"}}
+		{place "3" {attach snipe_cover} {linkbone "attach3"}}
+	}
+	{boarder
+		{door "door1" {queue} {auto_release_time 0.2}}
+		{node "in1"}
+		{link "door1" "in1" {anm "[fsm]"}}
+		{link "in1" "1" {anm "[fsm]"}}
+		{link "1" "1" {anm "[fsm]"}}
+		{link "in1" "2" {anm "[fsm]"}}
+		{link "2" "2" {anm "[fsm]"}}
+		{link "in1" "3" {anm "[fsm]"}}
+		{link "3" "3" {anm "[fsm]"}}
+	}
+	{Volume "body"
+		{Tags "body"}
+		{Thickness 40}
+		{able {visible 1}{holed}}
+	}
+	{Volume "body1"
+		{Tags "body"}
+		{Thickness 40}
+		{able {visible 1}}
+	}
+	{Volume "body2"
+		{Tags "body"}
+		{Thickness 40}
+		{able {visible 1}{holed}}
+	}
+	{Volume "body3"
+		{Tags "body"}
+		{Thickness 40}
+		{able {visible 1}{holed}}
+	}
+	{Volume "floor"
+		{Tags "body" "fire"}
+		{Thickness 40}
+		{able {visible 0}{obstacle 0}}
+	}
+	{Volume "floor1"
+		{Tags "body" "fire"}
+		{Thickness 40}
+		{able {visible 0}{obstacle 0}}
+	}
+	{Volume "roof"
+		{Tags "body" "fire"}
+		{Thickness 15}
+		{able {visible 1}{obstacle 0}}
+	}
+	{Volume "hole1"
+		{Tags "attach" "1"}
+		{able clear {hole}{touch 1}}
+	}
+	{Volume "hole2"
+		{Tags "attach" "2"}
+		{able clear {hole}{touch 1}}
+	}
+	{Volume "hole3"
+		{Tags "attach" "3"}
+		{able clear {hole}{touch 1}}
+	}
+	{Volume "window1"
+		{Tags "fire"}
+		{Thickness 0.2}
+		{able {visible 0}{window}}
+	}
+	{Volume "window2"
+		{Tags "fire"}
+		{Thickness 0.2}
+		{able {visible 0}{window}}
+	}
+	{Volume "window3"
+		{Tags "fire"}
+		{Thickness 0.2}
+		{able {visible 0}{window}}
+	}
+	{Volume "window4"
+		{Tags "fire"}
+		{Thickness 0.2}
+		{able {visible 0}{window}}
+	}
+	{Volume "window5"
+		{Tags "fire"}
+		{Thickness 0.2}
+		{able {visible 0}{window}}
+	}
+}

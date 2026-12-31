@@ -1,0 +1,50 @@
+{Skeleton
+	{bone "deck"
+		{VolumeView "deck.ply"}
+		{bone "land"
+			{parameters "Land;Ground;"}
+			{visibility 0}
+			{VolumeView "land.ply" {Ground} {DecalTarget}}
+		}
+		{bone "piece0"
+			{Position 23.3249 0.5487 2}
+			{VolumeView "piece0.ply"}
+		}
+		{bone "piece1"
+			{Position 45.8294 -12.5136 2}
+			{VolumeView "piece1.ply"}
+		}
+		{bone "piece2"
+			{Position 45.4501 -21.6467 2}
+			{VolumeView "piece2.ply"}
+		}
+		{bone "piece3"
+			{Position 33.6397 -28.6843 2}
+			{VolumeView "piece3.ply"}
+		}
+		{bone "piece4"
+			{Position 46.0533 -20.9392 2}
+			{VolumeView "piece4.ply"}
+		}
+		{bone "piece5"
+			{Position 20.8627 -20.0111 2}
+			{VolumeView "piece5.ply"}
+		}
+		{bone "fx1" {Position 20 0 6}}
+		{bone "fx2" {Position 4 32 4}}
+		{bone "fx3" {Position 32 -34 4}}
+	}
+}
+{Obstacle "hole"
+	{Obb2
+		{Center 18 0}
+		{Extent 57 58}
+		{Axis 1 0}
+	}
+	{Rotate}
+}
+{Volume "body"
+	{Box 60 60 14}
+	{Bone "deck"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 19 0 -2}
+}

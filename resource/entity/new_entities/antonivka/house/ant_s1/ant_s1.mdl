@@ -1,0 +1,51 @@
+{Skeleton
+	{bone "ant_s1"
+		{VolumeView "ant_s1.ply"}
+		{bone "window1"
+			{Matrix34 1 0 0 0 0 1 0 1 0 48.6 0 30.4}
+		}
+	}
+}
+{Obstacle "body"
+	{Obb2
+		{Center 0 0}
+		{Extent 52 36}
+		{Axis 1 0}
+	}
+	{Rotate}
+}
+{Volume "body"
+	{Box 104 6.8 44.4}
+	{Bone "ant_s1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 32.6 22.2}
+}
+{Volume "body1"
+	{Box 72 6.8 44.4}
+	{Bone "ant_s1"}
+	{Matrix34 0 -1 0 1 0 0 0 0 1 48.6 0 22.2}
+}
+{Volume "body2"
+	{Box 104 6.8 44.4}
+	{Bone "ant_s1"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 0 -32.6 22.2}
+}
+{Volume "body3"
+	{Box 72 6.8 44.4}
+	{Bone "ant_s1"}
+	{Matrix34 0 1 0 -1 0 0 0 0 1 -48.6 0 22.2}
+}
+{Volume "floor"
+	{Box 102 70 4}
+	{Bone "ant_s1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0.4}
+}
+{Volume "floor1"
+	{Box 102 70 4}
+	{Bone "ant_s1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 42.4}
+}
+{Volume "window1"
+	{Box 2 12 14}
+	{Bone "window1"}
+	{Position 0 0 0}
+}

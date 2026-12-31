@@ -1,0 +1,43 @@
+{Skeleton
+	{bone "ant_g1"
+		{VolumeView "ant_g1.ply"}
+	}
+}
+{Obstacle "body"
+	{Obb2
+		{Center 0 0}
+		{Extent 40 62}
+		{Axis 1 0}
+	}
+	{Rotate}
+}
+{Volume "body"
+	{Box 80 6.8 53.2}
+	{Bone "ant_g1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 58.6 26.6}
+}
+{Volume "body1"
+	{Box 124 6.8 53.2}
+	{Bone "ant_g1"}
+	{Matrix34 0 -1 0 1 0 0 0 0 1 36.6 0 26.6}
+}
+{Volume "body2"
+	{Box 80 6.8 53.2}
+	{Bone "ant_g1"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 0 -58.6 26.6}
+}
+{Volume "body3"
+	{Box 124 6.8 53.2}
+	{Bone "ant_g1"}
+	{Matrix34 0 1 0 -1 0 0 0 0 1 -36.6 0 26.6}
+}
+{Volume "floor"
+	{Box 78 122 4}
+	{Bone "ant_g1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 -0.8}
+}
+{Volume "floor1"
+	{Box 78 122 4}
+	{Bone "ant_g1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 51.2}
+}

@@ -1,0 +1,110 @@
+{Skeleton
+	{bone "ant_h3"
+		{VolumeView "ant_h3.ply"}
+		{bone "attach1"
+			{Matrix34 1 0 0 0 1 0 0 0 1 80.4 34 9}
+		}
+		{bone "attach2"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 -40 -62.4 9}
+		}
+		{bone "door1"
+			{Matrix34 1 0 0 0 1 0 0 0 1 -124 -36 0}
+		}
+		{bone "in1"
+			{Matrix34 1 0 0 0 1 0 0 0 1 -68 -36 8}
+		}
+		{bone "window1"
+			{Matrix34 0 1 0 0 0 1 -1 0 0 56 70.6 38}
+		}
+		{bone "window2"
+			{Matrix34 1 0 0 0 0 1 0 1 0 88.6 34 38}
+		}
+		{bone "window3"
+			{Matrix34 1 0 0 0 0 1 0 1 0 88.6 -32 38}
+		}
+		{bone "window4"
+			{Matrix34 0 -1 0 0 0 1 1 0 0 48 -70.6 38}
+		}
+		{bone "window5"
+			{Matrix34 0 -1 0 0 0 1 1 0 0 -40 -70.6 38}
+		}
+	}
+}
+{Obstacle "body"
+	{Obb2
+		{Center 0 0}
+		{Extent 92 74}
+		{Axis 1 0}
+	}
+	{Rotate}
+}
+{Volume "body"
+	{Box 184 6.8 61}
+	{Bone "ant_h3"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 70.6 30.5}
+}
+{Volume "body1"
+	{Box 148 6.8 61}
+	{Bone "ant_h3"}
+	{Matrix34 0 -1 0 1 0 0 0 0 1 88.6 0 30.5}
+}
+{Volume "body2"
+	{Box 184 6.8 61}
+	{Bone "ant_h3"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 0 -70.6 30.5}
+}
+{Volume "body3"
+	{Box 148 6.8 61}
+	{Bone "ant_h3"}
+	{Matrix34 0 1 0 -1 0 0 0 0 1 -88.6 0 30.5}
+}
+{Volume "floor"
+	{Box 182 146 4}
+	{Bone "ant_h3"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 6}
+}
+{Volume "floor1"
+	{Box 182 146 4}
+	{Bone "ant_h3"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 59}
+}
+{Volume "roof"
+	{Box 172.96 82.88 29.7948}
+	{Bone "ant_h3"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 78.3002}
+}
+{Volume "hole1"
+	{Box 25 16.8 26}
+	{Bone "ant_h3"}
+	{Matrix34 0 -1 0 1 0 0 0 0 1 88.6 34 38}
+}
+{Volume "hole2"
+	{Box 25 16.8 26}
+	{Bone "ant_h3"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 -40 -70.6 38}
+}
+{Volume "window1"
+	{Box 2 26 25}
+	{Bone "window1"}
+	{Position 0 0 0}
+}
+{Volume "window2"
+	{Box 2 26 24}
+	{Bone "window2"}
+	{Position 0 0 0}
+}
+{Volume "window3"
+	{Box 2 26 24}
+	{Bone "window3"}
+	{Position 0 0 0}
+}
+{Volume "window4"
+	{Box 2 26 24}
+	{Bone "window4"}
+	{Position 0 0 0}
+}
+{Volume "window5"
+	{Box 2 26 24}
+	{Bone "window5"}
+	{Position 0 0 0}
+}

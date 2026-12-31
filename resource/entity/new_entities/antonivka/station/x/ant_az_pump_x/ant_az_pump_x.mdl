@@ -1,0 +1,52 @@
+{Skeleton
+	{bone "body"
+		{VolumeView "body.ply"}
+		{bone "FX_expfuel"
+			{Position 0 0 16}
+		}
+		{bone "FX_exp2"
+			{Position 0 16 16}
+		}
+		{bone "FX_exp2a"
+			{Position 0 -16 16}
+		}
+		{bone "FX_fire2"
+			{Position 0 -16 14}
+		}
+		{bone "FX_fire2a"
+			{Position 0 16 14}
+		}
+		{bone "FX_smoke2"
+			{Position 0 0 32}
+		}
+		{bone "FX_smoke2a"
+			{Position 0 0 20}
+		}
+		{bone "FX_metall1"
+			{Position 0 0 28}
+		}
+		{bone "piece0"
+			{Position 0 16 32}
+			{VolumeView "piece0.ply"}
+		}
+		{bone "piece1"
+			{Position 0 -16 32}
+			{VolumeView "piece1.ply"}
+		}
+	}
+}
+{Volume "rest"
+	{Box 4 4 1.2}
+	{Bone "body"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0.6}
+}
+{Volume "piece0"
+	{Box 19.096 27.2753 26.1813}
+	{Bone "piece0"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}
+}
+{Volume "piece1"
+	{Box 19.096 27.2753 26.1813}
+	{Bone "piece1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}
+}

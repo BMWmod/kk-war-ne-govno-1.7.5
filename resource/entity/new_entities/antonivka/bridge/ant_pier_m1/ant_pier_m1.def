@@ -1,0 +1,21 @@
+{game_entity
+	(include "/properties/construction.inc")
+	{constrain zero}
+	{mass 100000}
+	{obstacleid "unbreakable"}
+	{props "concrete" "construction" "no_destroyed_stamp"}
+	("armor_disable_damage_acc")
+	{Extension "ant_pier_m1.mdl"}
+	{Volume "col0"
+		{Thickness 4000}
+		{able {obstacle 0} {contact 0}}
+	}
+	{Volume "col1"
+		{Thickness 4000}
+		{able {obstacle 0} {contact 0}}
+	}
+	{Volume "foot"
+		{Thickness 4000}
+		{able {obstacle 0} {contact 0}}
+	}
+}

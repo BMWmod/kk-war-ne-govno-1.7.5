@@ -1,0 +1,43 @@
+{game_entity
+	(include "/properties/building.inc")
+	{Extension "ant_s1.mdl"}
+	{props "gomel_part" "cornered" "concrete" "parts" "construction" "wall" "burning"}
+	("armor_light")
+	{armor {setting "body" {durability {pierce {value 400}}}}}
+	{mass 15000}
+	{Volume "body"
+		{Tags "body"}
+		{Thickness 40}
+		{able {visible 1}}
+	}
+	{Volume "body1"
+		{Tags "body"}
+		{Thickness 40}
+		{able {visible 1}}
+	}
+	{Volume "body2"
+		{Tags "body"}
+		{Thickness 40}
+		{able {visible 1}}
+	}
+	{Volume "body3"
+		{Tags "body"}
+		{Thickness 40}
+		{able {visible 1}}
+	}
+	{Volume "floor"
+		{Tags "body" "fire"}
+		{Thickness 40}
+		{able {visible 0}{obstacle 0}}
+	}
+	{Volume "floor1"
+		{Tags "body" "fire"}
+		{Thickness 40}
+		{able {visible 0}{obstacle 0}}
+	}
+	{Volume "window1"
+		{Tags "fire"}
+		{Thickness 0.2}
+		{able {visible 0}{window}}
+	}
+}

@@ -1,0 +1,58 @@
+{Skeleton
+	{bone "ant_az_shop_x"
+		{VolumeView "ant_az_shop_x.ply"}
+		{bone "piece0"
+			{Position -86.4 72 30}
+			{VolumeView "piece0.ply"}
+		}
+		{bone "piece1"
+			{Position 86.4 72 30}
+			{VolumeView "piece1.ply"}
+		}
+		{bone "piece2"
+			{Position 86.4 -72 30}
+			{VolumeView "piece2.ply"}
+		}
+		{bone "piece3"
+			{Position -86.4 -72 30}
+			{VolumeView "piece3.ply"}
+		}
+		{bone "FX_dust2"
+			{Position 52.8 0 24}
+		}
+		{bone "FX_dust2a"
+			{Position -52.8 0 24}
+		}
+		{bone "FX_dust1"
+			{Position 0 -80 8}
+		}
+		{bone "FX_dust1a"
+			{Position 0 80 8}
+		}
+		{bone "FX_stone2"
+			{Position 0 0 32}
+		}
+		{bone "FX_smoke1"
+			{Position 36 0 18}
+		}
+		{bone "FX_fire2"
+			{Position 24 0 16}
+		}
+		{bone "FX_smoke2"
+			{Position -24 0 20}
+		}
+	}
+}
+{Obstacle "body"
+	{Obb2
+		{Center 0 0}
+		{Extent 120 100}
+		{Axis 1 0}
+	}
+	{Rotate}
+}
+{Volume "body"
+	{Box 234 194 18}
+	{Bone "ant_az_shop_x"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 9}
+}

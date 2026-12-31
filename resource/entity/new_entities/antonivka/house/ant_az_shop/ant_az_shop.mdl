@@ -1,0 +1,135 @@
+{Skeleton
+	{bone "ant_az_shop"
+		{VolumeView "ant_az_shop.ply"}
+		{bone "attach1"
+			{Matrix34 0 1 0 -1 0 0 0 0 1 -12 88.4 4.6}
+		}
+		{bone "attach2"
+			{Matrix34 1 0 0 0 1 0 0 0 1 108.4 59 4.6}
+		}
+		{bone "attach3"
+			{Matrix34 1 0 0 0 1 0 0 0 1 108.4 -59 4.6}
+		}
+		{bone "attach4"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 64 -88.4 4.6}
+		}
+		{bone "attach5"
+			{Matrix34 -1 0 0 0 -1 0 0 0 1 -108.4 52 4.6}
+		}
+		{bone "door1"
+			{Matrix34 -1 0 0 0 -1 0 0 0 1 152 0 0}
+		}
+		{bone "in1"
+			{Matrix34 -1 0 0 0 -1 0 0 0 1 96 0 3.6}
+		}
+		{bone "door2"
+			{Matrix34 1 0 0 0 1 0 0 0 1 -152 -48 0}
+		}
+		{bone "in2"
+			{Matrix34 1 0 0 0 1 0 0 0 1 -96 -48 3.6}
+		}
+		{bone "window1"
+			{Matrix34 0 1 0 0 0 1 -1 0 0 64 96.6 28.6}
+		}
+		{bone "window2"
+			{Matrix34 0 1 0 0 0 1 -1 0 0 -12 96.6 28.6}
+		}
+		{bone "window3"
+			{Matrix34 1 0 0 0 0 1 0 1 0 116.6 59 36.1}
+		}
+		{bone "window4"
+			{Matrix34 1 0 0 0 0 1 0 1 0 116.6 -59 36.1}
+		}
+		{bone "window5"
+			{Matrix34 0 -1 0 0 0 1 1 0 0 64 -96.6 28.6}
+		}
+	}
+}
+{Obstacle "body"
+	{Obb2
+		{Center 0 0}
+		{Extent 120 100}
+		{Axis 1 0}
+	}
+	{Rotate}
+}
+{Volume "body"
+	{Box 240 6.8 72.6}
+	{Bone "ant_az_shop"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 96.6 36.3}
+}
+{Volume "body1"
+	{Box 200 6.8 72.6}
+	{Bone "ant_az_shop"}
+	{Matrix34 0 -1 0 1 0 0 0 0 1 116.6 0 36.3}
+}
+{Volume "body2"
+	{Box 240 6.8 72.6}
+	{Bone "ant_az_shop"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 0 -96.6 36.3}
+}
+{Volume "body3"
+	{Box 200 6.8 72.6}
+	{Bone "ant_az_shop"}
+	{Matrix34 0 1 0 -1 0 0 0 0 1 -116.6 0 36.3}
+}
+{Volume "floor"
+	{Box 238 198 4}
+	{Bone "ant_az_shop"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 1.6}
+}
+{Volume "floor1"
+	{Box 238 198 4}
+	{Bone "ant_az_shop"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 70.6}
+}
+{Volume "hole1"
+	{Box 37 16.8 28}
+	{Bone "ant_az_shop"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 -12 96.6 28.6}
+}
+{Volume "hole2"
+	{Box 59 16.8 43}
+	{Bone "ant_az_shop"}
+	{Matrix34 0 -1 0 1 0 0 0 0 1 116.6 59 36.1}
+}
+{Volume "hole3"
+	{Box 59 16.8 43}
+	{Bone "ant_az_shop"}
+	{Matrix34 0 -1 0 1 0 0 0 0 1 116.6 -59 36.1}
+}
+{Volume "hole4"
+	{Box 37 16.8 28}
+	{Bone "ant_az_shop"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 64 -96.6 28.6}
+}
+{Volume "hole5"
+	{Box 25 16.8 20}
+	{Bone "ant_az_shop"}
+	{Matrix34 0 1 0 -1 0 0 0 0 1 -116.6 52 24.6}
+}
+{Volume "window1"
+	{Box 2 28 36}
+	{Bone "window1"}
+	{Position 0 0 0}
+}
+{Volume "window2"
+	{Box 2 28 36}
+	{Bone "window2"}
+	{Position 0 0 0}
+}
+{Volume "window3"
+	{Box 2 43 58}
+	{Bone "window3"}
+	{Position 0 0 0}
+}
+{Volume "window4"
+	{Box 2 43 58}
+	{Bone "window4"}
+	{Position 0 0 0}
+}
+{Volume "window5"
+	{Box 2 28 36}
+	{Bone "window5"}
+	{Position 0 0 0}
+}

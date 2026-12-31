@@ -1,0 +1,132 @@
+{Skeleton
+	{bone "ant_d3"
+		{VolumeView "ant_d3.ply"}
+		{bone "attach1"
+			{Matrix34 0 1 0 -1 0 0 0 0 1 34 48.4 57}
+		}
+		{bone "attach2"
+			{Matrix34 1 0 0 0 1 0 0 0 1 54.4 0 8}
+		}
+		{bone "attach3"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 0 -48.4 57}
+		}
+		{bone "door1"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 22 92 0}
+		}
+		{bone "in1"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 22 36 7}
+		}
+		{bone "lb1"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 22 22 18.76}
+		}
+		{bone "lt1"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 22 12 46.2}
+		}
+		{bone "h1"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 22 0 56}
+		}
+		{bone "window1"
+			{Matrix34 0 1 0 0 0 1 -1 0 0 -34 56.6 35}
+		}
+		{bone "window2"
+			{Matrix34 0 1 0 0 0 1 -1 0 0 34 56.6 84}
+		}
+		{bone "window3"
+			{Matrix34 1 0 0 0 0 1 0 1 0 62.6 0 35}
+		}
+		{bone "window4"
+			{Matrix34 1 0 0 0 0 1 0 1 0 62.6 0 84}
+		}
+		{bone "window5"
+			{Matrix34 0 -1 0 0 0 1 1 0 0 0 -56.6 84}
+		}
+	}
+}
+{Obstacle "body"
+	{Obb2
+		{Center 0 0}
+		{Extent 66 60}
+		{Axis 1 0}
+	}
+	{Rotate}
+}
+{Volume "body"
+	{Box 132 6.8 105}
+	{Bone "ant_d3"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 56.6 52.5}
+}
+{Volume "body1"
+	{Box 120 6.8 105}
+	{Bone "ant_d3"}
+	{Matrix34 0 -1 0 1 0 0 0 0 1 62.6 0 52.5}
+}
+{Volume "body2"
+	{Box 132 6.8 105}
+	{Bone "ant_d3"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 0 -56.6 52.5}
+}
+{Volume "body3"
+	{Box 120 6.8 105}
+	{Bone "ant_d3"}
+	{Matrix34 0 1 0 -1 0 0 0 0 1 -62.6 0 52.5}
+}
+{Volume "floor"
+	{Box 130 118 4}
+	{Bone "ant_d3"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 5}
+}
+{Volume "floor1"
+	{Box 130 118 4}
+	{Bone "ant_d3"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 54}
+}
+{Volume "floor2"
+	{Box 130 118 4}
+	{Bone "ant_d3"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 103}
+}
+{Volume "roof"
+	{Box 124.08 67.2 25.0917}
+	{Bone "ant_d3"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 119.5694}
+}
+{Volume "hole1"
+	{Box 25 16.8 24}
+	{Bone "ant_d3"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 34 56.6 84}
+}
+{Volume "hole2"
+	{Box 25 16.8 24}
+	{Bone "ant_d3"}
+	{Matrix34 0 -1 0 1 0 0 0 0 1 62.6 0 35}
+}
+{Volume "hole3"
+	{Box 25 16.8 24}
+	{Bone "ant_d3"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 0 -56.6 84}
+}
+{Volume "window1"
+	{Box 2 24 24}
+	{Bone "window1"}
+	{Position 0 0 0}
+}
+{Volume "window2"
+	{Box 2 24 24}
+	{Bone "window2"}
+	{Position 0 0 0}
+}
+{Volume "window3"
+	{Box 2 24 24}
+	{Bone "window3"}
+	{Position 0 0 0}
+}
+{Volume "window4"
+	{Box 2 24 24}
+	{Bone "window4"}
+	{Position 0 0 0}
+}
+{Volume "window5"
+	{Box 2 24 24}
+	{Bone "window5"}
+	{Position 0 0 0}
+}

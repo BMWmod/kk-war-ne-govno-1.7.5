@@ -1,0 +1,118 @@
+{Skeleton
+	{bone "ant_h2"
+		{VolumeView "ant_h2.ply"}
+		{bone "attach1"
+			{Matrix34 0 1 0 -1 0 0 0 0 1 -4 74.4 11}
+		}
+		{bone "attach2"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 -60 -74.4 11}
+		}
+		{bone "attach3"
+			{Matrix34 -1 0 0 0 -1 0 0 0 1 -104.4 0 11}
+		}
+		{bone "door1"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 60 118 0}
+		}
+		{bone "in1"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 60 62 10}
+		}
+		{bone "window1"
+			{Matrix34 0 1 0 0 0 1 -1 0 0 -72 82.6 41}
+		}
+		{bone "window2"
+			{Matrix34 0 1 0 0 0 1 -1 0 0 -4 82.6 41}
+		}
+		{bone "window3"
+			{Matrix34 1 0 0 0 0 1 0 1 0 112.6 40 41}
+		}
+		{bone "window4"
+			{Matrix34 1 0 0 0 0 1 0 1 0 112.6 -40 41}
+		}
+		{bone "window5"
+			{Matrix34 0 -1 0 0 0 1 1 0 0 64 -82.6 41}
+		}
+	}
+}
+{Obstacle "body"
+	{Obb2
+		{Center 0 0}
+		{Extent 116 86}
+		{Axis 1 0}
+	}
+	{Rotate}
+}
+{Volume "body"
+	{Box 232 6.8 66}
+	{Bone "ant_h2"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 82.6 33}
+}
+{Volume "body1"
+	{Box 172 6.8 66}
+	{Bone "ant_h2"}
+	{Matrix34 0 -1 0 1 0 0 0 0 1 112.6 0 33}
+}
+{Volume "body2"
+	{Box 232 6.8 66}
+	{Bone "ant_h2"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 0 -82.6 33}
+}
+{Volume "body3"
+	{Box 172 6.8 66}
+	{Bone "ant_h2"}
+	{Matrix34 0 1 0 -1 0 0 0 0 1 -112.6 0 33}
+}
+{Volume "floor"
+	{Box 230 170 4}
+	{Bone "ant_h2"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 8}
+}
+{Volume "floor1"
+	{Box 230 170 4}
+	{Bone "ant_h2"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 64}
+}
+{Volume "roof"
+	{Box 218.08 96.32 32.0379}
+	{Bone "ant_h2"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 84.6026}
+}
+{Volume "hole1"
+	{Box 29 16.8 28}
+	{Bone "ant_h2"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 -4 82.6 41}
+}
+{Volume "hole2"
+	{Box 29 16.8 28}
+	{Bone "ant_h2"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 -60 -82.6 41}
+}
+{Volume "hole3"
+	{Box 29 16.8 28}
+	{Bone "ant_h2"}
+	{Matrix34 0 1 0 -1 0 0 0 0 1 -112.6 0 41}
+}
+{Volume "window1"
+	{Box 2 28 34}
+	{Bone "window1"}
+	{Position 0 0 0}
+}
+{Volume "window2"
+	{Box 2 28 28}
+	{Bone "window2"}
+	{Position 0 0 0}
+}
+{Volume "window3"
+	{Box 2 28 28}
+	{Bone "window3"}
+	{Position 0 0 0}
+}
+{Volume "window4"
+	{Box 2 28 28}
+	{Bone "window4"}
+	{Position 0 0 0}
+}
+{Volume "window5"
+	{Box 2 28 28}
+	{Bone "window5"}
+	{Position 0 0 0}
+}
