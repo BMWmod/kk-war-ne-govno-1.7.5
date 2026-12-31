@@ -309,8 +309,6 @@
 	("spawn_proj_15" country(rus) type(other) weapon_tag(p800_target) decoytype(optic) decoyprob(0.07) min_alt(-100))
 	else stuff "pac3_mse ammo"		
 	("spawn_proj_5" country(usa) type(active) weapon_tag(pac3_mse_target) decoytype(chaff) decoyprob(0.05) min_alt(-100))
-	else stuff "tamir ammo"		
-	("spawn_proj_5" country(usa) type(active) weapon_tag(tamir_target) decoytype(chaff) decoyprob(0.05) min_alt(-100))
 	else stuff "switchblade600_ammo ammo"				
 	("spawn_proj_5" country(usa) type(other) weapon_tag(switchblade600_ammo_target) decoytype(optic) decoyprob(0) min_alt(-100))
 	else stuff "hero120_ammo ammo"				
