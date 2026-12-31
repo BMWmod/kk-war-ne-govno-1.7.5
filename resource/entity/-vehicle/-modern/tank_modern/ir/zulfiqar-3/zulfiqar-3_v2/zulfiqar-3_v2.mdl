@@ -478,6 +478,10 @@
 					{parameters "ID=turret;"}
 					{Position 2.4	-12.5	24.12}
 					{VolumeView "dshk.ply"}
+					{bone "gun_item2"
+						{Matrix34 0.991216 0 0.132256 -0.132256 0 0.991216 0 -1 0 -3.0543 2.85666 7.60596}
+						{VolumeView "dshkm.ply"}
+					}
 				}
 				{bone "katok1"
 					{parameters "ID=turret;"}
@@ -556,13 +560,16 @@
 							0	-1	0
 							-2.14	0	10.1
 						}
-						{VolumeView "mgun_rot.ply"}
+						{bone "gun_item"
+							{Matrix34 1 0 0 0 1 0 0 0 1 -6.96 0.231809 -2.85666}
+							{VolumeView "dshkm.ply"}
+						}
 						{bone "foresight3"
 							{Matrix34
 								1	0	0
 								0	0	-1
 								0	1	0
-								23.5	-0.2	0
+								24.1632	-0.2	0
 							}
 						}
 						{bone "shooter_00"
