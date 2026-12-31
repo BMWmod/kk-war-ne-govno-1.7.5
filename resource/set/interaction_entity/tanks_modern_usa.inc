@@ -554,6 +554,9 @@
 	"m1a2tusk_2_new"		("auto_gren_launcher" mgun(mgun3))
 }
 {
+	"m1a2tusk_2_new_v2"		("auto_gren_launcher" mgun(mgun3))
+}
+{
 	"bredly"
 	{
 		on spawn

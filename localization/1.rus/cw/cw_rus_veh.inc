@@ -1433,11 +1433,14 @@
 					{"m1a1_FEP"							"<c(FFFFFF)e(shadow)>M1A1 FEP</c>"}
 					{"m1a1_new"							"<c(FFFFFF)e(shadow)>M1A1HA</c>"}
 					{"m1a2_sep"							"<c(FFFFFF)e(shadow)>M1A2 SEPv2</c>"}
+					{"m1a2_sep_v2"							"<c(FFFFFF)e(shadow)>M1A2 SEPv2</c>"}
 					{"m1a2sep3"							"<c(FFFFFF)e(shadow)>M1A2 SEPv3</c>"}
+					{"m1a2sep3_v2"							"<c(FFFFFF)e(shadow)>M1A2 SEPv3</c>"}
 					{"m1ip_1"							"<c(FFFFFF)e(shadow)>IPM1</c>"}
 					{"m1ip_2"							"<c(FFFFFF)e(shadow)>IPM1</c>"}
 				;m1a1tusk_2_new
 					{"m1a2tusk_2_new"					"<c(FFFFFF)e(shadow)>M1A2 SEP TUSK II</c>"}
+					{"m1a2tusk_2_new_v2"					"<c(FFFFFF)e(shadow)>M1A2 SEP TUSK II</c>"}
 					{"m1a2tusk_2_m2_new"				"<c(FFFFFF)e(shadow)>M1A2 SEP TUSK II</c>"}
 				{"M1_Abrams"							"<c(FFFFFF)e(shadow)>M1 Abrams</c>"}
 				{"m1a2tusk"								"<c(FFFFFF)e(shadow)>M1A2 SEP TUSK</c>"}

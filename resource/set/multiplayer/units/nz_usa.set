@@ -14,7 +14,7 @@
 
  ("squad_with7types" name(defend) f(0)  c(600) cost(50) g(elite) b(extra) brig(usarmy) side(usa)    t(all_nz specnaz infantry  ) info(defend) c1(delta_com:1) c2(delta_smg:1) c3(delta_smg2:1) c4(delta_smg3:1) c5(delta_mgun:1) c6(delta_marksman:1) c7(delta_bazooker:3)        ) 
  {"shorad" {fore 0} ("v" c(700) sc(100) g(spat_aa) b(extra) brig(usarmy) s(usa)  i(10) m(10) cw(0) cp(10) t(all_nz att   ) n(4)               ) }
- {"m1a2tusk_2_new" {fore 0} ("v" c(600) sc(150) g(obt_army) b(extra) brig(usarmy) s(usa)  i(11) m(11) cw(0) cp(25) t(all_nz tank_usa no_frontline  ) n(4)               ) }
+ {"m1a2tusk_2_new" {fore 0} ("v_explicit" c(600) sc(150) g(obt_army) b(extra) brig(usarmy) s(usa)  i(11) m(11) cw(0) cp(25) t(all_nz tank_usa no_frontline  ) n(1) c1(m1a2tusk_2_new_v2) n1(tankman:4)) {content "m1a2tusk_2_new_v2 ( mp2/usa/tankman:4 )"} }
 
 
 
@@ -154,8 +154,8 @@
 {"m-1129"            ("v" c(500) brig(usarmy) t(all_nz art) s(usa) n(5) g(1129)   sc(140) b(usarmy_hqcar) i(6) m(2) cw(0) cp(20))  {fore 1}}
 
 
-{"m1a2_sep"		    ("v_explicit" c(500) c1(m1a2_sep)brig(usarmy) t(all_nz inf_usa infantry) s(usa) n(2) n1(tankman:4) g(m1a2_sepI)  sc(140) b(usarmy_hqcar) i(111) cw(30) cp(25)) {content "m1a2_sep ( mp2/usa/tankman:4 )"}  {fore 1}}
-{"m1a2sep3"		    ("v_explicit" c(450) c1(m1a2sep3)brig(usarmy) t(all_nz inf_usa infantry) s(usa) n(2) n1(tankman:4) g(m1a2sep3I)  sc(200) b(usarmy_hqcar) i(22) cw(30) cp(25)) {content "m1a2sep3 ( mp2/usa/tankman:4 )"}  {fore 0}}
+{"m1a2_sep"		    ("v_explicit" c(500) c1(m1a2_sep_v2)brig(usarmy) t(all_nz inf_usa infantry) s(usa) n(2) n1(tankman:4) g(m1a2_sepI)  sc(140) b(usarmy_hqcar) i(111) cw(30) cp(25)) {content "m1a2_sep_v2 ( mp2/usa/tankman:4 )"}  {fore 1}}
+{"m1a2sep3"		    ("v_explicit" c(450) c1(m1a2sep3_v2)brig(usarmy) t(all_nz inf_usa infantry) s(usa) n(2) n1(tankman:4) g(m1a2sep3I)  sc(200) b(usarmy_hqcar) i(22) cw(30) cp(25)) {content "m1a2sep3_v2 ( mp2/usa/tankman:4 )"}  {fore 0}}
 {"m1150"		    ("v" c(500) brig(usarmy) t(all_nz inf_usa infantry) s(usa) n(3) g(m1150)  sc(130) b(usarmy_hqcar) i(23) cw(30) cp(25))  {fore 1}}
 
                      
