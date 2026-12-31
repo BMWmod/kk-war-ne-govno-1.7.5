@@ -1074,10 +1074,14 @@
 					{"leopard_2a4"						"<c(FFFF00)>Основной боевой танк</c>"}
 				;leopard_2a5_2a6
 					{"leopard_2a5"						"<c(FFFF00)>Основной боевой танк</c>"}
+					{"leopard_2a5_v2"						"<c(FFFF00)>Основной боевой танк</c>"}
 					{"leopard_2a6"						"<c(FFFF00)>Основной боевой танк</c>"}
+					{"leopard_2a6_v2"						"<c(FFFF00)>Основной боевой танк</c>"}
 				;leopard_2a7plus
 					{"leopard_2a7plus"					"<c(FFFF00)>Основной боевой танк</c>"}
+					{"leopard_2a7plus_v2"					"<c(FFFF00)>Основной боевой танк</c>"}
 					{"leopard_2a7plus_gmg"				"<c(FFFF00)>Основной боевой танк</c>"}
+					{"leopard_2a7plus_gmg_v2"				"<c(FFFF00)>Основной боевой танк</c>"}
 				{"gepard"								"<c(FFFF00)>Зенитная самоходная установка</c>"}
 				{"gepard_ua"								"<c(FFFF00)>Зенитная самоходная установка</c>"}
 			;idf

@@ -1296,10 +1296,14 @@
 					{"leopard_2a4"						"<c(FFFFFF)e(shadow)>Leopard 2A4</c>"}
 				;leopard_2a5_2a6
 					{"leopard_2a5"						"<c(FFFFFF)e(shadow)>Leopard 2A5</c>"}
+					{"leopard_2a5_v2"						"<c(FFFFFF)e(shadow)>Leopard 2A5</c>"}
 					{"leopard_2a6"						"<c(FFFFFF)e(shadow)>Leopard 2A6M</c>"}
+					{"leopard_2a6_v2"						"<c(FFFFFF)e(shadow)>Leopard 2A6M</c>"}
 				;leopard_2a7plus
 					{"leopard_2a7plus"					"<c(FFFFFF)e(shadow)>Leopard 2A7+</c>"}
+					{"leopard_2a7plus_v2"					"<c(FFFFFF)e(shadow)>Leopard 2A7+</c>"}
 					{"leopard_2a7plus_gmg"				"<c(FFFFFF)e(shadow)>Leopard 2A7+</c>"}
+					{"leopard_2a7plus_gmg_v2"				"<c(FFFFFF)e(shadow)>Leopard 2A7+</c>"}
 				{"gepard"								"<c(FFFFFF)e(shadow)>Flakpanzer Gepard</c>"}
 				{"gepard_ua"								"<c(FFFFFF)e(shadow)>Flakpanzer Gepard</c>"}
 			;idf
