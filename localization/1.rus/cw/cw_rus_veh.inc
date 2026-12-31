@@ -196,6 +196,9 @@
    {"m1ip_2"								    "<c(FFFFFF)e(shadow)>IPM1</c>"}
    {"leopard_2a4_dz"						    "<c(FFFFFF)e(shadow)>Леопард 2А4 с ДЗ</c>"}
    {"leopard_2a6_ukr"						    "<c(FFFFFF)e(shadow)>Леопард 2А6 с ДЗ</c>"}
+   {"leopard_2a4_dz_v2"						    "<c(FFFFFF)e(shadow)>Леопард 2А4 с ДЗ</c>"}
+   {"leopard_2a6_dz_v2"						    "<c(FFFFFF)e(shadow)>Leopard 2A6 К1</c>"}
+   {"leopard_2a0_v2"						    "<c(FFFFFF)e(shadow)>Leopard 2</c>"}
    {"t62md"								        "<c(FFFFFF)e(shadow)>Т-62М с КАЗ Дрозд </c>"}
    {"spg_9_ukr"								    "<c(FFFFFF)e(shadow)>СПГ-9</c>"}
    {"ptur_konkurs_ukr"								    "<c(FFFFFF)e(shadow)>ПТУР Конкурс</c>"}
