@@ -131,7 +131,7 @@
 		{"rg1ammo"		"Магазин гранатомета<c(FFAF00)> РГ-1<c(FFFFFF)>: 30x29мм выстрел<c(FFAF00)> BОГ-17М<c(FFFFFF)>\n масса ВВ - <c(FF1F00)>0,04<c(FFFFFF)> кг.\n дальность - <c(FFAF00)>64<c(FFFFFF)> м.\n 5 выстрелов = 1 магазин (<c(FFAF00)>1,75<c(FFFFFF)> кг) "}
 		{"3m8_krug_rocket" "ЗУР 3М8 для ЗРК «Круг»\nДальность: 380 м. Наведение по работающей РЛС."}
 		{"tamir"		"ЗУР <c(FFAF00)>Tamir<c(FFFFFF)> комплекса <c(00FF00)>Iron Dome<c(FFFFFF)>\n дальность - <c(FFAF00)>420<c(FFFFFF)> м.\n тип наведения -<c(4d6ff7)> РЛ<c(FFFFFF)> ГСН \n - противовоздушная - "}
-		{"barak_mrad"		"ЗУР <c(FFAF00)>Barak MR<c(FFFFFF)> комплекса <c(00FF00)>Barak MX<c(FFFFFF)>\n дальность - <c(FFAF00)>350<c(FFFFFF)> м.\n тип наведения -<c(4d6ff7)> активная РЛ<c(FFFFFF)> ГСН \n - противовоздушная - "}
+		{"barak_mrad"		"ЗУР <c(FFAF00)>Barak MR<c(FFFFFF)> комплекса <c(00FF00)>Barak MX<c(FFFFFF)>\n дальность - <c(FFAF00)>350<c(FFFFFF)> м.\n тип наведения -<c(4d6ff7)> по подсветке радара<c(FFFFFF)> \n - противовоздушная - "}
 		{"3m8_krug_impactor" "3М8: боевая часть"}
 		{"magic2_ammo" "Matra R.550 Magic 2"}
 		{"gbu28" "GBU-28"}

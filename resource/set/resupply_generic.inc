@@ -728,7 +728,14 @@
 (define "sam_usa"
 	{item "patriot ammo" 2 {max 4}{value 25}}		;лимит 3000		
 	{item "tamir ammo" 4 {max 60}{value 15}}		;Iron Dome: 20 ЗУР на пусковой + 40 в ящике
-	{item "barak_mrad ammo" 2 {max 8}{value 25}}		;Barak MX
+	{item "barak_mrad ammo" 1 {max 8}{value 12}}		;Barak MX: eight equal lines = all eight missiles in one visit of the truck (2 per 8 s until 2026-12-31, user)
+	{item "barak_mrad ammo" 1 {max 8}{value 12}}
+	{item "barak_mrad ammo" 1 {max 8}{value 12}}
+	{item "barak_mrad ammo" 1 {max 8}{value 12}}
+	{item "barak_mrad ammo" 1 {max 8}{value 12}}
+	{item "barak_mrad ammo" 1 {max 8}{value 12}}
+	{item "barak_mrad ammo" 1 {max 8}{value 12}}
+	{item "barak_mrad ammo" 1 {max 8}{value 12}}
 	{item "adats ammo" 4 {max 8}{value 50}}	
     {item "aim-9l_ammo ammo" 2 {max 2}{value 5}}				
 	{item "AIM-120C7 ammo" 2 {max 6}{value 5}}
