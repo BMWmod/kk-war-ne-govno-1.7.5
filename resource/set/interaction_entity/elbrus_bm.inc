@@ -26,6 +26,14 @@
 	{on grounded on overload
 		{call "ebm_boom"}
 	}
+	{on contact overload	; the inherited handler of the Cold War missiles deletes the body at the first touch, before "grounded"
+		{if effector "proj_dummy"
+		else effector "projectile_impactor"	; an interceptor: its own blast decides (blast_hit)
+		else {call "ebm_boom"}
+		}
+	}
+	{on "destroyed_by_ground" overload {call "ebm_boom"}}
+	{on "detonate" overload {call "ebm_boom"}}
 	{on blast_hit overload	; a Tamir's blast: shot down
 		{if not tagged "ebm_done" {tags add "ebm_done"} {tags add "ebm_intercepted"} {spawn "ex_air_big"} {delete}}
 	}
