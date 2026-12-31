@@ -1431,7 +1431,11 @@
 					{"ags"								"<c(FFFFFF)e(shadow)>TCM-AGS</c>"}
 				;m1a1_all_model
 					{"m1a1_FEP"							"<c(FFFFFF)e(shadow)>M1A1 FEP</c>"}
+					{"m1a1_fep_v2"							"<c(FFFFFF)e(shadow)>M1A1 FEP</c>"}
 					{"m1a1_new"							"<c(FFFFFF)e(shadow)>M1A1HA</c>"}
+					{"m1a1m_isis_v2"							"<c(FFFFFF)e(shadow)>M1A1M</c>"}
+					{"m1a1sa_ukr_v2"							"<c(FFFFFF)e(shadow)>M1A1SA</c>"}
+					{"m1a1_new_v2"							"<c(FFFFFF)e(shadow)>M1A1HA</c>"}
 					{"m1a2_sep"							"<c(FFFFFF)e(shadow)>M1A2 SEPv2</c>"}
 					{"m1a2_sep_v2"							"<c(FFFFFF)e(shadow)>M1A2 SEPv2</c>"}
 					{"m1a2sep3"							"<c(FFFFFF)e(shadow)>M1A2 SEPv3</c>"}
