@@ -1,0 +1,28 @@
+{Skeleton
+	{bone "body"
+		{VolumeView "body.ply"}
+		{bone "piece0"
+			{Position -34 -18 20}
+			{VolumeView "piece0.ply"}
+		}
+		{bone "piece1"
+			{Position 34 -18 20}
+			{VolumeView "piece1.ply"}
+		}
+	}
+}
+{Volume "rest"
+	{Box 4 4 1.2}
+	{Bone "body"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0.6}
+}
+{Volume "piece0"
+	{Box 34 1.6 36}
+	{Bone "piece0"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}
+}
+{Volume "piece1"
+	{Box 34 1.6 36}
+	{Bone "piece1"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 0 0 0}
+}

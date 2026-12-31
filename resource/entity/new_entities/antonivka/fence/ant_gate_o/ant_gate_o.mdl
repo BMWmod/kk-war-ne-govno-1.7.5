@@ -1,0 +1,31 @@
+{Skeleton
+	{bone "body"
+		{VolumeView "body.ply"}
+	}
+}
+{Obstacle "body"
+	{Obb2
+		{Center -40 0}
+		{Extent 4.2 4.2}
+		{Axis 1 0}
+	}
+	{Rotate}
+}
+{Obstacle "body2"
+	{Obb2
+		{Center 40 0}
+		{Extent 4.2 4.2}
+		{Axis 1 0}
+	}
+	{Rotate}
+}
+{Volume "body"
+	{Box 8.4 8.4 42}
+	{Bone "body"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 -40 0 21}
+}
+{Volume "body2"
+	{Box 8.4 8.4 42}
+	{Bone "body"}
+	{Matrix34 1 0 0 0 1 0 0 0 1 40 0 21}
+}

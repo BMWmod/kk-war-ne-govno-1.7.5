@@ -1,0 +1,16 @@
+{game_entity
+	(include "/properties/construction_small.ext")
+	{props "construction" "steel" "parts" "small" "no_destroyed_stamp" "antoniv_small"}
+	{obstacleid "construction"}
+	("armor_adjustable" thresh_fg(4) thresh_ap(6) dur_fg(12) dur_ap(60) calibre(12))
+	("armor_use_volume_thickness")
+	{Extension "ant_gate_o.mdl"}
+	{Volume "body"
+		{thickness 40}
+		{tags "body"}
+	}
+	{Volume "body2"
+		{thickness 40}
+		{tags "body"}
+	}
+}
