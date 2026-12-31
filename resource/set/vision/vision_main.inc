@@ -1124,6 +1124,7 @@
 }
 
 ; NSO pickup. The driver's ordinary ground vision is separate.
+(include "cage_visions.inc")
 {"nso_drone_watch"
     {radius 60} {uncover 5} {h_fov 360} {v_fov 180}
     {rules

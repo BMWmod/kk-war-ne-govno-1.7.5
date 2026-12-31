@@ -755,6 +755,8 @@
 (include "idf_shells.inc")
 (include "d9r_dozer.inc")
 (include "t84u_ukr.inc")
+(include "cage_ukr.inc")
+(include "leo2_b_v2.inc")
 (include "bullseye_idf.inc")
 (include "puls_idf.inc")
 (include "barakmx_idf.inc")
