@@ -43,7 +43,7 @@
 {"l39_isis"						"<c(FFFFFF)e(shadow)>L-39 Albatros</c>"}
 {"btr3e_whth_pt"						"<c(FFFFFF)e(shadow)>БТР-3</c>"}
 {"btr3e"						"<c(FFFFFF)e(shadow)>БТР-3</c>"}
-{"mtlb_kamikadze"						"<c(FFFFFF)e(shadow)>МТ-ЛБ-камикадзе</c>"}
+{"mtlb_kamikadze"						"<c(FFFFFF)e(shadow)>Урал-4320 Камикадзе</c>"}
 {"leopard_2a6_dz"						"<c(FFFFFF)e(shadow)>Leopard 2A6 К1</c>"}
 {"kamaz_hj400"							"<c(FFFFFF)e(shadow)>КамАЗ с HJ-400</c>"}
 {"luna_m"       "<c(FFFFFF)e(shadow)>9К52 «Луна-М»</c>"}

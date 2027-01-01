@@ -5163,14 +5163,80 @@
 }
 {
 	"mtlb_kamikadze"
+	; Vehicle-local PA. Leave the normal crew exit ("leave_unit1") alone.
+	{
+		on spawn
+		{link_sound "ukk_pa_1" "vehicle/ural_kk/track_1"}
+		{link_sound "ukk_pa_2" "vehicle/ural_kk/track_2"}
+		{tags remove "ukk_pa_on"}
+	}
+	{
+		on "ukk_pa_play"
+		{tags add "ukk_pa_on"}
+		{
+			if tagged "ukk_pa_second"
+			{stop_sound "ukk_pa_1"}
+			{play_sound "ukk_pa_2" 1}
+			else
+			{stop_sound "ukk_pa_2"}
+			{play_sound "ukk_pa_1" 1}
+		}
+	}
+	{
+		on "ukk_pa_off"
+		{stop_sound "ukk_pa_1"}
+		{stop_sound "ukk_pa_2"}
+		{tags remove "ukk_pa_on"}
+	}
+	{
+		on "leave_unit" overload
+		{call "cwsh_switch_hatch"}
+	}
+	{
+		on "cwsh_switch_hatch" overload
+		{
+			if operatable
+			{
+				if not "kamikadze_detonated"
+				{
+					if tagged "ukk_pa_on"
+					{call "ukk_pa_off"}
+					else
+					{call "ukk_pa_play"}
+				}
+			}
+		}
+	}
+	{
+		on "specability" overload
+		{
+			if operatable
+			{
+				if tagged "ukk_pa_second"
+				{tags remove "ukk_pa_second"}
+				else
+				{tags add "ukk_pa_second"}
+			}
+			{
+				if tagged "ukk_pa_on"
+				{call "ukk_pa_play"}
+			}
+		}
+	}
+	{
+		on operatable off
+		{call "ukk_pa_off"}
+	}
 	{
 		on fire "charge"
+		{call "ukk_pa_off"}
 		{
 			set "kamikadze_detonated" 1
 		}
 	}
 	{
 		on "kamikadze_cookoff"
+		{call "ukk_pa_off"}
 		{
 			if not "kamikadze_detonated"
 			{
