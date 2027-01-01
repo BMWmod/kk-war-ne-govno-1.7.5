@@ -1,6 +1,6 @@
 {game
 	{teammatch}
-	{parameters "freezeTime=2:240,4:240,6:240,8:240,10:240,12:240,14:240,16:240;bonusTime=1;flag_time=24;flag_time_small=8;score_time=0;score_flag=500;score_phase=2000;score_defBonus=0.25"}
+	{parameters "freezeTime=2:240,4:240,6:240,8:240,10:240,12:240,14:240,16:240;bonusTime=280;flag_time=24;flag_time_small=8;score_time=0;score_flag=500;score_phase=2000;score_defBonus=0.25"}
 	{settings
 		{options 			gameDuration enableSpectators}
 		{optionsAdvanced 	friendlyFire fogOfWar showPiercing showDamageReports}
@@ -58,6 +58,8 @@
     )
 		{"common"
 		    {unitMode "all"}
+		    ; Role factors below set repeat times and work with bonusTime for the first call.
+		    {apply "frontline_availability"}
 		        {teams
 		            {a
 		                {unitset
@@ -67,7 +69,7 @@
                         {unitLimits "tankman=6;strike=1;vs=4;p=2;alba_cbaf115=1;alba_ve_t72b1=1;alba_lav25=1;alba_grad_kamaz=1;alba_ogon=1;alba_sopka=1;alba_su30=1;alba_buk=1;alba_mig29=1;alba_krug=1;alba_shahed=1"}
 		                {balancingFactorBonus {cp 1.0} {mp 1.0}}
 		                {chargeFactors
-		                	{value "support_frontline=0.85;*=0.7;"}
+		                    {value "fl_attack=0.7;fl_defense=1.3;support_frontline=0.85;*=0.7;"}
 		                	{available "*=0 *=0.5 *=1.0 *=1.5 *=2.0 *=2.5 *=5.0 *=10.0"}
 		                }
 		                {budgets
@@ -90,7 +92,7 @@
                         {unitLimits "tankman=6;strike=1;vs=4;p=2;alba_cbaf115=1;alba_ve_t72b1=1;alba_lav25=1;alba_grad_kamaz=1;alba_ogon=1;alba_sopka=1;alba_su30=1;alba_buk=1;alba_mig29=1;alba_krug=1;alba_shahed=1"}
 		                {balancingFactorBonus {cp 1.0} {mp 0.6}}
 		                {chargeFactors
-		                	{value "*=1.0"}
+		                    {value "fl_defense=0.7;fl_attack=1.3;*=1.0"}
 		                	{available "*=0 *=0.5 *=1.0 *=1.5 *=2.0 *=2.5 *=5.0 *=10.0"}
 		                }
 		                {budgets

@@ -1,0 +1,407 @@
+;SDL
+; Frontline only. "apply" updates the existing cards, including the extra budget.
+; Keep c in sync with charge in nz_*.set. Only fore and role tags are set here.
+; First call in seconds = (1 - fore) * charge * factor - bonusTime,
+; clamped between zero and one full cooldown. Later calls use charge * factor.
+{units
+    ; 400 * 0.7 - 280 = 0 for the preferred side, 400 * 1.3 - 280 = 240 for the other.
+    ; Lighter support keeps its earlier opening where only the tag is needed.
+    ; Interceptors and basic logistics are ready for both teams.
+    (define "attack"
+        {tags "fl_attack"}
+        {fore (- 1 (/ 400 %c))}
+    )
+    (define "defense"
+        {tags "fl_defense"}
+        {fore (- 1 (/ 400 %c))}
+    )
+
+    ; Cap late armor timers without changing repeat purchases.
+    ; Attackers can deploy regular armor by 3:30 and reserves by 5:50.
+    (define "armor"   {fore (- 1 (/ 700 %c))})
+    (define "reserve" {fore (- 1 (/ 900 %c))})
+
+    ; RUS
+    {"sso" ("attack" c(420))}
+    {"mi28ub" ("attack" c(420))}
+    {"ka52" ("attack" c(1000))}
+    {"su-25sm_support_light" ("attack" c(720))}
+    {"su-34_umpk" ("attack" c(960))}
+    {"su-34_fab3000" ("attack" c(1500))}
+    {"su-34_antirad" ("attack" c(600))}
+    {"d30" ("attack" c(400))}
+    {"2a65_msta_b" ("attack" c(700))}
+    {"mstasm2" ("attack" c(800))}
+    {"ural-4320_tornado_g" ("attack" c(800))}
+    {"bm-30_tornado_s" ("attack" c(1200))}
+    {"iskander" ("attack" c(1460))}
+    {"box_weapon_rus_krasnopol" ("attack" c(60))}
+    {"box_weapon_rus_smerch_tb" ("attack" c(450))}
+    {"2c9" ("attack" c(600))}
+    {"su-34_accurate_2" ("attack" c(960))}
+    {"su-35_strike" ("attack" c(1500))}
+    {"shahed136_base" ("attack" c(5))}
+    {"su-25sm_geran5" ("attack" c(720))}
+    {"mi8amtsh1_mgnar_i" ("attack" c(600))}
+    {"ka52_germes" ("attack" c(1000))}
+    {"bm-30_smerch" ("attack" c(900))}
+    {"2c3_akaciya" ("attack" c(360))}
+    {"kornet_base_stan" ("defense" c(500))}
+    {"psnr5m" ("defense" c(900))}
+    {"pantsir_s1" ("defense" c(900))}
+    {"buk_m2" ("defense" c(1000))}
+    {"9s18_kupol" ("defense" c(1000))}
+    {"kornet-d" ("defense" c(600))}
+    {"kornet_stan" ("defense" c(700))}
+    {"mig-29s_aa_r77" {fore 1}}
+    {"su-35_aa" {fore 1}}
+    {"su-50_aa" {fore 1}}
+    {"t90sm_zpy12" ("armor" c(600))}
+    {"t-90a" ("reserve" c(1000))}
+
+    ; USA
+    {"mq9" ("attack" c(600))}
+    {"f-15e_strike" ("attack" c(1250))}
+    {"f-15e_kab" ("attack" c(960))}
+    {"m142_himarser" ("attack" c(1000))}
+    {"mrls_atacms_2" ("attack" c(900))}
+    {"ah1z" ("attack" c(1000))}
+    {"uh60_i" ("attack" c(420))}
+    {"Apache" ("attack" c(420))}
+    {"Apache_spike" ("attack" c(1200))}
+    {"a-10c_support_light" ("attack" c(660))}
+    {"a-10c_support" ("attack" c(960))}
+    {"f-16c_support" ("attack" c(960))}
+    {"f-16c_antirad" ("attack" c(600))}
+    {"m119" ("attack" c(400))}
+    {"m777a2" ("attack" c(700))}
+    {"paladin" ("attack" c(800))}
+    {"m142_himars" ("attack" c(800))}
+    {"mrls" ("attack" c(920))}
+    {"mrls_atacms" ("attack" c(1460))}
+    {"shorad" ("defense" c(700))}
+    {"bazookers2(usa)" ("defense" c(600))}
+    {"mstar_v6usa" ("defense" c(900))}
+    {"patriot_launcher" ("defense" c(1000))}
+    {"patriot_radar" ("defense" c(1000))}
+    {"m1126jav" ("defense" c(300))}
+    {"lav-ad" {tags "fl_defense"}}
+    {"e-2c_hawkeye" {fore 1}}
+    {"mq9_recon" {fore 1}}
+    {"f-15c_aa" {fore 1}}
+    {"f-16c_aa" {fore 1}}
+    {"f-22_antiair" {fore 1}}
+
+    ; CN
+    {"wingloong_ii" ("attack" c(600))}
+    {"z-10_support" {tags "fl_attack"}}
+    {"jh-7a_light" ("attack" c(260))}
+    {"jh-7a_kab" ("attack" c(500))}
+    {"jh-7a_antirad" ("attack" c(500))}
+    {"j-10c_ab" ("attack" c(500))}
+    {"jh-7a_bomber" ("attack" c(600))}
+    {"jh-7a_strike" ("attack" c(600))}
+    {"pl-96" ("attack" c(600))}
+    {"pl-66" ("attack" c(360))}
+    {"plz-05" ("attack" c(300))}
+    {"phl_81" ("attack" c(600))}
+    {"plz-07a" ("attack" c(360))}
+    {"dong_feng_15b" ("attack" c(1800))}
+    {"phl-03" ("attack" c(1800))}
+    {"pll-05" ("attack" c(600))}
+    {"bazookers2(cn)" ("defense" c(600))}
+    {"hq-16b_launcher" ("defense" c(600))}
+    {"hq-16b_radar" ("defense" c(600))}
+    {"tor_m1_cn" ("defense" c(400))}
+    {"aft-10" ("defense" c(1500))}
+    {"tl-4_stan" ("defense" c(700))}
+    {"j-10c_aa" {fore 1}}
+    {"su-35_aa_china" {fore 1}}
+    {"j-10c_patrol" {fore 1}}
+
+    ; NATO
+    {"tiger_hap_support" {tags "fl_attack"}}
+    {"eurofighter_ab" ("attack" c(500))}
+    {"tornado_gr4_strike" ("attack" c(600))}
+    {"exactor_mk2" ("attack" c(1500))}
+    {"caesar" {tags "fl_attack"}}
+    {"tornado_gr4_support_light" ("attack" c(260))}
+    {"mq9_nato" ("attack" c(450))}
+    {"tiger_hap_at" {tags "fl_attack"}}
+    {"f-16c_sdb_pol" ("attack" c(500))}
+    {"mirage2000d" ("attack" c(600))}
+    {"mirage2000d_aasm" ("attack" c(600))}
+    {"tornado_gr4_antirad" ("attack" c(500))}
+    {"l118" ("attack" c(600))}
+    {"fh-70" {tags "fl_attack"}}
+    {"as_90" ("attack" c(300))}
+    {"pzh2000" ("attack" c(1500))}
+    {"lars2" ("attack" c(900))}
+    {"mrls_2" ("attack" c(900))}
+    {"mrls_atacms_nato" ("attack" c(1330))}
+    {"box_weapon_nato_vulcan" ("attack" c(60))}
+    {"bayraktar_tb2" {tags "fl_attack"}}
+    {"m2_adats" ("defense" c(669))}
+    {"spike_stan" ("defense" c(600))}
+    {"mstar_v6" ("defense" c(900))}
+    {"sampt_arabel" ("defense" c(700))}
+    {"sampt_mamba" ("defense" c(700))}
+    {"brit_jav(nato)" ("defense" c(600))}
+    {"mmp_stan" {tags "fl_defense"}}
+    {"vbl_mistral" ("defense" c(400))}
+    {"f-35b_stealthaa_british" {fore 1}}
+    {"eurofighter_aa" {fore 1}}
+    {"puma_pturi" ("reserve" c(1200))}
+    {"leopard_2a7plus_gmg" ("reserve" c(1200))}
+    {"leclerc_azur" ("reserve" c(1200))}
+    {"boxer_guni" ("armor" c(500))}
+
+    ; UKR
+    {"brem-1_ukr" {fore 1}}
+    {"f-16am_harm_ukr" ("attack" c(600))}
+    {"mig-29s_aasm_ukr" ("attack" c(600))}
+    {"su-25m1_ukr" ("attack" c(720))}
+    {"mi17_b8_ukr" ("attack" c(420))}
+    {"mi-24p_ukr" ("attack" c(420))}
+    {"f-16am_sdb_ukr" ("attack" c(600))}
+    {"bayraktar_tb2_ukr" ("attack" c(450))}
+    {"d30_ukr" ("attack" c(400))}
+    {"bohdana_bg_ukr" ("attack" c(700))}
+    {"dana_ukr" ("attack" c(600))}
+    {"caesar_ukr_ukr" ("attack" c(700))}
+    {"himars_ukr" ("attack" c(800))}
+    {"kamaz_grad_ukr" ("attack" c(700))}
+    {"tochka_y_ukr" ("attack" c(1460))}
+    {"uh60_ukr" ("attack" c(420))}
+    {"f-16c_strike_ukr88" ("attack" c(1500))}
+    {"mirage2000_5" ("attack" c(600))}
+    {"tu141_base" ("attack" c(5))}
+    {"an196_base" ("attack" c(5))}
+    {"hawkeye_armor_ukr" ("attack" c(360))}
+    {"pzh2000_ukr" ("attack" c(1500))}
+    {"bm30_ukr" ("attack" c(1200))}
+    {"m142_atacams_ukr" ("attack" c(1460))}
+    {"Gepard_ukr" ("defense" c(800))}
+    {"nasams_ukr" ("defense" c(240))}
+    {"buk_m1_ukr" ("defense" c(900))}
+    {"hawk_cwar_ukr" ("defense" c(300))}
+    {"kupol_ukr" ("defense" c(1000))}
+    {"shturm-s_ukr" ("defense" c(450))}
+    {"mig-29s_r73_ukr" {fore 1}}
+    {"su-27p_ukr" {fore 1}}
+    {"btr4e_ukr_mor_inf" ("armor" c(400))}
+    {"challenger_2_ukr" ("armor" c(600))}
+    {"leopard_2a4_dz" ("armor" c(400))}
+    {"leopard_2a6_ukr" ("armor" c(500))}
+    {"t-84u_ukr" ("reserve" c(1000))}
+
+    ; ISR
+    {"mar290_isr" ("attack" c(900))}
+    {"pereh_isr" ("attack" c(900))}
+    {"m270_bullseye_isr" ("attack" c(1200))}
+    {"kilshon_isr" ("attack" c(900))}
+    {"puls_hawk_isr" ("attack" c(1460))}
+    {"lahatut_desant_isr" ("attack" c(480))}
+    {"uh60_isr" ("attack" c(420))}
+    {"Apache_isr" ("attack" c(600))}
+    {"Apache_spike_isr" ("attack" c(1200))}
+    {"lahatut_tow_isr" ("attack" c(480))}
+    {"f-16c_support_isr" ("attack" c(960))}
+    {"f-35c_support_isr" ("attack" c(960))}
+    {"f-16c_antirad_isr" ("attack" c(600))}
+    {"f-15e_kab_isr" ("attack" c(1200))}
+    {"mq9_recon_isr" {tags "fl_attack"}}
+    {"paladin_isr" ("attack" c(800))}
+    {"m110_isr" ("attack" c(900))}
+    {"roem_isr" ("attack" c(900))}
+    {"mrls_isr" ("attack" c(920))}
+    {"uh60_sayeret" ("attack" c(600))}
+    {"lahatut_nar_isr" ("attack" c(420))}
+    {"m163machbet" {tags "fl_defense"}}
+    {"barakmx_launcher" ("defense" c(1000))}
+    {"barakmx_radar" ("defense" c(1000))}
+    {"iron_dome" ("defense" c(1000))}
+    {"iron_elm" ("defense" c(1000))}
+    {"spike_stan_idf" ("defense" c(800))}
+    {"f-15c_aa_isr" {fore 1}}
+    {"f-16c_aa_isr" {fore 1}}
+    {"f-35c_stealthaa_isr" {fore 1}}
+    {"merkava_mk3d_raam_segol" ("reserve" c(1200))}
+    {"achzarit_rcws30i" ("reserve" c(1200))}
+
+    ; IP4
+    {"ip_uh60" ("attack" c(420))}
+    {"au_tiger" ("attack" c(480))}
+    {"ip_ah64e" ("attack" c(600))}
+    {"au_f35" ("attack" c(1250))}
+    {"jp_fh70" {tags "fl_attack"}}
+    {"au_m777" ("attack" c(700))}
+    {"au_himars" ("attack" c(800))}
+    {"au_m1150" ("attack" c(600))}
+    {"ip_mstar" ("defense" c(900))}
+    {"ip_patriot" ("defense" c(1000))}
+    {"ip_patriot_radar" ("defense" c(1000))}
+    {"au_javelin(ip4)" ("defense" c(600))}
+    {"jp_f15j" {fore 1}}
+    {"ip_f35_aa" {fore 1}}
+    {"kr_k2_era" ("reserve" c(1200))}
+
+    ; IRN
+    {"d30_irn" ("attack" c(400))}
+    {"m46_irn" ("attack" c(900))}
+    {"2c1_irn" ("attack" c(450))}
+    {"heidar41_irn" ("attack" c(500))}
+    {"m109a1b_irn" ("attack" c(750))}
+    {"hm20_irn" ("attack" c(600))}
+    {"fajr5_irn" ("attack" c(800))}
+    {"fajr3_irn" ("attack" c(800))}
+    {"box_weapon_irn_fajr3_korr" ("attack" c(240))}
+    {"box_weapon_irn_fajr5_korr" ("attack" c(240))}
+    {"box_weapon_irn_fajr3_cl" ("attack" c(240))}
+    {"box_weapon_irn_fajr5_cl" ("attack" c(240))}
+    {"box_weapon_irn_fajr5_tb" ("attack" c(240))}
+    {"aras3_rezvan_irn" ("attack" c(880))}
+    {"zelzal2_irn" ("attack" c(800))}
+    {"fath360_irn" ("attack" c(1170))}
+    {"fateh110_irn" ("attack" c(1330))}
+    {"soumar_irn" ("attack" c(1450))}
+    {"bell214a_irn_i" ("attack" c(500))}
+    {"ah1j_irn" ("attack" c(500))}
+    {"shahed285_irn" {tags "fl_attack"}}
+    {"mohajer6_irn" ("attack" c(400))}
+    {"shahed129_irn" ("attack" c(650))}
+    {"f5e_irn" ("attack" c(600))}
+    {"su24mk_irn" ("attack" c(2000))}
+    {"su22m4_irn" ("attack" c(1200))}
+    {"su22m4_nasr_irn" ("attack" c(1600))}
+    {"su30_irn" ("attack" c(1600))}
+    {"m107_irn" ("attack" c(900))}
+    {"m110_irn" ("attack" c(900))}
+    {"raad2_sph_irn" ("attack" c(950))}
+    {"falaq2_irn" ("attack" c(520))}
+    {"arash2_irn" ("attack" c(800))}
+    {"dezful_irn" ("attack" c(1300))}
+    {"shahed181_irn" ("attack" c(710))}
+    {"kowsar_irn" ("attack" c(720))}
+    {"miragef1_irn" ("attack" c(950))}
+    {"qader_irn" ("attack" c(1050))}
+    {"mi17_iran_i" ("attack" c(600))}
+    {"ir_proxy_grad_p" ("attack" c(480))}
+    {"sam358_irn" {tags "fl_defense"}}
+    {"mersad_irn" ("defense" c(900))}
+    {"khordad3_irn" ("defense" c(1000))}
+    {"almas_lbn_irn" {tags "fl_defense"}}
+    {"khordad15_irn" ("defense" c(1250))}
+    {"ir_proxy_shilka" ("defense" c(600))}
+    {"f4e_aa_irn" {fore 1}}
+    {"mig29a_irn" {fore 1}}
+    {"ababil3_aa_irn" {fore 1}}
+    {"karrar_aa_irn" {fore 1}}
+    {"f14a_irn" {fore 1}}
+
+    ; ALBA
+    {"alba_ve_pll05" {tags "fl_attack"}}
+    {"alba_how_d30" ("attack" c(400))}
+    {"alba_how_d20" ("attack" c(480))}
+    {"alba_gun_m46" ("attack" c(900))}
+    {"alba_gvozdika" ("attack" c(450))}
+    {"alba_jupiter" ("attack" c(680))}
+    {"alba_grad_ural" ("attack" c(600))}
+    {"alba_grad_kamaz" ("attack" c(750))}
+    {"alba_mi8_far" ("attack" c(480))}
+    {"alba_mi17_nar" ("attack" c(500))}
+    {"alba_mohajer" ("attack" c(400))}
+    {"alba_l39" ("attack" c(700))}
+    {"alba_mig21_support" ("attack" c(680))}
+    {"alba_mi24" ("attack" c(600))}
+    {"alba_mig21_bomber" ("attack" c(1050))}
+    {"alba_shahed" ("attack" c(669))}
+    {"alba_ni_mi17" ("attack" c(560))}
+    {"alba_ni_grad" ("attack" c(720))}
+    {"alba_ogon" ("attack" c(650))}
+    {"alba_sopka" ("attack" c(900))}
+    {"alba_mi17_guamuhaya" ("attack" c(600))}
+    {"alba_f16_strike" ("attack" c(950))}
+    {"alba_su30" ("attack" c(1600))}
+    {"alba_osa" ("defense" c(500))}
+    {"alba_kub_radar" ("defense" c(600))}
+    {"alba_kub_launcher" ("defense" c(600))}
+    {"alba_buk" ("defense" c(1000))}
+    {"alba_krug" ("defense" c(800))}
+    {"alba_mig21_aa" {fore 1}}
+    {"alba_mig29" {fore 1}}
+    {"alba_lav25" ("reserve" c(900))}
+
+    ; SRBSK
+    {"ural-4320_fuel_serb" {fore 1}}
+    {"nso_d30" ("attack" c(400))}
+    {"nso_d20" ("attack" c(480))}
+    {"2c1_rus" ("attack" c(450))}
+    {"2c3_akaciyarus" ("attack" c(800))}
+    {"nso_2s5" ("attack" c(850))}
+    {"ural_grad_ser" ("attack" c(600))}
+    {"nso_bm27" ("attack" c(980))}
+    {"tochka_y" ("attack" c(1330))}
+    {"mtlb_vmk_ogon" ("attack" c(650))}
+    {"2c23" ("attack" c(540))}
+    {"2c4_tulpan_ser" ("attack" c(720))}
+    {"nso_r17" ("attack" c(1000))}
+    {"nso_polonez" ("attack" c(1100))}
+    {"nso_nynja" ("attack" c(650))}
+    {"su-25sm_support_light_ser" ("attack" c(680))}
+    {"Strela_SERB" {tags "fl_defense"}}
+    {"Shilka_SERB" {tags "fl_defense"}}
+    {"nso_osa" ("defense" c(500))}
+    {"2K22" ("defense" c(590))}
+
+    ; IREGULAR
+    {"ural-4320_fuel_isis" {fore 1}}
+    {"l39_isis" ("attack" c(700))}
+    {"mi24vbomb" ("attack" c(900))}
+    {"2c1_isis" ("attack" c(300))}
+    {"2c3_akaciya_irg" ("attack" c(500))}
+    {"ural_grad" ("attack" c(600))}
+    {"luna_m" ("attack" c(600))}
+    {"9k72" ("attack" c(1000))}
+    {"s2_sopka" ("attack" c(900))}
+    {"shahed136_truck" ("attack" c(800))}
+    {"2k11_krug" ("defense" c(600))}
+    {"1s91_kub_radar_isis" ("defense" c(600))}
+    {"brdm2_atgm" {tags "fl_defense"}}
+    {"spike_lr_stan_isis" {tags "fl_defense"}}
+    {"mig-21bis_aa" {fore 1}}
+
+    ; ODKB
+    {"mi-24vm" ("attack" c(600))}
+    {"su-25sm_support_light_odkb" ("attack" c(600))}
+    {"su24m_support" ("attack" c(2000))}
+    {"su24m_kab" ("attack" c(2000))}
+    {"su24m" ("attack" c(2000))}
+    {"d30i" ("attack" c(600))}
+    {"giatsint_b" ("attack" c(600))}
+    {"mstasm2_odkb" ("attack" c(669))}
+    {"kamaz_grad" ("attack" c(600))}
+    {"2c1" ("attack" c(600))}
+    {"2c4_tulpan" ("attack" c(230))}
+    {"tochka_y_wagner" ("attack" c(900))}
+    {"su24m_strike" ("attack" c(2200))}
+    {"buk_m1" ("defense" c(1000))}
+    {"kupolodkb" ("defense" c(1000))}
+    {"shershen_d_stan_4" ("defense" c(600))}
+    {"su27" {fore 1}}
+    {"bmpti" ("reserve" c(950))}
+
+    ; GLOBALUN
+    {"l118_un" ("attack" c(160))}
+    {"m101_KK_WAR" ("attack" c(160))}
+    {"amx_auf1" ("attack" c(600))}
+    {"mq9_nato_recon" {tags "fl_attack"}}
+    {"z-10_support_un" ("attack" c(400))}
+    {"mi-24vmiun" ("attack" c(400))}
+    {"f-16c_strike_un453" ("attack" c(1000))}
+    {"tornado_gr4_bomber1_un453" ("attack" c(1000))}
+    {"tornado_gr1_carpet_un4534" ("attack" c(200))}
+    {"a10c_bomber_un453" {tags "fl_attack"}}
+    {"f-15e_support_un453" ("attack" c(600))}
+    {"spike_stan_un" ("defense" c(400))}
+}
