@@ -501,69 +501,69 @@
 )
 (define "normal_presets"
 	{"p:normal_200_periodical_update_%gametype"		{gameMode "periodical_update"}		{unitMode "Vnormal%desc"}	{specMode "army_200"}
-		("game_normal_with_periodical_update" unitset(%unitset) cp(200) cf(1) start(400) finish(8000))
+		("game_normal_with_periodical_update" unitset(%unitset) cp(400) cf(1) start(400) finish(8000))
 	}
 	{"p:normal_160_periodical_update_%gametype"		{gameMode "periodical_update"}		{unitMode "Vnormal%desc"}	{specMode "division_160"}
-		("game_normal_with_periodical_update" unitset(%unitset) cp(160) cf(1) start(320) finish(8000))
+		("game_normal_with_periodical_update" unitset(%unitset) cp(320) cf(1) start(320) finish(8000))
 	}
 	{"p:normal_140_periodical_update_%gametype"		{gameMode "periodical_update"}		{unitMode "Vnormal%desc"}	{specMode "regiment_140"}
-		("game_normal_with_periodical_update" unitset(%unitset) cp(140) cf(1) start(280) finish(8000))
+		("game_normal_with_periodical_update" unitset(%unitset) cp(280) cf(1) start(280) finish(8000))
 	}
 	{"p:normal_120_periodical_update_%gametype"		{gameMode "periodical_update"}		{unitMode "Vnormal%desc"}	{specMode "battalion_120"}
-		("game_normal_with_periodical_update" unitset(%unitset) cp(120) cf(1) start(240) finish(8000))
+		("game_normal_with_periodical_update" unitset(%unitset) cp(240) cf(1) start(240) finish(8000))
 	}
 	{"p:normal_100_periodical_update_%gametype"		{gameMode "periodical_update"}		{unitMode "Vnormal%desc"}	{specMode "company_100"}
-		("game_normal_with_periodical_update" unitset(%unitset) cp(100) cf(1) start(200) finish(8000))
+		("game_normal_with_periodical_update" unitset(%unitset) cp(200) cf(1) start(200) finish(8000))
 	}
 	{"p:normal_80_periodical_update_%gametype"		{gameMode "periodical_update"}		{unitMode "Vnormal%desc"}	{specMode "platoon_80"}
-		("game_normal_with_periodical_update" unitset(%unitset) cp(80) cf(1) start(80) finish(8000))
+		("game_normal_with_periodical_update" unitset(%unitset) cp(160) cf(1) start(80) finish(8000))
 	}
 	{"p:normal_60_periodical_update_%gametype"		{gameMode "periodical_update"}		{unitMode "Vnormal%desc"}	{specMode "squad_60"}
-		("game_normal_with_periodical_update" unitset(%unitset) cp(60) cf(1) start(60) finish(8000))
+		("game_normal_with_periodical_update" unitset(%unitset) cp(120) cf(1) start(60) finish(8000))
 	}
 ;============================
 	{"p:normal_200_with_payback_%gametype"		{gameMode "with_payback"}		{unitMode "Vnormal%desc"}	{specMode "army_200"}
-		("game_normal_with_payback" unitset(%unitset) cp(200) cf(1) start(400) finish(8000))
+		("game_normal_with_payback" unitset(%unitset) cp(400) cf(1) start(400) finish(8000))
 	}
 	{"p:normal_160_with_payback_%gametype"		{gameMode "with_payback"}		{unitMode "Vnormal%desc"}	{specMode "division_160"}
-		("game_normal_with_payback" unitset(%unitset) cp(160) cf(1) start(320) finish(8000))
+		("game_normal_with_payback" unitset(%unitset) cp(320) cf(1) start(320) finish(8000))
 	}
 	{"p:normal_140_with_payback_%gametype"		{gameMode "with_payback"}		{unitMode "Vnormal%desc"}	{specMode "regiment_140"}
-		("game_normal_with_payback" unitset(%unitset) cp(140) cf(1) start(280) finish(8000))
+		("game_normal_with_payback" unitset(%unitset) cp(280) cf(1) start(280) finish(8000))
 	}
 	{"p:normal_120_with_payback_%gametype"		{gameMode "with_payback"}		{unitMode "Vnormal%desc"}	{specMode "battalion_120"}
-		("game_normal_with_payback" unitset(%unitset) cp(120) cf(1) start(240) finish(8000))
+		("game_normal_with_payback" unitset(%unitset) cp(240) cf(1) start(240) finish(8000))
 	}
 	{"p:normal_100_with_payback_%gametype"		{gameMode "with_payback"}		{unitMode "Vnormal%desc"}	{specMode "company_100"}
-		("game_normal_with_payback" unitset(%unitset) cp(100) cf(1) start(200) finish(8000))
+		("game_normal_with_payback" unitset(%unitset) cp(200) cf(1) start(200) finish(8000))
 	}
 	{"p:normal_80_with_payback_%gametype"		{gameMode "with_payback"}		{unitMode "Vnormal%desc"}	{specMode "platoon_80"}
-		("game_normal_with_payback" unitset(%unitset) cp(80) cf(1) start(80) finish(8000))
+		("game_normal_with_payback" unitset(%unitset) cp(160) cf(1) start(80) finish(8000))
 	}
 	{"p:normal_60_with_payback_%gametype"		{gameMode "with_payback"}		{unitMode "Vnormal%desc"}	{specMode "squad_60"}
-		("game_normal_with_payback" unitset(%unitset) cp(60) cf(1) start(60) finish(8000))
+		("game_normal_with_payback" unitset(%unitset) cp(120) cf(1) start(60) finish(8000))
 	}
 ;============================
 	{"p:normal_200_without_update_%gametype"		{gameMode "without_update"}		{unitMode "Vnormal%desc"}	{specMode "army_200"}
-		("game_normal_without_update" unitset(%unitset) cp(200) cf(1) start(400) finish(8000))
+		("game_normal_without_update" unitset(%unitset) cp(400) cf(1) start(400) finish(8000))
 	}
 	{"p:normal_160_without_update_%gametype"		{gameMode "without_update"}		{unitMode "Vnormal%desc"}	{specMode "division_160"}
-		("game_normal_without_update" unitset(%unitset) cp(160) cf(1) start(320) finish(8000))
+		("game_normal_without_update" unitset(%unitset) cp(320) cf(1) start(320) finish(8000))
 	}
 	{"p:normal_140_without_update_%gametype"		{gameMode "without_update"}		{unitMode "Vnormal%desc"}	{specMode "regiment_140"}
-		("game_normal_without_update" unitset(%unitset) cp(140) cf(1) start(280) finish(8000))
+		("game_normal_without_update" unitset(%unitset) cp(280) cf(1) start(280) finish(8000))
 	}
 	{"p:normal_120_without_update_%gametype"		{gameMode "without_update"}		{unitMode "Vnormal%desc"}	{specMode "battalion_120"}
-		("game_normal_without_update" unitset(%unitset) cp(120) cf(1) start(240) finish(8000))
+		("game_normal_without_update" unitset(%unitset) cp(240) cf(1) start(240) finish(8000))
 	}
 	{"p:normal_100_without_update_%gametype"		{gameMode "without_update"}		{unitMode "Vnormal%desc"}	{specMode "company_100"}
-		("game_normal_without_update" unitset(%unitset) cp(100) cf(1) start(200) finish(8000))
+		("game_normal_without_update" unitset(%unitset) cp(200) cf(1) start(200) finish(8000))
 	}
 	{"p:normal_80_without_update_%gametype"		{gameMode "without_update"}		{unitMode "Vnormal%desc"}	{specMode "platoon_80"}
-		("game_normal_without_update" unitset(%unitset) cp(80) cf(1) start(80) finish(8000))
+		("game_normal_without_update" unitset(%unitset) cp(160) cf(1) start(80) finish(8000))
 	}
 	{"p:normal_60_without_update_%gametype"		{gameMode "without_update"}		{unitMode "Vnormal%desc"}	{specMode "squad_60"}
-		("game_normal_without_update" unitset(%unitset) cp(60) cf(1) start(60) finish(8000))
+		("game_normal_without_update" unitset(%unitset) cp(120) cf(1) start(60) finish(8000))
 	}
 ;============================
 
