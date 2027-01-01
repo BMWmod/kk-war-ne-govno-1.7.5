@@ -1,0 +1,124 @@
+;gun of the K2 (2027-01-01): 120mm_Rh120L55 with the automatic loader, 15 rounds a minute at most = 4 s
+{from "pattern tank_gun"
+   	
+	{filling "bullet120_NATO" 3}
+	{fireSound "gun/120mm_rh-120/"}
+	{reloadSound "autoloader_leclerc"}
+	{RecoveryTime 4.0}
+	{rechargeTime 4.0}
+	{range 150 155}
+	("speed" s(1150)) 
+	("100-128caliber")
+	{calibre 15}
+	("damage4" a(1) b(1) c(1) d(1) e(1))
+	("CW_acc_common" mils(0.16))
+	("CW_acc_common_140" mils(0.16))
+	{cursor "cannon_on_ap_3"}
+	{cursorReloading "cannon_reload_ap"}
+	{parameters "bullet120_fr apcr"
+		("CW_APCR_damage_DU1650" penetr_2000m(650))
+		{range 150 155}
+		{RecoveryTime 4.0}
+		("CW_acc_common" mils(0.11))
+
+		("CW_acc_common_140" mils(0.11))
+		{cursor "cannon_on_apcr"}
+		{cursorReloading "cannon_reload_apcr"}
+		("speed" s(1675))
+	}
+	{parameters "bullet120_GER apcr"
+		("CW_APCR_damage_WC1800" penetr_2000m(670))
+		{range 150 155}
+		{RecoveryTime 4.0}
+		("CW_acc_common" mils(0.11))
+		("CW_acc_common_140" mils(0.11))
+		{cursor "cannon_on_apcr"}
+		{cursorReloading "cannon_reload_apcr"}
+		("speed" s(1675))
+	}
+	{parameters "bullet120_USA apcr"
+		("CW_APCR_damage_DU1650" penetr_2000m(716))
+		{range 150 155}
+		{RecoveryTime 4.0}
+		("CW_acc_common" mils(0.11))
+		("CW_acc_common_140" mils(0.11))
+		{cursor "cannon_on_apcr"}
+		{cursorReloading "cannon_reload_apcr"}
+		("speed" s(1675))
+	}
+	{parameters "bullet120_GER abm"
+		{range 150 155}
+		("CW_acc_common" mils(0.2))
+		("CW_acc_common_140" mils(0.2))
+		{cursor "cannon_on_fg_4"}
+		{cursorReloading "cannon_reload_fg"}
+		("speed" s(1150))
+		{spreading
+			{SpreadXYRatio	10}
+			{SpreadPower	1.7}
+			{BurstAccuracy 100 85 75}
+		}
+	}
+	{parameters "bullet120_USA_s apcr"
+		("CW_APCR_damage_DU1650" penetr_2000m(669))
+		{range 150 155}
+		{RecoveryTime 4.0}
+		("CW_acc_common" mils(0.11))
+		("CW_acc_common_140" mils(0.11))
+		{cursor "cannon_on_apcr"}
+		{cursorReloading "cannon_reload_apcr"}
+		("speed" s(1675))
+	}
+	{parameters "bullet120_USA apcr_h"
+		("CW_APCR_damage_DU1650" penetr_2000m(805))
+		{range 150 155}
+		{RecoveryTime 4.0}
+		("CW_acc_common" mils(0.11))
+		("CW_acc_common_140" mils(0.11))
+		{cursor "cannon_on_apcr_5"}
+		{cursorReloading "cannon_reload_apcr"}
+		("speed" s(1675))
+	}
+	{parameters "bullet120_IDF cm"
+		{range 150 155}
+		("CW_acc_common" mils(0.16))
+		("CW_acc_common_140" mils(0.16))
+		{cursor "cannon_on_heat"}
+		{cursorReloading "cannon_reload_heat"}
+		("speed" s(1400))
+	}
+	{parameters "cm"
+		{range 150 155}
+		("CW_acc_common" mils(0.16))
+		("CW_acc_common_140" mils(0.16))
+		{cursor "cannon_on_heat"}
+		{cursorReloading "cannon_reload_heat"}
+		("speed" s(1400))
+	}
+	{parameters "bullet120_usa fg"
+		{range 150 155}
+		{projectileDamageTable {0 90} {50 90} {65 90} {100 90} {140 90}}
+		("CW_acc_common" mils(0.2))
+		("CW_acc_common_140" mils(0.2))
+		{cursor "cannon_on_fg_4"}
+		{cursorReloading "cannon_reload_fg"}
+		("speed" s(1150))
+	}
+    {parameters "fg"
+		{range 150 155}
+		("CW_acc_common" mils(0.2))
+		("CW_acc_common_140" mils(0.2))
+		{cursor "cannon_on_fg_4"}
+		{cursorReloading "cannon_reload_fg"}
+		("speed" s(1150))
+	}
+    {parameters "bullet120_fr fg"
+		{range 150 155}
+		("CW_acc_common" mils(0.2))
+		("CW_acc_common_140" mils(0.2))
+		{cursor "cannon_on_fg_4"}
+		{cursorReloading "cannon_reload_fg"}
+		("speed" s(1150))
+	}
+	
+}

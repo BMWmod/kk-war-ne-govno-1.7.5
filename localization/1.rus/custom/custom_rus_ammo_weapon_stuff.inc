@@ -481,6 +481,9 @@
 		{"203mm_2a44 gun"		"<c(FFFFFF)>203мм<c(FFAF00)> 2А44<c(FFFFFF)>\n дальность - <c(FFAF00)>351..415<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 1,95<c(FFFFFF)> т.д. "}
 		{"240mm-2s4_gun"		"<c(FFFFFF)>240мм<c(FFAF00)> 2Б8<c(FFFFFF)>\n дальность - <c(FFAF00)>240..245<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,5<c(FFFFFF)> т.д. "}
 		{"40mm_bofors gun"		"<c(FFFFFF)>40мм<c(FFAF00)> Bofors L/70B<c(FFFFFF)>\n дальность - <c(FFAF00)>147<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 0,14..0,38<c(FFFFFF)> т.д. "}
+		{"120mm_type10 gun"		"<c(FFFFFF)>120мм<c(FFAF00)> Type 10 L/44<c(FFFFFF)>\n дальность - <c(FFAF00)>150<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 0,14..0,33<c(FFFFFF)> т.д. "}
+		{"120mm_k2 gun"		"<c(FFFFFF)>120мм<c(FFAF00)> CN08 L/55<c(FFFFFF)>\n дальность - <c(FFAF00)>150<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 0,11..0,16<c(FFFFFF)> т.д. "}
+		{"40mm_k40 gun"		"<c(FFFFFF)>40мм<c(FFAF00)> K40 L/70<c(FFFFFF)>\n дальность - <c(FFAF00)>147<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 0,20..0,75<c(FFFFFF)> т.д. "}
 		{"57mm_c60 gun"		"<c(FFFFFF)>57мм<c(FFAF00)> С-60<c(FFFFFF)>\n дальность - <c(FFAF00)>140<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 0,18<c(FFFFFF)> т.д. "}
 		{"90mm_ec90 gun"		"<c(FFFFFF)>90мм<c(FFAF00)> EC-90<c(FFFFFF)>\n дальность - <c(FFAF00)>130<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 0,20..0,50<c(FFFFFF)> т.д. "}
 		{"57mm_uv_32_57_shd gun"		"<c(FFFFFF)>Блок<c(FFAF00)> УБ-32-57<c(FFFFFF)> с<c(FFAF00)> С-5<c(FFFFFF)>\n дальность - <c(FFAF00)>170..180<c(FFFFFF)> м."}

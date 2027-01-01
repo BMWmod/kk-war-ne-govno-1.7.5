@@ -1,0 +1,37 @@
+;K40 of the K21 (2027-01-01): 40mm_bofors with the real 300 rounds a minute, belt of 24
+{from "pattern gun"
+	{filling "bullet40_NATO ammo" 24}
+	{fireSound "gun/40mm_ct40"}	
+	{reloadSound "flak38"}
+	{RecoveryTime 0.20}		
+	{RechargeTime 3}		
+	{spreading
+		{spreadradius 	1}
+		{SpreadXYRatio	1.0}
+		{SpreadPower	1.7}
+		{BurstAccuracy 100 95 92 90}
+	}	
+	{cursor "cannon_on_apcr_2"}
+	{cursorReloading "cannon_reload_apcr"}
+	{Automatic}
+	{range 147 147}
+	("speed" s(1100))
+	{calibre 40}
+    ("CW_acc_common" mils(0.20))
+	("CW_small_APCR_damage_WC" penetr_1000m(127))
+	{parameters "abm"
+		("CW_acc_common" mils(0.75))
+		{cursor "cannon_on_fg_2"}
+		{cursorReloading "cannon_reload_fg"}
+		{spreading
+			{SpreadXYRatio	10}
+			{SpreadPower	1.7}
+			{BurstAccuracy 100 85 75}
+		}
+	}
+ 	{parameters "fg"
+		("CW_acc_common" mils(0.75))
+		{cursor "cannon_on_fg_13"}
+		{cursorReloading "cannon_reload_fg"}
+	}               
+}

@@ -127,6 +127,7 @@
 	{item "bandage" 1 {max 5}{value 1}}
 	
 	{item "pkm_ammo ammo" 100 		{max 600}	{value 4}}
+	{item "m58_miclic_ammo ammo" 1 		{max 6}	{value 30}}
 )
 (define "fpv"
 	{item "fpv_drone" 1 {max 4}{value 15}}
