@@ -1,0 +1,252 @@
+;alba_2k12_xx: burnt out, made from the vehicle's own model (1 Jan 2027, mkwreck.py)
+{Skeleton
+	{bone "basis"
+		{parameters "Wheelradius=0.45;"}
+		{Orientation 1 0 0 0 -1 0 0 0 1}
+		{bone "body_by_cawx"
+			{parameters "ID=body;"}
+			{Position 0.958547 -0.642776 10.1689}
+			{bone "fxstop1"
+				{Matrix34 1 0 0 0 0 1 0 -1 0 -60.4809 29.705 18.6092}
+			}
+			{bone revolute "turret"
+				{parameters "ID=turret;"}
+				{Matrix34 -1 0 0 0 -1 0 0 0 1 16.2071 1.2099 19.9825}
+				{bone revolute "gun_rot"
+					{parameters "ID=gun;"}
+					{limits 0 50}
+					{speed 0.01}
+					{Matrix34 1 0 0 0 0 1 0 -1 0 -18.9883 -0.0250617 5.70829}
+					{bone "foresight1"
+						{Matrix34 1 0 0 0 0 1 0 -1 0 104.42 14.5293 0.320529}
+					}
+					{bone "shooter02"
+						{Matrix34 1 0 0 0 -1 0 0 0 -1 -5.63928 13.1843 19.24}
+					}
+					{bone "shooter01"
+						{Matrix34 1 0 0 0 -1 0 0 0 -1 -5.63928 13.1843 0.303662}
+					}
+					{bone "shooter00"
+						{Matrix34 1 0 0 0 -1 0 0 0 -1 -5.63928 13.1843 -18.7113}
+					}
+					{bone "3m9_01"
+						{Matrix34 1 0 0 0 0 -1 0 1 0 47.3657 13.344 0.256233}
+						{VolumeView "3m9_01.ply"}
+					}
+					{bone "3m9_00"
+						{Matrix34 1 0 0 0 0 -1 0 1 0 47.3657 13.344 -18.719}
+						{VolumeView "3m9_00.ply"}
+					}
+					{bone "3m9_02"
+						{Position 47.3658 13.1691 19.3004}
+						{VolumeView "3m9_02.ply"}
+					}
+					{VolumeView "gun_rot.ply"}
+				}
+				{bone "turret_systems"
+					{Position -4.35491 0.457167 1.1196}
+				}
+				{VolumeView "turret.ply"}
+			}
+			{bone "fxsmoke1"
+				{Matrix34 -1 0 0 0 -1 0 0 0 1 -57.7514 7.64768 10.2366}
+				{bone "fxsmoke2"}
+			}
+			{bone "fxlight"
+				{Position 59.6855 -0.742282 3.07567}
+				{bone "headlightr"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 -7.84553 -24.7774 10.6056}
+				}
+				{bone "headlightl"
+					{Matrix34 1 0 0 0 0 1 0 -1 0 -7.84553 28.855 10.6056}
+				}
+			}
+			{bone "visor1"
+				{Matrix34 0.99941 0.0117272 -0.0322694 -0.0108332 0.999556 0.0277415 0.0325804 -0.0273756 0.999094 41.3921 14.2394 20.8788}
+			}
+			{bone "body_systems"
+				{Position 20.3509 0.633041 16.5351}
+			}
+			{bone "detail_log"
+				{parameters "ID=body;"}
+				{Position 0 0 14.2199}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/detail_log.ply"}
+			}
+			{bone "tactical_sign"
+				{Position 48.5877 -13.4328 13.958}
+				{VolumeView "tactical_sign.ply"}
+			}
+			{bone revolute "wheell1"
+				{parameters "ID=trackleft;"}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 50.2282 27.9572 1.48654}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheell1.ply"}
+			}
+			{bone revolute "wheell8"
+				{parameters "ID=trackleft;"}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 -42.6733 27.6988 1.01912}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheell8.ply"}
+			}
+			{bone revolute "wheelr1"
+				{parameters "ID=trackright;"}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 50.2282 -25.3476 1.48654}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheelr1.ply"}
+			}
+			{bone revolute "wheelr8"
+				{parameters "ID=trackright;"}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 -42.6733 -25.0893 1.01912}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheelr8.ply"}
+			}
+			{bone "cover1"
+				{parameters "ID=body;"}
+				{Position 44.0536 -1.02017 19.4164}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/cover1.ply"}
+			}
+			{bone "cover2"
+				{parameters "ID=body;"}
+				{Position 44.0536 14.4901 19.4164}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/cover2.ply"}
+			}
+			{bone "gone_antenn"
+				{parameters "ID=body;"}
+				{Position 48.452 27.9635 21.9608}
+			}
+			{bone "enumerator1"
+				{Position 16.5531 31.9422 13.7296}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/enumerator1.ply"}
+			}
+			{bone "enumerator2"
+				{Position 16.5531 -29.599 13.7296}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/enumerator2.ply"}
+			}
+			{bone "enumerator3"
+				{Position -57.349 -15.4597 12.7757}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/enumerator3.ply"}
+			}
+			{VolumeView "body_by_cawx.ply"}
+		}
+		{bone "emit1"
+			{Matrix34 -1 0 0 0 -1 0 0 0 1 65.3258 15.0434 0.121419}
+		}
+		{bone "wheelsl"
+			{parameters "ID=trackleft;"}
+			{Matrix34 1 0 0 0 0 1 0 -1 0 10.4696 4.4976 11.91}
+			{bone "fxtracel1"
+				{Matrix34 -1 0 0 0 0 1 0 1 0 26.959 -11.1667 -22.5954}
+			}
+			{bone "fxtracel2"
+				{Matrix34 -0.965926 0.258819 0 0 0 1 0.258819 0.965926 0 -45.5376 -11.2341 -22.5954}
+			}
+			{bone "gone_trackl"
+				{parameters "ID=trackleft;"}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 -5.52126 -2.07448 -22.6331}
+			}
+			{bone revolute "wheell2"
+				{parameters "ID=trackleft;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 27.6956 -4.22462 -22.6332}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheell2.ply"}
+			}
+			{bone revolute "wheell3"
+				{parameters "ID=trackleft;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 15.0893 -4.22465 -22.6333}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheell3.ply"}
+			}
+			{bone revolute "wheell4"
+				{parameters "ID=trackleft;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 2.76606 -4.2247 -22.6332}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheell4.ply"}
+			}
+			{bone revolute "wheell5"
+				{parameters "ID=trackleft;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 -9.58452 -4.38932 -22.6332}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheell5.ply"}
+			}
+			{bone revolute "wheell6"
+				{parameters "ID=trackleft;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 -22.6174 -4.22461 -22.6332}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheell6.ply"}
+			}
+			{bone revolute "wheell7"
+				{parameters "ID=trackleft;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 -37.2386 -4.22465 -22.6332}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheell7.ply"}
+			}
+		}
+		{bone "wheelsr"
+			{parameters "ID=trackright;"}
+			{Matrix34 1 0 0 0 0 1 0 -1 0 10.4696 -2.92482 11.91}
+			{bone "trackr"
+				{parameters "ID=trackright;"}
+				{Position -5.52126 -2.07447 22.8818}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/trackr.ply"}
+			}
+			{bone revolute "wheelr2"
+				{parameters "ID=trackright;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 27.6956 -4.22461 22.882}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheelr2.ply"}
+			}
+			{bone revolute "wheelr3"
+				{parameters "ID=trackright;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 15.0893 -4.22465 22.882}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheelr3.ply"}
+			}
+			{bone revolute "wheelr4"
+				{parameters "ID=trackright;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 2.76606 -4.22469 22.882}
+				{VolumeView "wheelr4.ply"}
+			}
+			{bone revolute "wheelr5"
+				{parameters "ID=trackright;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 -9.58452 -4.38932 22.882}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheelr5.ply"}
+			}
+			{bone revolute "gone_wheelr6"
+				{parameters "ID=trackright;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 -22.6174 -4.2246 22.882}
+			}
+			{bone revolute "wheelr7"
+				{parameters "ID=trackright;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 -37.2386 -4.22464 22.882}
+				{VolumeView "/entity/-vehicle/-modern/tank_modern/xx/1s91_kub_radar_xx/wheelr7.ply"}
+			}
+			{bone "fxtracer1"
+				{Matrix34 -1 0 0 0 0 1 0 1 0 26.959 -11.1667 22.8406}
+			}
+			{bone "fxtracer2"
+				{Matrix34 -0.965926 0.258819 0 0 0 1 0.258819 0.965926 0 -45.5376 -11.2341 22.8406}
+			}
+		}
+		{bone "emit2"
+			{Matrix34 -1 0 0 0 -1 0 0 0 1 65.2368 -0.30184 0.121418}
+		}
+	}
+}
+{Volume "body1"
+	{Polyhedron "body1.vol"}
+	{Bone "body_by_cawx"}
+	{Position 1.1049 1.1025 13.9933}
+}
+{Volume "body2"
+	{Polyhedron "body2.vol"}
+	{Bone "body_by_cawx"}
+	{Position 1.20669 1.1963 2.84721}
+}
+{Volume "hull_integrity"
+	{Box 3.93701 3.93701 3.93701}
+	{Bone "body_systems"}
+	{Matrix34 1.10371 0 0 0 -1.10371 1.07626e-05 0 1.07626e-05 1.10371 -7.81109 1.07319 -8.01603}
+}
+{Volume "trackleft"
+	{Polyhedron "trackleft.vol"}
+	{Bone "wheelsl"}
+	{Matrix34 0 0 -1 -1 0 0 0 1 0 -6.00934 -13.045 -22.1898}
+}
+{Volume "trackright"
+	{Polyhedron "trackright.vol"}
+	{Bone "wheelsr"}
+	{Matrix34 0 0 -1 -1 0 0 0 1 0 -6.00934 -13.045 21.544}
+}
+{Volume "turret"
+	{Polyhedron "turret.vol"}
+	{Bone "turret"}
+	{Matrix34 -1 0 0 0 -1 0 0 0 1 -9.10682 -0.178801 5.98779}
+}

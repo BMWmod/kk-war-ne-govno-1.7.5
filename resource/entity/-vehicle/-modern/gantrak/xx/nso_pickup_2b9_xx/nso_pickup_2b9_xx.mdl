@@ -1,0 +1,229 @@
+;nso_pickup_2b9_xx: burnt out, made from the vehicle's own model (1 Jan 2027, mkwreck.py)
+{Skeleton
+	{Bone "basis"
+		{Parameters "Wheelradius=0.34;SteerMax=28;"}
+		{Orientation 1 0 0 0 -1 0 0 0 1}
+		{Bone "pivot_back"
+			{Parameters "ID=body;"}
+			{Matrix34 1 0 0 0 0.999981 0.00612215 0 -0.00619804 0.999981 -25.4114 -1.96513 8.32022}
+			{Bone revolute "wheell2"
+				{Parameters "ID=wheelleft2;"}
+				{Matrix34 1 0 0 0 0.00619925 0.999981 0 -0.999981 0.00612335 0.234898 16.0842 -1.07293}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/wheell2.ply"}
+			}
+			{Bone revolute "gone_wheelr2"
+				{Parameters "ID=wheelright2;"}
+				{Matrix34 1 0 0 0 0.00619788 0.999981 0 -0.999981 0.00612199 0.0939102 -15.8659 -0.876045}
+			}
+			{Bone "fxtracel2"
+				{Matrix34 -0.966322 0.00160446 0.257331 0 -0.999981 0.00608509 0.26031 0.006022 0.965507 -8.7073 13.4784 -7.00583}
+			}
+			{Bone "fxtracer2"
+				{Matrix34 -0.966322 0.00160446 0.257331 0 -0.999981 0.00608509 0.26031 0.006022 0.965507 -8.70728 -15.7607 -6.22767}
+			}
+		}
+		{Bone "pivot_front"
+			{Parameters "ID=body;"}
+			{Matrix34 1 0 0 0 0.999981 0.00612215 0 -0.00619804 0.999981 32.4074 -1.96513 7.06912}
+			{Bone revolute "steer_l1"
+				{Parameters "ID=body;"}
+				{Matrix34 1 0 0 0 -0.999981 0.00608529 0 -0.00623709 -0.999981 -0.964117 12.3645 0.915589}
+				{Bone "fxtracel1"
+					{Matrix34 -1 0 0 0 1 0 0 0 -1 -8.5208 -2.8611 2.62953}
+				}
+				{Bone revolute "wheell1"
+					{Parameters "ID=wheelleft1;"}
+					{Matrix34 1 0 0 0 3.77319e-05 -1 0 1 -3.8175e-05 0.380194 -3.73198 0.714741}
+					{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/wheell1.ply"}
+				}
+			}
+			{Bone revolute "steer_r1"
+				{Parameters "ID=body;"}
+				{Matrix34 1 0 0 0 -0.999981 0.00608529 0 -0.00623709 -0.999981 -0.964119 -11.5211 1.06182}
+				{Bone "fxtracer1"
+					{Matrix34 -1 0 0 0 1 0 0 0 -1 -8.4755 2.86882 2.03046}
+				}
+				{Bone revolute "wheelr1"
+					{Parameters "ID=wheelright1;"}
+					{Matrix34 1 0 0 0 3.93409e-05 -1 0 1 -3.65739e-05 0.239208 4.33266 0.713168}
+					{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/wheelr1.ply"}
+				}
+			}
+		}
+		{Bone "emit1"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 10.0843 24.6983 0}
+		}
+		{Bone "emit2"
+			{Matrix34 0 1 0 -1 0 0 0 0 1 10.0843 -29.6519 0}
+		}
+		{Bone "emit3"
+			{Matrix34 0 -1 0 1 0 0 0 0 1 -8.02396 25.2061 0}
+		}
+		{Bone "emit4"
+			{Matrix34 0 1 0 -1 0 0 0 0 1 -8.73644 -29.6519 0}
+		}
+		{Bone "emit5"
+			{Position -64.0742 -3.64521 0}
+		}
+		{Bone "body"
+			{Parameters "ID=body;"}
+			{Position -0.269772 -1.6843 21.2436}
+			{Bone "body_systems"
+				{Position 0.0630579 -2.42311 -6.70252}
+			}
+			{Bone "commander"
+				{Matrix34 0.987668 0 0.156561 0 1 0 -0.156561 0 0.987668 12.3529 -7.38356 -10.4359}
+			}
+			{Bone "doorl"
+				{Parameters "ID=cabin;"}
+				{Matrix34 0.999981 0 -0.00610481 0 1 0 -0.00662926 0 0.999978 21.0263 17.5971 0.168816}
+				{VolumeView "doorl.ply"}
+			}
+			{Bone "doorl1"
+				{Parameters "ID=cabin;"}
+				{Matrix34 0.999981 0 -0.00610481 0 1 0 -0.00662926 0 0.999978 2.89229 16.4386 3.27093}
+				{VolumeView "doorl1.ply"}
+			}
+			{Bone "doorr"
+				{Parameters "ID=cabin;"}
+				{Matrix34 0.999981 0 -0.00610481 0 1 0 -0.00662926 0 0.999978 20.3789 -17.3955 2.77862}
+				{VolumeView "doorr.ply"}
+			}
+			{Bone "doorr1"
+				{Parameters "ID=cabin;"}
+				{Matrix34 0.999981 0 -0.00610481 0 1 0 -0.00662926 0 0.999978 2.71152 -16.164 3.25991}
+				{VolumeView "doorr1.ply"}
+			}
+			{Bone "doorr3"
+				{Parameters "ID=cabin;"}
+				{Matrix34 0.999981 0 -0.00610481 0 1 0 -0.00662926 0 0.999978 -47.6407 0.154944 -7.63302}
+				{VolumeView "doorr3.ply"}
+			}
+			{Bone "driver"
+				{Matrix34 0.959803 0 0.280676 0 1 0 -0.280676 0 0.959802 12.4722 7.70156 -10.5779}
+			}
+			{Bone "enumerator"
+				{Matrix34 0.993857 -0.000336844 -0.110667 -0.000576266 1 7.08733e-05 0.0912348 2.16466e-05 0.995829 50.0846 -2.72499 -8.91249}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/enumerator.ply"}
+			}
+			{Bone "fxlight"
+				{Matrix34 1 0 4.48227e-05 0 1 0 -4.48227e-05 0 1 50.4821 0.212307 -5.25643}
+			}
+			{Bone "fxsmoke1"
+				{Matrix34 -0.47051 0.569463 0.674041 -0.737925 -0.672775 0.0532902 0.483825 -0.472318 0.736769 -48.2566 6.72706 -12.6104}
+			}
+			{Bone "fxsmoke2"
+				{Matrix34 -0.47051 0.569464 0.674041 -0.737925 -0.672775 0.0532902 0.483825 -0.472318 0.736769 -48.2566 6.7121 -12.6104}
+			}
+			{Bone "fxstop1"
+				{Matrix34 -1 0 -4.48227e-05 0 -1 0 -4.48227e-05 0 1 -49.7466 16.4452 -0.204737}
+			}
+			{Bone "fxstop2"
+				{Matrix34 -1 0 -4.48227e-05 0 -1 0 -4.48227e-05 0 1 -49.7757 -15.6961 -0.963364}
+			}
+			{Bone "headlightl"
+				{Matrix34 1 0 4.48227e-05 0 1 0 -4.48227e-05 0 1 49.3597 10.9299 -0.957991}
+			}
+			{Bone "headlightr"
+				{Matrix34 1 0 4.48227e-05 0 1 0 -4.48227e-05 0 1 49.3597 -10.5081 -1.00958}
+			}
+			{Bone "link2"
+				{Matrix34 -1 0 0 0 -1 0 0 0 1 -50.7332 0.962399 -11.1246}
+			}
+			{Bone "seat01"
+				{Matrix34 0.959803 0 0.280676 0 1 0 -0.280676 0 0.959802 -3.35499 7.70156 -10.718}
+			}
+			{Bone "seat02"
+				{Matrix34 0.987668 0 0.156561 0 1 0 -0.156561 0 0.987668 -2.91695 -7.38356 -10.6459}
+			}
+			{Bone "roof_nso"
+				{Parameters "ID=body;"}
+				{Position 0.269772 1.6843 -21.2436}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/nso_aa_roof.ply"}
+			}
+			{Bone "deck"
+				{Parameters "ID=body;"}
+				{Position -45.3302265 0.1043001 8.7564}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/nso_mo_frame.ply"}
+			}
+			{Bone "platform"
+				{Parameters "ID=body;"}
+				{Matrix34 -1 0 0 0 -1 0 0 0 1 -45.3302265 0.1043001 8.7564}
+				{Bone revolute "turret"
+					{Parameters "ID=turret;"}
+					{Speed 0.005}
+					{Limits -21 21}
+					{Position -0.8618012 0.0639723 6.6821404}
+					{Bone revolute "gun_rot"
+						{Parameters "ID=gun_rot;"}
+						{Speed 0.005}
+						{Limits -24 54}
+						{Matrix34 0.898794 0 0.4383712 -0.4383712 0 0.898794 0 -1 0 -5.8051869 -1.4214814 1.0397109}
+						{Bone "gun"
+							{Parameters "ID=gun;"}
+							{Matrix34 1 0 0 0 0 -1 0 1 0 0 0 0}
+							{Bone "foresight1"
+								{Position 34.56 1.33 -1.23}
+							}
+							{Bone "muzzle"
+								{Parameters "ID=gun;"}
+								{Position 0 0 0}
+								{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/nso_mo_muzzle.ply"}
+							}
+							{Bone "breech"
+								{Parameters "ID=gun;"}
+								{Position 0 0 0}
+								{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/nso_mo_elevator.ply"}
+							}
+							{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/nso_mo_tube.ply"}
+						}
+					}
+					{Bone "handwheel"
+						{Parameters "ID=turret;"}
+						{Position 0 0 0}
+						{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/nso_mo_handwheel.ply"}
+					}
+					{Bone "visor2"
+						{Position 1.6 -5.68 6.65}
+					}
+					{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/nso_mo_carriage.ply"}
+				}
+				{VolumeView "/entity/-vehicle/-modern/gantrak/xx/alba_pickup_2b9_xx/nso_mo_plate.ply"}
+			}
+			{Bone "visor1"
+				{Matrix34 1 0 4.48227e-05 0 1 0 -4.48227e-05 0 1 15.9493 9.18257 9.90718}
+			}
+			{VolumeView "body.ply"}
+		}
+	}
+}
+{Volume "body1"
+	{Polyhedron "body1.vol"}
+	{Bone "body"}
+	{Position -4.51978 1.26693 11.9551}
+}
+{Volume "body2"
+	{Polyhedron "body2.vol"}
+	{Bone "body"}
+	{Position 6.15872 -0.279781 -3.01475}
+}
+{Volume "wheelleft1"
+	{Cylinder 8.85827 4.06084}
+	{Bone "wheell1"}
+	{Matrix34 0.807919 0 0 0 -0.807918 0 0 0 -0.807918 -0.11578 0.104902 -2.1725}
+}
+{Volume "wheelleft2"
+	{Cylinder 8.85827 4.06084}
+	{Bone "wheell2"}
+	{Matrix34 0.807919 0 0 0 -0.807918 0 0 0 -0.807918 0.138222 0.104898 -1.78742}
+}
+{Volume "wheelright1"
+	{Cylinder 8.85827 4.06084}
+	{Bone "wheelr1"}
+	{Matrix34 0.807918 0 0 0 -0.807918 0 0 0 -0.807918 0.0252075 0.103618 1.72215}
+}
+{Volume "turret"
+	{Box 15.3 10.6 10.3}
+	{Bone "turret"}
+	{Position -2.2 0 0.1}
+}

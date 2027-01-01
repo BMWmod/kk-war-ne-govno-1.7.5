@@ -1,27 +1,25 @@
 {game_entity
-	{texmod "nso_pickup"}
-	{Extension "nso_pickup_2b9.mdl"}
-	(include "/properties/shadow/tank.inc" scale(0.9))
-	{mass 2800}
-	{Volume "body1" {tags "body"} {component "body"} {thickness 3}}
-	{Volume "body2" {tags "body"} {component "body"} {thickness 3}}
-	{bone "wheell2" {Color 0xff453d34}}
-	{bone "wheelr2" {Color 0xff453d34}}
-	{bone "wheell1" {Color 0xff453d34}}
-	{bone "wheelr1" {Color 0xff453d34}}
-	{bone "body" {Color 0xff453d34}}
-	{bone "doorl" {Color 0xff453d34}}
-	{bone "doorl1" {Color 0xff453d34}}
-	{bone "doorr" {Color 0xff453d34}}
-	{bone "doorr1" {Color 0xff453d34}}
-	{bone "doorr3" {Color 0xff453d34}}
-	{bone "enumerator" {Visibility 0}}
-	{bone "roof_nso" {Color 0xff453d34}}
-	{bone "deck" {Color 0xff453d34}}
-	{bone "platform" {Color 0xff453d34}}
-	{bone "turret" {Color 0xff453d34}}
-	{bone "gun" {Color 0xff453d34}}
-	{bone "muzzle" {Color 0xff453d34}}
-	{bone "breech" {Color 0xff453d34}}
-	{bone "handwheel" {Color 0xff453d34}}
+	{Extension "/entity/-vehicle/-modern/gantrak/xx/nso_pickup_2b9_xx/nso_pickup_2b9_xx.mdl"}
+	{Volume "body1"
+		{tags "body"}
+		{component "body"}
+		{thickness 25}
+	}
+	{Volume "body2"
+		{tags "body"}
+		{component "body"}
+		{thickness 25}
+	}
+	{Volume "wheelleft1"
+	}
+	{Volume "wheelleft2"
+	}
+	{Volume "wheelright1"
+	}
+	{Volume "turret"
+		{tags "turret"}
+		{component "body"}
+		{thickness 25}
+	}
+	{mass 12000}
 }

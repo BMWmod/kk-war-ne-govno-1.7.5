@@ -1,0 +1,331 @@
+;alba_btr60zu_xx: burnt out, made from the vehicle's own model (1 Jan 2027, mkwreck.py)
+{Skeleton
+	{bone revolute "basis"
+		{parameters "WheelRadius=0.56;SteerMax= 25;"}
+		{limits 0 0}
+		{Orientation 1 0 0 0 -1 0 0 0 1}
+		{bone "pivot_front"
+			{Position 30.235 0 10.96}
+			{bone revolute "steer_l1"
+				{parameters "ID=body;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 13.855 20.2 0}
+				{bone revolute "wheell1"
+					{parameters "ID=wheelleft1;"}
+					{Matrix34 1 0 0 0 0 1 0 -1 0 0 -3.9 0}
+					{VolumeView "/entity/-vehicle/-modern/btr_modern/xx/alba_cbaf115_xx/wheell.ply"}
+				}
+				{bone "fxtracel1"
+					{Matrix34 -1 0 0 0 1 0 0 0 -1 0 -3.9 10.96}
+				}
+			}
+			{bone revolute "steer_r1"
+				{parameters "ID=body;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 13.855 -20.2 0}
+				{bone revolute "wheelr1"
+					{parameters "ID=wheelright1;"}
+					{Matrix34 1 0 0 0 0 1 0 -1 0 0 3.9 0}
+					{VolumeView "/entity/-vehicle/-modern/btr_modern/xx/alba_cbaf115_xx/wheelr.ply"}
+				}
+				{bone "fxtracer1"
+					{Matrix34 -1 0 0 0 1 0 0 0 -1 0 3.9 10.96}
+				}
+			}
+			{bone revolute "steer_l2"
+				{parameters "ID=body;SteerMax=10;Steer=10;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 -13.855 20.2 0}
+				{bone revolute "wheell2"
+					{parameters "ID=wheelleft2;"}
+					{Matrix34 1 0 0 0 0 1 0 -1 0 0 -3.9 0}
+					{VolumeView "/entity/-vehicle/-modern/btr_modern/xx/alba_cbaf115_xx/wheell.ply"}
+				}
+				{bone "fxtracel2"
+					{Matrix34 -1 0 0 0 1 0 0 0 -1 0 -3.9 10.96}
+				}
+			}
+			{bone revolute "steer_r2"
+				{parameters "ID=body;SteerMax=10;Steer=10;"}
+				{Matrix34 1 0 0 0 -1 0 0 0 -1 -13.855 -20.2 0}
+				{bone revolute "wheelr2"
+					{parameters "ID=wheelright2;"}
+					{Matrix34 1 0 0 0 0 1 0 -1 0 0 3.9 0}
+					{VolumeView "/entity/-vehicle/-modern/btr_modern/xx/alba_cbaf115_xx/wheelr.ply"}
+				}
+				{bone "fxtracer2"
+					{Matrix34 -1 0 0 0 1 0 0 0 -1 0 3.9 10.96}
+				}
+			}
+			{bone "run_f"
+				{VolumeView "run_f.ply"}
+			}
+		}
+		{bone "pivot_back"
+			{Position -30.23 0 10.96}
+			{bone revolute "wheell3"
+				{parameters "ID=wheelleft3;"}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 13.88 24.1 0}
+				{VolumeView "/entity/-vehicle/-modern/btr_modern/xx/alba_cbaf115_xx/wheell.ply"}
+			}
+			{bone "fxtracel3"
+				{Matrix34 -1 0 0 0 -1 0 0 0 1 13.88 24.1 -10.96}
+			}
+			{bone revolute "gone_wheelr3"
+				{parameters "ID=wheelright3;"}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 13.88 -24.1 0}
+			}
+			{bone "fxtracer3"
+				{Matrix34 -1 0 0 0 -1 0 0 0 1 13.88 -24.1 -10.96}
+			}
+			{bone revolute "wheell4"
+				{parameters "ID=wheelleft4;"}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 -13.88 24.1 0}
+				{VolumeView "/entity/-vehicle/-modern/btr_modern/xx/alba_cbaf115_xx/wheell.ply"}
+			}
+			{bone "fxtracel4"
+				{Matrix34 -1 0 0 0 -1 0 0 0 1 -13.88 24.1 -10.96}
+			}
+			{bone revolute "wheelr4"
+				{parameters "ID=wheelright4;"}
+				{Matrix34 1 0 0 0 0 -1 0 1 0 -13.88 -24.1 0}
+				{VolumeView "/entity/-vehicle/-modern/btr_modern/xx/alba_cbaf115_xx/wheelr.ply"}
+			}
+			{bone "fxtracer4"
+				{Matrix34 -1 0 0 0 -1 0 0 0 1 -13.88 -24.1 -10.96}
+			}
+			{bone "run_b"
+				{VolumeView "run_b.ply"}
+			}
+		}
+		{bone "emit4"
+			{visibility 0}
+			{Matrix34 0 -1 0 1 0 0 0 0 1 0.69 37 0.8}
+		}
+		{bone "emit3"
+			{visibility 0}
+			{Matrix34 0 1 0 -1 0 0 0 0 1 22.09 -37 0.8}
+		}
+		{bone "emit2"
+			{visibility 0}
+			{Matrix34 0 -1 0 1 0 0 0 0 1 41.82 41 0.8}
+		}
+		{bone "emit1"
+			{visibility 0}
+			{Matrix34 0 1 0 -1 0 0 0 0 1 41.82 -41 0.8}
+		}
+		{bone "body"
+			{parameters "ID=Body;"}
+			{Position 0 0 22}
+			{bone "pedestal"
+				{parameters "ID=body;"}
+				{Position 16.92 0 20.2}
+				{VolumeView "pedestal.ply"}
+			}
+			{Bone revolute "turret"
+				{Parameters "ID=turret;"}
+				{Position 16.92 0 20.2}
+				{Speed 0.015}
+				{bone "xo_turret"
+					{Matrix34 0.99784 -0.0018857 0.065601 -0.0018857 0.99835 0.057382 -0.065601 -0.057382 0.99619 -1.0185 -1.95 -0.4}
+					{Bone "xscreen"
+						{Parameters "ID=turret;"}
+						{VolumeView "screen.ply"}
+					}
+					{Bone "xcontrols"
+						{VolumeView "controls.ply"}
+					}
+					{Bone "gunner"
+						{Position -8.28 8.15 2.52}
+					}
+					{Bone "charger"
+						{Position -8.28 -8.15 2.52}
+					}
+					{Bone "visor2"
+						{Position -5 9 16.4}
+					}
+					{Bone "visor3"
+						{Position -5 -10 15}
+					}
+					{bone "xxo_gun"
+						{Matrix34 0.99692 0 -0.078459 0 1 0 0.078459 0 0.99692 -0.65931 0 0.65183}
+						{Bone revolute "xgun"
+							{Parameters "ID=gun;"}
+							{Speed 0.006}
+							{Limits -2 72}
+							{Matrix34 1 0 0 0 0 1 0 -1 0 7.96541 0 8.71615}
+							{Bone "xslide00"
+								{Bone "muzzle00"
+									{Matrix34 1 0 0 0 0 -1 0 1 0 43.8 0.72147 2.09046}
+								}
+								{VolumeView "slide00.ply"}
+							}
+							{Bone "xslide01"
+								{Bone "muzzle01"
+									{Matrix34 1 0 0 0 0 -1 0 1 0 43.8 0.72147 -2.09046}
+								}
+								{VolumeView "slide01.ply"}
+							}
+							{Bone "foresight1"
+								{Matrix34 1 0 0 0 0 -1 0 1 0 49.9 0.72147 0}
+							}
+							{Bone "shooter00"
+								{Matrix34 1 0 0 0 0 -1 0 1 0 49.5 0.72147 2.09046}
+							}
+							{Bone "shooter01"
+								{Matrix34 1 0 0 0 0 -1 0 1 0 49.5 0.72147 -2.09046}
+							}
+							{Bone "fxshell00"
+								{Matrix34 0 0 1 1 0 0 0 1 0 6.43 -4.97 3.51}
+							}
+							{Bone "fxshell01"
+								{Matrix34 0 0 -1 -1 0 0 0 1 0 6.43 -5.02 -3.39}
+							}
+							{VolumeView "gun.ply"}
+						}
+					}
+					{VolumeView "turret.ply"}
+				}
+			}
+			{bone "enumerator"
+				{Matrix34 0 -0.75513 0.655575 1 0 0 0 0.655575 0.75513 -2.495 -23.1982 9.88059}
+				{VolumeView "enumerator.ply"}
+			}
+			{bone "detail1"
+				{Position -51.8 0 19.6}
+				{VolumeView "detail1.ply"}
+			}
+			{bone "engine"
+				{parameters "ID=Engine;"}
+				{Position -37.4 0 17.6}
+				{VolumeView "engine.ply"}
+			}
+			{bone "cover1"
+				{parameters "ID=Body;"}
+				{Position 43.72 -8.38 18.7}
+				{VolumeView "cover1.ply"}
+			}
+			{bone "lid_driver"
+				{parameters "ID=Body;"}
+				{Position 45.64 8.02 18.7}
+				{VolumeView "lid_driver.ply"}
+			}
+			{bone "door_l"
+				{parameters "ID=Body;"}
+				{Matrix34 1 0 0 0 0.75513 0.655575 0 -0.655575 0.75513 7.66 21.8374 12.1802}
+				{VolumeView "door_l.ply"}
+			}
+			{bone "door_r"
+				{parameters "ID=Body;"}
+				{Matrix34 1 0 0 0 0.75513 -0.655575 0 0.655575 0.75513 29.06 -21.8374 12.1802}
+				{VolumeView "door_r.ply"}
+			}
+			{bone "headlightr"
+				{Matrix34 1 0 0 0 0 1 0 -1 0 56.9 -19.3 10.34}
+			}
+			{bone "headlightl"
+				{Matrix34 1 0 0 0 0 1 0 -1 0 56.8 15.9 13.6}
+			}
+			{bone "fxlight"
+				{Matrix34 1 0 0 0 0 1 0 -1 0 57.2 0 12.9}
+			}
+			{bone "fxstop1"
+				{Matrix34 -1 0 0 0 0 1 0 1 0 -51.9367 -15.7 18.0803}
+			}
+			{bone "fxstop2"
+				{Matrix34 -1 0 0 0 0 1 0 1 0 -51.9367 15.7 18.0803}
+			}
+			{bone "fxsmoke1"
+				{Matrix34 -1 0 0 0 0 1 0 1 0 -61 24.8 0.7}
+			}
+			{bone "fxsmoke2"
+				{Matrix34 -1 0 0 0 0 1 0 1 0 -61 -24.8 0.7}
+			}
+			{bone "fxfire1"
+				{Matrix34 0 0 1 1 0 0 0 1 0 -46 0 14}
+			}
+			{bone "fxfire2"
+				{Matrix34 0 0 1 1 0 0 0 1 0 17 0 14}
+			}
+			{bone "visor1"
+				{Matrix34 1 0 0 0 0 1 0 -1 0 49.3 3 16.98}
+			}
+			{bone "body_systems"
+				{Position 0 0 -6}
+			}
+			{VolumeView "body_aa.ply"}
+		}
+	}
+}
+{Volume "body1"
+	{Polyhedron "body1.vol"}
+	{Bone "body"}
+	{Position -5.64639 0 9.22527}
+}
+{Volume "body2"
+	{Polyhedron "body2.vol"}
+	{Bone "body"}
+	{Position 0 0 0}
+}
+{Volume "body3"
+	{Polyhedron "body3.vol"}
+	{Bone "body"}
+	{Position 52.04475 0 8.08812}
+}
+{Volume "body4"
+	{Polyhedron "body4.vol"}
+	{Bone "body"}
+	{Position 62.88101 0 1.27637}
+}
+{Volume "hull_integrity"
+	{Box 8.6 8.6 8.6}
+	{Bone "body_systems"}
+	{Position -60.5 0 3}
+}
+{Volume "wheelleft1"
+	{Cylinder 11.2 7.2}
+	{Bone "wheell1"}
+	{Position 0 0 0}
+}
+{Volume "wheelright1"
+	{Cylinder 11.2 7.2}
+	{Bone "wheelr1"}
+	{Position 0 0 0}
+}
+{Volume "wheelleft2"
+	{Cylinder 11.2 7.2}
+	{Bone "wheell2"}
+	{Position 0 0 0}
+}
+{Volume "wheelright2"
+	{Cylinder 11.2 7.2}
+	{Bone "wheelr2"}
+	{Position 0 0 0}
+}
+{Volume "wheelleft3"
+	{Cylinder 11.2 7.2}
+	{Bone "wheell3"}
+	{Position 0 0 0}
+}
+{Volume "wheelleft4"
+	{Cylinder 11.2 7.2}
+	{Bone "wheell4"}
+	{Position 0 0 0}
+}
+{Volume "wheelright4"
+	{Cylinder 11.2 7.2}
+	{Bone "wheelr4"}
+	{Position 0 0 0}
+}
+{Volume "turret"
+	{Cylinder 10.7 2.3}
+	{Bone "turret"}
+	{Position 0 0 -0.55}
+}
+{Volume "turret1"
+	{Box 10 10.2 6}
+	{Bone "turret"}
+	{Position 5 0 4}
+}
+{Volume "turret2"
+	{Box 0.52 31.7 15.35}
+	{Bone "turret"}
+	{Matrix34 0.987 0 0.159 0 1 0 -0.159 0 0.987 -13.2 0 8.7}
+}

@@ -1,41 +1,25 @@
 {game_entity
-	{texmod "nso_hmmwv"}
-	{Extension "nso_hmmwv_mk19.mdl"}
-	(include "/properties/shadow/tank.inc" scale(0.9))
+	{Extension "/entity/-vehicle/-modern/car_modern/xx/nso_hmmwv_mk19_xx/nso_hmmwv_mk19_xx.mdl"}
+	{Volume "body1"
+		{tags "body"}
+		{component "body"}
+		{thickness 25}
+	}
+	{Volume "body2"
+		{tags "body"}
+		{component "body"}
+		{thickness 25}
+	}
+	{Volume "turret"
+		{tags "turret"}
+		{component "body"}
+		{thickness 25}
+	}
+	{Volume "wheelleft1"
+	}
+	{Volume "wheelright1"
+	}
+	{Volume "wheelright2"
+	}
 	{mass 5100}
-	{Volume "body1" {tags "body"} {component "body"} {thickness 9}}
-	{Volume "body2" {tags "body"} {component "body"} {thickness 9}}
-	{bone "wheelr2" {Color 0xff453d34}}
-	{bone "wheell2" {Color 0xff453d34}}
-	{bone "wr" {Color 0xff453d34}}
-	{bone "wheelr1" {Color 0xff453d34}}
-	{bone "wl" {Color 0xff453d34}}
-	{bone "wheell1" {Color 0xff453d34}}
-	{bone "body" {Color 0xff453d34}}
-	{bone "engine" {Color 0xff453d34}}
-	{bone "doorleft" {Color 0xff453d34}}
-	{bone "glass_doorl1" {Visibility 0}}
-	{bone "doorleft1" {Color 0xff453d34}}
-	{bone "glass_doorl2" {Visibility 0}}
-	{bone "det2" {Color 0xff453d34}}
-	{bone "ring_nso" {Color 0xff453d34}}
-	{bone "turret" {Color 0xff453d34}}
-	{bone "mgun" {Color 0xff453d34}}
-	{bone "doorright1" {Color 0xff453d34}}
-	{bone "glass_doorr2" {Visibility 0}}
-	{bone "doorright" {Color 0xff453d34}}
-	{bone "glass_doorr1" {Visibility 0}}
-	{bone "atr1" {Color 0xff453d34}}
-	{bone "atr2" {Color 0xff453d34}}
-	{bone "atr3" {Color 0xff453d34}}
-	{bone "atl1" {Color 0xff453d34}}
-	{bone "atl2" {Color 0xff453d34}}
-	{bone "atl3" {Color 0xff453d34}}
-	{bone "det1" {Color 0xff453d34}}
-	{bone "detail1" {Color 0xff453d34}}
-	{bone "glass_front" {Visibility 0}}
-	{bone "wheel_hand" {Color 0xff453d34}}
-	{bone "mk19_cw" {Color 0xff453d34}}
-	{bone "mk19_lenta" {Color 0xff453d34}}
-	{bone "mk19_cradle" {Color 0xff453d34}}
 }
