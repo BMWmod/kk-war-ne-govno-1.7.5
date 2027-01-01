@@ -10,9 +10,9 @@
 	{targetSelector "tank"}
 
 	;Plates at the level of m1a2sep3_v2 and leopard_2a6_v2 (200 points), set with _tools/facek2.py so that the same share of front, side, rear and top is pierced. Order: front, sides, rear, roof and floor
-	("armor_heavy_multivolume" turret(230 370 120 60) body2(60 45 40 20) body1(155 45 45 55))
+	("armor_heavy_multivolume" turret(230 370 120 60) body2(60 45 40 20) body1(50 45 45 40))
 	("comp_armor_increment" turret(300 130 60 60) body(330))
-	("armor_mantlet" t(620))
+	("armor_mantlet" t(125))
 	{volume "apploque_collar" {thickness 450}}	;collar in front of the turret ring, under the mantlet
 	{armor
 		{setting "apploque_collar"
@@ -35,13 +35,13 @@
 	{volume "turret9" {tags "turret"} {component "turret"}}	;bustle
 	{armor
 		{setting "bow"
-			{thickness 560 60 40 330}
+			{thickness 485 60 40 190}
 			{durability {blast {koef 2} {value 180}} {pierce {koef 999}}}
 			{threshold {blast {koef 2} {value 45}}}
 			{volumes "body3"}
 		}
 		{setting "cheeks"
-			{thickness 760 500 60 200}
+			{thickness 650 440 60 150}
 			{durability {blast {value 130}} {pierce {koef 999}}}
 			{threshold {blast {koef 2} {value 30}}}
 			{volumes "turret6" "turret7"}
