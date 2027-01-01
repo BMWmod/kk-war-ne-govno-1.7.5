@@ -1,0 +1,99 @@
+;Type 96 wheeled armoured personnel carrier, Japan Ground Self-Defense Force, version with the 12.7 mm gun (2027-01-01): 14.5 t, 360 hp, two men and eight soldiers.
+;Driving, armour and behaviour as on m1126; here the gunner stands in the ring behind the gun (as on m113a_v2).
+{entity
+	(include "/properties/armoredcar.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.0))
+	(include "/properties/selection/vehicle.inc"  scale(1.0))
+	{props "vehicle" "tank" "armored_car_M" "turret" "wheeled" "with_gun" "vision_lev03" "8_wheels" "with_open_zpu" "DUM" "4_barrels_smoke"}
+	{extension "crew.ext"}
+	{targetClass "armoredcar_DUM"}
+
+	("armor_btr" turret(10 10 10 10) body(19 19 0 19))
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon mgun"}
+		}
+		{box
+			{item "browning_m2hb" filled {user "mgun"}}
+			{item "ammo 50Nato" 1800}
+		}
+	}
+	{Weaponry
+                ("restore_ik_time")
+		{place "mgun"
+			{gunner "gunner"}
+			{charger "gunner"}
+			{LinkAnimation "off"}
+			{LinkBone "mgun"}
+			("CW_stab_no_stabiliser")
+			{basic}
+		}
+		{place "mgun17"
+			{type "mgun_right"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight21"}
+			{barrels 4}
+		;	{basic}
+		}
+		{place "mgun18"
+			{type "mgun_left"}
+			{weapon "4xsmokegun_bredly" filling "smoke_shtora ammo" 4}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight22"}
+			{barrels 4}
+		;	{basic}
+		}
+	}
+	{placer
+		{place "gunner" {group "crew"} {linkbone "gunner"} {turnoff {targetable 0}} {visor "mgun"} {openForCrush}}
+	}
+	{sensor
+		{visor "main"
+			{vision "tank_driver"}
+			{bone "visor2"}
+		}
+		{visor "mgun"
+			{vision "vehicle_top_mgun"}
+			{bone "visor1"}
+		}
+		{visor "add"
+			{vision "tank_main-l"}
+			{bone "visor3"}
+		}
+	}
+	("wheel" args "wheelright1")
+	("wheel" args "wheelleft1")
+	("wheel" args "wheelright2")
+	("wheel" args "wheelleft2")
+	("wheel" args "wheelright3")
+	("wheel" args "wheelleft3")
+	("wheel" args "wheelright4")
+	("wheel" args "wheelleft4")
+
+	{mass 14500}
+
+	{props "gml_drive" "gml_v55"}
+	{Chassis
+		("car_trace" fx("tracewheel02") step(0.09) wheell("wlf") wheelr("wrf") bonel("FXtraceL1") boner("FXtraceR1"))
+		("car_trace" fx("tracewheel02") step(0.09) wheell("wlr") wheelr("wrr") bonel("FXtraceL3") boner("FXtraceR3"))
+		("CW_wheels"
+			Mass(14.5)
+			Turnradius(17.7)
+			Power(360)
+			Realspeed(100)
+			Gamespeed(55)
+			Range(500)
+			Fuelvolume(200)
+		)
+	}
+	{props "cwfs_ext_only" "cwfs_extfuel_200"}
+
+	("two_headlights")
+	{Extension "type96_jp.mdl"}
+	("missile_aimpoint_trucksize")
+
+	("cwts_buksir")
+}

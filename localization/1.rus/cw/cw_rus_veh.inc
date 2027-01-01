@@ -796,6 +796,7 @@
 					{"usmc_hqcar"						"<c(FFFFFF)e(shadow)>Корпус морской пехоты США</c>"}
 				;m1126
 					{"m1126"							"<c(FFFFFF)e(shadow)>M1126 Stryker ICV</c>"}
+					{"type96_jp"							"<c(FFFFFF)e(shadow)>Type 96</c>"}
 					{"m1126_jav"						"<c(FFFFFF)e(shadow)>M1256 Stryker ICVVA1-J</c>"}
 					{"m1126_mk19"						"<c(FFFFFF)e(shadow)>M1126 Stryker ICV (Mk19)</c>"}
 				;m113
@@ -813,6 +814,7 @@
 				{"lav25_aus"								"<c(FFFFFF)e(shadow)>ASLAV-25</c>"}
 				{"m-1129"								"<c(FFFFFF)e(shadow)>M1129 Stryker MC</c>"}
 				{"m1128"								"<c(FFFFFF)e(shadow)>M1128 Stryker MGS</c>"}
+				{"type16_jp"								"<c(FFFFFF)e(shadow)>Type 16 MCV</c>"}
 				{"m1150"								"<c(FFFFFF)e(shadow)>M1150 ABV</c>"}
 				{"m1150_v2"								"<c(FFFFFF)e(shadow)>M1150 ABV</c>"}
 				{"m1150_v2_aus"								"<c(FFFFFF)e(shadow)>M1150 ABV</c>"}
@@ -1449,6 +1451,8 @@
 					{"m1a1m_isis_v2"							"<c(FFFFFF)e(shadow)>M1A1M</c>"}
 					{"m1a1sa_ukr_v2"							"<c(FFFFFF)e(shadow)>M1A1SA</c>"}
 					{"m1a1_new_v2"							"<c(FFFFFF)e(shadow)>M1A1HA</c>"}
+					{"k1a2_rok"							"<c(FFFFFF)e(shadow)>K1A2</c>"}
+					{"k1e1_rok"							"<c(FFFFFF)e(shadow)>K1E1</c>"}
 					{"m1a1_new_v2_aus"							"<c(FFFFFF)e(shadow)>M1A1 AIM</c>"}
 					{"m1a2_sep"							"<c(FFFFFF)e(shadow)>M1A2 SEPv2</c>"}
 					{"m1a2_sep_v2"							"<c(FFFFFF)e(shadow)>M1A2 SEPv2</c>"}

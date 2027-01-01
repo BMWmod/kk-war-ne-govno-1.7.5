@@ -144,8 +144,13 @@
 			{"au_m777" "<c(FFFFFF)e(shadow)>155-мм гаубица M777A2</c>"}
 			{"au_himars" "<c(FFFFFF)e(shadow)>M142 HIMARS</c>"}
 			{"jp_aav7_i" "<c(FFFFFF)e(shadow)>AAV7 с десантом</c>"}
+			{"jp_type16" "<c(FFFFFF)e(shadow)>Type 16 MCV</c>"}
+			{"jp_type96" "<c(FFFFFF)e(shadow)>Type 96</c>"}
+			{"jp_type96_i" "<c(FFFFFF)e(shadow)>Type 96 с пехотой</c>"}
 			{"jp_type10" "<c(FFFFFF)e(shadow)>Type 10</c>"}
 			{"kr_kaav_i" "<c(FFFFFF)e(shadow)>KAAV7 с морской пехотой</c>"}
+			{"kr_k1e1" "<c(FFFFFF)e(shadow)>K1E1</c>"}
+			{"kr_k1a2" "<c(FFFFFF)e(shadow)>K1A2</c>"}
 			{"kr_k200" "<c(FFFFFF)e(shadow)>K200A1</c>"}
 			{"kr_k200_i" "<c(FFFFFF)e(shadow)>K200A1 с пехотой</c>"}
 			{"kr_k21" "<c(FFFFFF)e(shadow)>K21</c>"}

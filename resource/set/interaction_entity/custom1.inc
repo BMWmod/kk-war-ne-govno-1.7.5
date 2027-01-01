@@ -746,6 +746,8 @@
 }
 (include "raad2_sph_irn.inc")
 (include "amx_auf1_v2.inc")
+(include "type96_jp.inc")
+(include "type16_jp.inc")
 (include "type10_jp.inc")
 (include "heidar41_irn.inc")
 (include "m107_irn.inc")
