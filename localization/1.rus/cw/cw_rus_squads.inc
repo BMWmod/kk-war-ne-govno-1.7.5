@@ -144,8 +144,16 @@
 			{"au_m777" "<c(FFFFFF)e(shadow)>155-мм гаубица M777A2</c>"}
 			{"au_himars" "<c(FFFFFF)e(shadow)>M142 HIMARS</c>"}
 			{"jp_aav7_i" "<c(FFFFFF)e(shadow)>AAV7 с десантом</c>"}
+			{"jp_type10" "<c(FFFFFF)e(shadow)>Type 10</c>"}
 			{"kr_kaav_i" "<c(FFFFFF)e(shadow)>KAAV7 с морской пехотой</c>"}
+			{"kr_k200" "<c(FFFFFF)e(shadow)>K200A1</c>"}
+			{"kr_k200_i" "<c(FFFFFF)e(shadow)>K200A1 с пехотой</c>"}
+			{"kr_k21" "<c(FFFFFF)e(shadow)>K21</c>"}
+			{"kr_k21_i" "<c(FFFFFF)e(shadow)>K21 с пехотой</c>"}
+			{"kr_k2" "<c(FFFFFF)e(shadow)>K2 Black Panther</c>"}
+			{"kr_k2_era" "<c(FFFFFF)e(shadow)>K2 Black Panther с динамической защитой</c>"}
 			{"au_aslav25" "<c(FFFFFF)e(shadow)>ASLAV-25</c>"}
+			{"au_boxer_crv" "<c(FFFFFF)e(shadow)>Boxer CRV</c>"}
 			{"au_m1a1" "<c(FFFFFF)e(shadow)>M1A1 AIM</c>"}
 			{"au_m1a2sep3" "<c(FFFFFF)e(shadow)>M1A2 SEPv3</c>"}
 			{"au_m1150" "<c(FFFFFF)e(shadow)>M1150</c>"}

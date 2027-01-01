@@ -746,6 +746,7 @@
 }
 (include "raad2_sph_irn.inc")
 (include "amx_auf1_v2.inc")
+(include "type10_jp.inc")
 (include "heidar41_irn.inc")
 (include "m107_irn.inc")
 (include "m110_irn.inc")
@@ -767,6 +768,7 @@
 (include "kilshon_idf.inc")
 (include "m2a2_bradley.inc")
 (include "m2a3_v2.inc")
+(include "k21_rok.inc")
 (include "roem_idf.inc")
 
 

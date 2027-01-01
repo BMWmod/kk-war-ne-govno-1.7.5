@@ -1,0 +1,73 @@
+;SDL
+{boarder
+	{anm "driver"
+		{forward	{begin	"board_tank_left"} {base "open_driver"}}
+		{reverse 	{end	"emit_tank_2_hold"} {base "open_driver" -1}}
+	}
+	{anm "commander"
+		{forward	{begin	"board_tank_right"}}
+		{reverse 	{end	"emit_tank_2_hold"}}
+	}
+	{anm "passengers1"
+			{forward	{begin	"board_middlearmor"}  {base "open1" 1}}
+			{reverse 	{end	"emit_body"}  {base "doorleft" 1}}
+	}
+	{anm "passengersr"
+			{forward	{end	"dismounting_ramp"}{base "doorleft" 1}}
+			{reverse 	{begin	"mounting_ramp"}{end	"seat_passenger"}{base "doorleft" 1}}
+	}
+	{anm "passengers"
+			{forward	{base "doorleft" 1}}
+			{reverse 	{base "doorleft" 1}}
+	}
+}
+
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+
+
+	
+("crew_human" place(driver)		door(emit1) group(crew)	    animation(driver))
+ 	{placer
+		{place "driver"	{visor "driver"}}
+		{place "gunner"	{visor "gunner"}}
+		{place "commander"	{visor "commander"}}
+	}
+(define "define_place"
+	{placer
+		{place "%place" {group "%group"}}
+	}
+	{boarder
+		{door "%door" {auto_release_time 1.2}}
+		{node "node01"}
+		{node "node02"}
+		{link "%place" "node02"  {anm "passengersr"}}
+		{link "node02" "node01"  {anm "[fsm]"}}
+		{link "node01" "%door" {anm "passengers"} }
+	}
+;		{boarder	;delete this block when nodes will work again
+;		{link "%door"	"%place" {anm "passengers_temp"}}
+;	}
+)
+
+("define_place" place(gunner)	door(emit2) group(crew))
+("define_place" place(commander)	door(emit2) group(crew))
+("define_place" place(seat1)	door(emit2) group(passengers1))
+("define_place" place(seat2)	door(emit2) group(passengers1))
+("define_place" place(seat3)	door(emit2) group(passengers1))
+("define_place" place(seat4)	door(emit2) group(passengers1))
+("define_place" place(seat5)	door(emit2) group(passengers1))
+("define_place" place(seat6)	door(emit2) group(passengers1))
+
+
+
+
+
+

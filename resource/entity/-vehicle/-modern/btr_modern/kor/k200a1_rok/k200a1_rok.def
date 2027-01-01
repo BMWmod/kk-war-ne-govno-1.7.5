@@ -1,0 +1,155 @@
+;k200a1_rok: K200A1 armoured personnel carrier of the Korean army (2027-01-01). Three men and nine infantrymen. Frame: unit ypr_765_v2. Shape, photographs, scripts: Blender KK/K21 IP4
+{ArmoredCar
+	(include "/properties/tank.ext")
+	(include "/properties/shadow/tank.inc"  scale(1.1))
+	(include "/properties/selection/vehicle.inc"  scale(1.1))
+
+	{collider "tank.light"}
+	{props "light_M" "turret_rotator" "vision_lev04" "m113a" "with_open_zpu" "3_barrels_smoke"}
+    {targetClass "light_tank"}
+
+;armour, front side rear top: aluminium with laminated steel plates, as on ypr_765_v2
+	("armor_IFV" turret(7 7 7 7) body(20 20 20 15))
+	("armor_engine"  t(26))
+
+	{boarder
+		{anm "driver"
+			{forward	{begin	"board_tank_left"} {end "seat_passenger"} {base "open_driver"}}
+			{reverse 	{end	"emit_tank_1_hold"} {base "open_driver"}}
+		}
+		{anm "gunner"
+			{forward	{begin	"board_tank_right"} {end "seat_m7_mgunner"}}
+			{reverse 	{end	"emit_tank_1_hold"}}
+		}
+		{anm "commander"	;his lid stands open, he has a gun of his own
+			{forward	{begin	"board_tank_left"} {end "seat_gunner_stand"}}
+			{reverse 	{end	"emit_tank_1_hold"}}
+		}
+		{anm "open_back"
+			{forward	{begin	"board_sd222_driver"} {end "seat_passenger"} {base "open_back"}}
+			{reverse 	{end	"emit_body" 1} {base "open_back"}}
+		}
+	}
+
+(define "crew_human"
+	{placer
+		{place "%place" {group "%group"} {linkbone "%bone"} {turnoff {sensor} {shadow}}}
+	}
+	{boarder
+		{door "%door"}
+		{link "%door" "%place" {anm "%animation"} {forward putoff} {reverse puton}}
+	}
+)
+{placer
+	{place "driver" {group "crew"} {linkbone "driver"}}
+	{place "gunner" {group "crew"} {linkbone "gunner"} {turnoff {targetable 0}} {visor "mgun"} {openForCrush}}
+	{place "commander" {group "crew"} {linkbone "gunner3"} {turnoff {targetable 0}} {visor "mgun2"} {openForCrush}}
+}
+
+("crew_human" place(driver)		door(emit1) bone(driver)	group(crew)		animation(driver)		visor(driver))
+("crew_human" place(gunner)		door(emit3) bone(gunner)	group(crew)		animation(gunner)		visorbone(mgun))
+("crew_human" place(commander)	door(emit2) bone(gunner3)	group(crew)		animation(commander)	visorbone(mgun2))
+
+("crew_human" place(seat1)	door(emit5) bone(seat01) animation(open_back) 	group(passengers))
+("crew_human" place(seat2)	door(emit4) bone(seat02) animation(open_back)	group(passengers))
+("crew_human" place(seat3)	door(emit5) bone(seat03) animation(open_back)	group(passengers))
+("crew_human" place(seat4)	door(emit4) bone(seat04) animation(open_back)	group(passengers))
+("crew_human" place(seat5)	door(emit5) bone(seat05) animation(open_back)	group(passengers))
+("crew_human" place(seat6)	door(emit4) bone(seat06) animation(open_back)	group(passengers))
+("crew_human" place(seat7)	door(emit5) bone(seat07) animation(open_back)	group(passengers))
+("crew_human" place(seat8)	door(emit4) bone(seat08) animation(open_back)	group(passengers))
+("crew_human" place(seat9)	door(emit5) bone(seat09) animation(open_back)	group(passengers))
+
+	{extender "inventory"
+		{weapon "mgun"
+			{mask "weapon mgun"}
+		}
+		{Box
+			{Size 8 10}
+			{weight 1500}
+			{item "ammo 50Nato" 2000}
+			{item "ammo 762Nato" 2000}
+			{item "browning_m2hb" filled {user "mgun"}}
+		}
+	}
+
+	{Weaponry
+		("restore_ik_time")
+		{place "mgun"	;M2HB behind the shield of the cupola
+			{type "mgun_aa"}
+			{LinkBone "mgun"}
+			{LinkAnimation "off"}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun2"	;M60 / K12 class gun of the commander: the M240 of the game
+			{type "mgun_left"}
+			{weapon "M240" filled}
+			{foresight "foresight7"}
+			{gunner "commander"}
+			{charger "commander"}
+			{basic}
+			("CW_stab_no_stabiliser")
+		}
+		{place "mgun18"			;дым гранатометы
+			{type "mgun_right"}
+			{weapon "3xsmokegun_bmp2" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight18"}
+			{barrels 3}
+		;	{basic}
+		}
+		{place "mgun19"			;дым гранатометы
+			{type "mgun_left"}
+			{weapon "3xsmokegun_bmp2" filled}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{foresight "foresight19"}
+			{barrels 3}
+		;	{basic}
+		}
+	}
+
+	{sensor
+        {visor "driver"
+			{bone "visor1"}
+			{vision "tank_driver"}
+		}
+		{visor "mgun"
+			{bone "visor2"}
+			{vision "vehicle_top_mgun"}
+		}
+		{visor "mgun2"
+			{bone "visor3"}
+			{vision "vehicle_top_mgun"}
+		}
+	}
+
+	{mass 13200}
+	{props "gml_drive" "gml_v41"}
+	{Chassis
+                ("tank_trace" fx("tracks_sm") step(0.15) len(0.6131))
+		("CW_tracks"
+			Mass(13.2)
+			Width(2.85)
+			Power(350)
+			Realspeed(74)
+			Gamespeed(41)
+			Range(480)
+			Fuelvolume(360)
+		)
+	}
+	{props "cwfs_fuel_300"}
+
+	("two_headlights")
+	{Extension "k200a1_rok.mdl"}
+
+	("missile_aimpoint_tanksize")
+	("cwts_buksir")
+;the commander's mount is a small turret of its own: cut from the aim chain of the hull
+	{bone "turret_mgun2" {limits -50 60} {speed 0.03} {terminator}}
+	{bone "mgun_rot2" {limits -15 35}}
+}

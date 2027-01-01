@@ -33,6 +33,7 @@
 {"t72av_turmst"						"<c(FFFFFF)e(shadow)>Т-72АВ TURMS-T</c>"}
 {"ypr_765"						"<c(FFFFFF)e(shadow)>YPR-765</c>"}
 {"ypr_765_v2"						"<c(FFFFFF)e(shadow)>YPR-765</c>"}
+{"k200a1_rok"						"<c(FFFFFF)e(shadow)>K200A1</c>"}
 {"caesar"						"<c(FFFFFF)e(shadow)>CAESAR</c>"}
 {"an_2_bomb"						"<c(FFFFFF)e(shadow)>АН-2БМВ</c>"}
 {"an_2_bomb_isis"						"<c(FFFFFF)e(shadow)>АН-2БМВ</c>"}
@@ -679,7 +680,8 @@
 					{"boxer_gmg"						"<c(FFFFFF)e(shadow)>Boxer A2</c>"}
 					{"boxer_mgun"						"<c(FFFFFF)e(shadow)>Boxer A1</c>"}
 				;boxer_gun
-					{"boxer_gun"						"<c(FFFFFF)e(shadow)>Boxer Block 1</c>"}				
+					{"boxer_gun"						"<c(FFFFFF)e(shadow)>Boxer Block 1</c>"}
+					{"boxer_crv_aus"						"<c(FFFFFF)e(shadow)>Boxer CRV</c>"}				
 					{"boxer_gun_noptur"					"<c(FFFFFF)e(shadow)>Boxer Block 1</c>"}
 				;fennek
 					{"fennek"							"<c(FFFFFF)e(shadow)>KWM Fennek ККП</c>"}
@@ -690,6 +692,7 @@
 					{"tpz1a6_uk"						"<c(FFFFFF)e(shadow)>Tpz-1 Fuchs NBC</c>"}
 				{"marder_1a3"							"<c(FFFFFF)e(shadow)>Marder 1A3</c>"}
 				{"puma"									"<c(FFFFFF)e(shadow)>SPz Puma VJTF</c>"}
+				{"k21_rok"									"<c(FFFFFF)e(shadow)>K21</c>"}
 				{"puma_noptur"							"<c(FFFFFF)e(shadow)>SPz Puma</c>"}
 				{"wiesel1_gun"							"<c(FFFFFF)e(shadow)>Wiesel 1 Mk20</c>"}
 				{"wiesel1_tow"							"<c(FFFFFF)e(shadow)>Wiesel 1 TOW</c>"}
@@ -1303,9 +1306,12 @@
 					{"leopard_2a5_v2"						"<c(FFFFFF)e(shadow)>Leopard 2A5</c>"}
 					{"leopard_2a6"						"<c(FFFFFF)e(shadow)>Leopard 2A6M</c>"}
 					{"leopard_2a6_v2"						"<c(FFFFFF)e(shadow)>Leopard 2A6M</c>"}
+					{"type10_jp"						"<c(FFFFFF)e(shadow)>Type 10</c>"}
 				;leopard_2a7plus
 					{"leopard_2a7plus"					"<c(FFFFFF)e(shadow)>Leopard 2A7+</c>"}
 					{"leopard_2a7plus_v2"					"<c(FFFFFF)e(shadow)>Leopard 2A7+</c>"}
+					{"k2_rok_era"					"<c(FFFFFF)e(shadow)>K2 Black Panther</c>"}
+					{"k2_rok"					"<c(FFFFFF)e(shadow)>K2 Black Panther</c>"}
 					{"leopard_2a7plus_gmg"				"<c(FFFFFF)e(shadow)>Leopard 2A7+</c>"}
 					{"leopard_2a7plus_gmg_v2"				"<c(FFFFFF)e(shadow)>Leopard 2A7+</c>"}
 				{"gepard"								"<c(FFFFFF)e(shadow)>Flakpanzer Gepard</c>"}
