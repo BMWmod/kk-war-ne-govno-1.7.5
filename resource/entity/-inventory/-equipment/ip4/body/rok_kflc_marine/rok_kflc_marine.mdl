@@ -1,0 +1,72 @@
+{Skeleton
+	{bone "body"
+		{Matrix34
+			1	0	0
+			0	-1	0
+			0	0	1
+			-0.5    0     	0
+		}
+		{VolumeView "body.ply"}
+	}
+}
+{Volume "soft_plate"
+	{Box 5.6476 7.43559 6.37139}
+	{Bone "body"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		-0.0904575	1.2904	0.0913079
+	}
+}
+{Volume "front_ceramic"
+    {Polyhedron "front_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        2.96661	-1.52267	-0.0181276
+    }
+}
+{Volume "rear_ceramic"
+    {Polyhedron "rear_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        -2.97488	-1.51823	-0.0162725
+    }
+}
+{Volume "sidel_ceramic"
+    {Polyhedron "sidel_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        -0.196883	-2.13444	-3.72614
+    }
+}
+{Volume "sider_ceramic"
+    {Polyhedron "sider_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        -0.196883	-2.13444	3.91582
+    }
+}
+{Volume "soft_plate1"
+    {Box 4.74364 4.40416 1.19712}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        0.581187	7.99234	0.0501918
+    }
+}
+

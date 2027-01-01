@@ -1,0 +1,30 @@
+{Skeleton
+	{bone "pasgt"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "pasgt.ply"}
+	}
+}
+{Volume "body"
+	{Polyhedron "body.vol"}
+	{Bone "pasgt"}
+	{Matrix34
+		1	0	0
+		0	-1	0
+		0	0	-1
+		0.664285	0.486951	4.75382
+	}
+}
+{Volume "select"
+	{Polyhedron "select.vol"}
+	{Bone "pasgt"}
+	{Matrix34
+		1	0	0
+		0	-1	0
+		0	0	-1
+		0.811738	0.486952	4.75382
+	}
+}

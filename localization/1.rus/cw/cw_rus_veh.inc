@@ -1522,6 +1522,16 @@
 			{"givati_il_mp_flag"							"<c(FFFFFF)e(shadow)>Пехотная бригада «Гивати»</c>"}
 			{"arm_il_mp_flag"							"<c(FFFFFF)e(shadow)>7-я бронетанковая бригада ЦАХАЛ</c>"}
 			{"spec_il_mp_flag"							"<c(FFFFFF)e(shadow)>35-я парашютная бригада и спецназ ЦАХАЛ</c>"}
+			{"avia_ip_mp_flag"							"<c(FFFFFF)e(shadow)>Авиация союзников IP4</c>"}
+			{"pvo_ip_mp_flag"							"<c(FFFFFF)e(shadow)>ПВО союзников IP4</c>"}
+			{"art_ip_mp_flag"							"<c(FFFFFF)e(shadow)>Артиллерия союзников IP4</c>"}
+			{"jgsdf_ip_mp_flag"							"<c(FFFFFF)e(shadow)>Сухопутные силы самообороны Японии</c>"}
+			{"rok_ip_mp_flag"							"<c(FFFFFF)e(shadow)>Сухопутные войска и морская пехота Республики Корея</c>"}
+			{"adf_ip_mp_flag"							"<c(FFFFFF)e(shadow)>Армия Австралии</c>"}
+			{"f-15j_aa"							"<c(FFFFFF)e(shadow)>F-15J</c>"}
+			{"man_art_ip4"							"<c(FFFFFF)e(shadow)>MAN с зенитными ракетами</c>"}
+			{"man_avia_ip4"							"<c(FFFFFF)e(shadow)>MAN с авиационными боеприпасами</c>"}
+			{"persistent_marker_ip4"					"<c(FFFFFF)e(shadow)>Положение цели</c>"}
 		;persistent_marker
 			{"persistent_marker_cn"						"<c(FFFFFF)e(shadow)>Положение цели</c>"}
 			{"persistent_marker_nato"					"<c(FFFFFF)e(shadow)>Положение цели</c>"}

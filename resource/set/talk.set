@@ -74,18 +74,22 @@
 	("phrase_voice" args human nso 3 %0)
 )
 
+; Korean (IP4): one voice. Gun crews use the recordings of the infantry.
 (define "human_phrases"
 	("phrases" args human %0)
+	("phrase_voice" args human kor 1 %0)
 	("khansa_voice" args kha 2 %0)
 	("khansa_voice" args khb 3 %0)
 )
 
 (define "tank_phrases"
 	("phrases" args vehicle %0)
+	("phrase_voice" args vehicle kor 1 %0)
 )
 
 (define "cannon_phrases"
 	("phrases" args cannon %0)
+	("phrase_voice" args human kor 1 %0)
 )
 
 ;////////////////////////////////////////////////

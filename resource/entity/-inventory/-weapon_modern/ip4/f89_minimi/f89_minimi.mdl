@@ -1,0 +1,116 @@
+{Skeleton
+	
+	{bone "fn_minimi"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "fn_minimi.ply"}
+		{bone "stock"
+			{Position -3.88219	1.62025	0.00366483}
+			{VolumeView "stock.ply"}
+		}
+		{bone "magazine"
+			{Position 3.05004	0.0700237	0.270473}
+			{VolumeView "box.ply"}
+		}
+		{bone "barrel"
+			{Position 12.1917	2.50476	-0.00103179}
+			{VolumeView "barrel.ply"}
+		}
+		{bone "foresight3"
+			{Position 14.3942	2.53498	-0.00155011}
+		}
+		{bone "handle"
+			{Position 6.08527	0.910275	-0.00155009}
+		}
+		{bone "fxshell"
+			{Matrix34
+				0	0	1
+				0	1	0
+				-1	0	0
+				3.0921	2.70416	0.661912
+			}
+		}
+		{bone "bipod_bolt"
+			{Position 8.93812	0.903125	-0.000326769}
+			{VolumeView "bipod_bolt.ply"}
+			{bone "bipod_r"
+				{Position 0.074791	-0.172537	0.000326779}
+				{VolumeView "bipod_r.ply"}
+			}
+			{bone "bipod_l"
+				{Position 0.074791	-0.172537	0.000326779}
+				{VolumeView "bipod_l.ply"}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 5.16087 1.93733 1.39939}
+	{Bone "fn_minimi"}
+	{Matrix34
+		4	0	0
+		0	4	0
+		0	0	4
+		4.05982	0.469961	0
+	}
+}
+
+{Volume "select"
+	{Box 10.1609 6.93733 2.39939}
+	{Bone "fn_minimi"}
+	{Matrix34
+		2.18951	0	0
+		0	1.30756	0
+		0	0	2.82412
+		4.05982	0.469961	0
+	}
+}
+{Extender "preview"
+	{"Stuff_primary"
+		{camera
+			{origin 4.2971 -5.7067 31.9681}
+			{lookat 3.9471 -0.4000 0}
+			{fov 45}
+			{horizon 178.956}
+		}
+		{lights
+			{"0"
+				{type directional}
+				{direction -0.0799561 0.185114 -0.457537}
+			}
+			{"1"
+				{type point}
+				{position 9.8662 -4.98871 1.69089}
+			}
+			{"2"
+				{type point}
+				{position -7.9799 -5.31999 1.69091}
+			}
+		}
+	}
+	{"Stuff"
+		{camera
+			{origin 4.2971 -5.1518 28.6251}
+			{lookat 3.9471 -0.4000 0}
+			{fov 45}
+			{horizon 178.956}
+		}
+		{lights
+			{"0"
+				{type directional}
+				{direction -0.0799561 0.185114 -0.457537}
+			}
+			{"1"
+				{type point}
+				{position 9.8662 -4.98871 1.69089}
+			}
+			{"2"
+				{type point}
+				{position -7.9799 -5.31999 1.69091}
+			}
+		}
+	}
+}

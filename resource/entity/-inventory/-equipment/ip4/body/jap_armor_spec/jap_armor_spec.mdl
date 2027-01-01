@@ -1,0 +1,103 @@
+{Skeleton
+	{bone "body"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{Position 0	0	0}
+		{VolumeView "body.ply"}
+	}
+}
+
+{Volume "select"
+	{Polyhedron "select.vol"}
+	{Bone "body"}
+	{Position 0.122765	1.24989	-4.58687}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin 17.6395	-3.63942	-6.72758}
+			{lookat -15.4308	1.44717	7.99623}
+			{fov 27.336}
+			{horizon 86.4549}
+		}
+		{lights
+			{"0"
+				{type directional}
+				{direction -0.102963	0.489284	0}
+				{ambient 0x404040}
+			}
+			{"1"
+				{type point}
+				{position 9.68297	-0.431175	0.880883}
+			}
+			{"2"
+				{type point}
+				{position 6.0977	-0.431176	6.34054}
+			}
+		}
+	}
+}
+{Volume "front_ceramic"
+    {Polyhedron "front_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        2.96661	-1.52267	-0.0181276
+    }
+}
+{Volume "rear_ceramic"
+    {Polyhedron "rear_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        -2.97488	-1.51823	-0.0162725
+    }
+}
+{Volume "sidel_ceramic"
+    {Polyhedron "sidel_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        -0.196883	-2.13444	-3.72614
+    }
+}
+{Volume "sider_ceramic"
+    {Polyhedron "sider_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        -0.196883	-2.13444	3.91582
+    }
+}
+{Volume "soft_plate1"
+    {Box 4.74364 4.40416 1.19712}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        0.581187	7.99234	0.0501918
+    }
+}
+{Volume "soft_plate"
+    {Box 5.6476 7.43559 10.799}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        -0.0123079	2.08875	0.0913076
+    }
+}
+

@@ -695,6 +695,89 @@
 
 				{"vehicle_supporter_usmc" "<c(FFFFFF)>Оператор воор./техн.<c(FFFFFF)>"}
 			}
+			{"ip4"
+				{"jp_com" "<c(FFFFFF)>Командир отделения JGSDF<c(FFFFFF)>"}
+				{"jp_smg" "<c(FFFFFF)>Стрелок JGSDF<c(FFFFFF)>"}
+				{"jp_gl" "<c(FFFFFF)>Гренадёр JGSDF<c(FFFFFF)>"}
+				{"jp_mg" "<c(FFFFFF)>Пулемётчик JGSDF<c(FFFFFF)>"}
+				{"jp_marksman" "<c(FFFFFF)>Меткий стрелок JGSDF<c(FFFFFF)>"}
+				{"jp_at" "<c(FFFFFF)>Гранатомётчик JGSDF<c(FFFFFF)>"}
+				{"jp_mar_com" "<c(FFFFFF)>Командир отделения десанта JGSDF<c(FFFFFF)>"}
+				{"jp_mar_smg" "<c(FFFFFF)>Стрелок десанта JGSDF<c(FFFFFF)>"}
+				{"jp_mar_gl" "<c(FFFFFF)>Гренадёр десанта JGSDF<c(FFFFFF)>"}
+				{"jp_mar_mg" "<c(FFFFFF)>Пулемётчик десанта JGSDF<c(FFFFFF)>"}
+				{"jp_mar_marksman" "<c(FFFFFF)>Меткий стрелок десанта JGSDF<c(FFFFFF)>"}
+				{"jp_mar_at" "<c(FFFFFF)>Гранатомётчик десанта JGSDF<c(FFFFFF)>"}
+				{"kr_com" "<c(FFFFFF)>Командир отделения РК<c(FFFFFF)>"}
+				{"kr_smg" "<c(FFFFFF)>Стрелок РК<c(FFFFFF)>"}
+				{"kr_gl" "<c(FFFFFF)>Гренадёр РК<c(FFFFFF)>"}
+				{"kr_mg" "<c(FFFFFF)>Пулемётчик РК<c(FFFFFF)>"}
+				{"kr_marksman" "<c(FFFFFF)>Меткий стрелок РК<c(FFFFFF)>"}
+				{"kr_at" "<c(FFFFFF)>Гранатомётчик РК<c(FFFFFF)>"}
+				{"kr_mar_com" "<c(FFFFFF)>Командир отделения морпехов РК<c(FFFFFF)>"}
+				{"kr_mar_smg" "<c(FFFFFF)>Стрелок морпехов РК<c(FFFFFF)>"}
+				{"kr_mar_gl" "<c(FFFFFF)>Гренадёр морпехов РК<c(FFFFFF)>"}
+				{"kr_mar_mg" "<c(FFFFFF)>Пулемётчик морпехов РК<c(FFFFFF)>"}
+				{"kr_mar_marksman" "<c(FFFFFF)>Меткий стрелок морпехов РК<c(FFFFFF)>"}
+				{"kr_mar_at" "<c(FFFFFF)>Гранатомётчик морпехов РК<c(FFFFFF)>"}
+				{"au_com" "<c(FFFFFF)>Командир отделения Австралии<c(FFFFFF)>"}
+				{"au_smg" "<c(FFFFFF)>Стрелок Австралии<c(FFFFFF)>"}
+				{"au_gl" "<c(FFFFFF)>Гренадёр Австралии<c(FFFFFF)>"}
+				{"au_mg" "<c(FFFFFF)>Пулемётчик Австралии<c(FFFFFF)>"}
+				{"au_marksman" "<c(FFFFFF)>Меткий стрелок Австралии<c(FFFFFF)>"}
+				{"au_at" "<c(FFFFFF)>Гранатомётчик Австралии<c(FFFFFF)>"}
+				{"nz_com" "<c(FFFFFF)>Командир отделения Новой Зеландии<c(FFFFFF)>"}
+				{"nz_smg" "<c(FFFFFF)>Стрелок Новой Зеландии<c(FFFFFF)>"}
+				{"nz_gl" "<c(FFFFFF)>Гренадёр Новой Зеландии<c(FFFFFF)>"}
+				{"nz_mg" "<c(FFFFFF)>Пулемётчик Новой Зеландии<c(FFFFFF)>"}
+				{"nz_marksman" "<c(FFFFFF)>Меткий стрелок Новой Зеландии<c(FFFFFF)>"}
+				{"nz_at" "<c(FFFFFF)>Гранатомётчик Новой Зеландии<c(FFFFFF)>"}
+				{"jp_sf_com" "<c(FFFFFF)>Командир группы SFGp<c(FFFFFF)>"}
+				{"jp_sf_smg" "<c(FFFFFF)>Боец SFGp<c(FFFFFF)>"}
+				{"jp_sf_gl" "<c(FFFFFF)>Гренадёр SFGp<c(FFFFFF)>"}
+				{"jp_sf_mg" "<c(FFFFFF)>Пулемётчик SFGp<c(FFFFFF)>"}
+				{"jp_sf_sniper" "<c(FFFFFF)>Снайпер SFGp<c(FFFFFF)>"}
+				{"jp_sf_at" "<c(FFFFFF)>Гранатомётчик SFGp<c(FFFFFF)>"}
+				{"kr_sf_com" "<c(FFFFFF)>Командир группы 707-го отряда<c(FFFFFF)>"}
+				{"kr_sf_smg" "<c(FFFFFF)>Боец 707-го отряда<c(FFFFFF)>"}
+				{"kr_sf_gl" "<c(FFFFFF)>Гренадёр 707-го отряда<c(FFFFFF)>"}
+				{"kr_sf_mg" "<c(FFFFFF)>Пулемётчик 707-го отряда<c(FFFFFF)>"}
+				{"kr_sf_sniper" "<c(FFFFFF)>Снайпер 707-го отряда<c(FFFFFF)>"}
+				{"kr_sf_at" "<c(FFFFFF)>Гранатомётчик 707-го отряда<c(FFFFFF)>"}
+				{"au_sf_com" "<c(FFFFFF)>Командир группы SASR<c(FFFFFF)>"}
+				{"au_sf_smg" "<c(FFFFFF)>Боец SASR<c(FFFFFF)>"}
+				{"au_sf_gl" "<c(FFFFFF)>Гренадёр SASR<c(FFFFFF)>"}
+				{"au_sf_mg" "<c(FFFFFF)>Пулемётчик SASR<c(FFFFFF)>"}
+				{"au_sf_sniper" "<c(FFFFFF)>Снайпер SASR<c(FFFFFF)>"}
+				{"au_sf_at" "<c(FFFFFF)>Гранатомётчик SASR<c(FFFFFF)>"}
+				{"kr_hyeongung" "<c(FFFFFF)>Оператор ПТРК «Хёнгун»<c(FFFFFF)>"}
+				{"kr_hyeonghelp" "<c(FFFFFF)>Помощник оператора ПТРК «Хёнгун»<c(FFFFFF)>"}
+				{"au_jav" "<c(FFFFFF)>Оператор ПТРК Javelin<c(FFFFFF)>"}
+				{"au_javhelp" "<c(FFFFFF)>Помощник оператора ПТРК Javelin<c(FFFFFF)>"}
+				{"jp_crew" "<c(FFFFFF)>Танкист JGSDF<c(FFFFFF)>"}
+				{"jp_driver" "<c(FFFFFF)>Оператор воор./техн. JGSDF<c(FFFFFF)>"}
+				{"kr_crew" "<c(FFFFFF)>Танкист РК<c(FFFFFF)>"}
+				{"kr_driver" "<c(FFFFFF)>Оператор воор./техн. РК<c(FFFFFF)>"}
+				{"au_crew" "<c(FFFFFF)>Танкист Австралии<c(FFFFFF)>"}
+				{"au_driver" "<c(FFFFFF)>Оператор воор./техн. Австралии<c(FFFFFF)>"}
+				{"nz_rpg" "<c(FFFFFF)>Гранатомётчик Новой Зеландии<c(FFFFFF)>"}
+				{"pzrk_new" "<c(FFFFFF)>Зенитчик<c(FFFFFF)>"}
+				{"pzrkhelp_new" "<c(FFFFFF)>Помощник зенитчика<c(FFFFFF)>"}
+				{"saper" "<c(FFFFFF)>Сапёр<c(FFFFFF)>"}
+				{"antitank_miner" "<c(FFFFFF)>Минёр<c(FFFFFF)>"}
+				{"engineer" "<c(FFFFFF)>Инженер<c(FFFFFF)>"}
+				{"spotter" "<c(FFFFFF)>Наводчик<c(FFFFFF)>"}
+				{"operator_bpla" "<c(FFFFFF)>Оператор БПЛА<c(FFFFFF)>"}
+				{"fpv_operator" "<c(FFFFFF)>Оператор FPV<c(FFFFFF)>"}
+				{"fpv_spotter" "<c(FFFFFF)>Споттер FPV<c(FFFFFF)>"}
+				{"pilot" "<c(FFFFFF)>Пилот<c(FFFFFF)>"}
+				{"vertpilot" "<c(FFFFFF)>Пилот<c(FFFFFF)>"}
+				{"vertpilot_apache" "<c(FFFFFF)>Пилот<c(FFFFFF)>"}
+				{"jp_pilot" "<c(FFFFFF)>Пилот<c(FFFFFF)>"}
+				{"jp_vertpilot" "<c(FFFFFF)>Пилот<c(FFFFFF)>"}
+				{"kr_pilot" "<c(FFFFFF)>Пилот<c(FFFFFF)>"}
+				{"kr_vertpilot" "<c(FFFFFF)>Пилот<c(FFFFFF)>"}
+			}
 			{"idf"
 				{"pilot" "<c(FFFFFF)>Пилот<c(FFFFFF)>"}
 				{"scout" "<c(FFFFFF)>Разведчик<c(FFFFFF)>"}

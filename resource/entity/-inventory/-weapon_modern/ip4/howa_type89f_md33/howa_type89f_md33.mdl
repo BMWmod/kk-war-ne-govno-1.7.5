@@ -1,0 +1,129 @@
+{Skeleton
+	
+	{bone "type89"
+		{parameters "CommonMesh;ID=rifle;"}
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "type89.ply"}
+		{bone "magazine"
+			{Position 2.71802	-0.575347	-0.0615743}
+			{VolumeView "magazine.ply"}
+		}
+		{bone "barrel"
+			{Position 11.1038	1.82534	-0.066799}
+			{VolumeView "barrel.ply"}
+			{bone "bipod_pod"
+				{Position -1.06512	-0.539952	0}
+				{VolumeView "bipod_pod.ply"}
+				{bone "bipod_r"
+					{Position 0.0388975	-0.246615	0.42055}
+					{VolumeView "bipod_r.ply"}
+				}
+				{bone "bipod_l"
+					{Position 0.0388975	-0.246615	-0.436123}
+					{VolumeView "bipod_l.ply"}
+				}
+			}
+		}
+		{bone "handguard"
+			{Position 6.51637	1.59832	-0.0667991}
+			{VolumeView "handguard.ply"}
+		}
+		{bone "foresight3"
+			{Position 12.899	1.52677	-0.0667985}
+		}
+		{bone "handle"
+			{Position 6.89862	1.06931	-0.0667985}
+		}
+		{bone "fxshell"
+			{Matrix34
+				0	0.25882	0.965926
+				0	0.965926	-0.25882
+				-1	0	0
+				2.50791	1.65005	0.263479
+			}
+		}
+		{bone "stock_para"
+			{Position -3.40392	0.752727	-0.0719685}
+			{VolumeView "stock_para.ply"}
+		}
+		{bone "md33"
+			{Position 2.40736	3.02722	-0.0894048}
+			{VolumeView "md33.ply"}
+		}
+		{bone "bolt"
+			{Position 2.27924	1.79511	0.462761}
+			{VolumeView "bolt.ply"}
+		}
+	}
+}
+{Volume "body"
+	{Box 4.79278 1.30554 0.365911}
+	{Bone "type89"}
+	{Matrix34
+		4	0	0
+		0	4	0
+		0	0	4
+		3.54868	0.210183	0
+	}
+}
+
+{Volume "select"
+	{Box 9.79278 6.30554 1.36591}
+	{Bone "type89"}
+	{Matrix34
+		2.15367	0	0
+		0	1.07565	0
+		0	0	1.07565
+		3.54868	0.210183	0
+	}
+}
+{Extender "preview"
+	{"Stuff_primary"
+		{camera
+			{origin 3.5495 -5.3270 29.6805}
+			{lookat 3.1995 -0.4000 0}
+			{fov 45}
+			{horizon 178.956}
+		}
+		{lights
+			{"0"
+				{type directional}
+				{direction -0.0799561 0.185114 -0.457537}
+			}
+			{"1"
+				{type point}
+				{position 9.8662 -4.98871 1.69089}
+			}
+			{"2"
+				{type point}
+				{position -7.9799 -5.31999 1.69091}
+			}
+		}
+	}
+	{"Stuff"
+		{camera
+			{origin 3.5495 -4.8117 26.5766}
+			{lookat 3.1995 -0.4000 0}
+			{fov 45}
+			{horizon 178.956}
+		}
+		{lights
+			{"0"
+				{type directional}
+				{direction -0.0799561 0.185114 -0.457537}
+			}
+			{"1"
+				{type point}
+				{position 9.8662 -4.98871 1.69089}
+			}
+			{"2"
+				{type point}
+				{position -7.9799 -5.31999 1.69091}
+			}
+		}
+	}
+}

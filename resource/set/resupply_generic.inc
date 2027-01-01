@@ -1894,6 +1894,46 @@
 	}
 	("supply_decal")
 )
+(define "mp_cwr_ip4_artpvo"	;IP4 (2027-01-01): NATO guns, Patriot and Mistral
+	{extender "supply_zone"
+		{resupply
+			("kaz")
+			("mines")
+			("autocannons_nato")
+			("105mm_NATO")
+			("155mm_NATO")
+			("m270_nato")
+			("atacms")
+			{item "patriot ammo" 2 {max 4}{value 25}}
+			{item "AIM-120C7 ammo" 2 {max 6}{value 5}}
+			{item "xmim-115avt1 ammo" 2 {max 10}{value 13}}
+			{item "mistral_missile ammo" 1 {max 4}{value 15}}
+		}
+		{radius 			10}
+		{resupplyPeriod 	8}
+		{regenerationPeriod 2.4}
+		{limit 				500}
+	}
+	("supply_decal")
+)
+(define "mp_cwr_ip4_avia"	;IP4 (2027-01-01): American aircraft and the Tiger
+	{extender "supply_zone"
+		{resupply
+			("autocannons_usa")
+			("hydra")
+			("telson")
+			("air_stuff_usa")
+			{item "aim7m_air ammo" 2 {max 4}{value 5}}
+			{item "trigat ammo" 1 {max 8}{value 10}}
+			{item "mistral_missile ammo" 1 {max 4}{value 15}}
+		}
+		{radius 			20}
+		{resupplyPeriod 	5}
+		{regenerationPeriod 2.4}
+		{limit 				900}
+	}
+	("supply_decal")
+)
 (define "mp_cwr_cn_common"
 	{extender "supply_zone"
 		{resupply

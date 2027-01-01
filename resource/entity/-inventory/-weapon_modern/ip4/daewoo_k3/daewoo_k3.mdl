@@ -1,0 +1,111 @@
+{Skeleton
+	
+	{bone "k3"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{VolumeView "k3.ply"}
+		{bone "foresight3"
+			{Position 14.3674	1.74691	-0.0116981}
+		}
+		{bone "magazine"
+			{Position 2.68909	-0.289892	0.250584}
+			{VolumeView "magazine.ply"}
+		}
+		{bone "barrel"
+			{Position 12.1991	1.73849	0.000262112}
+			{VolumeView "barrel.ply"}
+		}
+		{bone "bipod"
+			{Position 8.94395	0.0427563	0}
+			{VolumeView "bipod.ply"}
+			{bone "bipod_r"
+				{VolumeView "bipod_r.ply"}
+			}
+			{bone "bipod_l"
+				{VolumeView "bipod_l.ply"}
+			}
+		}
+		{bone "stock"
+			{Position -4.37233	0.99584	0.000147304}
+			{VolumeView "stock.ply"}
+		}
+		{bone "fxshell"
+			{Matrix34
+				0	0.173648	0.984808
+				0	0.984808	-0.173648
+				-1	0	0
+				2.40747	1.96035	0
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 17.811 5.67254 0.952035}
+	{Bone "k3"}
+	{Matrix34
+		0.953857	0	0
+		0	0.953857	0
+		0	0	0.953857
+		3.48388	0.121842	0.506938
+	}
+}
+
+{Volume "select"
+	{Box 17.811 5.67254 0.952035}
+	{Bone "k3"}
+	{Matrix34
+		0.953857	0	0
+		0	0.953857	0
+		0	0	0.953857
+		3.48388	0.121842	0.506938
+	}
+}
+{Extender "preview"
+	{"Stuff_primary"
+		{camera
+			{origin 4.2837 -5.6999 31.9271}
+			{lookat 3.9337 -0.4000 0}
+			{fov 45}
+			{horizon 178.956}
+		}
+		{lights
+			{"0"
+				{type directional}
+				{direction -0.0799561 0.185114 -0.457537}
+			}
+			{"1"
+				{type point}
+				{position 9.8662 -4.98871 1.69089}
+			}
+			{"2"
+				{type point}
+				{position -7.9799 -5.31999 1.69091}
+			}
+		}
+	}
+	{"Stuff"
+		{camera
+			{origin 4.2837 -5.1457 28.5883}
+			{lookat 3.9337 -0.4000 0}
+			{fov 45}
+			{horizon 178.956}
+		}
+		{lights
+			{"0"
+				{type directional}
+				{direction -0.0799561 0.185114 -0.457537}
+			}
+			{"1"
+				{type point}
+				{position 9.8662 -4.98871 1.69089}
+			}
+			{"2"
+				{type point}
+				{position -7.9799 -5.31999 1.69091}
+			}
+		}
+	}
+}

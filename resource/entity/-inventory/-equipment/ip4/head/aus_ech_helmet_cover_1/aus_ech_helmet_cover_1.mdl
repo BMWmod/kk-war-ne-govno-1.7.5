@@ -1,0 +1,126 @@
+{Skeleton
+	{bone "cpla_sf_helmet"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{LODView
+			{VolumeView "cpla_sf_helmet.ply"}
+			{VolumeView "cpla_sf_helmet_lod01.ply"}
+			{VolumeView "cpla_sf_helmet_lod02.ply"}
+		}
+		{bone "helmet_cover"
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				0	0	-31.156
+			}
+			{LODView
+				{VolumeView "helmet_cover.ply"}
+				{VolumeView "helmet_cover_lod01.ply"}
+				{VolumeView "helmet_cover_lod02.ply"}
+			}
+		}
+		{bone "handle"
+			{Position 0.276674	0	3.80437}
+		}
+		{bone "flag"
+			{Matrix34
+				1	0	0
+				0	0.998753	0.0499224
+				0	-0.0499224	0.998753
+				0.00199865	-1.90183	4.43148
+			}
+			{VolumeView "flag.ply"}
+		}
+		{bone "flag_cover"
+			{Matrix34
+				1	0	0
+				0	0.998753	0.0499224
+				0	-0.0499224	0.998753
+				0.135186	-2.04284	4.48559
+			}
+			{VolumeView "flag_cover.ply"}
+		}
+		{bone "headgear_cover"
+			{Matrix34
+				0	1	0
+				-1	0	0
+				0	0	1
+				0	0	-31.156
+			}
+			{LODView
+				{VolumeView "headgear_cover.ply"}
+				{VolumeView "headgear_cover_lod01.ply"}
+				{VolumeView "headgear_cover_lod02.ply"}
+			}
+		}
+	}
+}
+{Volume "body"
+	{Box 5.31614 4.65162 2.47262}
+	{Bone "cpla_sf_helmet"}
+	{Matrix34
+		1	0	0
+		0	1.05395	0
+		0	0	1.34037
+		0.0638778	-0.0147861	3.56594
+	}
+}
+{Volume "select"
+	{Box 5.31614 4.65162 2.47262}
+	{Bone "cpla_sf_helmet"}
+	{Matrix34
+		1	0	0
+		0	1.05395	0
+		0	0	1.34037
+		0.0638778	-0.0147861	3.56594
+	}
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin 10.1559	-7.95594	3.50295}
+			{lookat -4.73651	3.1998	2.68062}
+			{fov 45}
+			{horizon -0.199792}
+		}
+		{lights
+			{"0"
+				{type point}
+				{position 3.1365	-6.82877	6.57942}
+			}
+			{"1"
+				{type point}
+				{position 2.32442	2.18996	7.2835}
+			}
+			{"2"
+				{type directional}
+				{direction -0.372214	0.333852	0}
+			}
+		}
+	}
+	{"Stuff_primary"
+		{camera
+			{origin 9.56015	-8.63961	3.67032}
+			{lookat -4.40593	3.65607	2.84799}
+			{fov 45}
+		}
+		{lights
+			{"0"
+				{type point}
+				{position 2.84112	-6.75806	6.58028}
+			}
+			{"1"
+				{type point}
+				{position 2.74295	2.29663	7.28437}
+			}
+			{"2"
+				{type directional}
+				{direction -0.344721	0.362171	0}
+			}
+		}
+	}
+}

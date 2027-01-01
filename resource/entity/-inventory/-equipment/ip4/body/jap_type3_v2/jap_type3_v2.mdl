@@ -1,0 +1,162 @@
+{Skeleton
+    {Bone "body"
+        {Matrix34
+            1	0	0
+            0	-1	0
+            0	0	1
+            -0.42	0.35	0
+        }
+        {VolumeView "body.ply"}
+        {Bone "podsumok"
+            {Matrix34
+                1.05854	0.0352317	0
+                -0.0385412	0.838409	0
+                0	0	0.994759
+                0.65	1.21	0.36
+            }
+            {VolumeView "podsumok.ply"}
+        }
+        {Bone "vorotnik"
+            {VolumeView "vorotnik.ply"}
+        }
+        {Bone "detail_radio"
+            {Matrix34
+                0.998021	-0.0224752	0.0586821
+                0.0584539	-0.0106736	-0.998231
+                0.0230621	0.999688	-0.00933889
+                2.8	3.14	2.18
+            }
+            {VolumeView "detail_radio.ply"}
+        }
+        {Bone "util1"
+            {Matrix34
+                -0.929891	-0.30408	-0.206957
+                -0.250645	0.112038	0.961572
+                -0.269208	0.946034	-0.1804
+                3.57	2.37	-0.83
+            }
+            {VolumeView "util1.ply"}
+        }
+        {Bone "util2"
+            {Matrix34
+                -0.598247	-0.15145	0.786864
+                0.779047	0.119914	0.615384
+                -0.187557	0.98116	0.0462486
+                1.54	-1.69	-4.05
+            }
+            {VolumeView "util1.ply"}
+        }
+        {Bone "util3"
+            {Matrix34
+                0.208015	-0.00797646	0.978084
+                0.959904	0.19374	-0.202568
+                -0.187879	0.98101	0.0479578
+                -1.47	-1.69	-3.77
+            }
+            {VolumeView "util1.ply"}
+        }
+        {Bone "util4"
+            {Matrix34
+                0.874481	-0.00559613	-0.485011
+                -0.482303	0.0961297	-0.870707
+                0.0514969	0.995346	0.0813645
+                -1.89	-1.69	3.37
+            }
+            {VolumeView "util1.ply"}
+        }
+        {Bone "3_gp"
+            {Matrix34
+                -0.0711186	-0.168079	0.9832
+                0.990925	0.10079	0.0889078
+                -0.114041	0.980604	0.159385
+                -2.03	-1.12	3.64
+            }
+            {VolumeView "3_gp.ply"}
+        }
+    }
+}
+{Volume "front_ceramic"
+    {Polyhedron "front_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        2.96661	-1.52267	-0.0181276
+    }
+}
+{Volume "rear_ceramic"
+    {Polyhedron "rear_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        -2.97488	-1.51823	-0.0162725
+    }
+}
+{Volume "sidel_ceramic"
+    {Polyhedron "sidel_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        -0.196883	-2.13444	-3.72614
+    }
+}
+{Volume "sider_ceramic"
+    {Polyhedron "sider_ceramic.vol"}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        -0.196883	-2.13444	3.91582
+    }
+}
+{Volume "soft_plate1"
+    {Box 4.74364 4.40416 1.19712}
+    {Bone "vorotnik"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        0.581187	7.99234	0.0501918
+    }
+}
+{Volume "soft_plate"
+    {Box 5.6476 7.43559 10.799}
+    {Bone "body"}
+    {Matrix34
+        1	0	0
+        0	0	-1
+        0	1	0
+        -0.0123079	2.08875	0.0913076
+    }
+}
+{Extender "preview"
+	{"Stuff"
+		{camera
+			{origin 17.6395	-3.63942	-6.72758}
+			{lookat -15.4308	1.44717	7.99623}
+			{fov 27.336}
+			{horizon 86.4549}
+		}
+		{lights
+			{"0"
+				{type directional}
+				{direction -0.102963	0.489284	0}
+				{ambient 0x404040}
+			}
+			{"1"
+				{type point}
+				{position 9.68297	-0.431175	0.880883}
+			}
+			{"2"
+				{type point}
+				{position 6.0977	-0.431176	6.34054}
+			}
+		}
+	}
+}

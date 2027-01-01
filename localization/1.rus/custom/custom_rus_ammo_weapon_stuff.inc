@@ -222,6 +222,34 @@
 		{"example_item"													"Example name"}
 	}
 	{"stuff"
+		{"jap_type88_helmet_late"		"Шлем <c(00FF00)>Type 88<c(FFFFFF)> ВС Японии\nКласс защиты <c(FF0000)>2<c(FFFFFF)> "}
+		{"jap_fast_helmet"		"Шлем <c(00FF00)>FAST<c(FFFFFF)> ВС Японии\nКласс защиты <c(FF0000)>2<c(FFFFFF)> "}
+		{"rok_khb2000_granite_glass"		"Шлем <c(00FF00)>KHB-2000<c(FFFFFF)> ВС Республики Корея\nКласс защиты <c(FF0000)>2<c(FFFFFF)> "}
+		{"rok_khb2000_marine_glass"		"Шлем <c(00FF00)>KHB-2000<c(FFFFFF)> морской пехоты Республики Корея\nКласс защиты <c(FF0000)>2<c(FFFFFF)> "}
+		{"rok_fast_helmet_v2"		"Шлем <c(00FF00)>FAST<c(FFFFFF)> спецназа Республики Корея\nКласс защиты <c(FF0000)>2<c(FFFFFF)> "}
+		{"aus_ech_helmet_cover_1"		"Шлем <c(00FF00)>TBAS<c(FFFFFF)> ВС Австралии\nКласс защиты <c(FF0000)>2<c(FFFFFF)> "}
+		{"aus_ech_helmet_cover_2"		"Шлем <c(00FF00)>TBAS<c(FFFFFF)> ВС Новой Зеландии\nКласс защиты <c(FF0000)>2<c(FFFFFF)> "}
+		{"aus_ech_helmet_cover_nvg_up_1"		"Шлем <c(00FF00)>TBAS<c(FFFFFF)> спецназа Австралии\nКласс защиты <c(FF0000)>2<c(FFFFFF)> "}
+		{"jap_panama_type2"		"Панама ВС Японии"}
+		{"aus_panama_green"		"Панама ВС Австралии"}
+		{"jap_type3_v2"		"Бронежилет <c(00FF00)>Type 3<c(FFFFFF)> ВС Японии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"jap_type3_v3"		"Бронежилет <c(00FF00)>Type 3<c(FFFFFF)> ВС Японии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"jap_type3_mg"		"Бронежилет <c(00FF00)>Type 3<c(FFFFFF)> ВС Японии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"jap_type3_sq"		"Бронежилет <c(00FF00)>Type 3<c(FFFFFF)> ВС Японии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"jap_armor_spec"		"Бронежилет <c(00FF00)>SFGp<c(FFFFFF)> спецназа Японии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"rok_kflc_marine"		"Бронежилет <c(00FF00)>KFLC<c(FFFFFF)> морской пехоты Республики Корея\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"rok_lbt6094_smg"		"Бронежилет <c(00FF00)>LBT-6094<c(FFFFFF)> ВС Республики Корея\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"rok_lbt6094_gp"		"Бронежилет <c(00FF00)>LBT-6094<c(FFFFFF)> ВС Республики Корея\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"rok_lbt6094_mgun"		"Бронежилет <c(00FF00)>LBT-6094<c(FFFFFF)> ВС Республики Корея\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"rok_lbt6094_rpg"		"Бронежилет <c(00FF00)>LBT-6094<c(FFFFFF)> ВС Республики Корея\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"rok_lbt6094_marksman"		"Бронежилет <c(00FF00)>LBT-6094<c(FFFFFF)> ВС Республики Корея\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"aus_tbas_vest"		"Бронежилет <c(00FF00)>TBAS<c(FFFFFF)> ВС Австралии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"aus_tbas_vest_mg"		"Бронежилет <c(00FF00)>TBAS<c(FFFFFF)> ВС Австралии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"aus_tbas_vest_sniper"		"Бронежилет <c(00FF00)>TBAS<c(FFFFFF)> ВС Австралии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"aus_tbas_vest_squadleader"		"Бронежилет <c(00FF00)>TBAS<c(FFFFFF)> ВС Австралии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"aus_mcbas_smg"		"Бронежилет <c(00FF00)>MCBAS<c(FFFFFF)> ВС Австралии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"aus_mcbas_gp"		"Бронежилет <c(00FF00)>MCBAS<c(FFFFFF)> ВС Австралии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
+		{"aus_mcbas_clear"		"Бронежилет <c(00FF00)>MCBAS<c(FFFFFF)> ВС Австралии\nКласс защиты живот-спина-бока <c(FF0000)>6а-6а-6а<c(FFFFFF)>"}
 		{"alba_eleron_control" "Пульт управления «Элерон-3СВ»"}
 		{"alba_eleron_launch" "Катапульта «Элерон-3СВ»"}
 		{"alba_quad_pack" "Разведывательный квадрокоптер"}
@@ -260,6 +288,20 @@
 		{"targeting_radar_kub"		"Радар наведения"}
 	}
 	{"weapon"
+		{"howa_type89f"		"<c(FFAF00)>Howa Type 89-F<c(FFFFFF)>\n калибр 5,56x45 мм \n дальность - <c(FFAF00)>62<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,75<c(FFFFFF)> moa."}
+		{"howa_type89f_md33"		"<c(FFAF00)>Howa Type 89-F<c(FFFFFF)> с коллиматором\n калибр 5,56x45 мм \n дальность - <c(FFAF00)>62<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,75<c(FFFFFF)> moa."}
+		{"daewoo_k2c"		"<c(FFAF00)>Daewoo K2C<c(FFFFFF)> с коллиматором\n калибр 5,56x45 мм \n дальность - <c(FFAF00)>62<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,75<c(FFFFFF)> moa."}
+		{"daewoo_k2_k201"		"<c(FFAF00)>Daewoo K2<c(FFFFFF)> с подствольным гранатомётом K201\n калибр 5,56x45 мм \n дальность - <c(FFAF00)>62<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,75<c(FFFFFF)> moa."}
+		{"f88_austeyr"		"<c(FFAF00)>F88 Austeyr<c(FFFFFF)> с оптикой\n калибр 5,56x45 мм \n дальность - <c(FFAF00)>66<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,75<c(FFFFFF)> moa."}
+		{"f88gla_austeyr"		"<c(FFAF00)>F88 GLA Austeyr<c(FFFFFF)> с оптикой и M203\n калибр 5,56x45 мм \n дальность - <c(FFAF00)>66<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,75<c(FFFFFF)> moa."}
+		{"lmt_mars_l"		"<c(FFAF00)>LMT MARS-L<c(FFFFFF)> с оптикой\n калибр 5,56x45 мм \n дальность - <c(FFAF00)>66<c(FFFFFF)> м.\n кучность -<c(4d6ff7)> 2,75<c(FFFFFF)> moa."}
+		{"daewoo_k3"		"Пулемёт <c(FFAF00)>Daewoo K3<c(FFFFFF)>\n калибр 5,56x45 мм"}
+		{"f89_minimi"		"Пулемёт <c(FFAF00)>F89 Minimi<c(FFFFFF)>\n калибр 5,56x45 мм"}
+		{"sumimoto_minimi"		"Пулемёт <c(FFAF00)>Sumitomo Minimi<c(FFFFFF)>\n калибр 5,56x45 мм"}
+		{"motiv_k14"		"Сн. винтовка <c(FFAF00)>K14<c(FFFFFF)>\n калибр 7,62x51 мм\n дальность - <c(FFAF00)>81<c(FFFFFF)> м."}
+		{"k201_daewoo_k2"		"Подствольный гранатомёт<c(FFAF00)> K201<c(FFFFFF)>\n калибр 40 мм \n дальность - <c(FFAF00)>53<c(FFFFFF)> м.\n выстрелы -<c(FFAF00)> 40x46 мм<c(FFFFFF)>"}
+		{"m203_f88gla"		"Подствольный гранатомёт<c(FFAF00)> M203<c(FFFFFF)>\n калибр 40 мм \n дальность - <c(FFAF00)>53<c(FFFFFF)> м.\n выстрелы -<c(FFAF00)> 40x46 мм<c(FFFFFF)>"}
+		{"hyeongung"		"ПТРК <c(FFAF00)>AT-1K<c(FFFFFF)><c(00FF00)> «Хёнгун»<c(FFFFFF)> (Raybolt) \n дальность - <c(FFAF00)>110..140<c(FFFFFF)> м.\n тип наведения -<c(FF1F00)> ИК<c(FFFFFF)> ГСН \n - атака сверху -"}
 		{"alba_quad_pack" "Разведывательный квадрокоптер"}
 		{"alba_shahed_rail_cat" "Пусковая Shahed-136"}
 		{"alba_eleron_cat" "Катапульта «Элерон-3СВ»"}

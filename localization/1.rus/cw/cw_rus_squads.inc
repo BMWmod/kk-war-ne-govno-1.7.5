@@ -96,6 +96,59 @@
 			{"desert_raider_sayeret"						"<c(FFFFFF)e(shadow)>Sayeret Matkal на «Дезерт Рейдер»</c>"}
 			{"hero120_catapult"						"<c(FFFFFF)e(shadow)>Hero-120</c>"}
 			{"yahalom(isr)"						"<c(FFFFFF)e(shadow)>Сапёры «Яхалом»</c>"}
+			{"nz_rifle(ip4)" "<c(FFFFFF)e(shadow)>Пехотное отделение Новой Зеландии</c>"}
+			{"ip_rpg(ip4)" "<c(FFFFFF)e(shadow)>Гранатомётчик</c>"}
+			{"ip_pzrk(ip4)" "<c(FFFFFF)e(shadow)>Расчёт ПЗРК «Стингер»</c>"}
+			{"ip_tankman(ip4)" "<c(FFFFFF)e(shadow)>Танкисты</c>"}
+			{"ip_veh(ip4)" "<c(FFFFFF)e(shadow)>Операторы воор./техн.</c>"}
+			{"ip_bpla(ip4)" "<c(FFFFFF)e(shadow)>Оператор БПЛА «Рейвен»</c>"}
+			{"ip_sapper(ip4)" "<c(FFFFFF)e(shadow)>Сапёр</c>"}
+			{"ip_pilot(ip4)" "<c(FFFFFF)e(shadow)>Пилот</c>"}
+			{"ip_spot(ip4)" "<c(FFFFFF)e(shadow)>Отряд корректировщиков</c>"}
+			{"ip_miner(ip4)" "<c(FFFFFF)e(shadow)>Минёры</c>"}
+			{"jp_rifle(ip4)" "<c(FFFFFF)e(shadow)>Пехотное отделение JGSDF</c>"}
+			{"jp_sfgp(ip4)" "<c(FFFFFF)e(shadow)>Группа SFGp</c>"}
+			{"kr_rifle(ip4)" "<c(FFFFFF)e(shadow)>Пехотное отделение Кореи</c>"}
+			{"kr_hyeong(ip4)" "<c(FFFFFF)e(shadow)>Расчёт ПТРК «Хёнгун»</c>"}
+			{"kr_707(ip4)" "<c(FFFFFF)e(shadow)>707-й отряд специального назначения</c>"}
+			{"au_rifle(ip4)" "<c(FFFFFF)e(shadow)>Пехотное отделение Австралии</c>"}
+			{"au_javelin(ip4)" "<c(FFFFFF)e(shadow)>Расчёт ПТРК Javelin</c>"}
+			{"au_sasr(ip4)" "<c(FFFFFF)e(shadow)>Группа SASR</c>"}
+			{"ip_truck_i" "<c(FFFFFF)e(shadow)>Пехота IP4 на MAN</c>"}
+			{"ip_m2" "<c(FFFFFF)e(shadow)>12,7-мм пулемёт M2HB</c>"}
+			{"ip_mk19" "<c(FFFFFF)e(shadow)>40-мм гранатомёт Mk 19</c>"}
+			{"ip_l16" "<c(FFFFFF)e(shadow)>81-мм миномёт L16</c>"}
+			{"ip_m120" "<c(FFFFFF)e(shadow)>120-мм миномёт M120</c>"}
+			{"kr_tow" "<c(FFFFFF)e(shadow)>ПТРК TOW</c>"}
+			{"kr_mistral" "<c(FFFFFF)e(shadow)>ПЗРК Mistral</c>"}
+			{"ip_ammo" "<c(FFFFFF)e(shadow)>MAN с боеприпасами</c>"}
+			{"ip_repair" "<c(FFFFFF)e(shadow)>MAN ремонтный</c>"}
+			{"ip_tanker" "<c(FFFFFF)e(shadow)>MAN топливозаправщик</c>"}
+			{"ip_mstar" "<c(FFFFFF)e(shadow)>РЛС наземной разведки MSTAR</c>"}
+			{"au_leopard_as1" "<c(FFFFFF)e(shadow)>Leopard AS1 (без экипажа)</c>"}
+			{"ip_uh60" "<c(FFFFFF)e(shadow)>UH-60 с десантом</c>"}
+			{"jp_mv22_i" "<c(FFFFFF)e(shadow)>MV-22 с десантом</c>"}
+			{"au_tiger" "<c(FFFFFF)e(shadow)>Tiger ARH</c>"}
+			{"ip_ah64e" "<c(FFFFFF)e(shadow)>AH-64</c>"}
+			{"ip_avia_truck" "<c(FFFFFF)e(shadow)>MAN с авиационными боеприпасами</c>"}
+			{"au_f35" "<c(FFFFFF)e(shadow)>F-35 (ударный)</c>"}
+			{"au_nasams" "<c(FFFFFF)e(shadow)>NASAMS</c>"}
+			{"ip_patriot" "<c(FFFFFF)e(shadow)>ПУ ЗРК Patriot</c>"}
+			{"ip_patriot_radar" "<c(FFFFFF)e(shadow)>РЛС ЗРК Patriot</c>"}
+			{"jp_f15j" "<c(FFFFFF)e(shadow)>F-15J</c>"}
+			{"ip_pvo_truck" "<c(FFFFFF)e(shadow)>MAN с зенитными ракетами</c>"}
+			{"jp_e2c" "<c(FFFFFF)e(shadow)>E-2C</c>"}
+			{"ip_f35_aa" "<c(FFFFFF)e(shadow)>F-35 (истребитель)</c>"}
+			{"ip_fpv" "<c(FFFFFF)e(shadow)>Расчёт FPV-дронов</c>"}
+			{"jp_fh70" "<c(FFFFFF)e(shadow)>155-мм гаубица FH-70</c>"}
+			{"au_m777" "<c(FFFFFF)e(shadow)>155-мм гаубица M777A2</c>"}
+			{"au_himars" "<c(FFFFFF)e(shadow)>M142 HIMARS</c>"}
+			{"jp_aav7_i" "<c(FFFFFF)e(shadow)>AAV7 с десантом</c>"}
+			{"kr_kaav_i" "<c(FFFFFF)e(shadow)>KAAV7 с морской пехотой</c>"}
+			{"au_aslav25" "<c(FFFFFF)e(shadow)>ASLAV-25</c>"}
+			{"au_m1a1" "<c(FFFFFF)e(shadow)>M1A1 AIM</c>"}
+			{"au_m1a2sep3" "<c(FFFFFF)e(shadow)>M1A2 SEPv3</c>"}
+			{"au_m1150" "<c(FFFFFF)e(shadow)>M1150</c>"}
 ;________________________________________________________________________________________________________
 ;Китай
 	;общие войска

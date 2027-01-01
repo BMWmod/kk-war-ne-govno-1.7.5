@@ -1,0 +1,125 @@
+{Skeleton
+	{bone "imtv"
+		{Orientation
+			1	0	0
+			0	-1	0
+			0	0	1
+		}
+		{Position -0.5	0.13	0.0}
+		{VolumeView "imtv.ply"}
+		{bone "detail_radio"
+			{Matrix34
+				1	0	0
+				0	0	-1
+				0	1	0
+				2.75512	4.14727	2.17463
+			}
+			{VolumeView "detail_radio.ply"}
+		}
+		{bone "4_gp"
+			{Matrix34
+				0.999301	0	0.0373829
+				0.0372408	0.0871556	-0.995498
+				-0.00325814	0.996195	0.0870947
+				3.33412	4.14642	2.57532
+			}
+			{VolumeView "4_gp.ply"}
+		}
+		{bone "4smg"
+			{Matrix34
+				0.999301	0	0.0373829
+				0.0372408	0.0871556	-0.995498
+				-0.00325814	0.996195	0.0870947
+				3.36036	4.14642	2.15628
+			}
+			{VolumeView "4smg.ply"}
+		}
+		{bone "common"
+			{Matrix34
+				0.990611	0	-0.136712
+				-0.136191	0.0871555	-0.986841
+				0.0119152	0.996195	0.0863373
+				2.81437	4.14642	2.08575
+			}
+			{VolumeView "common.ply"}
+		}
+		{bone "us_mag"
+			{Matrix34
+				0.999301	0	0.0373829
+				0.0372407	0.0871556	-0.995498
+				-0.00325813	0.996195	0.0870946
+				3.36036	4.14642	2.15628
+			}
+			{VolumeView "us_mag.ply"}
+		}
+		{bone "util1"
+			{Matrix34
+				0.977628	0	0.210342
+				0.209541	0.0871556	-0.973908
+				-0.0183325	0.996195	0.0852057
+				-3.29156	-0.157147	1.78633
+			}
+			{VolumeView "util1.ply"}
+		}
+	}
+}
+{Volume "front_ceramic"
+	{Polyhedron "front_ceramic.vol"}
+	{Bone "imtv"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		2.97304	-1.52267	-0.00987971
+	}
+}
+{Volume "rear_ceramic"
+	{Polyhedron "rear_ceramic.vol"}
+	{Bone "imtv"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		-2.96844	-1.51824	-0.00802648
+	}
+}
+{Volume "sidel_ceramic"
+	{Polyhedron "sidel_ceramic.vol"}
+	{Bone "imtv"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		-0.190449	-2.13444	-3.71789
+	}
+}
+{Volume "sider_ceramic"
+	{Polyhedron "sider_ceramic.vol"}
+	{Bone "imtv"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		-0.190448	-2.13444	3.92406
+	}
+}
+{Volume "soft_plate1"
+	{Box 4.74364 4.40416 1.19712}
+	{Bone "imtv"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		0.38607	7.9379	0.0539321
+	}
+}
+{Volume "soft_plate"
+	{Box 5.6476 7.43559 10.4354}
+	{Bone "imtv"}
+	{Matrix34
+		1	0	0
+		0	0	-1
+		0	1	0
+		0.00198599	2.23799	0.11482
+	}
+}

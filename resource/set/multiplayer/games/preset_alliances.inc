@@ -12,6 +12,7 @@
 				{armies "nato"}
 				{armies "ukr"}
 				{armies "isr"}
+				{armies "ip4"}
 				{icon "/interface/pages/multi/flag_a"}
 			}
 			{"against_all"

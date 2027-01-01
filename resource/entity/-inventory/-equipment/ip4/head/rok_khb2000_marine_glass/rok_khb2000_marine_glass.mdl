@@ -1,0 +1,39 @@
+{Skeleton
+	{bone "rok_khb2000_glass"
+		{Matrix34
+			1	0	0
+			0	-1	0
+			0	0	1
+                        -0.25	0	0
+		}
+		{VolumeView "rok_khb2000_glass.ply"}
+		{bone "handle"
+			{Matrix34
+				1	0	0
+				0	0	1
+				0	-1	0
+				2.28439	0.0427722	1.96984
+			}
+		}
+	}
+}
+{Volume "body"
+	{Polyhedron "body.vol"}
+	{Bone "rok_khb2000_glass"}
+	{Matrix34
+		1	0	0
+		0	-1	0
+		0	0	-1
+		-0.0178143	0.0475536	2.03948
+	}
+}
+{Volume "select"
+	{Polyhedron "select.vol"}
+	{Bone "rok_khb2000_glass"}
+	{Matrix34
+		1	0	0
+		0	-1	0
+		0	0	-1
+		-0.0156766	0.0475536	2.03948
+	}
+}
