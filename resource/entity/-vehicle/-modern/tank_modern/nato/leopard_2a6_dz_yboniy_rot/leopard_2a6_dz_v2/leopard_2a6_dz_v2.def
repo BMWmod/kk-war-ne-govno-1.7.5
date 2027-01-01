@@ -20,7 +20,7 @@
 	{volume "apploque_side1"	{Thickness 10}}
 	{volume "apploque_side2"	{Thickness 10}}
 
-	;panels: l1 l6 l7 heavy skirts from the bow on, l2 l3 l8 l9 l10 l11 light skirts, l4 side module and l5 wedge of the turret, l13 .. l16 fields of the net shell
+	;panels: l1 l6 l7 heavy skirts from the bow on, l2 l3 l8 l9 l10 l11 light skirts, l4 side module and l5 wedge of the turret, l13 .. l16 fields of the net shell, l13s .. l15s their hanging sides
 	{volume "shieldl1"	{thickness 50} {component "shieldl1"}}
 	{volume "shieldl2"	{thickness 10} {component "shieldl2"}}
 	{volume "shieldl3"	{thickness 10} {component "shieldl3"}}
@@ -43,14 +43,20 @@
 	{volume "shieldr9"	{thickness 10} {component "shieldr9"}}
 	{volume "shieldr10"	{thickness 10} {component "shieldr10"}}
 	{volume "shieldr11"	{thickness 10} {component "shieldr11"}}
-	{volume "shieldl13"	{thickness 10} {component "shieldl13"}}
-	{volume "shieldl14"	{thickness 10} {component "shieldl14"}}
-	{volume "shieldl15"	{thickness 10} {component "shieldl15"}}
-	{volume "shieldl16"	{thickness 10} {component "shieldl16"}}
-	{volume "shieldr13"	{thickness 10} {component "shieldr13"}}
-	{volume "shieldr14"	{thickness 10} {component "shieldr14"}}
-	{volume "shieldr15"	{thickness 10} {component "shieldr15"}}
-	{volume "shieldr16"	{thickness 10} {component "shieldr16"}}
+	{volume "shieldl13"	{thickness 1} {component "shieldl13"}}
+	{volume "shieldl14"	{thickness 1} {component "shieldl14"}}
+	{volume "shieldl15"	{thickness 1} {component "shieldl15"}}
+	{volume "shieldl16"	{thickness 1} {component "shieldl16"}}
+	{volume "shieldr13"	{thickness 1} {component "shieldr13"}}
+	{volume "shieldr14"	{thickness 1} {component "shieldr14"}}
+	{volume "shieldr15"	{thickness 1} {component "shieldr15"}}
+	{volume "shieldr16"	{thickness 1} {component "shieldr16"}}
+	{volume "shieldl13s"	{thickness 1} {component "shieldl13"}}
+	{volume "shieldr13s"	{thickness 1} {component "shieldr13"}}
+	{volume "shieldl14s"	{thickness 1} {component "shieldl14"}}
+	{volume "shieldr14s"	{thickness 1} {component "shieldr14"}}
+	{volume "shieldl15s"	{thickness 1} {component "shieldl15"}}
+	{volume "shieldr15s"	{thickness 1} {component "shieldr15"}}
 
 	{component "shieldl1" {tags "shield"}}
 	{component "shieldl2" {tags "shield"}}
@@ -115,7 +121,13 @@
 			{thickness 10}
 			{durability {blast {value 40}} {pierce  {koef 999}}}
 			{threshold {blast {value 10}}}
-			{volumes "shieldl2" "shieldr2" "shieldl3" "shieldr3" "shieldl8" "shieldr8" "shieldl9" "shieldr9" "shieldl10" "shieldr10" "shieldl11" "shieldr11" "shieldl13" "shieldr13" "shieldl14" "shieldr14" "shieldl15" "shieldr15" "shieldl16" "shieldr16"}
+			{volumes "shieldl2" "shieldr2" "shieldl3" "shieldr3" "shieldl8" "shieldr8" "shieldl9" "shieldr9" "shieldl10" "shieldr10" "shieldl11" "shieldr11"}
+		}
+		{setting "shield_net"
+			{thickness 1}
+			{durability {blast {value 40}} {pierce  {koef 999}}}
+			{threshold {blast {value 10}}}
+			{volumes "shieldl13" "shieldr13" "shieldl14" "shieldr14" "shieldl15" "shieldr15" "shieldl16" "shieldr16" "shieldl13s" "shieldr13s" "shieldl14s" "shieldr14s" "shieldl15s" "shieldr15s"}
 		}
 		{setting "shield4"
 			{thickness 40 40 5 5}

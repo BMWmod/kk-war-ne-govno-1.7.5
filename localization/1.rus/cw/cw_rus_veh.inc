@@ -807,6 +807,7 @@
 				{"m-1129"								"<c(FFFFFF)e(shadow)>M1129 Stryker MC</c>"}
 				{"m1128"								"<c(FFFFFF)e(shadow)>M1128 Stryker MGS</c>"}
 				{"m1150"								"<c(FFFFFF)e(shadow)>M1150 ABV</c>"}
+				{"m1150_v2"								"<c(FFFFFF)e(shadow)>M1150 ABV</c>"}
 				{"m1150_noera"								"<c(FFFFFF)e(shadow)>M1150 ABV (без ДЗ)</c>"}
 				{"m1296"								"<c(FFFFFF)e(shadow)>M1296 Stryker Dragoon</c>"}
 				{"m1134"								"<c(FFFFFF)e(shadow)>M1134 Stryker ATGM</c>"}

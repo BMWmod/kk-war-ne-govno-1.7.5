@@ -1942,6 +1942,229 @@
 	}
 }
 {
+	"m1150_v2"		("abrams_sound")
+	{
+		on spawn
+		{
+			add_view	"exhaust_dark_small"	"exhaust"		"FXsmoke1"
+		}
+		{
+			tags remove "m1150_l_fired"
+		}
+		{
+			tags remove "m1150_r_fired"
+		}
+		{
+			ani_wind "launch1" begin
+		}
+		{
+			ani_wind "launch2" begin
+		}
+		{
+			if work "trackleft"
+			{
+				ani_wind "trackl_break" begin
+			}
+			else
+			{
+				ani_wind "trackl_break" end
+			}
+		}
+		{
+			if work "trackright"
+			{
+				ani_wind "trackr_break" begin
+			}
+			else
+			{
+				ani_wind "trackr_break" end
+			}
+		}
+	}
+	{
+		on ik begin "turret"
+		{
+			play_sound "rotate_turret" 1
+		}
+	}
+	{
+		on ik end "turret"
+		{
+			stop_sound "rotate_turret"
+		}
+	}
+	{
+		on fire "gun"
+		;one charge per shot: left launcher first, the right one on the next shot (recoveryTime 5)
+		{
+			if not tagged "m1150_l_fired"
+			{
+				tags add "m1150_l_fired"
+			}
+			{
+				ani_play "launch1"
+			}
+			{
+				spawn "startsmoke_big" "foresight1"
+			}
+			{
+				spawn "dust_shot_big_2" "foresight1"
+			}
+			{
+				spawn "m58_miclic_charge" "charge1" x
+			}
+			else
+			{
+				tags add "m1150_r_fired"
+			}
+			{
+				ani_play "launch2"
+			}
+			{
+				spawn "startsmoke_big" "foresight2"
+			}
+			{
+				spawn "dust_shot_big_2" "foresight2"
+			}
+			{
+				spawn "m58_miclic_charge" "charge2" x
+			}
+			{
+				;both launchers spent: reload together with the weapon (rechargeTime 60)
+				delay 60 "m1150_reload"
+				{
+					tags remove "m1150_l_fired"
+				}
+				{
+					tags remove "m1150_r_fired"
+				}
+				{
+					ani_wind "launch1" begin
+				}
+				{
+					ani_wind "launch2" begin
+				}
+			}
+		}
+		{
+			delay 0.3
+			{
+				drop_orders
+			}
+		}
+	}
+	{
+		on pierce
+		;until the second charge is gone, a penetration of the launcher boxes sets off the line charges
+		{
+			if not stuff "proj_pointer"
+			{
+				if not stuff "bullet"
+				{
+					if not stuff "fragment"
+					{
+						if not tagged "m1150_r_fired"
+						{
+							if volume "charge_l"
+							{
+								call "m1150_charges_cookoff"
+							}
+							else volume "charge_r"
+							{
+								call "m1150_charges_cookoff"
+							}
+							else volume "gun"
+							{
+								call "m1150_charges_cookoff"
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	{
+		on bullet_hit
+		;experimental: a bullet or a fragment hitting an M250 launcher fires the smoke salvo, exactly like the L key (no damage)
+		{
+			if volume "smoke_l"
+			{
+				if rand 0.25
+				{
+					call "leave_unit"
+				}
+			}
+			else volume "smoke_r"
+			{
+				if rand 0.25
+				{
+					call "leave_unit"
+				}
+			}
+		}
+	}
+	{
+		on break
+		;broken track: the intact track bone is hidden, the torn one (unrolled on the ground ahead) is shown
+		{
+			if component "trackleft"
+			{
+				ani_wind "trackl_break" end
+			}
+			else component "trackright"
+			{
+				ani_wind "trackr_break" end
+			}
+		}
+	}
+	{
+		on repair
+		{
+			if component "trackleft"
+			{
+				ani_wind "trackl_break" begin
+			}
+			else component "trackright"
+			{
+				ani_wind "trackr_break" begin
+			}
+		}
+	}
+	{
+		on "m1150_charges_cookoff"
+		{
+			if not tagged "m1150_cookoff"
+			{
+				tags add "m1150_cookoff"
+			}
+			{
+				start_sound "detonation/ammo_burnout"
+			}
+			{
+				spawn "ex_air_big2" "turret" inv_normal
+			}
+			{
+				delay_ex 0.6 0.4
+				{
+					spawn "cw_explosion_200kg" "basis"
+				}
+				{
+					blastwave c4 40 r0 8 r1 16 position
+				}
+				{
+					components "turret" break
+				}
+				{
+					components "body" break
+				}
+				{
+					call "_explosion"
+				}
+			}
+		}
+	}
+}
+{
 	"m58_miclic_charge"
 	{
 		on spawn
