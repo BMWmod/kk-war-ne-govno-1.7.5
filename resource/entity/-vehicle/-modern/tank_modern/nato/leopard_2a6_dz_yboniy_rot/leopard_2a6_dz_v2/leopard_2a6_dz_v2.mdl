@@ -837,31 +837,31 @@
 						{Position -52.18	0	7.9}
 					}
 					{bone "cage_e1"
-						{Position -40.4269	-31.4	-0.20514}
+						{Position -40.4269	-31.4	-0.319468}
 					}
 					{bone "cage_e2"
-						{Position -38.0427	-31.4	-0.76085}
+						{Position -38.0427	-31.4	-0.764854}
 					}
 					{bone "cage_e3"
-						{Position -35.6585	-31.4	-2.19421}
+						{Position -35.6585	-31.4	-2.19498}
 					}
 					{bone "cage_e4"
-						{Position -33.2743	-31.4	-0.621543}
+						{Position -33.2743	-31.4	-0.621548}
 					}
 					{bone "cage_e5"
-						{Position -34.2882	-31.4	-0.787478}
+						{Position -34.2882	-31.4	-0.787674}
 					}
 					{bone "cage_e6"
-						{Position -35.302	-31.4	-2.18188}
+						{Position -35.302	-31.4	-2.18948}
 					}
 					{bone "cage_e7"
-						{Position -36.3158	-31.4	-0.606436}
+						{Position -36.3158	-31.4	-0.60557}
 					}
 					{bone "cage_e8"
-						{Position -37.3296	-31.4	-0.803229}
+						{Position -37.3296	-31.4	-0.80259}
 					}
 					{bone "cage_e9"
-						{Position -47.5988	21.4	11.1399}
+						{Position -44.3988	27	11.9399}
 					}
 					{bone "shieldl13"
 						{parameters "ID=shieldl13;"}
@@ -871,12 +871,25 @@
 							-0.371265	0	-0.928527
 							-40.0314	16	11.5135
 						}
+						{bone "cage_f13l"
+							{parameters "ID=shieldl13;"}
+							{VolumeView "cage_f13l.ply"}
+						}
+						{bone "cage_s13l"
+							{parameters "ID=shieldl13;"}
+							{Matrix34
+								0.999247	0.0387315	-0.0021792
+								0.00216462	0.000418438	0.999998
+								0.0387323	-0.99925	0.000334284
+								-1.38632	10.3	-1.69787
+							}
+						}
 					}
 					{bone "cage_w13l"
 						{parameters "ID=turret;"}
 						{visibility 0}
 						{Position -6.58	0	-42.4}
-						{VolumeView "net_13l.ply"}
+						{VolumeView "net_13l.ply" {NoGetShadows} {NoCastShadows}}
 					}
 					{bone "shieldr13"
 						{parameters "ID=shieldr13;"}
@@ -886,12 +899,25 @@
 							-0.371265	0	-0.928527
 							-40.0314	-16	11.5135
 						}
+						{bone "cage_f13r"
+							{parameters "ID=shieldr13;"}
+							{VolumeView "cage_f13r.ply"}
+						}
+						{bone "cage_s13r"
+							{parameters "ID=shieldr13;"}
+							{Matrix34
+								0.999247	-0.0387315	-0.0021792
+								-0.00216462	0.000418438	-0.999998
+								0.0387323	0.99925	0.000334284
+								-1.38632	-10.3	-1.69787
+							}
+						}
 					}
 					{bone "cage_w13r"
 						{parameters "ID=turret;"}
 						{visibility 0}
 						{Position -6.58	0	-42.4}
-						{VolumeView "net_13r.ply"}
+						{VolumeView "net_13r.ply" {NoGetShadows} {NoCastShadows}}
 					}
 					{bone "shieldl14"
 						{parameters "ID=shieldl14;"}
@@ -901,12 +927,25 @@
 							-0.191814	0	0.981431
 							-38.4946	16	9.6903
 						}
+						{bone "cage_f14l"
+							{parameters "ID=shieldl14;"}
+							{VolumeView "cage_f14l.ply"}
+						}
+						{bone "cage_s14l"
+							{parameters "ID=shieldl14;"}
+							{Matrix34
+								0.999613	-0.0263248	0.00904146
+								-0.00903636	0.000312725	0.999959
+								-0.0263266	-0.999653	7.47228e-05
+								0.303059	10.3	-1.38678
+							}
+						}
 					}
 					{bone "cage_w14l"
 						{parameters "ID=turret;"}
 						{visibility 0}
 						{Position -6.58	0	-42.4}
-						{VolumeView "net_14l.ply"}
+						{VolumeView "net_14l.ply" {NoGetShadows} {NoCastShadows}}
 					}
 					{bone "shieldr14"
 						{parameters "ID=shieldr14;"}
@@ -916,12 +955,25 @@
 							-0.191814	0	0.981431
 							-38.4946	-16	9.6903
 						}
+						{bone "cage_f14r"
+							{parameters "ID=shieldr14;"}
+							{VolumeView "cage_f14r.ply"}
+						}
+						{bone "cage_s14r"
+							{parameters "ID=shieldr14;"}
+							{Matrix34
+								0.999613	0.0263248	0.00904146
+								0.00903636	0.000312725	-0.999959
+								-0.0263266	0.999653	7.47228e-05
+								0.303059	-10.3	-1.38678
+							}
+						}
 					}
 					{bone "cage_w14r"
 						{parameters "ID=turret;"}
 						{visibility 0}
 						{Position -6.58	0	-42.4}
-						{VolumeView "net_14r.ply"}
+						{VolumeView "net_14r.ply" {NoGetShadows} {NoCastShadows}}
 					}
 					{bone "shieldl15"
 						{parameters "ID=shieldl15;"}
@@ -931,12 +983,21 @@
 							-0.201162	0	0.979558
 							-46.3526	16	8.09672
 						}
+						{bone "cage_s15l"
+							{parameters "ID=shieldl15;"}
+							{Matrix34
+								0.976505	0.0834837	-0.198667
+								0.197661	0.020236	0.980062
+								0.0858394	-0.996304	0.00325909
+								0.329336	7.5	-0.957179
+							}
+						}
 					}
 					{bone "cage_w15l"
 						{parameters "ID=turret;"}
 						{visibility 0}
 						{Position -6.58	0	-42.4}
-						{VolumeView "net_15l.ply"}
+						{VolumeView "net_15l.ply" {NoGetShadows} {NoCastShadows}}
 					}
 					{bone "shieldr15"
 						{parameters "ID=shieldr15;"}
@@ -946,37 +1007,49 @@
 							-0.201162	0	0.979558
 							-46.3526	-16	8.09672
 						}
+						{bone "cage_s15r"
+							{parameters "ID=shieldr15;"}
+							{Matrix34
+								0.976505	-0.0834837	-0.198667
+								-0.197661	0.020236	-0.980062
+								0.0858394	0.996304	0.00325909
+								0.329336	-7.5	-0.957179
+							}
+						}
 					}
 					{bone "cage_w15r"
 						{parameters "ID=turret;"}
 						{visibility 0}
 						{Position -6.58	0	-42.4}
-						{VolumeView "net_15r.ply"}
+						{VolumeView "net_15r.ply" {NoGetShadows} {NoCastShadows}}
 					}
 					{bone "shieldl16"
 						{parameters "ID=shieldl16;"}
 						{Position -73.16	12	5.7}
+						{bone "cage_f16l"
+							{parameters "ID=shieldl16;"}
+							{VolumeView "cage_f16l.ply"}
+						}
 					}
 					{bone "cage_w16l"
 						{parameters "ID=turret;"}
 						{visibility 0}
 						{Position -6.58	0	-42.4}
-						{VolumeView "net_16l.ply"}
+						{VolumeView "net_16l.ply" {NoGetShadows} {NoCastShadows}}
 					}
 					{bone "shieldr16"
 						{parameters "ID=shieldr16;"}
 						{Position -73.16	-12	5.7}
+						{bone "cage_f16r"
+							{parameters "ID=shieldr16;"}
+							{VolumeView "cage_f16r.ply"}
+						}
 					}
 					{bone "cage_w16r"
 						{parameters "ID=turret;"}
 						{visibility 0}
 						{Position -6.58	0	-42.4}
-						{VolumeView "net_16r.ply"}
-					}
-					{bone "cage_f"
-						{parameters "ID=turret;"}
-						{Position -0.58	0	8.2}
-						{VolumeView "cage_f.ply"}
+						{VolumeView "net_16r.ply" {NoGetShadows} {NoCastShadows}}
 					}
 					{bone "cage_eye1"
 						{bone "visor1"
@@ -2773,4 +2846,34 @@
 	{Box 43.792 28 0.6}
 	{Bone "shieldr16"}
 	{Position 0	-2.2	0.4}
+}
+{Volume "shieldl13s"
+	{Polyhedron "cage_s13l.vol"}
+	{Bone "cage_s13l"}
+	{Position -3.60234	-0.306965	-15.2831}
+}
+{Volume "shieldr13s"
+	{Polyhedron "cage_s13r.vol"}
+	{Bone "cage_s13r"}
+	{Position 7.73544	-1.5	-12.9387}
+}
+{Volume "shieldl14s"
+	{Polyhedron "cage_s14l.vol"}
+	{Bone "cage_s14l"}
+	{Position -7.89577	-0.075	-15.5846}
+}
+{Volume "shieldr14s"
+	{Polyhedron "cage_s14r.vol"}
+	{Bone "cage_s14r"}
+	{Position -0.465503	-2.55	-17.9899}
+}
+{Volume "shieldl15s"
+	{Polyhedron "cage_s15l.vol"}
+	{Bone "cage_s15l"}
+	{Position -7.91346	-0.05	-2.727}
+}
+{Volume "shieldr15s"
+	{Polyhedron "cage_s15r.vol"}
+	{Bone "cage_s15r"}
+	{Position -5.97018	-1.35	-4.90991}
 }
