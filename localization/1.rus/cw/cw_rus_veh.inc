@@ -611,6 +611,7 @@
 			;usa
 				;m142_himars
 					{"m142_himars"						"<c(FFFFFF)e(shadow)>M142 Himars</c>"}
+					{"m142_himars_aus"						"<c(FFFFFF)e(shadow)>M142 Himars</c>"}
 					{"m142_himarser"					"<c(FFFFFF)e(shadow)>M142 Himars ER</c>"}
 				;mlrs_new
 					{"mrls"								"<c(FFFFFF)e(shadow)>M270A1</c>"}
@@ -804,13 +805,17 @@
 					{"m113a_israel"						"<c(FFFFFF)e(shadow)>M113</c>"}
 				{"aavp7"								"<c(FFFFFF)e(shadow)>AAVP-7A1 EAKK</c>"}
 				{"aavp7_v2"								"<c(FFFFFF)e(shadow)>AAVP-7A1 EAKK</c>"}
+				{"aavp7_v2_rok"								"<c(FFFFFF)e(shadow)>KAAV7A1</c>"}
+				{"aavp7_v2_jp"								"<c(FFFFFF)e(shadow)>AAV7A1 RAM/RS</c>"}
 				{"lav-ad"								"<c(FFFFFF)e(shadow)>LAV-AD</c>"}
 				{"lav-atws"								"<c(FFFFFF)e(shadow)>LAV-ATWS</c>"}
 				{"lav25"								"<c(FFFFFF)e(shadow)>LAV-25</c>"}
+				{"lav25_aus"								"<c(FFFFFF)e(shadow)>ASLAV-25</c>"}
 				{"m-1129"								"<c(FFFFFF)e(shadow)>M1129 Stryker MC</c>"}
 				{"m1128"								"<c(FFFFFF)e(shadow)>M1128 Stryker MGS</c>"}
 				{"m1150"								"<c(FFFFFF)e(shadow)>M1150 ABV</c>"}
 				{"m1150_v2"								"<c(FFFFFF)e(shadow)>M1150 ABV</c>"}
+				{"m1150_v2_aus"								"<c(FFFFFF)e(shadow)>M1150 ABV</c>"}
 				{"m1150_noera"								"<c(FFFFFF)e(shadow)>M1150 ABV (без ДЗ)</c>"}
 				{"m1296"								"<c(FFFFFF)e(shadow)>M1296 Stryker Dragoon</c>"}
 				{"m1134"								"<c(FFFFFF)e(shadow)>M1134 Stryker ATGM</c>"}
@@ -822,6 +827,7 @@
 				{"m2_adats"								"<c(FFFFFF)e(shadow)>ADATS</c>"}
 				{"m2_adats_v2"								"<c(FFFFFF)e(shadow)>ADATS</c>"}
 				{"nasams_ii_launcher"					"<c(FFFFFF)e(shadow)>NASAMS 2</c>"}
+				{"nasams_ii_launcher_aus"					"<c(FFFFFF)e(shadow)>NASAMS 2</c>"}
 				{"shorad"								"<c(FFFFFF)e(shadow)>M-SHORAD</c>"}
 		;cannon_modern
 			;bel
@@ -1443,10 +1449,12 @@
 					{"m1a1m_isis_v2"							"<c(FFFFFF)e(shadow)>M1A1M</c>"}
 					{"m1a1sa_ukr_v2"							"<c(FFFFFF)e(shadow)>M1A1SA</c>"}
 					{"m1a1_new_v2"							"<c(FFFFFF)e(shadow)>M1A1HA</c>"}
+					{"m1a1_new_v2_aus"							"<c(FFFFFF)e(shadow)>M1A1 AIM</c>"}
 					{"m1a2_sep"							"<c(FFFFFF)e(shadow)>M1A2 SEPv2</c>"}
 					{"m1a2_sep_v2"							"<c(FFFFFF)e(shadow)>M1A2 SEPv2</c>"}
 					{"m1a2sep3"							"<c(FFFFFF)e(shadow)>M1A2 SEPv3</c>"}
 					{"m1a2sep3_v2"							"<c(FFFFFF)e(shadow)>M1A2 SEPv3</c>"}
+					{"m1a2sep3_v2_aus"							"<c(FFFFFF)e(shadow)>M1A2 SEPv3</c>"}
 					{"m1ip_1"							"<c(FFFFFF)e(shadow)>M1A1M</c>"}
 					{"m1ip_2"							"<c(FFFFFF)e(shadow)>IPM1</c>"}
 				;m1a1tusk_2_new

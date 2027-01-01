@@ -765,6 +765,7 @@
 (include "stugna_p_ukr.inc")
 (include "leleka_ukr.inc")
 (include "m1a1_v2.inc")
+(include "ip4_paint.inc")
 (include "kilshon_idf.inc")
 (include "m2a2_bradley.inc")
 (include "m2a3_v2.inc")

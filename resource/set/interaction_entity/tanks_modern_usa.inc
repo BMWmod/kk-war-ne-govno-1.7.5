@@ -1264,6 +1264,9 @@
 	"m142_himars"		("mlrs_m270")		("hemtt_sound")
 }
 {
+	"m142_himars_aus"		("mlrs_m270")		("hemtt_sound")
+}
+{
 	"nasams_ii_launcher"		("hemtt_sound")
 	{
 		on "init_gun2"
@@ -1434,7 +1437,213 @@
 	}
 }
 {
+	"nasams_ii_launcher_aus"		("hemtt_sound")
+	{
+		on "init_gun2"
+		{
+			add_view 	"rok_tail"		"tail00"			"tail00"
+		}
+		{
+			add_view 	"rok_tail"		"tail01"			"tail01"
+		}
+		{
+			add_view 	"rok_tail"		"tail02"			"tail02"
+		}
+		{
+			add_view 	"rok_tail"		"tail03"			"tail03"
+		}
+		{
+			add_view 	"rok_tail"		"tail04"			"tail04"
+		}
+		{
+			add_view 	"rok_tail"		"tail05"			"tail05"
+		}
+	}
+	{
+		on fire "gun2" overload			(define "fire_barrel"				name "%0"
+		{
+			delay 0.1
+			{
+				spawn "aim-120c7_nasams_carrier" "shooter%0"   x
+			}
+		}
+		{
+			ani_play "fire%0"
+		}
+		{
+			view start "tail%0"
+		}
+		{
+			spawn "startsmoke" "shooter%0" x
+		}
+		{
+			spawn "startsmoke" "tail%0" x
+		}
+		{
+			delay 0.4
+			{
+				view pause "tail%0"
+			}
+		}
+		)
+		{
+			if    ("fire_barrel" args 00)				  else ("fire_barrel" args 01)				  else ("fire_barrel" args 02)				  else ("fire_barrel" args 03)				  else ("fire_barrel" args 04)				  else ("fire_barrel" args 05)
+		}
+		("cw_check_shooting" weap_id(gun2))
+	}
+	{
+		on ik begin "turret"
+		{
+			play_sound "rotate_turret" 1
+		}
+	}
+	{
+		on ik end "turret"
+		{
+			stop_sound "rotate_turret"
+		}
+	}
+	{
+		on move on
+		{
+			delay 0.1
+			{
+				call "update_gun23"
+			}
+		}
+		{
+			delay 3.0
+			{
+				if velocity 5
+				{
+					call "uprise_outriggers"
+				}
+			}
+		}
+	}
+	{
+		on move off
+		{
+			delay 0.1
+			{
+				call "update_gun23"
+			}
+			{
+				call "lower_outriggers"
+			}
+		}
+	}
+	{
+		on "uprise_outriggers"
+		{
+			if not "feather"
+			{
+				ani_play "close" 1
+			}
+			{
+				set "feather" 1
+			}
+		}
+	}
+	{
+		on "lower_outriggers"
+		{
+			if "feather"
+			{
+				ani_play "close" -1
+			}
+			{
+				set "feather" 0
+			}
+		}
+	}
+	{
+		on "update_gun23" overload
+		{
+			if work "gun2"
+			{
+				if work "stabilizer"
+				{
+					if work "gunner_panel"
+					{
+						if not tagged "no_power"
+						{
+							if not "specability"
+							{
+								if not velocity 0
+								{
+									weapon_work "gun2" 1
+								}
+								else
+								{
+									weapon_work "gun2" 0
+								}
+							}
+							else
+							{
+								weapon_work "gun2" 0
+							}
+						}
+						else
+						{
+							weapon_work "gun2" 0
+						}
+					}
+					else
+					{
+						weapon_work "gun2" 0
+					}
+				}
+				else
+				{
+					weapon_work "gun2" 0
+				}
+			}
+			else
+			{
+				weapon_work "gun2" 0
+			}
+		}
+	}
+}
+{
 	"lav25"
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel2"		"Foresight2"
+		}
+		{
+			add_view "zenit_gilz"		"shells_mg"	"fxshell1"
+		}
+	}
+	("lav25_sound")
+	{
+		on fire "mgun1" overload
+		{
+			view start "flashbarrel2"
+		}
+		("cw_check_shooting" weap_id(mgun1))
+	}
+	{
+		on fire "mgun2"
+		{
+			view show	"shells_mg"
+		}
+		{
+			view start	"shells_mg"
+		}
+		{
+			delay 0.2
+			{
+				view pause	"shells_mg"
+			}
+		}
+	}
+	("25mm_bushmaster")		("zpu_params" gunner(gunner2) zpu_mgun(mgun2) anim(into_hatch_common) pose(seat_gunner_stand))
+}
+{
+	"lav25_aus"
 	{
 		on spawn
 		{
@@ -1716,6 +1925,40 @@
 	}
 }
 {
+	"aavp7_v2_rok"
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel4"		"Foresight4"
+		}
+	}
+	("aavp7_sound")		("auto_gren_launcher" mgun(mgun))
+	{
+		on fire "mgun2" overload
+		{
+			view start "flashbarrel4"
+		}
+		("cw_check_shooting" weap_id(mgun2))
+	}
+}
+{
+	"aavp7_v2_jp"
+	{
+		on spawn
+		{
+			add_view	 	"flash_gun_big"	"flashbarrel4"		"Foresight4"
+		}
+	}
+	("aavp7_sound")		("auto_gren_launcher" mgun(mgun))
+	{
+		on fire "mgun2" overload
+		{
+			view start "flashbarrel4"
+		}
+		("cw_check_shooting" weap_id(mgun2))
+	}
+}
+{
 	"m551"	         		("2a46_type_gun_nogilz")
 }
 {
@@ -1943,6 +2186,229 @@
 }
 {
 	"m1150_v2"		("abrams_sound")
+	{
+		on spawn
+		{
+			add_view	"exhaust_dark_small"	"exhaust"		"FXsmoke1"
+		}
+		{
+			tags remove "m1150_l_fired"
+		}
+		{
+			tags remove "m1150_r_fired"
+		}
+		{
+			ani_wind "launch1" begin
+		}
+		{
+			ani_wind "launch2" begin
+		}
+		{
+			if work "trackleft"
+			{
+				ani_wind "trackl_break" begin
+			}
+			else
+			{
+				ani_wind "trackl_break" end
+			}
+		}
+		{
+			if work "trackright"
+			{
+				ani_wind "trackr_break" begin
+			}
+			else
+			{
+				ani_wind "trackr_break" end
+			}
+		}
+	}
+	{
+		on ik begin "turret"
+		{
+			play_sound "rotate_turret" 1
+		}
+	}
+	{
+		on ik end "turret"
+		{
+			stop_sound "rotate_turret"
+		}
+	}
+	{
+		on fire "gun"
+		;one charge per shot: left launcher first, the right one on the next shot (recoveryTime 5)
+		{
+			if not tagged "m1150_l_fired"
+			{
+				tags add "m1150_l_fired"
+			}
+			{
+				ani_play "launch1"
+			}
+			{
+				spawn "startsmoke_big" "foresight1"
+			}
+			{
+				spawn "dust_shot_big_2" "foresight1"
+			}
+			{
+				spawn "m58_miclic_charge" "charge1" x
+			}
+			else
+			{
+				tags add "m1150_r_fired"
+			}
+			{
+				ani_play "launch2"
+			}
+			{
+				spawn "startsmoke_big" "foresight2"
+			}
+			{
+				spawn "dust_shot_big_2" "foresight2"
+			}
+			{
+				spawn "m58_miclic_charge" "charge2" x
+			}
+			{
+				;both launchers spent: reload together with the weapon (rechargeTime 60)
+				delay 60 "m1150_reload"
+				{
+					tags remove "m1150_l_fired"
+				}
+				{
+					tags remove "m1150_r_fired"
+				}
+				{
+					ani_wind "launch1" begin
+				}
+				{
+					ani_wind "launch2" begin
+				}
+			}
+		}
+		{
+			delay 0.3
+			{
+				drop_orders
+			}
+		}
+	}
+	{
+		on pierce
+		;until the second charge is gone, a penetration of the launcher boxes sets off the line charges
+		{
+			if not stuff "proj_pointer"
+			{
+				if not stuff "bullet"
+				{
+					if not stuff "fragment"
+					{
+						if not tagged "m1150_r_fired"
+						{
+							if volume "charge_l"
+							{
+								call "m1150_charges_cookoff"
+							}
+							else volume "charge_r"
+							{
+								call "m1150_charges_cookoff"
+							}
+							else volume "gun"
+							{
+								call "m1150_charges_cookoff"
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	{
+		on bullet_hit
+		;experimental: a bullet or a fragment hitting an M250 launcher fires the smoke salvo, exactly like the L key (no damage)
+		{
+			if volume "smoke_l"
+			{
+				if rand 0.25
+				{
+					call "leave_unit"
+				}
+			}
+			else volume "smoke_r"
+			{
+				if rand 0.25
+				{
+					call "leave_unit"
+				}
+			}
+		}
+	}
+	{
+		on break
+		;broken track: the intact track bone is hidden, the torn one (unrolled on the ground ahead) is shown
+		{
+			if component "trackleft"
+			{
+				ani_wind "trackl_break" end
+			}
+			else component "trackright"
+			{
+				ani_wind "trackr_break" end
+			}
+		}
+	}
+	{
+		on repair
+		{
+			if component "trackleft"
+			{
+				ani_wind "trackl_break" begin
+			}
+			else component "trackright"
+			{
+				ani_wind "trackr_break" begin
+			}
+		}
+	}
+	{
+		on "m1150_charges_cookoff"
+		{
+			if not tagged "m1150_cookoff"
+			{
+				tags add "m1150_cookoff"
+			}
+			{
+				start_sound "detonation/ammo_burnout"
+			}
+			{
+				spawn "ex_air_big2" "turret" inv_normal
+			}
+			{
+				delay_ex 0.6 0.4
+				{
+					spawn "cw_explosion_200kg" "basis"
+				}
+				{
+					blastwave c4 40 r0 8 r1 16 position
+				}
+				{
+					components "turret" break
+				}
+				{
+					components "body" break
+				}
+				{
+					call "_explosion"
+				}
+			}
+		}
+	}
+}
+{
+	"m1150_v2_aus"		("abrams_sound")
 	{
 		on spawn
 		{

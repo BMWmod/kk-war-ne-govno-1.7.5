@@ -2082,6 +2082,27 @@
 	}
 }
 {
+	"m142_himars_aus"
+	{
+		on fire "gun2"
+		{
+			volumes "gun_recoil" enable blast
+		}
+		{
+			spawn "turret_dir_detector" "gun_recoil"
+			{
+				stuff_detonate
+			}
+		}
+		{
+			delay 0.5
+			{
+				volumes "gun_recoil" disable blast
+			}
+		}
+	}
+}
+{
 	"vertlaunch_pu"
 	{
 		on spawn
