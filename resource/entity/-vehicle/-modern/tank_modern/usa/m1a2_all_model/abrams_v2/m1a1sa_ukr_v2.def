@@ -33,7 +33,22 @@
 	("aas_armor_component" volumes(turret_ring) thickness(150))
 	}
 
+	;nets of the shell: thin enough for bullets, one value on all three tanks. Stands before the macro below, the first setting that matches a volume counts
+	{armor
+		{setting "shield_net"
+			{thickness 1}
+			{durability {blast {value 40}} {pierce {koef 999}}}
+			{threshold {blast {value 10}}}
+			{volumes "shieldl13*" "shieldr13*" "shieldl14*" "shieldr14*" "shieldl15*" "shieldr15*" "shieldl16*" "shieldr16*"}
+		}
+	}
 	("shield_M1A2TUSK")
+	{volume "shieldl13s" {tags "shield"} {component "shieldl13"}}
+	{volume "shieldr13s" {tags "shield"} {component "shieldr13"}}
+	{volume "shieldl14s" {tags "shield"} {component "shieldl14"}}
+	{volume "shieldr14s" {tags "shield"} {component "shieldr14"}}
+	{volume "shieldl15s" {tags "shield"} {component "shieldl15"}}
+	{volume "shieldr15s" {tags "shield"} {component "shieldr15"}}
 	{extender "shield"
 		{on}
 	}
