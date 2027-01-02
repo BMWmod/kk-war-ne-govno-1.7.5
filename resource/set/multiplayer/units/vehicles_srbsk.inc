@@ -6,6 +6,7 @@
 {"t64" {basic} {not_for_sale} {cost 110} {cp 20} {score 1} {cw 0}}
 {"m113a_ser_v2" {basic} {not_for_sale} {cost 35} {cp 10} {score 1} {cw 0}}
 {"uaz_car" {basic} {not_for_sale} {cost 40} {cp 5} {score 1} {cw 0}}
+{"yaz_patrior" {basic} {not_for_sale} {cost 40} {cp 5} {score 1} {cw 0}}
 {"nso_chekan" {basic} {not_for_sale} {cost 75} {cp 15} {score 1} {cw 0}}
 {"nso_ratel" {basic} {not_for_sale} {cost 40} {cp 3} {score 1} {cw 0}}
 {"pt-91" {basic} {not_for_sale} {cost 140} {cp 25} {score 1} {cw 0}}
@@ -16,5 +17,8 @@
 {"nso_uaz452" {basic} {not_for_sale} {cost 135} {cp 8} {score 1} {cw 0}}
 {"nso_kozak2" {basic} {not_for_sale} {cost 195} {cp 15} {score 1} {cw 0}}
 {"nso_quad" {basic} {not_for_sale} {cost 145} {cp 8} {score 1} {cw 0}}
+{"nso_vaz2106" {basic} {not_for_sale} {cost 65} {cp 5} {score 1} {cw 0}}
+{"nso_fpv_van" {basic} {not_for_sale} {cost 100} {cp 7} {score 1} {cw 0}}
+{"nso_fpv_pickup" {basic} {not_for_sale} {cost 175} {cp 8} {score 1} {cw 0}}
 {"nso_volat_v2" {basic} {not_for_sale} {cost 160} {cp 18} {score 1} {cw 0}}
 {"nso_taifun_vdv" {basic} {not_for_sale} {cost 125} {cp 15} {score 1} {cw 0}}

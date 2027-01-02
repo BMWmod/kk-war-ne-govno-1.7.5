@@ -1,0 +1,20 @@
+; Separate physical payload. Use the same mesh and orientation as the rack.
+{game_entity
+    {simulation {able 1} {state 1}}
+    {constrain none}
+    {collider "stuff"}
+    {mass 3.1}
+    {body {proper body sensible}}
+    {props "steel" "nso_yaga_payload"}
+    {lodclass "part_small"}
+    {skeleton
+        {bone "body" {VolumeView "yaga_payload.ply"}}
+    }
+    {volume "body"
+        {bone "body"}
+        {box 1.04 1.04 2.32}
+        {able clear {contact_ground}}
+        {thickness 1}
+    }
+    {extender "stuff" {item "ammo nso_baba_82"}}
+}

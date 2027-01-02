@@ -730,6 +730,8 @@
 {"nso_uaz452_i" "<c(FFFFFF)e(shadow)>Егеря на УАЗ-452 «Буханка»</c>"}
 {"nso_kozak2_i" "<c(FFFFFF)e(shadow)>Тяжёлый отряд ПЗРК на «Козаке-2М1»</c>"}
 {"nso_quad_i" "<c(FFFFFF)e(shadow)>Оператор FPV на квадроцикле</c>"}
+{"nso_vaz2106_i" "<c(FFFFFF)e(shadow)>Расчёт «Стинга» на ВАЗ-2106</c>"}
+{"nso_fpv_group" "<c(FFFFFF)e(shadow)>Мобильная группа FPV</c>"}
 {"nso_volat_v2_i" "<c(FFFFFF)e(shadow)>Войсковая разведка на Volat V2</c>"}
 {"nso_taifun_vdv_i" "<c(FFFFFF)e(shadow)>Штурмовая группа ЧВК на «Тайфуне-ВДВ»</c>"}
 {"mi17_un_i" "<c(FFFFFF)e(shadow)>Миротворцы на Ми-17</c>"}

@@ -1,0 +1,18 @@
+; A ground order only releases a rack position. The bomb shooter creates
+; the object at drop_00..03, without firing a bullet toward the cursor.
+{weapon_bombing
+    {tag "weapon skill_airgun"}
+    {tag "weapon fg"}
+    {inventory {noView}}
+    {filling "ammo nso_baba_82" 4}
+    {fillingVisible "drop_"}
+    {foresight "foresight1"}
+    {fireSound "reactive/bomb"}
+    {recoveryTime 2}
+    {rechargeTime 1}
+    {aimRange 10000}
+    {maxRange}
+    {AimingTolerance 180}
+    {cursor "bomb_on"}
+    {cursorReloading "cannon_reload_fg"}
+}

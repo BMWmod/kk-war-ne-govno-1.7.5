@@ -143,8 +143,8 @@
 {"mtlb_c5_vasilek"						"<c(FFFF00)e(shadow)>Самоходный миномёт</c>"}
 {"yaz_patrior"						"<c(FFFF00)e(shadow)>Внедорожник</c>"}
 {"ural-4320_long_zu23-2_h"						"<c(FFFF00)e(shadow)>Грузовой автомобиль</c>"}
-{"ural-4320_long_tent_h"						"<c(FFFF00)e(shadow)>Грузовой автомобиль</c>"}
-{"ural-4320_long_tent_h_v2"						"<c(FFFF00)e(shadow)>Грузовой автомобиль</c>"}
+{"ural-4320_long_tent_h" "<c(FFFF00)e(shadow)>Универсальная машина снабжения</c>"}
+{"ural-4320_long_tent_h_v2" "<c(FFFF00)e(shadow)>Универсальная машина снабжения</c>"}
 {"yaz_patrior_rapira"						"<c(FFFF00)e(shadow)>Внедорожник</c>"}
 {"yaz_patrior_kornet"						"<c(FFFF00)e(shadow)>Внедорожник</c>"}
 {"yaz_patrior_zu23_2"						"<c(FFFF00)e(shadow)>Внедорожник</c>"}
@@ -2155,6 +2155,12 @@
 {"nso_volat_v2" "<c(FFFF00)e(shadow)>Бронетранспортёр</c>"}
 {"nso_raiders" "<c(FFFF00)e(shadow)>Грузовой автомобиль</c>"}
 {"nso_ratel_team" "<c(FFFF00)e(shadow)>Наземные дроны</c>"}
+{"nso_baba_yaga" "<c(FFFF00)e(shadow)>Ударный беспилотник</c>"}
+{"nso_vaz2106" "<c(FFFF00)e(shadow)>Легковой автомобиль</c>"}
+{"nso_vaz2106_i" "<c(FFFF00)e(shadow)>Дроны-перехватчики</c>"}
+{"nso_fpv_group" "<c(FFFF00)e(shadow)>Ударные дроны</c>"}
+{"nso_fpv_van" "<c(FFFF00)e(shadow)>Пункт управления</c>"}
+{"nso_fpv_pickup" "<c(FFFF00)e(shadow)>Пусковая установка</c>"}
 {"nso_nynja" "<c(FFFF00)e(shadow)>Беспилотный самолёт-камикадзе</c>"}
 {"nso_taifun_vdv" "<c(FFFF00)e(shadow)>Бронеавтомобиль</c>"}
 {"nso_pt91" "<c(FFFF00)e(shadow)>Основной танк</c>"}

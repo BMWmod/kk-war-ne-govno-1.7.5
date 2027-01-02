@@ -1,0 +1,133 @@
+{Skeleton
+    {Animation
+        {Sequence "engine_start"}
+        {Sequence "engine_work"}
+        {Sequence "engine_stop"}
+    }
+    {Bone "basis"
+        {Orientation 1 0 0  0 -1 0  0 0 1}
+        {Bone "body"
+            {Parameters "ID=body;"}
+            {Position 0 0 6.3}
+            {VolumeView "yaga_hull.ply"}
+            {Bone "arms_left" {VolumeView "yaga_booms0.ply"}}
+            {Bone "arms_right" {VolumeView "yaga_booms1.ply"}}
+            {Bone "body_systems" {Position 0 0 0}}
+            {Bone revolute "turret"
+                {Parameters "ID=turret;"}
+                {Speed 0.3}
+                {Position 0 0 -4.745}
+                {VolumeView "yaga_gimbal.ply"}
+                {Bone revolute "gun_rot"
+                    {Parameters "ID=gun;"}
+                    {Limits -95 10}
+                    {Speed 0.3}
+                    {Matrix34 1 0 0  0 0 1  0 -1 0  0 0 0}
+                    {VolumeView "yaga_optics.ply"}
+                    {Bone "visor" {Matrix34 1 0 0  0 0 -1  0 1 0  1.04 0.228 -0.589}}
+                    {Bone "visor1" {Matrix34 1 0 0  0 0 -1  0 1 0  1.4 0 0.239}}
+                    {Bone "foresight1" {Matrix34 1 0 0  0 0 -1  0 1 0  1.65 0 0.239}}
+                }
+            }
+            {Bone "drop_00"
+                {Position 2.05 1.6 -2.91}
+                {VolumeView "yaga_payload.ply"}
+            }
+            {Bone "drop_01"
+                {Position -2.05 -1.6 -2.91}
+                {VolumeView "yaga_payload.ply"}
+            }
+            {Bone "drop_02"
+                {Position 2.05 -1.6 -2.91}
+                {VolumeView "yaga_payload.ply"}
+            }
+            {Bone "drop_03"
+                {Position -2.05 1.6 -2.91}
+                {VolumeView "yaga_payload.ply"}
+            }
+            {Bone revolute "propeller"
+                {Parameters "id=propeller;"}
+                {Matrix34 0.9758974 0.2182296 0 -0.2182296 0.9758974 0 0 0 1 10.95522 6.325 1.52}
+                {VolumeView "yaga_blade.ply"}
+            }
+            {Bone "propeller_work"
+                {Matrix34 0.9758974 0.2182296 0 -0.2182296 0.9758974 0 0 0 1 10.95522 6.325 1.52}
+                {Visibility 0}
+                {VolumeView "yaga_spin.ply"}
+            }
+            {Bone revolute "propeller2"
+                {Parameters "id=propeller;"}
+                {Matrix34 0.3623578 0.9320391 0 -0.9320391 0.3623578 0 0 0 1 0 12.65 1.52}
+                {VolumeView "yaga_blade_ccw.ply"}
+            }
+            {Bone "propeller_work2"
+                {Matrix34 0.3623578 0.9320391 0 -0.9320391 0.3623578 0 0 0 1 0 12.65 1.52}
+                {Visibility 0}
+                {VolumeView "yaga_spin.ply"}
+            }
+            {Bone revolute "propeller3"
+                {Parameters "id=propeller;"}
+                {Matrix34 -0.7373937 0.6754632 0 -0.6754632 -0.7373937 0 0 0 1 -10.95522 6.325 1.52}
+                {VolumeView "yaga_blade.ply"}
+            }
+            {Bone "propeller_work3"
+                {Matrix34 -0.7373937 0.6754632 0 -0.6754632 -0.7373937 0 0 0 1 -10.95522 6.325 1.52}
+                {Visibility 0}
+                {VolumeView "yaga_spin.ply"}
+            }
+            {Bone revolute "propeller4"
+                {Parameters "id=propeller;"}
+                {Matrix34 0.6599831 0.7512804 0 -0.7512804 0.6599831 0 0 0 1 -10.95522 -6.325 1.52}
+                {VolumeView "yaga_blade_ccw.ply"}
+            }
+            {Bone "propeller_work4"
+                {Matrix34 0.6599831 0.7512804 0 -0.7512804 0.6599831 0 0 0 1 -10.95522 -6.325 1.52}
+                {Visibility 0}
+                {VolumeView "yaga_spin.ply"}
+            }
+            {Bone revolute "propeller5"
+                {Parameters "id=propeller;"}
+                {Matrix34 0.8577087 -0.514136 0 0.514136 0.8577087 0 0 0 1 0 -12.65 1.52}
+                {VolumeView "yaga_blade.ply"}
+            }
+            {Bone "propeller_work5"
+                {Matrix34 0.8577087 -0.514136 0 0.514136 0.8577087 0 0 0 1 0 -12.65 1.52}
+                {Visibility 0}
+                {VolumeView "yaga_spin.ply"}
+            }
+            {Bone revolute "propeller6"
+                {Parameters "id=propeller;"}
+                {Matrix34 0.1006257 -0.9949243 0 0.9949243 0.1006257 0 0 0 1 10.95522 -6.325 1.52}
+                {VolumeView "yaga_blade_ccw.ply"}
+            }
+            {Bone "propeller_work6"
+                {Matrix34 0.1006257 -0.9949243 0 0.9949243 0.1006257 0 0 0 1 10.95522 -6.325 1.52}
+                {Visibility 0}
+                {VolumeView "yaga_spin.ply"}
+            }
+
+        }
+        {Bone "pivot_front"
+            {Position 3.72 0 0}
+            {Bone "wheel1" {Position 0 4.64 0}}
+            {Bone "support1" {Position 0 4.64 0}}
+            {Bone "wheel3" {Position 0 -4.64 0}}
+            {Bone "support3" {Position 0 -4.64 0}}
+        }
+        {Bone "pivot_back"
+            {Position -3.72 0 0}
+            {Bone "wheel2" {Position 0 4.64 0}}
+            {Bone "support2" {Position 0 4.64 0}}
+            {Bone "wheel4" {Position 0 -4.64 0}}
+            {Bone "support4" {Position 0 -4.64 0}}
+        }
+    }
+}
+{Volume "body1" {Box 11.6 10.1 2.8} {Bone "body"} {Position 0 0 0.18}}
+{Volume "body2" {Box 6.1 5.04 1.82} {Bone "body"} {Position -0.39 0 2.29}}
+{Volume "apu" {Box 2.4 3 1.2} {Bone "body_systems"} {Position -2.35 0 0.15}}
+{Volume "engine" {Box 3.1 3.7 1.4} {Bone "body_systems"} {Position 0 0 0.37}}
+{Volume "electronics" {Box 3.8 2.3 0.7} {Bone "body_systems"} {Position 0 0 -0.75}}
+{Volume "pilot_panel" {Box 1.44 3.25 1.1} {Bone "body_systems"} {Position 2.71 0 0}}
+{Volume "wheelleft" {Box 11.65 0.53 0.52} {Bone "body"} {Position 0 4.64 -6.04}}
+{Volume "wheelright" {Box 11.65 0.53 0.52} {Bone "body"} {Position 0 -4.64 -6.04}}

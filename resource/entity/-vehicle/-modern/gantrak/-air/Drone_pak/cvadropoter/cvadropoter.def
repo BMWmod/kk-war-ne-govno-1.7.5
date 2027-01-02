@@ -67,41 +67,27 @@
 	}
 ;=================================================================================================
 	{mass 4}
-
-;	{Chassis
-;		{Locomotion ("locomotion")
-;			{Maxspeed 7}
-;			{turnRadius 7}
-;		}
-;		{maxSideSlope 20} ;degree
-;		{speed
-;			{slow 1} ; km/h
-;			{Normal 1}
-;			{Fast 7}
-;	     }
-;        }
-; {Chassis "wheel"
-;	{locomotion ("locomotion")
-;		{MaxSpeed 1} 
-;		{StartTime 		1  } 
-;		{BrakeTime 		0.01  } 
-;		{StopTime		0.01  }    
-;	}
-; }
-;		{Chassis "airborne"
-;			{Altitude 5}
-;		}
-;		{ChassisManager
-;			{Current "airborne"}
-;		}
-	
-;("CW_heli_chassis" Maxspeed(7) turnRadius(7) maxSlope(20))
-("CW_heli_skeed_chassis" 
-	Maxspeed(7) turnRadius(7) Acc(3.85) Climb(3.85)
-	Fuel(1172) Fuel_rate(1.42) Fuel_remain(879))
-	{props "cwfs_fuel_1000"}
-
-;=================================================
-
+    ; Use CW's speed steps for hover. Keep the low bank of a quadrotor.
+    ; At 30 km/h an 8 m radius limits the automatic turn to about 60 deg/s.
+    ("skeed_ground_chassis" Fuel(1172) Fuel_rate(1.42) Fuel_remain(879))
+    {Chassis "airborne"
+        {FuelBag
+            {volume 586} {rate 14.2} {remain 439.5} {fuel "fuel"}
+        }
+        {speed {Slow 1} {Normal 1} {Fast 30}}
+        {locomotion
+            {MaxSpeed 30} {turnRadius 8} {SplineRadius 8}
+            {StartTime 1.5} {BrakeTime 0.45} {StopTime 0.6}
+        }
+        {dontUseSlope}
+        {ignorePatherBounds}
+        {disableBackward}
+        {sideSlopeSpeed 8}
+        {maxSideSlope 3}
+        {maxElevationSpeed 5.775}
+        {elevationAcceleration 3.08}
+        {Altitude 25}
+    }
+    {ChassisManager {Current "airborne"}}
+    {props "cwfs_fuel_1000" "heli_speed_30" "quad_rotorcraft"}
 }
-

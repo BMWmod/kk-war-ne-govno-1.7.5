@@ -162,9 +162,9 @@
 {"mtlb_c60"								"<c(FFFFFF)e(shadow)>МТ-ЛБ с С-60</c>"}
 {"mtlb_vmk_ogon"						"<c(FFFFFF)e(shadow)>МТ-ЛБ с А-22 «Огонь»</c>"}
 {"mtlb_c5_vasilek"						"<c(FFFFFF)e(shadow)>МТ-ЛБ с С-5 и «Васильком»</c>"}
-{"yaz_patrior"						"<c(FFFFFF)e(shadow)>УАЗ Патриот снабжения</c>"}
-{"ural-4320_long_tent_h"						"<c(FFFFFF)e(shadow)>Урал снабжения</c>"}
-{"ural-4320_long_tent_h_v2"						"<c(FFFFFF)e(shadow)>Урал снабжения</c>"}
+{"yaz_patrior" "<c(FFFFFF)e(shadow)>УАЗ «Патриот»</c>"}
+{"ural-4320_long_tent_h" "<c(FFFFFF)e(shadow)>Урал-4320 снабжения НСО</c>"}
+{"ural-4320_long_tent_h_v2" "<c(FFFFFF)e(shadow)>Урал-4320 снабжения НСО</c>"}
 {"ural-4320_long_zu23-2_h"						"<c(FFFFFF)e(shadow)>Урал 4320 с ЗУ-23-2 и доп.броней</c>"}
 {"yaz_patrior_rapira"						"<c(FFFFFF)e(shadow)>УАЗ Патриот с МТ-12 Рапира</c>"}
 {"yaz_patrior_kornet"						"<c(FFFFFF)e(shadow)>УАЗ Патриот с ПТРК Корнет</c>"}
@@ -1927,7 +1927,7 @@
 {"nso_d20" "<c(FFFFFF)e(shadow)>152-мм Д-20</c>"}
 {"nso_2s5" "<c(FFFFFF)e(shadow)>152-мм 2С5 «Гиацинт-С»</c>"}
 {"nso_bm27" "<c(FFFFFF)e(shadow)>БМ-27 «Ураган»</c>"}
-{"nso_art_ammo" "<c(FFFFFF)e(shadow)>Урал-4320 с боеприпасами для артиллерии и ПВО</c>"}
+{"nso_art_ammo" "<c(FFFFFF)e(shadow)>Урал-4320 снабжения НСО</c>"}
 {"nso_brm1k" "<c(FFFFFF)e(shadow)>БРМ-1К</c>"}
 {"nso_brm1k_scout" "<c(FFFFFF)e(shadow)>Разведгруппа на БРМ-1К</c>"}
 {"nso_t55am_merida" "<c(FFFFFF)e(shadow)>Т-55АМ Merida</c>"}
@@ -1960,6 +1960,12 @@
 {"nso_volat_v2" "<c(FFFFFF)e(shadow)>Volat V2</c>"}
 {"nso_raiders" "<c(FFFFFF)e(shadow)>Городские налётчики на КамАЗе</c>"}
 {"nso_ratel_team" "<c(FFFFFF)e(shadow)>Звено НРТК «Ратель-С»</c>"}
+{"nso_baba_yaga" "<c(FFFFFF)e(shadow)>Тяжёлый гексакоптер «Баба-яга»</c>"}
+{"nso_vaz2106" "<c(FFFFFF)e(shadow)>ВАЗ-2106 расчёта «Стинг»</c>"}
+{"nso_vaz2106_i" "<c(FFFFFF)e(shadow)>Расчёт «Стинга» на ВАЗ-2106</c>"}
+{"nso_fpv_group" "<c(FFFFFF)e(shadow)>Мобильная группа FPV</c>"}
+{"nso_fpv_van" "<c(FFFFFF)e(shadow)>УАЗ-452 «Буханка» • станция FPV</c>"}
+{"nso_fpv_pickup" "<c(FFFFFF)e(shadow)>Toyota Hilux • пусковая FPV</c>"}
 {"nso_nynja" "<c(FFFFFF)e(shadow)>SkyRanger Nynja</c>"}
 {"nso_taifun_vdv" "<c(FFFFFF)e(shadow)>«Тайфун-ВДВ»</c>"}
 {"nso_pt91" "<c(FFFFFF)e(shadow)>PT-91 Twardy</c>"}

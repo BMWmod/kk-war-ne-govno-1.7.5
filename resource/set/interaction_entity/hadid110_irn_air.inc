@@ -1,15 +1,5 @@
 {
 	"hadid110_irn_air"
-    {on spawn
-        {delay 65 "hadid110_irn_end"
-            {if not dead
-                {stop_sound "engine_work"}
-                {volumes disable all}
-                {bone hide "basis"}
-                {delete}
-            }
-        }
-    }
     {on engine off overload
         {if not work "engine" {call "fall"}}
     }

@@ -1,0 +1,68 @@
+{actor
+    (include "/properties/Helicopter_M.ext")
+    (include "/properties/car_crew.ext")
+    (include "/properties/shadow/airborn.inc" scale(1.2))
+    (include "/properties/selection/airborne.inc" scale(3.0))
+    {Extension "nso_baba_yaga.mdl"}
+    {PatherID "airborne"}
+    ; A standalone helicopter for flight orders, a small drone for detection
+    ; and interception. No handheld relay, return-to-operator or packing.
+    {props "Helicopter_M" "vision_lev_small_UAV" "cw_autotakeoff" "-able_paradrop" "altmax_40m"}
+    {targetClass "small_UAV"}
+    {targetSelector "cannon_bullet"}
+    {collider "particle.big"}
+    {mass 32}
+    ("missile_aimpoint_custom" height(0) front(0) side(0))
+    ("air_armor" main_rotor(1) tail_rotor(1) cabin(1) engine(1) mechanics(1) electronics(1) fuel(1))
+    {Volume "engine" {thickness 1}}
+    {Volume "body1" {tags "body"} {component "body"} {thickness 1}}
+    {Volume "body2" {tags "body"} {component "body"} {thickness 1}}
+
+    {brain {properties {control user} {fire_mode hold}}}
+    {autooperatable 1}
+    {placer {crew 0} {place "driver" remove}}
+    {Sensor
+        {Visor "OLS" {vision "aircraft_optic_IR_1g"} {bone "visor1"}}
+    }
+    {extender "inventory"
+        {box {clear} {Size 4 2} {weight 400}}
+    }
+    {Weaponry
+        ; Supply skips the first weapon when counting loaded ammunition.
+        {place "spot" {weapon "spot" filled}}
+        {place "gun2"
+            {weapon "nso_baba_drop weapon" filling "ammo nso_baba_82" 4}
+            {foresight "foresight1"}
+            {barrels 4}
+            {shooter "drop_"}
+            {gunner "driver"}
+            {charger "driver"}
+            {basic}
+            {SequentialAim 0}
+        }
+    }
+
+    ; Use CW's paired skids / airborne chassis so landing and taking off
+    ; preserve the unit, its inventory and its current magazine.
+    ("skeed_ground_chassis" Fuel(1172) Fuel_rate(1.42) Fuel_remain(879))
+    {Chassis "airborne"
+        {FuelBag
+            {volume 586} {rate 14.2} {remain 439.5} {fuel "fuel"}
+        }
+        {speed {Slow 1} {Normal 1} {Fast 40}}
+        {locomotion
+            {MaxSpeed 40} {turnRadius 11} {SplineRadius 11}
+            {StartTime 1.15} {BrakeTime 0.4} {StopTime 0.55}
+        }
+        {dontUseSlope}
+        {ignorePatherBounds}
+        {disableBackward}
+        {sideSlopeSpeed 14}
+        {maxSideSlope 5}
+        {maxElevationSpeed 8.5}
+        {elevationAcceleration 5}
+        {Altitude 25}
+    }
+    {ChassisManager {Current "airborne"}}
+    {props "cwfs_fuel_1000" "heli_speed_40"}
+}

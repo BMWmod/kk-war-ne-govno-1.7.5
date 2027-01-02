@@ -1,7 +1,19 @@
-; One station with an operator at it flies one drone. A thrown drone has the tag fpv_new, a Sting sting_new (custom3.inc); the nearest free manned station of its kind (prop drone_station, sting_station) of the same player within 100 m takes it,
+; A portable station flies one drone. The NSO van has four operator seats and rechecks fpv_busy on each pairing and release. A thrown drone has the tag fpv_new, a Sting sting_new (custom3.inc); the nearest free manned station of its kind (prop drone_station, sting_station) of the same player within 100 m takes it,
 ; both get the tag fpv_pair<n>. Without such a station, or 1 s after the man has left it, the drone gets fpv_refused and falls as an item. The station is free again 3 s after its drone is gone.
 ; Range on every map: about 100 m around the manned station (115 m straight to the drone, which flies 40 .. 70 m high), 300 m ahead of a directional aerial (150 m around its point, prop fpv_beam), 250 m around an aerial of the Sting (tag fpv_aerial_up), for Sting drones only (prop sting_ukr); 2 s outside: the drone falls.
 ; Written by _build/carriers.py ; included by the second line of every match map.
+; Only the matching van is notified. Ordinary FPV and Sting posts keep their one-channel lock.
+(define "nso_van_slots"
+    {"effect"
+        {selector {source advanced} {ignore_captured_by_user 0}
+            {group {select {tag {tag %pair}}}
+                {include {prop {prop nso_fpv_van}}}
+                {exclude {state {state inactive}}}
+            }
+        }
+        {effect %event}
+    }
+)
 {Helpers
 	{triggers
 		{"service/fpv_operator/assign0"
@@ -4302,6 +4314,7 @@
 					{tag_add fpv_pair1}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair1) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair1"}}
 			}
 		}
@@ -4345,6 +4358,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair1) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -4470,6 +4484,7 @@
 					{tag_add fpv_pair2}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair2) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair2"}}
 			}
 		}
@@ -4513,6 +4528,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair2) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -4638,6 +4654,7 @@
 					{tag_add fpv_pair3}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair3) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair3"}}
 			}
 		}
@@ -4681,6 +4698,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair3) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -4806,6 +4824,7 @@
 					{tag_add fpv_pair4}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair4) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair4"}}
 			}
 		}
@@ -4849,6 +4868,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair4) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -4974,6 +4994,7 @@
 					{tag_add fpv_pair5}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair5) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair5"}}
 			}
 		}
@@ -5017,6 +5038,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair5) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -5142,6 +5164,7 @@
 					{tag_add fpv_pair6}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair6) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair6"}}
 			}
 		}
@@ -5185,6 +5208,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair6) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -5310,6 +5334,7 @@
 					{tag_add fpv_pair7}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair7) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair7"}}
 			}
 		}
@@ -5353,6 +5378,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair7) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -5478,6 +5504,7 @@
 					{tag_add fpv_pair8}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair8) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair8"}}
 			}
 		}
@@ -5521,6 +5548,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair8) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -5646,6 +5674,7 @@
 					{tag_add fpv_pair9}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair9) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair9"}}
 			}
 		}
@@ -5689,6 +5718,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair9) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -5814,6 +5844,7 @@
 					{tag_add fpv_pair10}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair10) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair10"}}
 			}
 		}
@@ -5857,6 +5888,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair10) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -5982,6 +6014,7 @@
 					{tag_add fpv_pair11}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair11) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair11"}}
 			}
 		}
@@ -6025,6 +6058,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair11) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -6150,6 +6184,7 @@
 					{tag_add fpv_pair12}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair12) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair12"}}
 			}
 		}
@@ -6193,6 +6228,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair12) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -6318,6 +6354,7 @@
 					{tag_add fpv_pair13}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair13) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair13"}}
 			}
 		}
@@ -6361,6 +6398,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair13) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -6486,6 +6524,7 @@
 					{tag_add fpv_pair14}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair14) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair14"}}
 			}
 		}
@@ -6529,6 +6568,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair14) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -6654,6 +6694,7 @@
 					{tag_add fpv_pair15}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair15) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair15"}}
 			}
 		}
@@ -6697,6 +6738,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair15) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -6822,6 +6864,7 @@
 					{tag_add fpv_pair16}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair16) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair16"}}
 			}
 		}
@@ -6865,6 +6908,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair16) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -6990,6 +7034,7 @@
 					{tag_add fpv_pair17}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair17) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair17"}}
 			}
 		}
@@ -7033,6 +7078,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair17) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -7158,6 +7204,7 @@
 					{tag_add fpv_pair18}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair18) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair18"}}
 			}
 		}
@@ -7201,6 +7248,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair18) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -7326,6 +7374,7 @@
 					{tag_add fpv_pair19}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair19) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair19"}}
 			}
 		}
@@ -7369,6 +7418,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair19) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -7494,6 +7544,7 @@
 					{tag_add fpv_pair20}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair20) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair20"}}
 			}
 		}
@@ -7537,6 +7588,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair20) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -7662,6 +7714,7 @@
 					{tag_add fpv_pair21}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair21) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair21"}}
 			}
 		}
@@ -7705,6 +7758,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair21) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -7830,6 +7884,7 @@
 					{tag_add fpv_pair22}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair22) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair22"}}
 			}
 		}
@@ -7873,6 +7928,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair22) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -7998,6 +8054,7 @@
 					{tag_add fpv_pair23}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair23) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair23"}}
 			}
 		}
@@ -8041,6 +8098,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair23) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -8166,6 +8224,7 @@
 					{tag_add fpv_pair24}
 					{tag_remove fpv_me}
 				}
+				("nso_van_slots" pair(fpv_pair24) event(nso_van_update))
 				{"trigger" {name "service/fpv_operator/pair24"}}
 			}
 		}
@@ -8209,6 +8268,7 @@
 					}
 					{tag_remove fpv_busy}
 				}
+				("nso_van_slots" pair(fpv_pair24) event(nso_van_release))
 				{"entity_state"
 					{selector
 						{source advanced}
@@ -28721,5 +28781,6 @@
 			}
 		}
 ;LELEKA END
+		(include "/map/nso_fpv_pickup.inc")
 	}
 }

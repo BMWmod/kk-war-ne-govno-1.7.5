@@ -2,7 +2,7 @@
 	(include "/properties/car.ext")
 	(include "/properties/shadow/tank.inc"  scale(0.9))
 	(include "/properties/selection/vehicle.inc"  scale(1.1))
-    {props "vehicle" "wheeled" "4_wheels" "car" "hmmwv" "supply_5t"}
+    {props "vehicle" "wheeled" "4_wheels" "car" "hmmwv"}
 	("armor_car_truck")
 	
 	{extender "enumerator"}
@@ -15,10 +15,6 @@
 		{tags "body"}
 		{component "body"}
 	}
-	(include "/set/resupply_generic.inc")
-	(include "/set/resupply_nso.inc")
-	("mp_cwr_nso_patrol")
-
 
 	{boarder
 		{anm "driver"

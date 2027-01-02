@@ -1,0 +1,72 @@
+{game_entity
+	(include "/properties/car.ext")
+	(include "/properties/shadow/tank.inc" scale(0.9))
+	(include "/properties/selection/vehicle.inc" scale(1.1))
+	{mass 1410}
+	{props "vehicle" "car" "wheeled" "turn_over" "vision_lev02" "-tractor" "toyota" "cw_artillery" "nso_fpv_pickup"}
+	{PatherId "vehicle.small"}
+	("armor_car_civilian")
+	("wheel" args "wheelr1")
+	("wheel" args "wheell1")
+	("wheel" args "wheelr2")
+	("wheel" args "wheell2")
+
+	{Volume "door_l" {tags "body"} {component "body"} {thickness 1}}
+	{Volume "door_r" {tags "body"} {component "body"} {thickness 1}}
+	{Volume "glass2" {tags "glass"} {thickness 1}}
+	{Volume "glass3" {tags "glass"} {thickness 1}}
+	{Volume "glass5" {tags "glass"} {thickness 1}}
+	{Volume "glass6" {tags "glass"} {thickness 1}}
+	{Volume "glass7" {tags "glass"} {thickness 1}}
+	{Volume "glass8" {tags "glass"} {thickness 1}}
+
+	("crew_inside")
+	("crew_human" place(driver) bone(driver) door(emit1) animation(driver))
+	("crew_human" place(gunner) bone(gunner) door(emit2) animation(gunner))
+	("board_animation" place(driver) board_begin(board_Kubel_driver) board_end(seat_willis_driver) base(doorleft))
+	("board_animation" place(gunner) board_begin(board_Kubel_commander) board_end(seat_willis_passenger) base(doorright))
+	{placer
+		{place "driver" {group "crew"} {visor "driver"} {turnoff {targetable 0}}}
+		{place "gunner" {group "crew"} {visor "main"} {turnoff {targetable 0}}}
+	}
+	{sensor
+		{visor "driver" {bone "visor1"} {vision "moto_crew"}}
+		{visor "main" {bone "visor2"} {vision "moto_crew"}}
+	}
+	{brain {properties {fire_mode hold}}}
+	{extender "inventory"
+		{box {clear} {Size 4 4} {weight 400}}
+	}
+	{Weaponry
+		; Retain the spot slot first for resupply after all four launches.
+		{place "spot" {weapon "spot" filled}}
+		; Dedicated catapult slot as on Arash-2. The car's update_gun
+		; handler controls a conventional gun, independent of this rack.
+		{place "gun2"
+			{SequentialAim 0}
+			{weapon "nso_fpv_launch" filling "ammo nso_fpv_round" 4}
+			{foresight "foresight1"}
+			{basic}
+			{gunner "gunner"}
+			{charger "gunner"}
+			{barrels 4}
+			{shooter "shooter"}
+		}
+	}
+
+	{props "gml_drive" "gml_v55"}
+	{Chassis
+		("CW_wheels" Mass(1.5) Turnradius(7) Power(75) Realspeed(100) Gamespeed(55) Range(500) Fuelvolume(78))
+		("car_trace" fx("tracewheel04") step(0.08) wheell("wlf") wheelr("wrf") bonel("FXtraceL2") boner("FXtraceR2"))
+		("car_trace" fx("tracewheel04") step(0.08) wheell("wlr") wheelr("wrr") bonel("FXtraceL3") boner("FXtraceR3"))
+	}
+	{props "cwfs_fuel_70"}
+	("two_headlights")
+	{Extension "nso_fpv_pickup.mdl"}
+	{texmod "green"}
+	("missile_aimpoint_wieselsize")
+	{Volume "gun2" {tags "gun"} {component "gun2"} {thickness 3}}
+	{Volume "turret" {tags "turret"} {component "turret"} {thickness 3}}
+	{component "gun2" {RepairTime 12}}
+	{component "turret" {RepairTime 12}}
+}

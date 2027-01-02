@@ -347,6 +347,8 @@
 				{"nso_hunter_spotter" "<c(FFFFFF)>Охотник-наблюдатель<c(FFFFFF)>"}
 				{"nso_fpv" "<c(FFFFFF)>Оператор FPV-дронов<c(FFFFFF)>"}
 				{"nso_fpv_spotter" "<c(FFFFFF)>Споттер расчёта FPV<c(FFFFFF)>"}
+				{"nso_sting_operator" "<c(FFFFFF)>Оператор дрона-перехватчика</c>"}
+				{"nso_sting_spotter" "<c(FFFFFF)>Споттер расчёта «Стинг»</c>"}
 				{"nso_uav" "<c(FFFFFF)>Оператор разведывательного БПЛА</c>"}
 				{"nso_spotter" "<c(FFFFFF)>Наблюдатель</c>"}
 				{"nsp_br_com" "<c(FFFFFF)>Командир отделения «Братства»<c(FFFFFF)>"}

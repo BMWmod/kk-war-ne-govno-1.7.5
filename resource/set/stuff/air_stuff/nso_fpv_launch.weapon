@@ -1,0 +1,23 @@
+; Point order to release one aircraft. All damage comes from the controlled
+; FPV, never from the launcher or its targeting round.
+{from "pattern proj_weapon_air"
+    {tag "gun" "weapon"}
+    {inventory {noView}}
+    {filling "ammo nso_fpv_round" 4}
+    {fillingVisible "fpv"}
+    {foresight "foresight1"}
+    {fireSound "gun/katapulta"}
+    {mass 5}
+    {speed 3000}
+    {gravity 0}
+    {projectileDamage 0}
+    {AimingTolerance 1}
+    {recoveryTime 3}
+    {rechargeTime 4}
+    ; This is a launch order. Even the Gomel world diagonal is under
+    ; 3300 m. The station range is checked independently by the map.
+    {maxRange 4000}
+    {aimRange 4000}
+    {cursor "attack"}
+    {cursorReloading "cannon_reload_all"}
+}

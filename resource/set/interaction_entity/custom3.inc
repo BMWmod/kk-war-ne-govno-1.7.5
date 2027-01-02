@@ -320,6 +320,9 @@
 }
 
 (include "alba_quad.inc")
+(include "nso_baba_yaga.inc")
+(include "nso_fpv_van.inc")
+(include "nso_fpv_pickup.inc")
 
 {"cvadropoter"
 

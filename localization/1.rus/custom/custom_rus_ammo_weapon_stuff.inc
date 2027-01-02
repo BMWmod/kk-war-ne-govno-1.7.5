@@ -13,6 +13,8 @@
 		{"alba_p15m_round" "Крылатая ракета П-15М"}
 		{"9m33_rocket" "<c(FFAF00)>Зенитная ракета 9М33<c(FFFFFF)>"}
 		{"nso_ratel_blast" "<c(FFAF00)>Заряд НРТК «Ратель-С»<c(FFFFFF)>"}
+		{"nso_baba_82" "<c(FFAF00)>82-мм боеприпас для «Бабы-яги»<c(FFFFFF)>"}
+		{"nso_fpv_round" "<c(FFAF00)>FPV для пусковой установки Hilux<c(FFFFFF)>"}
 		{"9m27f" "<c(FFAF00)>220-мм осколочно-фугасная ракета 9М27Ф<c(FFFFFF)>"}
 		{"nso_a200 fg" "<c(FFAF00)>Ракета A200<c(FFFFFF)>"}
 		{"nso_a200" "<c(FFAF00)>Ракета A200<c(FFFFFF)>"}
@@ -322,6 +324,8 @@
 		{"120mm_nso_2b16" "<c(FFAF00)>120-мм 2Б16 «Нона-К» (навесной огонь)<c(FFFFFF)>"}
 		{"120mm_nso_2b16_direct" "<c(FFAF00)>120-мм 2Б16 «Нона-К» (прямая наводка)<c(FFFFFF)>"}
 		{"nso_nynja_mark" "<c(FFAF00)>Атака SkyRanger Nynja<c(FFFFFF)>"}
+		{"nso_baba_drop" "<c(FFAF00)>Одиночный сброс<c(FFFFFF)>\nНажмите F6 и щёлкните по земле. Боеприпас падает прямо под дрон с небольшим разбросом."}
+		{"nso_fpv_launch" "<c(FFAF00)>Пуск FPV<c(FFFFFF)>\nНужна свободная станция в пределах 90 м. Нажмите F6 и щёлкните по любой точке карты. Выберите взлетевший FPV."}
 		{"nso_r17_launcher" "<c(FFAF00)>9К72 «Эльбрус» с Р-17 (8Ф44)<c(FFFFFF)>"}
 		{"nso_polonez_launcher" "<c(FFAF00)>В-200 «Полонез»<c(FFFFFF)>"}
 		{"nso_uragan" "<c(FFAF00)>220-мм РСЗО 9К57 «Ураган»<c(FFFFFF)>"}
