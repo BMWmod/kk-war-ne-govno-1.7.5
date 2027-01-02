@@ -6610,6 +6610,36 @@
 	}
 }
 {
+	"jsm_carrier"
+	{
+		on "spawn_missile" overload
+		{
+			with_linked_entity "missile"
+			{
+				spawn "jsm_impactor" "root" x
+				{
+					impulse up 4 forward 50 com
+				}
+				{
+					delay 0.01
+					{
+						call "detonate"
+					}
+				}
+			}
+		}
+	}
+	{
+		on "spawn_missile_ground" overload
+		{
+			with_linked_entity "missile"
+			{
+				stuff_detonate
+			}
+		}
+	}
+}
+{
 	"krasnopol_carrier"
 	{
 		on "spawn_missile" overload

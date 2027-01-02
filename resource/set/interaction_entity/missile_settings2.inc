@@ -1093,10 +1093,20 @@
 
 {("CWPS_proj_2stage" missilename(jsm) rotation(0) rand_move(0) smoke_vulnerable(0) decoyprob(0) range40plus(34) tail(proj_jet_atgm) eng_time(3))
 	{on "launch_procedures"
+		{delay 1.5 {call "jsm_ground_check"}}
+		{delay 25 {delete}}
 		{delay 0.7 {if tagged "cwps_extended_range" {with_linked_entity "missile" {ani_play "on_start"}}}}
 	}
 	{on "top_attack"	
 		{delay 0.9 {call "detonate"}}
+	}
+	;the first missile of a salvo uses up the markers of the others, and a missile without a marker no longer looks at the ground:
+	;it goes off by itself at the ground (as krasnopol does), the carrier then has nothing left to spawn
+	{on "jsm_ground_check"
+		{with_linked_entity "missile"
+			{if not altitude 0.8 {stuff_detonate}}
+		}
+		{delay 0.05 {call "jsm_ground_check"}}
 	}
 	("speed_slow" coeff(1.12))
 	{on "destroyed_by_kaz" overload}

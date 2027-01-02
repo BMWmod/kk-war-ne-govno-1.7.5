@@ -188,7 +188,7 @@
 	else stuff "x_25ml_su25_ammo ammo"	
 	("spawn_proj_9" country(rus) type(laser) weapon_tag(x_25ml_su25_ammo_target) decoytype(optic) decoyprob(0.15) min_alt(-100))
 	else stuff "jsm ammo"			
-	("spawn_proj_9" country(usa) type(antiship) weapon_tag(jsm_target) decoytype(chaff) decoyprob(0.07) min_alt(-100))
+	("spawn_proj_15" country(usa) type(antiship) weapon_tag(jsm_target) decoytype(chaff) decoyprob(0.07) min_alt(-100))
 	else stuff "slam_er ammo"			
 	("spawn_proj_9" country(usa) type(antiship) weapon_tag(slam_er_target) decoytype(optic) decoyprob(0.05) min_alt(-100))
 	else stuff "agm-130 ammo"			
